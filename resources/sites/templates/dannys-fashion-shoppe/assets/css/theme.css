@@ -1,0 +1,14 @@
+/* Danny's Fashion Shoppe: design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #2a2724;
+  --c-on-primary: #ffffff;
+  --c-accent: #c8a24a;
+  --c-on-accent: #16130a;
+  --c-hero-from: #121110;
+  --c-hero-to: #3a332b;
+  --c-on-hero: #ffffff;
+  --c-surface: #f6f4f1;
+  --c-line: #e3ded6;
+  --font-head: var(--font-serif);
+  --font-body: var(--font-sans);
+}

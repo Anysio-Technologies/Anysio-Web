@@ -1,0 +1,14 @@
+/* Corona Schools: design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #273b8a;
+  --c-on-primary: #ffffff;
+  --c-accent: #f2b705;
+  --c-on-accent: #1b1405;
+  --c-hero-from: #18265c;
+  --c-hero-to: #273b8a;
+  --c-on-hero: #ffffff;
+  --c-surface: #f1f3fb;
+  --c-line: #d8dcf0;
+  --font-head: var(--font-humanist);
+  --font-body: var(--font-humanist);
+}

@@ -1,0 +1,211 @@
+{
+  "slug": "palazzo-pensionne",
+  "template_version": 1,
+  "name": "Palazzo Pensionne",
+  "business_type": "Small hotel",
+  "category": "stay",
+  "schema_type": "Hotel",
+  "country": "PH",
+  "currency": "PHP",
+  "locale": "en-PH",
+  "city": "Cebu City, Philippines",
+  "initials": "PP",
+  "theme": {
+    "palette": "terracotta",
+    "font": "geometric",
+    "hero": "split",
+    "art": "city",
+    "color": "#9a3f1f"
+  },
+  "sources": {
+    "content_from": "http://www.palazzopensionne.com.ph/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Small hotel in Cebu City, Philippines"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Your homey residence in Cebu"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "A small pension in a safe, quiet residential area, close to Downtown, Uptown and Midtown Cebu, and away from the worst of the traffic."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "wifi",
+          "text": "Fiber Wi-Fi throughout"
+        },
+        {
+          "icon": "star",
+          "text": "Best rate when you book direct"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Fiber Wi-Fi in the whole hotel",
+        "Best Rate Guarantee",
+        "Central, quiet location"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Quiet, central and comfortable"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Palazzo Pensionne is a small pension in a safe residential area of Cebu City. You're close to Downtown, Uptown and Midtown, with less traffic than the commercial districts.</p><p>Book with us directly for our Best Rate Guarantee.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Why book direct"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Best Rate Guarantee on direct bookings",
+        "Fiber Wi-Fi in every room",
+        "Central but quiet location"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Rooms"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Suites",
+          "text": "Spacious suites with urban touches.",
+          "icon": "bed"
+        },
+        {
+          "name": "Cozy rooms",
+          "text": "Earthy-toned rooms with warm lighting.",
+          "icon": "bed"
+        },
+        {
+          "name": "Wi-Fi",
+          "text": "Fiber connection covering the whole hotel and all rooms.",
+          "icon": "wifi"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Ready to book?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Book directly with us for the best rate and a personal reply."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Book direct"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Email us for rates and availability."
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": []
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "palazzo_pensionne@hotmail.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": []
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": "https://www.facebook.com/pages/Palazzo-Pensionne/168685010970"
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Palazzo Pensionne | Small hotel in Cebu City, Philippines"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "A small pension in a safe, quiet residential area, close to Downtown, Uptown and Midtown Cebu, and away from the worst of the traffic."
+    }
+  },
+  "allow_scripts": []
+}

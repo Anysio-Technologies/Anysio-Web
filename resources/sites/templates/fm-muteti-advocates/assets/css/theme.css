@@ -1,0 +1,14 @@
+/* F.M. Muteti & Co Advocates: design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #6d1a36;
+  --c-on-primary: #ffffff;
+  --c-accent: #d4a24c;
+  --c-on-accent: #1b1405;
+  --c-hero-from: #3d0f1f;
+  --c-hero-to: #6d1a36;
+  --c-on-hero: #ffffff;
+  --c-surface: #fbf2f4;
+  --c-line: #ecd5dc;
+  --font-head: var(--font-serif);
+  --font-body: var(--font-sans);
+}

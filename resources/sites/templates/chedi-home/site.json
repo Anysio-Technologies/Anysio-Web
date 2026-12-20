@@ -1,0 +1,244 @@
+{
+  "slug": "chedi-home",
+  "template_version": 1,
+  "name": "Chedi Home",
+  "business_type": "Guesthouse",
+  "category": "stay",
+  "schema_type": "LodgingBusiness",
+  "country": "TH",
+  "currency": "THB",
+  "locale": "en",
+  "city": "Chiang Mai Old City",
+  "initials": "CH",
+  "theme": {
+    "palette": "teak",
+    "font": "serif",
+    "hero": "split",
+    "art": "hills",
+    "color": "#7a4419"
+  },
+  "sources": {
+    "content_from": "https://www.chedihome.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Lanna-style guesthouse in Chiang Mai's Old City"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Traditional Lanna style with boutique interiors"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "A family-owned guesthouse with 20 rooms and a swimming pool in Chiang Mai's Old City, a short walk from the Night Market."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "droplet",
+          "text": "Swimming pool"
+        },
+        {
+          "icon": "users",
+          "text": "Thai, Chinese and English spoken"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Swimming pool",
+        "Free Wi-Fi in every room",
+        "24-hour security"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Welcome to Chedi Home"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Chedi Home is a family-owned guesthouse in Chiang Mai's Old City, built in traditional northern Lanna style with boutique interior design.</p><p>We have 20 rooms. The airport is about ten minutes away and the Night Market is a short walk. Our staff speak Thai, Chinese and English.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Getting here"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "About 10 minutes from Chiang Mai airport",
+        "Short walk to the Night Market",
+        "In the Old City"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "At Chedi Home"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "20 rooms",
+          "text": "Lanna-style rooms with boutique interiors.",
+          "icon": "bed"
+        },
+        {
+          "name": "Swimming pool",
+          "text": "Cool off after a day of temples.",
+          "icon": "droplet"
+        },
+        {
+          "name": "Thai massage",
+          "text": "Traditional Thai massage.",
+          "icon": "heart"
+        },
+        {
+          "name": "Tours",
+          "text": "Tour guide services.",
+          "icon": "map"
+        },
+        {
+          "name": "Breakfast",
+          "text": "Available, or included with some rates.",
+          "icon": "coffee"
+        },
+        {
+          "name": "24-hour security",
+          "text": "For peace of mind.",
+          "icon": "shield"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Ready to book?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Book directly with us for the best rate and a personal reply."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Book your room"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Phone",
+          "display": "053 232 126",
+          "e164": "+6653232126",
+          "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "064 269 7946",
+          "e164": "+66642697946",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "chedihome@gmail.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Address",
+          "address": "22/5 Chaiyaphum Road, Soi 1, Chang Moi, Mueang, Chiang Mai 50300"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": "https://www.facebook.com/Chedihomechiangmai"
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Chedi Home | Lanna-style guesthouse in Chiang Mai's Old City"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "A family-owned guesthouse with 20 rooms and a swimming pool in Chiang Mai's Old City, a short walk from the Night Market."
+    }
+  },
+  "allow_scripts": []
+}

@@ -1,0 +1,14 @@
+/* C.L. Meisner Plumbing & Heating: design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #1d3557;
+  --c-on-primary: #ffffff;
+  --c-accent: #e9c46a;
+  --c-on-accent: #1b1405;
+  --c-hero-from: #101e33;
+  --c-hero-to: #1d3557;
+  --c-on-hero: #ffffff;
+  --c-surface: #f1f4f8;
+  --c-line: #d9e0ea;
+  --font-head: var(--font-slab);
+  --font-body: var(--font-sans);
+}

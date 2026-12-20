@@ -1,0 +1,244 @@
+{
+  "slug": "cheng-heng-paper",
+  "template_version": 1,
+  "name": "Cheng Heng Paper",
+  "business_type": "Packaging maker",
+  "category": "industrial",
+  "schema_type": "Organization",
+  "country": "SG",
+  "currency": "SGD",
+  "locale": "en-SG",
+  "city": "Singapore",
+  "initials": "CH",
+  "theme": {
+    "palette": "steel",
+    "font": "geometric",
+    "hero": "split",
+    "art": "boxes",
+    "color": "#1e3a5f"
+  },
+  "sources": {
+    "content_from": "https://www.chenghengpaper.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Carton box manufacturer in Singapore since 1980"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Custom packaging for your business"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Custom-made and ready-made carton boxes with low minimum order quantities, from our Singapore headquarters and plants in Malaysia, Indonesia and China."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "award",
+          "text": "Founded 1980"
+        },
+        {
+          "icon": "box",
+          "text": "Low minimum orders"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Custom and ready-made boxes",
+        "Low MOQ",
+        "Regional production"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Packaging since 1980"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Cheng Heng Paper is a carton box manufacturer and supplier headquartered in Singapore, with production facilities in Malaysia, Indonesia and China.</p><p>Founded in 1980, we make custom and ready-made boxes and packaging, with low minimum order quantities.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Production"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Headquarters in Singapore",
+        "Plants in Malaysia, Indonesia and China",
+        "Low minimum order quantities"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Products"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Regular slotted cartons",
+          "text": "Standard shipping boxes in many sizes.",
+          "icon": "box"
+        },
+        {
+          "name": "Pizza boxes",
+          "text": "For F&B outlets.",
+          "icon": "box"
+        },
+        {
+          "name": "E-commerce and logistics",
+          "text": "Boxes built for shipping.",
+          "icon": "truck"
+        },
+        {
+          "name": "F&B packaging",
+          "text": "Packaging for food and beverage.",
+          "icon": "utensils"
+        },
+        {
+          "name": "Paper trays",
+          "text": "Trays for display and transport.",
+          "icon": "box"
+        },
+        {
+          "name": "Die-cut boxes",
+          "text": "Custom shapes and printing.",
+          "icon": "scissors"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Have a project in mind?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Send us your drawings or requirements and we'll prepare a quote."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Request a quote"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Office",
+          "display": "+65 6542 3388",
+          "e164": "+6565423388",
+          "whatsapp": false
+        },
+        {
+          "label": "WhatsApp",
+          "display": "+65 9487 1043",
+          "e164": "+6594871043",
+          "whatsapp": true
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "mail@chpaper.com.sg"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Headquarters",
+          "address": "85 Loyang Way, Singapore 508768"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": ""
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Cheng Heng Paper | Carton box manufacturer in Singapore since 1980"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "Custom-made and ready-made carton boxes with low minimum order quantities, from our Singapore headquarters and plants in Malaysia, Indonesia and China."
+    }
+  },
+  "allow_scripts": []
+}

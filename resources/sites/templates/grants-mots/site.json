@@ -1,0 +1,242 @@
+{
+  "slug": "grants-mots",
+  "template_version": 1,
+  "name": "Grant's MOT's",
+  "business_type": "MOT garage",
+  "category": "trade",
+  "schema_type": "AutoRepair",
+  "country": "GB",
+  "currency": "GBP",
+  "locale": "en-GB",
+  "city": "Inverness",
+  "initials": "GM",
+  "theme": {
+    "palette": "red",
+    "font": "geometric",
+    "hero": "split",
+    "art": "car",
+    "color": "#a51d1d"
+  },
+  "sources": {
+    "content_from": "https://www.grantsmots.co.uk/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "MOT testing and repairs in Inverness"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Big enough to cope, small enough to care"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Fair, honest MOTs and repairs from a family-run Highland garage. No upselling, no unnecessary work."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "calendar",
+          "text": "Book your MOT online"
+        },
+        {
+          "icon": "pin",
+          "text": "Seafield Road, Inverness"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Fair, honest MOTs",
+        "ATL inspection lane",
+        "Trade and retail customers"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Honest MOTs from a family garage"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Grant's MOT's is a family-run business in the Highlands offering MOTs and repairs. We test to current inspection guidelines and we never upsell or do work you don't need.</p><p>Our technicians are fully qualified and experienced with many makes and models. We work for trade and retail customers.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Why Grant's"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "No upselling",
+        "No unnecessary work",
+        "Fully qualified technicians",
+        "Trade and retail welcome"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Services"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "MOT tests",
+          "text": "Tested to current inspection guidelines.",
+          "icon": "check"
+        },
+        {
+          "name": "MOT repairs",
+          "text": "Repairs to get you through your MOT.",
+          "icon": "wrench"
+        },
+        {
+          "name": "ATL inspection lane",
+          "text": "Automated test lane.",
+          "icon": "car"
+        },
+        {
+          "name": "Online booking",
+          "text": "Pick a time that suits you.",
+          "icon": "calendar"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Need a hand?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Call us today for friendly advice and a quote."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Book your MOT"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Garage",
+          "display": "01463 214218",
+          "e164": "+441463214218",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "grantsmots@gmail.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Address",
+          "address": "40C Seafield Road, Inverness IV1 1SG"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": [
+        {
+          "days": "Monday to Friday",
+          "time": "8:00 am to 5:00 pm"
+        },
+        {
+          "days": "Saturday",
+          "time": "By appointment"
+        },
+        {
+          "days": "Sunday",
+          "time": "Closed"
+        }
+      ]
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": ""
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Grant's MOT's | MOT testing and repairs in Inverness"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "Fair, honest MOTs and repairs from a family-run Highland garage. No upselling, no unnecessary work."
+    }
+  },
+  "allow_scripts": []
+}

@@ -1,0 +1,14 @@
+/* Diamonds Family Restaurant: design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #a1361b;
+  --c-on-primary: #ffffff;
+  --c-accent: #f6bd60;
+  --c-on-accent: #1b1405;
+  --c-hero-from: #5e1f0f;
+  --c-hero-to: #a1361b;
+  --c-on-hero: #ffffff;
+  --c-surface: #fdf4ee;
+  --c-line: #f1dbcf;
+  --font-head: var(--font-rounded);
+  --font-body: var(--font-sans);
+}

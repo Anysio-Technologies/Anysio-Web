@@ -1,0 +1,234 @@
+{
+  "slug": "dannys-fashion-shoppe",
+  "template_version": 1,
+  "name": "Danny's Fashion Shoppe",
+  "business_type": "Tailor",
+  "category": "tailor",
+  "schema_type": "ClothingStore",
+  "country": "HK",
+  "currency": "HKD",
+  "locale": "en-HK",
+  "city": "Tsim Sha Tsui, Hong Kong",
+  "initials": "DF",
+  "theme": {
+    "palette": "charcoal",
+    "font": "serif",
+    "hero": "split",
+    "art": "stripes",
+    "color": "#2a2724"
+  },
+  "sources": {
+    "content_from": "http://www.dannysfashionshoppe.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Tailor in Tsim Sha Tsui, Hong Kong"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "God made you a man. We make you look like a gentleman."
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Versatile, elegant jackets and suits, made to measure in Tsim Sha Tsui. Exceptional quality clothing at an affordable price."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "pin",
+          "text": "Far East Mansion, Middle Road"
+        },
+        {
+          "icon": "clock",
+          "text": "Open 7 days"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Made-to-measure suits and jackets",
+        "Hand-finished details",
+        "Wardrobe packages available"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Tailoring with the details that matter"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Danny's Fashion Shoppe is a tailoring shop in Tsim Sha Tsui, Kowloon, making versatile, elegant jackets and suits.</p><p>Our mission is simple: exceptional quality clothing at an affordable price. Thank you to all our customers for your friendship, loyalty and support.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Finishing details"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Functional buttons",
+        "Lapel hole",
+        "Hand stitches",
+        "Notch or peak lapel"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "What we make"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Visit the shop to choose your fabric and get measured."
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Suits",
+          "text": "Made-to-measure suits with your choice of notch or peak lapel.",
+          "icon": "scissors"
+        },
+        {
+          "name": "Jackets and blazers",
+          "text": "Sports jackets and blazers cut to fit you.",
+          "icon": "scissors"
+        },
+        {
+          "name": "Shirts and slacks",
+          "text": "Shirts and trousers to complete your wardrobe.",
+          "icon": "scissors"
+        },
+        {
+          "name": "Wardrobe Builder Package",
+          "text": "2 suits, 1 blazer, 1 sports jacket, 2 slacks and 6 shirts, with 4 ties free. Ask in the shop for today's price.",
+          "icon": "star"
+        }
+      ]
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Visit the shop"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Walk in for a fitting, or call ahead to book a time."
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Shop",
+          "display": "+852 2366 7194",
+          "e164": "+85223667194",
+          "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "+852 9130 4000",
+          "e164": "+85291304000",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "dannysfashionshoppe@yahoo.com.hk"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Shop",
+          "address": "Shop 31, Far East Mansion, G/F, 5-6 Middle Road, Tsim Sha Tsui, Kowloon, Hong Kong"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": [
+        {
+          "days": "Monday to Saturday",
+          "time": "9:15 am to 9:00 pm"
+        },
+        {
+          "days": "Sunday",
+          "time": "11:00 am to 4:00 pm"
+        }
+      ]
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": ""
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Danny's Fashion Shoppe | Tailor in Tsim Sha Tsui, Hong Kong"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "Versatile, elegant jackets and suits, made to measure in Tsim Sha Tsui. Exceptional quality clothing at an affordable price."
+    }
+  },
+  "allow_scripts": []
+}

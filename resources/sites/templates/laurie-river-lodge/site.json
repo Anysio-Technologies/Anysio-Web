@@ -1,0 +1,242 @@
+{
+  "slug": "laurie-river-lodge",
+  "template_version": 1,
+  "name": "Laurie River Lodge",
+  "business_type": "Fishing lodge",
+  "category": "stay",
+  "schema_type": "LodgingBusiness",
+  "country": "CA",
+  "currency": "CAD",
+  "locale": "en-CA",
+  "city": "Lynn Lake, Manitoba",
+  "initials": "LR",
+  "theme": {
+    "palette": "forest",
+    "font": "slab",
+    "hero": "banner",
+    "art": "lake",
+    "color": "#22402f"
+  },
+  "sources": {
+    "content_from": "https://laurieriverlodge.com/index.html",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Fly-in fishing lodge in northern Manitoba"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Northern Manitoba's finest fly-in fishing lodge"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Family run, in the narrows of McGavock Lake, with the first 40 miles of the Laurie River System and trophy pike, walleye and lake trout."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "fish",
+          "text": "Trophy pike, walleye and lake trout"
+        },
+        {
+          "icon": "users",
+          "text": "16 professional guides"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "16 professional guides",
+        "40 miles of the Laurie River System",
+        "Shore lunches"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Welcome from Brent and Erin Fleck"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Laurie River Lodge is a family-run fly-in fishing lodge in the narrows of McGavock Lake in northern Manitoba.</p><p>Our guests fish the first 40 miles of the Laurie River System with guides who know where the trophy Northern Pike, Walleye and Lake Trout are.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Plans"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "American Plan (fully guided)",
+        "Outpost Plan",
+        "Fly-out trips to other lakes"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Fishing and more"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Guided fishing",
+          "text": "Northern Pike, Walleye and Lake Trout with our 16 guides.",
+          "icon": "fish"
+        },
+        {
+          "name": "Fly-out trips",
+          "text": "Day trips to other lakes in the area.",
+          "icon": "map"
+        },
+        {
+          "name": "American Plan",
+          "text": "Fully guided stays at the lodge.",
+          "icon": "home"
+        },
+        {
+          "name": "Outpost Plan",
+          "text": "Fish from an outpost camp.",
+          "icon": "leaf"
+        },
+        {
+          "name": "Shore lunches",
+          "text": "Fresh fish cooked on the shore.",
+          "icon": "utensils"
+        },
+        {
+          "name": "Spring bear hunting",
+          "text": "Guided spring bear hunts.",
+          "icon": "shield"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Ready to book?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Book directly with us for the best rate and a personal reply."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Book your fishing trip"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Toll free",
+          "display": "1-800-426-2533",
+          "e164": "+18004262533",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "laurieriverlodge@telus.net"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Summer address",
+          "address": "P.O. Box 550, Lynn Lake, MB R0B 0W0, Canada"
+        },
+        {
+          "name": "Winter address",
+          "address": "RR#2, Ponoka, AB T4J 1R2, Canada"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": "https://www.facebook.com/laurieriverlodge"
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Laurie River Lodge | Fly-in fishing lodge in northern Manitoba"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "Family run, in the narrows of McGavock Lake, with the first 40 miles of the Laurie River System and trophy pike, walleye and lake trout."
+    }
+  },
+  "allow_scripts": []
+}

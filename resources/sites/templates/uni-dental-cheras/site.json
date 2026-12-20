@@ -1,0 +1,237 @@
+{
+  "slug": "uni-dental-cheras",
+  "template_version": 1,
+  "name": "U.N.I Dental Cheras",
+  "business_type": "Dental clinic",
+  "category": "clinic",
+  "schema_type": "Dentist",
+  "country": "MY",
+  "currency": "MYR",
+  "locale": "en-MY",
+  "city": "Cheras, Kuala Lumpur",
+  "initials": "U",
+  "theme": {
+    "palette": "mint",
+    "font": "rounded",
+    "hero": "split",
+    "art": "smile",
+    "color": "#0f6b63"
+  },
+  "sources": {
+    "content_from": "https://unidentalcheras.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Klinik gigi berpatutan Cheras · Affordable dental clinic"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Affordable dental care in Cheras"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "We check your whole mouth first, then suggest treatments. You choose what fits your budget."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "users",
+          "text": "Child-friendly team"
+        },
+        {
+          "icon": "award",
+          "text": "20+ years' combined experience"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Full mouth check first",
+        "Affordable prices",
+        "Child friendly"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Dental care that fits your budget"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>At U.N.I Dental Cheras the doctor examines your whole mouth before suggesting any treatment, so you can choose the options that fit your budget.</p><p>Our staff and clinic are child friendly, and our team has more than 20 years of combined experience.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Why patients choose us"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Full check before treatment",
+        "Affordable prices",
+        "Child-friendly staff",
+        "WhatsApp appointments"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Treatments"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Fillings (tampalan)",
+          "text": "Tooth-coloured fillings.",
+          "icon": "tooth"
+        },
+        {
+          "name": "Scaling and polishing",
+          "text": "Clean, healthy teeth and gums.",
+          "icon": "tooth"
+        },
+        {
+          "name": "Root canal (rawatan akar gigi)",
+          "text": "Save a damaged tooth.",
+          "icon": "tooth"
+        },
+        {
+          "name": "Dentures (gigi palsu)",
+          "text": "Comfortable, natural-looking dentures.",
+          "icon": "tooth"
+        },
+        {
+          "name": "Whitening",
+          "text": "A brighter smile.",
+          "icon": "star"
+        },
+        {
+          "name": "Extractions (cabutan)",
+          "text": "Gentle tooth removal.",
+          "icon": "tooth"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Time for a check-up?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Message us on WhatsApp and we'll find a time that suits you."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Book an appointment"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Message us on WhatsApp to book."
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "WhatsApp",
+          "display": "013-323 6171",
+          "e164": "+60133236171",
+          "whatsapp": true
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": []
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Clinic",
+          "address": "71-1, First Floor, Amber Business Plaza, 1 Jalan Jelawat 1, Taman Ikan Emas, 56000 Cheras, Kuala Lumpur"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": ""
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "U.N.I Dental Cheras | Cheras, Kuala Lumpur"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "We check your whole mouth first, then suggest treatments. You choose what fits your budget."
+    }
+  },
+  "allow_scripts": []
+}

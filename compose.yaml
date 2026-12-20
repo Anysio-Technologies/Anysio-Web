@@ -1,0 +1,108 @@
+# Anysio Web on Docker. Only for your own computer.
+#
+#   docker network create anysio-dev        (once per computer, shared with Anysio PMS and Hub)
+#   start Anysio PMS and Anysio Hub first   (PMS's "edge" container answers https://anysio-hub.local)
+#   docker compose up -d --build
+#   open http://anysio-web.localhost:8090                 the designer (portal)
+#        http://<name>.anysio.localhost:8090              each published website
+#
+# *.localhost always points at your own computer in Chrome, Edge and Firefox: no hosts-file changes needed.
+# Folders side by side: ..\AnysioHub (Hub, for its local certificate), ..\anysio-ui (shared components), this folder.
+
+name: anysio-web
+
+x-web-app: &web-app
+  build:
+    context: .
+    dockerfile: docker/app/Dockerfile
+    args:
+      PHP_VERSION: ${PHP_VERSION:-8.4}
+  image: anysio-web/app:php${PHP_VERSION:-8.4}
+  entrypoint: ["sh", "/var/www/html/docker/app/entrypoint.sh"]
+  volumes:
+    - .:/var/www/html
+    # vendor/ in a Linux volume: much faster than reading it from the Windows folder.
+    # After changing composer.json run: docker compose exec app composer install
+    - web-vendor:/var/www/html/vendor
+    - ../anysio-ui:/var/www/anysio-ui:ro
+    # Hub's mkcert root certificate (mkcert-rootCA.crt), so calls to https://anysio-hub.local are trusted.
+    - ${HUB_CERTS_DIR:-../AnysioHub/docker/certs}:/etc/ssl/anysio:ro
+  environment:
+    DB_HOST: mysql
+    DB_PORT: 3306
+  extra_hosts:
+    - host.docker.internal:host-gateway
+  networks:
+    - default
+    - anysio-dev
+  depends_on:
+    mysql:
+      condition: service_healthy
+  restart: unless-stopped
+
+services:
+  app:
+    <<: *web-app
+    command: ["apache2-foreground"]
+    ports:
+      - "127.0.0.1:${WEB_HTTP_PORT:-8090}:80"
+    networks:
+      default:
+      anysio-dev:
+        # Hub sends webhooks to http://web-app/hub/webhook
+        aliases: [web-app]
+
+  mysql:
+      condition: service_healthy
+  restart: unless-stopped
+
+services:
+  app:
+    <<: *web-app
+    command: ["apache2-foreground"]
+    ports:
+      - "127.0.0.1:${WEB_HTTP_PORT:-8090}:80"
+    networks:
+      default:
+      anysio-dev:
+        # Hub sends webhooks to http://web-app/hub/webhook
+        aliases: [web-app]
+
+  queue:
+    <<: *web-app
+    command: php artisan queue:work --tries=3 --sleep=3
+    user: www-data
+
+  scheduler:
+    <<: *web-app
+    command: php artisan schedule:work
+    user: www-data
+
+  mysql:
+    image: ${WEB_DB_IMAGE:-mariadb:10.11}
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+    environment:
+      MYSQL_ALLOW_EMPTY_PASSWORD: "yes"
+      MYSQL_ROOT_HOST: "%"
+      MYSQL_DATABASE: anysio_web
+      TZ: Asia/Kuala_Lumpur
+    ports:
+      - "127.0.0.1:${WEB_DB_FORWARD_PORT:-3308}:3306"
+    volumes:
+      - web-db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mariadb-admin ping -h 127.0.0.1 --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+    restart: unless-stopped
+
+networks:
+  anysio-dev:
+    external: true
+
+volumes:
+  web-db:
+  web-vendor:

@@ -1,0 +1,14 @@
+/* Thoms Beach Homestay: design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #2c6236;
+  --c-on-primary: #ffffff;
+  --c-accent: #f2c14e;
+  --c-on-accent: #1b1405;
+  --c-hero-from: #1a3d22;
+  --c-hero-to: #2c6236;
+  --c-on-hero: #ffffff;
+  --c-surface: #f1f7f1;
+  --c-line: #d7e6d8;
+  --font-head: var(--font-humanist);
+  --font-body: var(--font-humanist);
+}

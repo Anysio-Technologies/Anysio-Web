@@ -1,0 +1,239 @@
+{
+  "slug": "sau-bay-resort",
+  "template_version": 1,
+  "name": "Sau Bay Resort (Fiji Dive Resort)",
+  "business_type": "Small resort",
+  "category": "stay",
+  "schema_type": "Resort",
+  "country": "FJ",
+  "currency": "FJD",
+  "locale": "en-FJ",
+  "city": "Vanua Levu, Fiji",
+  "initials": "SB",
+  "theme": {
+    "palette": "ocean",
+    "font": "geometric",
+    "hero": "banner",
+    "art": "reef",
+    "color": "#035a75"
+  },
+  "sources": {
+    "content_from": "https://www.fijidiveresort.net/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Boutique dive resort on Fiji's Rainbow Reef"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Luxury boutique diving on the Rainbow Reef"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "A boat-access-only resort on Vanua Levu, five minutes by boat from the Rainbow Reef, with oceanfront bures and small-group diving."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "award",
+          "text": "PADI 5-Star Dive Resort"
+        },
+        {
+          "icon": "users",
+          "text": "Max 7 divers per boat"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "5 minutes to the Rainbow Reef",
+        "All-inclusive packages",
+        "Oceanfront bures"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Welcome to Sau Bay"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Sau Bay Resort &amp; Spa is a boat-access-only dive resort on Vanua Levu, about five minutes by boat from Fiji's Rainbow Reef.</p><p>We take no more than seven divers per boat. Stay in an oceanfront bure on an all-inclusive package.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Diving"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "PADI 5-Star Dive Resort",
+        "Fiji's first PADI Eco Center",
+        "Nitrox facility",
+        "Small groups, up to 7 per boat"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "At Sau Bay"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Oceanfront bures",
+          "text": "Wake up beside the sea.",
+          "icon": "home"
+        },
+        {
+          "name": "Small-group diving",
+          "text": "Up to seven divers per boat.",
+          "icon": "fish"
+        },
+        {
+          "name": "Nitrox",
+          "text": "A state-of-the-art Nitrox facility.",
+          "icon": "gear"
+        },
+        {
+          "name": "The Castaway",
+          "text": "Northern Fiji's only floating bar.",
+          "icon": "sun"
+        },
+        {
+          "name": "Waterfront spa",
+          "text": "Relax between dives.",
+          "icon": "heart"
+        },
+        {
+          "name": "All-inclusive",
+          "text": "Packages that cover your stay.",
+          "icon": "star"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Ready to book?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Book directly with us for the best rate and a personal reply."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Plan your dive trip"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Reservations (US)",
+          "display": "+1 949 532 0224",
+          "e164": "+19495320224",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "info@divesaubay.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Postal address",
+          "address": "PO Box 52, Waiyevo, Taveuni, Fiji"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": "https://www.facebook.com/SauBayFijiRetreat"
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Sau Bay Resort (Fiji Dive Resort) | Vanua Levu, Fiji"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "A boat-access-only resort on Vanua Levu, five minutes by boat from the Rainbow Reef, with oceanfront bures and small-group diving."
+    }
+  },
+  "allow_scripts": []
+}

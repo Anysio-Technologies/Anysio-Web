@@ -1,0 +1,230 @@
+{
+  "slug": "van-zyls-autobody",
+  "template_version": 1,
+  "name": "Van Zyl's Autobody",
+  "business_type": "Panel beater",
+  "category": "trade",
+  "schema_type": "AutoBodyShop",
+  "country": "ZA",
+  "currency": "ZAR",
+  "locale": "en-ZA",
+  "city": "Pretoria",
+  "initials": "VZ",
+  "theme": {
+    "palette": "red",
+    "font": "geometric",
+    "hero": "split",
+    "art": "car",
+    "color": "#a51d1d"
+  },
+  "sources": {
+    "content_from": "https://vanzylsautobody.co.za/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Panel beaters in Jan Niemand Park, Pretoria"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Assess. Repair. Satisfaction."
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Quality, safe repairs and good customer care, from a Pretoria panel beater founded in 1980."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "award",
+          "text": "Since 1980"
+        },
+        {
+          "icon": "car",
+          "text": "Own paint shop"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Panel beating since 1980",
+        "Spray painting in our own paint shop",
+        "Valet and polishing"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Over 40 years of panel beating"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Hennie Van Zyl founded the business in 1980. In 1989 we added a second premises with a paint shop, in 2007 we became Van Zyl's Autobody, and in 2020 the company became 52% black-owned.</p><p>Our aim hasn't changed: quality, safe repairs and good customer care.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Our history"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "1980: founded by Hennie Van Zyl",
+        "1989: paint shop added",
+        "2007: renamed Van Zyl's Autobody",
+        "2020: 52% black-owned"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Services"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Panel beating",
+          "text": "Accident and dent repairs, done safely and properly.",
+          "icon": "car"
+        },
+        {
+          "name": "Spray painting",
+          "text": "Professional finishes from our own paint shop.",
+          "icon": "droplet"
+        },
+        {
+          "name": "Valet and polishing",
+          "text": "Bring back the shine after your repair.",
+          "icon": "star"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Need a hand?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Call us today for friendly advice and a quote."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Get a quote"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Office",
+          "display": "012 800 1564",
+          "e164": "+27128001564",
+          "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "071 227 1485",
+          "e164": "+27712271485",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "info@vanzylsautobody.co.za"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Address",
+          "address": "258 Brander Street, Jan Niemand Park, Pretoria, 0186"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": ""
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Van Zyl's Autobody | Panel beaters in Jan Niemand Park, Pretoria"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "Quality, safe repairs and good customer care, from a Pretoria panel beater founded in 1980."
+    }
+  },
+  "allow_scripts": []
+}

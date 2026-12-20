@@ -1,0 +1,14 @@
+/* RSH Plumbing & Heating: design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #b13a0b;
+  --c-on-primary: #ffffff;
+  --c-accent: #fde047;
+  --c-on-accent: #1b1405;
+  --c-hero-from: #6b2307;
+  --c-hero-to: #b13a0b;
+  --c-on-hero: #ffffff;
+  --c-surface: #fff5ef;
+  --c-line: #f2dacd;
+  --font-head: var(--font-sans);
+  --font-body: var(--font-sans);
+}

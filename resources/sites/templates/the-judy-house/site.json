@@ -1,0 +1,241 @@
+{
+  "slug": "the-judy-house",
+  "template_version": 1,
+  "name": "The Judy House",
+  "business_type": "Guesthouse / hostel",
+  "category": "stay",
+  "schema_type": "Hostel",
+  "country": "JM",
+  "currency": "JMD",
+  "locale": "en-JM",
+  "city": "Negril, Jamaica",
+  "initials": "JH",
+  "theme": {
+    "palette": "sunset",
+    "font": "rounded",
+    "hero": "split",
+    "art": "beach",
+    "color": "#9d2f5c"
+  },
+  "sources": {
+    "content_from": "https://www.judyhousenegril.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Budget cottages, rooms and hostel in Negril"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Budget cottages and hostel rooms near the Caribbean Sea"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Self-catering cottages, private rooms and backpacker hostel rooms in Negril and Brighton, with tropical gardens and 24-hour security."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "users",
+          "text": "Guests from 50+ countries a year"
+        },
+        {
+          "icon": "shield",
+          "text": "24-hour security"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Free Wi-Fi with USB ports in every room",
+        "24/7 honesty bar, café and shop",
+        "Free parking"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Welcome to the Judy House"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>The Judy House offers self-catering budget cottages, private rooms and backpacker hostel rooms in Negril and Brighton, Westmoreland, near the Caribbean Sea.</p><p>We have tropical gardens, 24-hour security and a no-visitors policy, and we welcome guests from more than 50 countries every year.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Two locations"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Judy House Negril, Westland Mountain Road",
+        "Judy House Two, Brighton Sea Front"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "What you get"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Free Wi-Fi",
+          "text": "With USB charging ports in every room.",
+          "icon": "wifi"
+        },
+        {
+          "name": "Honesty bar",
+          "text": "Bar, café and shop open 24/7.",
+          "icon": "coffee"
+        },
+        {
+          "name": "Hammocks",
+          "text": "Relaxing hammock areas in the garden.",
+          "icon": "leaf"
+        },
+        {
+          "name": "Airport transfers",
+          "text": "Cheap transfers on request.",
+          "icon": "car"
+        },
+        {
+          "name": "Laundry",
+          "text": "Laundry service available.",
+          "icon": "droplet"
+        },
+        {
+          "name": "Free parking",
+          "text": "On site.",
+          "icon": "car"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Ready to book?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Book directly with us for the best rate and a personal reply."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Book your bed"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Phone and WhatsApp",
+          "display": "+1 876 424 5481",
+          "e164": "+18764245481",
+          "whatsapp": true
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "judyhousenegril@gmail.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Judy House Negril",
+          "address": "Westland Mountain Road, off West End, Negril, Westmoreland, Jamaica"
+        },
+        {
+          "name": "Judy House Two",
+          "address": "Brighton Sea Front, Brighton District, Westmoreland, Jamaica"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": ""
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "The Judy House | Budget cottages, rooms and hostel in Negril"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "Self-catering cottages, private rooms and backpacker hostel rooms in Negril and Brighton, with tropical gardens and 24-hour security."
+    }
+  },
+  "allow_scripts": []
+}

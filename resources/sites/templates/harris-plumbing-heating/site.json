@@ -1,0 +1,240 @@
+{
+  "slug": "harris-plumbing-heating",
+  "template_version": 1,
+  "name": "Harris Plumbing & Heating",
+  "business_type": "Plumber",
+  "category": "trade",
+  "schema_type": "Plumber",
+  "country": "GB",
+  "currency": "GBP",
+  "locale": "en-GB",
+  "city": "South Yorkshire",
+  "initials": "CH",
+  "theme": {
+    "palette": "navy",
+    "font": "sans",
+    "hero": "split",
+    "art": "pipes",
+    "color": "#1d3557"
+  },
+  "sources": {
+    "content_from": "https://www.plumbing-heating-yorkshire.co.uk/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Plumbing and heating across South and West Yorkshire"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "From a leaking tap to a full central heating system"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Chris Harris Plumbing & Heating: a family-run business with over 20 years' experience, for homes and businesses. Free quotes and a 24-hour emergency callout."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "clock",
+          "text": "24-hour emergency callout"
+        },
+        {
+          "icon": "shield",
+          "text": "Fully insured"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Free quotes",
+        "24-hour emergency callout",
+        "Public liability insured"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Family run, with over 20 years' experience"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Chris Harris Plumbing &amp; Heating is a family-run business serving Barnsley, Doncaster, Wakefield, Rotherham, Sheffield and the surrounding areas.</p><p>We do plumbing and heating for residential and commercial clients. We're covered by public liability insurance and quotes are free.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Areas we cover"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Barnsley",
+        "Doncaster",
+        "Wakefield",
+        "Rotherham",
+        "Sheffield"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Services"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Boilers and servicing",
+          "text": "Installation, repair and annual servicing.",
+          "icon": "flame"
+        },
+        {
+          "name": "Central heating",
+          "text": "Radiators, full systems and power flushing.",
+          "icon": "flame"
+        },
+        {
+          "name": "Luxury bathrooms",
+          "text": "Bathrooms designed and fitted.",
+          "icon": "droplet"
+        },
+        {
+          "name": "Emergency callout",
+          "text": "24 hours a day.",
+          "icon": "clock"
+        },
+        {
+          "name": "Leak detection and repair",
+          "text": "Find and fix leaks fast.",
+          "icon": "droplet"
+        },
+        {
+          "name": "Smart thermostats",
+          "text": "Installation and set-up.",
+          "icon": "gear"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Need a hand?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Call us today for friendly advice and a quote."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Get a free quote"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Mobile",
+          "display": "07940 730545",
+          "e164": "+447940730545",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "chris@harrisplumb.co.uk"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": []
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": [
+        {
+          "days": "Emergency callout",
+          "time": "24 hours"
+        }
+      ]
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": ""
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Harris Plumbing & Heating | South Yorkshire"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "Chris Harris Plumbing & Heating: a family-run business with over 20 years' experience, for homes and businesses. Free quotes and a 24-hour emergency callout."
+    }
+  },
+  "allow_scripts": []
+}

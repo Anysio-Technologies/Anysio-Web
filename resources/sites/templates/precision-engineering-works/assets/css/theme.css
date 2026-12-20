@@ -1,0 +1,14 @@
+/* Precision Engineering Works: design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #3730a3;
+  --c-on-primary: #ffffff;
+  --c-accent: #fbbf24;
+  --c-on-accent: #1b1405;
+  --c-hero-from: #211c66;
+  --c-hero-to: #3730a3;
+  --c-on-hero: #ffffff;
+  --c-surface: #f2f2fc;
+  --c-line: #dadaf2;
+  --font-head: var(--font-sans);
+  --font-body: var(--font-sans);
+}

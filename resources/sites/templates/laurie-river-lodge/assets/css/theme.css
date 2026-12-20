@@ -1,0 +1,14 @@
+/* Laurie River Lodge: design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #22402f;
+  --c-on-primary: #ffffff;
+  --c-accent: #e9a23b;
+  --c-on-accent: #1b1405;
+  --c-hero-from: #13251b;
+  --c-hero-to: #2d5a3f;
+  --c-on-hero: #ffffff;
+  --c-surface: #f1f5f2;
+  --c-line: #d6e1da;
+  --font-head: var(--font-slab);
+  --font-body: var(--font-sans);
+}

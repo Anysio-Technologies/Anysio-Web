@@ -1,0 +1,224 @@
+{
+  "slug": "cl-meisner-plumbing-heating",
+  "template_version": 1,
+  "name": "C.L. Meisner Plumbing & Heating",
+  "business_type": "Plumber",
+  "category": "trade",
+  "schema_type": "Plumber",
+  "country": "US",
+  "currency": "USD",
+  "locale": "en-US",
+  "city": "Natick, Massachusetts",
+  "initials": "CM",
+  "theme": {
+    "palette": "navy",
+    "font": "slab",
+    "hero": "split",
+    "art": "pipes",
+    "color": "#1d3557"
+  },
+  "sources": {
+    "content_from": "https://clmeisnerplumbing.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Plumbing and heating in Natick and MetroWest"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Plumbing and heating needs since 1952"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "A family-owned, third-generation plumbing and heating company serving Natick and the MetroWest area. Clean, dependable and honest."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "shield",
+          "text": "Licensed and insured"
+        },
+        {
+          "icon": "phone",
+          "text": "Free estimates over the phone"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Family owned since 1952",
+        "Free phone estimates",
+        "Licensed and insured"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Three generations of service"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>C.L. Meisner Plumbing &amp; Heating is a family-owned company in Natick, Massachusetts. We've served the MetroWest area since 1952 and are now in our third generation.</p><p>We offer complete plumbing and heating services, and we return every phone call.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Our promise"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Clean, dependable and honest",
+        "All phone calls returned",
+        "Licensed and insured",
+        "Free estimates over the phone"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Services"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Plumbing",
+          "text": "Repairs, replacements and new installations for homes in MetroWest.",
+          "icon": "droplet"
+        },
+        {
+          "name": "Heating",
+          "text": "Heating system service, repair and installation.",
+          "icon": "flame"
+        },
+        {
+          "name": "Free estimates",
+          "text": "Call us and we'll give you an estimate over the phone.",
+          "icon": "phone"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Need a hand?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Call us today for friendly advice and a quote."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Call for a free estimate"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Phone",
+          "display": "508-655-2568",
+          "e164": "+15086552568",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "jeff@clmeisnerplumbing.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Address",
+          "address": "7 Lakeview Ave., Natick, MA 01760"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": ""
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "C.L. Meisner Plumbing & Heating | Natick, Massachusetts"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "A family-owned, third-generation plumbing and heating company serving Natick and the MetroWest area. Clean, dependable and honest."
+    }
+  },
+  "allow_scripts": []
+}

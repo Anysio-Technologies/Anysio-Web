@@ -1,0 +1,14 @@
+/* Fort Dew Guest House: design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #9a3f1f;
+  --c-on-primary: #ffffff;
+  --c-accent: #f4c06a;
+  --c-on-accent: #1b1405;
+  --c-hero-from: #5f2512;
+  --c-hero-to: #9a3f1f;
+  --c-on-hero: #ffffff;
+  --c-surface: #fbf3ee;
+  --c-line: #efd9cc;
+  --font-head: var(--font-serif);
+  --font-body: var(--font-sans);
+}

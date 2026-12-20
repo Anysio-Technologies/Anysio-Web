@@ -1,0 +1,14 @@
+/* Elsa's Homestay: design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #0b6170;
+  --c-on-primary: #ffffff;
+  --c-accent: #ffc857;
+  --c-on-accent: #1b1405;
+  --c-hero-from: #06404c;
+  --c-hero-to: #0b6170;
+  --c-on-hero: #ffffff;
+  --c-surface: #eef7f8;
+  --c-line: #d3e7ea;
+  --font-head: var(--font-serif);
+  --font-body: var(--font-sans);
+}

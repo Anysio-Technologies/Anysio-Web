@@ -1,0 +1,14 @@
+/* OT Advocates: design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #0f4c3a;
+  --c-on-primary: #ffffff;
+  --c-accent: #c9a227;
+  --c-on-accent: #16130a;
+  --c-hero-from: #0a2e24;
+  --c-hero-to: #0f4c3a;
+  --c-on-hero: #ffffff;
+  --c-surface: #f0f6f3;
+  --c-line: #d3e3dc;
+  --font-head: var(--font-serif);
+  --font-body: var(--font-sans);
+}

@@ -1,0 +1,235 @@
+{
+  "slug": "ubud-ku-guest-house",
+  "template_version": 1,
+  "name": "Ubud Ku Guest House",
+  "business_type": "Homestay",
+  "category": "stay",
+  "schema_type": "LodgingBusiness",
+  "country": "ID",
+  "currency": "IDR",
+  "locale": "en",
+  "city": "Ubud, Bali",
+  "initials": "UK",
+  "theme": {
+    "palette": "jungle",
+    "font": "rounded",
+    "hero": "split",
+    "art": "rice",
+    "color": "#2c6236"
+  },
+  "sources": {
+    "content_from": "http://ubudku.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Family-run homestay in Ubud, Bali"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "A quiet family homestay in the heart of Ubud"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Four rooms in our family compound, on a quiet lane off Jalan Hanoman, a short walk from Ubud's restaurants, shops and sights."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "coffee",
+          "text": "Homemade breakfast"
+        },
+        {
+          "icon": "pin",
+          "text": "Off Jalan Hanoman"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Homemade breakfast on the terrace",
+        "Bike and car rental",
+        "Airport transport"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Stay with a Balinese family"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Ubud Ku is a family-run homestay with four new rooms in our family compound. You have your own private room, and you can be as involved in family life as you like.</p><p>We're on a quiet lane off Jalan Hanoman, a short walk from restaurants, shops and Ubud's main sights.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "House rules"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Non-smoking rooms",
+        "Smoking welcome on the terrace",
+        "Refill your bottle with purified water"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Services"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Breakfast",
+          "text": "Complimentary homemade breakfast on the terrace.",
+          "icon": "coffee"
+        },
+        {
+          "name": "Airport and island transport",
+          "text": "We can arrange transport (extra charge).",
+          "icon": "car"
+        },
+        {
+          "name": "Bike and car rental",
+          "text": "Explore Ubud and beyond.",
+          "icon": "map"
+        },
+        {
+          "name": "Purified water",
+          "text": "Refill your bottle, free.",
+          "icon": "droplet"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Ready to book?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Book directly with us for the best rate and a personal reply."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Book your room"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Phone",
+          "display": "+62 361 976391",
+          "e164": "+62361976391",
+          "whatsapp": false
+        },
+        {
+          "label": "WhatsApp",
+          "display": "+62 812 3663 9445",
+          "e164": "+6281236639445",
+          "whatsapp": true
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "ubudkuguesthouse@gmail.com",
+        "ubudku@yahoo.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Address",
+          "address": "Jalan Hanoman, Anila Lane, Padang Tegal, Ubud 80571, Bali"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": ""
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Ubud Ku Guest House | Family-run homestay in Ubud, Bali"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "Four rooms in our family compound, on a quiet lane off Jalan Hanoman, a short walk from Ubud's restaurants, shops and sights."
+    }
+  },
+  "allow_scripts": []
+}

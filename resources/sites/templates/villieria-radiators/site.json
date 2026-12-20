@@ -1,0 +1,251 @@
+{
+  "slug": "villieria-radiators",
+  "template_version": 1,
+  "name": "Villieria Radiators",
+  "business_type": "Radiator workshop",
+  "category": "trade",
+  "schema_type": "AutoRepair",
+  "country": "ZA",
+  "currency": "ZAR",
+  "locale": "en-ZA",
+  "city": "Pretoria West",
+  "initials": "VR",
+  "theme": {
+    "palette": "steel",
+    "font": "geometric",
+    "hero": "split",
+    "art": "gears",
+    "color": "#1e3a5f"
+  },
+  "sources": {
+    "content_from": "https://vilrad.co.za/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Radiator and vehicle cooling specialists, Pretoria"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Your one point of supply for all your vehicle cooling needs"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "44 years of cleaning, repairing and supplying radiators and coolers for domestic, commercial and earth-moving vehicles."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "award",
+          "text": "44 years in the industry"
+        },
+        {
+          "icon": "truck",
+          "text": "Collection and delivery"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "44 years in vehicle cooling",
+        "Any make or model",
+        "Collect and deliver in Gauteng and North West"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Vehicle cooling, done properly"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Villieria Radiators has been in the vehicle cooling industry for 44 years. We clean, repair and supply radiators, condensers, intercoolers, oil coolers and fuel tanks for domestic, commercial and earth-moving clients.</p><p>We also repair and maintain genset radiators and intercoolers of any make or model, and we collect and deliver in Gauteng and North West.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Who we work for"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Domestic vehicles",
+        "Commercial fleets",
+        "Earth-moving equipment",
+        "Generator sets"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "What we do"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Radiators",
+          "text": "Cleaning, repair and supply.",
+          "icon": "gear"
+        },
+        {
+          "name": "Condensers",
+          "text": "Repair and supply.",
+          "icon": "gear"
+        },
+        {
+          "name": "Intercoolers",
+          "text": "Repair and supply.",
+          "icon": "gear"
+        },
+        {
+          "name": "Oil coolers",
+          "text": "Repair and supply.",
+          "icon": "gear"
+        },
+        {
+          "name": "Fuel tanks",
+          "text": "Cleaning and repair.",
+          "icon": "droplet"
+        },
+        {
+          "name": "Gensets",
+          "text": "Genset radiator and intercooler repair and maintenance.",
+          "icon": "flame"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Need a hand?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Call us today for friendly advice and a quote."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Get a quote"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Office",
+          "display": "012 327 1734",
+          "e164": "+27123271734",
+          "whatsapp": false
+        },
+        {
+          "label": "Louis",
+          "display": "082 551 1775",
+          "e164": "+27825511775",
+          "whatsapp": false
+        },
+        {
+          "label": "Martin",
+          "display": "082 561 6546",
+          "e164": "+27825616546",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "info@vilrad.co.za"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Address",
+          "address": "296 Soutter Street, Pretoria West"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": ""
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Villieria Radiators | Pretoria West"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "44 years of cleaning, repairing and supplying radiators and coolers for domestic, commercial and earth-moving vehicles."
+    }
+  },
+  "allow_scripts": []
+}

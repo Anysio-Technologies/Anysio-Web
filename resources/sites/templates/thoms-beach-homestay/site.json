@@ -1,0 +1,222 @@
+{
+  "slug": "thoms-beach-homestay",
+  "template_version": 1,
+  "name": "Thoms Beach Homestay",
+  "business_type": "Homestay",
+  "category": "stay",
+  "schema_type": "LodgingBusiness",
+  "country": "IN",
+  "currency": "INR",
+  "locale": "en-IN",
+  "city": "Alleppey, Kerala",
+  "initials": "TB",
+  "theme": {
+    "palette": "jungle",
+    "font": "humanist",
+    "hero": "split",
+    "art": "backwaters",
+    "color": "#2c6236"
+  },
+  "sources": {
+    "content_from": "https://www.thomsbeachhomestay.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Homestay near Alleppey Beach, Kerala"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Stay with a local family in Alleppey"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Our ancestral home near Alleppey Beach, ten minutes from the backwaters, with the privacy and comfort of a boutique hotel."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "wave",
+          "text": "Near Alleppey Beach"
+        },
+        {
+          "icon": "leaf",
+          "text": "10 minutes to the backwaters"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Family home near the beach",
+        "Backwater trips arranged",
+        "A/C and non-A/C rooms"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "The Valuvuchirakkal family home"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Thoms Beach Homestay is the ancestral home of the Valuvuchirakkal family in Alleppey town, close to the beach and about ten minutes from the backwaters.</p><p>We have a few rooms with modern amenities. You get the warmth of a local family, with privacy and comfort close to a boutique hotel.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Rooms"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Standard Room, A/C or non-A/C",
+        "Deluxe Suite, A/C or non-A/C"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Explore the backwaters"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Canoe rides",
+          "text": "Paddle through the narrow canals.",
+          "icon": "wave"
+        },
+        {
+          "name": "Shikara boats",
+          "text": "Sightseeing on a traditional covered boat.",
+          "icon": "anchor"
+        },
+        {
+          "name": "Houseboat stays",
+          "text": "Spend a night on the backwaters.",
+          "icon": "home"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Ready to book?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Book directly with us for the best rate and a personal reply."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Book your stay"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Phone",
+          "display": "+91 96562 81423",
+          "e164": "+919656281423",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "thomshomestay@gmail.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Address",
+          "address": "Cullen Road, near Vijay Beach Park, Sea View Ward, Alleppey, Kerala 688012"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": "https://www.facebook.com/thomshomestay"
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Thoms Beach Homestay | Homestay near Alleppey Beach, Kerala"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "Our ancestral home near Alleppey Beach, ten minutes from the backwaters, with the privacy and comfort of a boutique hotel."
+    }
+  },
+  "allow_scripts": []
+}

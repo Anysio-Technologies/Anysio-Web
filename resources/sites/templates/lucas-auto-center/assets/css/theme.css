@@ -1,0 +1,14 @@
+/* Lucas Auto Center: design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #2b3a4a;
+  --c-on-primary: #ffffff;
+  --c-accent: #f59e0b;
+  --c-on-accent: #1b1405;
+  --c-hero-from: #111827;
+  --c-hero-to: #2b3a4a;
+  --c-on-hero: #ffffff;
+  --c-surface: #f3f4f6;
+  --c-line: #dde1e6;
+  --font-head: var(--font-geometric);
+  --font-body: var(--font-sans);
+}

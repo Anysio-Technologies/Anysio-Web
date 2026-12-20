@@ -1,0 +1,240 @@
+{
+  "slug": "wins-pension-house",
+  "template_version": 1,
+  "name": "Wins Pension House",
+  "business_type": "Pension house",
+  "category": "stay",
+  "schema_type": "Hotel",
+  "country": "PH",
+  "currency": "PHP",
+  "locale": "en-PH",
+  "city": "Zapatera, Cebu City",
+  "initials": "W",
+  "theme": {
+    "palette": "lagoon",
+    "font": "humanist",
+    "hero": "split",
+    "art": "city",
+    "color": "#0b6170"
+  },
+  "sources": {
+    "content_from": "https://www.winspensionhouse.com.ph/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Pension house in Zapatera, Cebu City"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Relaxing pleasure in Cebu City"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "17 air-conditioned rooms with a 24-hour front desk, parking and a 24/7 mini mart, with easy access to local attractions."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "clock",
+          "text": "24-hour front desk"
+        },
+        {
+          "icon": "car",
+          "text": "Car park"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "24-hour front desk",
+        "24/7 mini mart",
+        "Free Wi-Fi in public areas"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Welcome to Win's Pension House"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Win's Pension House is in the Zapatera area of Cebu City, with easy access to local attractions. We have 17 rooms over three floors.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Rooms"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Single",
+        "Twin",
+        "Deluxe",
+        "All air-conditioned"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Facilities"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Air-conditioned rooms",
+          "text": "Single, twin and deluxe rooms.",
+          "icon": "bed"
+        },
+        {
+          "name": "24-hour front desk",
+          "text": "Someone is always here.",
+          "icon": "clock"
+        },
+        {
+          "name": "Car park",
+          "text": "Parking for guests.",
+          "icon": "car"
+        },
+        {
+          "name": "Luggage storage",
+          "text": "Leave your bags with us.",
+          "icon": "box"
+        },
+        {
+          "name": "24/7 mini mart",
+          "text": "Snacks and essentials any time.",
+          "icon": "coffee"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Ready to book?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Book directly with us for the best rate and a personal reply."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Book your room"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Aiza",
+          "display": "+63 32 256 1977",
+          "e164": "+63322561977",
+          "whatsapp": false
+        },
+        {
+          "label": "Wing-wing",
+          "display": "+63 925 725 1202",
+          "e164": "+639257251202",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "inquiry@winspensionhouse.com.ph"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Address",
+          "address": "Zapatera, Cebu City"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": "https://www.facebook.com/Wins-Pension-House-445668492437344"
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Wins Pension House | Pension house in Zapatera, Cebu City"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "17 air-conditioned rooms with a 24-hour front desk, parking and a 24/7 mini mart, with easy access to local attractions."
+    }
+  },
+  "allow_scripts": []
+}

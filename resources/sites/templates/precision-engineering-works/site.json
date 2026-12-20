@@ -1,0 +1,245 @@
+{
+  "slug": "precision-engineering-works",
+  "template_version": 1,
+  "name": "Precision Engineering Works",
+  "business_type": "Engineering workshop",
+  "category": "industrial",
+  "schema_type": "Organization",
+  "country": "IN",
+  "currency": "INR",
+  "locale": "en-IN",
+  "city": "Bhosari, Pune",
+  "initials": "PEW",
+  "theme": {
+    "palette": "indigo",
+    "font": "sans",
+    "hero": "split",
+    "art": "gears",
+    "color": "#3730a3"
+  },
+  "sources": {
+    "content_from": "https://pewpune.in/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Precision machined components, Pune"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Machined components for automotive and industry"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Over 25 years manufacturing machined components for automotive and non-automotive customers. IATF 16949:2016 certified."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "award",
+          "text": "IATF 16949:2016"
+        },
+        {
+          "icon": "pin",
+          "text": "MIDC Bhosari, Pune"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "25+ years of machining",
+        "IATF 16949:2016",
+        "EV components"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "About Precision Engineering Works"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Precision Engineering Works was founded by first-generation entrepreneurs with more than 25 years of experience in manufacturing machined components.</p><p>We supply automotive and non-automotive segments, and we're certified to IATF 16949:2016.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Quality"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "IATF 16949:2016 certified",
+        "In-house inspection and testing",
+        "In-house ultrasonic cleaning"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Products and capabilities"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Automotive components",
+          "text": "Machined parts for vehicle makers.",
+          "icon": "car"
+        },
+        {
+          "name": "Two-wheeler EV shafts",
+          "text": "Shafts for electric two-wheelers.",
+          "icon": "gear"
+        },
+        {
+          "name": "Non-automotive components",
+          "text": "Precision parts for other industries.",
+          "icon": "gear"
+        },
+        {
+          "name": "Hydraulic manifold blocks",
+          "text": "Machined manifold blocks.",
+          "icon": "droplet"
+        },
+        {
+          "name": "Inspection and testing",
+          "text": "Quality checked in-house.",
+          "icon": "check"
+        },
+        {
+          "name": "Ultrasonic cleaning",
+          "text": "In-house component cleaning.",
+          "icon": "droplet"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Have a project in mind?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Send us your drawings or requirements and we'll prepare a quote."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Send an enquiry"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Office",
+          "display": "(020) 6614 2131",
+          "e164": "+912066142131",
+          "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "+91 90495 83043",
+          "e164": "+919049583043",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "laxmikant@pewpune.com",
+        "aypathan@pewpune.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Works",
+          "address": "S-134, S-Block, MIDC, Bhosari, Pune, Maharashtra 411026"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": ""
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Precision Engineering Works | Precision machined components, Pune"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "Over 25 years manufacturing machined components for automotive and non-automotive customers. IATF 16949:2016 certified."
+    }
+  },
+  "allow_scripts": []
+}

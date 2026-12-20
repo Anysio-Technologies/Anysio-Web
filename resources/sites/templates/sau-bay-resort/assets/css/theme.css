@@ -1,0 +1,14 @@
+/* Sau Bay Resort (Fiji Dive Resort): design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #035a75;
+  --c-on-primary: #ffffff;
+  --c-accent: #fcbf49;
+  --c-on-accent: #1b1405;
+  --c-hero-from: #023447;
+  --c-hero-to: #035a75;
+  --c-on-hero: #ffffff;
+  --c-surface: #eef6f9;
+  --c-line: #d0e3ea;
+  --font-head: var(--font-geometric);
+  --font-body: var(--font-sans);
+}

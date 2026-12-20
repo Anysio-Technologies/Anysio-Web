@@ -1,0 +1,14 @@
+/* Villieria Radiators: design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #1e3a5f;
+  --c-on-primary: #ffffff;
+  --c-accent: #f97316;
+  --c-on-accent: #1b1005;
+  --c-hero-from: #11233b;
+  --c-hero-to: #1e3a5f;
+  --c-on-hero: #ffffff;
+  --c-surface: #f1f5f9;
+  --c-line: #d8e1ea;
+  --font-head: var(--font-geometric);
+  --font-body: var(--font-sans);
+}

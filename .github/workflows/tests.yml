@@ -1,0 +1,33 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # composer.json installs anysio/ui from ../anysio-ui (the shared component package), so put it there.
+      # ANYSIO_UI_TOKEN is a GitHub token that can read Anysio-Technologies/anysio-ui (same secret as Hub).
+      - uses: actions/checkout@v4
+        with:
+          repository: Anysio-Technologies/anysio-ui
+          token: ${{ secrets.ANYSIO_UI_TOKEN }}
+          path: anysio-ui
+      - run: mv anysio-ui ../anysio-ui
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          extensions: sqlite3, pdo_sqlite, intl
+          coverage: none
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: composer install --no-interaction --prefer-dist --no-progress
+      - run: npm ci && npm run build
+      - run: cp .env.example .env && php artisan key:generate
+      - run: php artisan sites:build-css --check
+      - run: php artisan test

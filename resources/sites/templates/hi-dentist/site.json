@@ -1,0 +1,255 @@
+{
+  "slug": "hi-dentist",
+  "template_version": 1,
+  "name": "Hi-Dentist",
+  "business_type": "Dental clinic",
+  "category": "clinic",
+  "schema_type": "Dentist",
+  "country": "MY",
+  "currency": "MYR",
+  "locale": "en-MY",
+  "city": "Alam Damai, Cheras",
+  "initials": "HD",
+  "theme": {
+    "palette": "sky",
+    "font": "rounded",
+    "hero": "split",
+    "art": "smile",
+    "color": "#1d4ed8"
+  },
+  "sources": {
+    "content_from": "https://hidentist.com.my/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Family dental clinic in Alam Damai, Cheras"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Your smile is our passion"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "General, children's and specialised dental treatment in a comfortable clinic, with flexible instalment payments."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "calendar",
+          "text": "Open Monday to Saturday"
+        },
+        {
+          "icon": "heart",
+          "text": "Flexible instalments"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "General and children's dentistry",
+        "Braces and clear aligners",
+        "Flexible instalments"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "A family dental clinic"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Hi-Dentist is a family dental clinic in Alam Damai, Cheras. Our team of dentists aims to make every visit a positive experience in a comfortable setting.</p><p>We offer general, children's and specialised dental treatments, and you can pay in flexible instalments.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Good to know"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Children welcome",
+        "Flexible instalment payments",
+        "Open on selected public holidays"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Treatments"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Braces",
+          "text": "Straighten your teeth.",
+          "icon": "tooth"
+        },
+        {
+          "name": "Clear aligners",
+          "text": "Discreet teeth straightening.",
+          "icon": "tooth"
+        },
+        {
+          "name": "Tooth whitening",
+          "text": "A brighter smile.",
+          "icon": "star"
+        },
+        {
+          "name": "Wisdom tooth extraction",
+          "text": "Gentle, careful removal.",
+          "icon": "tooth"
+        },
+        {
+          "name": "Crowns and bridges",
+          "text": "Restore damaged or missing teeth.",
+          "icon": "tooth"
+        },
+        {
+          "name": "Dentures",
+          "text": "Comfortable dentures.",
+          "icon": "tooth"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Time for a check-up?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Message us on WhatsApp and we'll find a time that suits you."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Book an appointment"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "WhatsApp",
+          "display": "+60 18-239 6678",
+          "e164": "+60182396678",
+          "whatsapp": true
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "klinikpergigianhidentist@gmail.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Clinic",
+          "address": "45, Jalan Damai Niaga 1, Alam Damai, 56000 Cheras, Kuala Lumpur"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": [
+        {
+          "days": "Monday to Friday",
+          "time": "9:30 am to 1:00 pm, 2:00 pm to 6:30 pm"
+        },
+        {
+          "days": "Saturday",
+          "time": "9:00 am to 1:00 pm, 2:00 pm to 6:00 pm"
+        },
+        {
+          "days": "Sunday",
+          "time": "Closed"
+        },
+        {
+          "days": "Selected public holidays",
+          "time": "9:00 am to 5:00 pm"
+        }
+      ]
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": "https://www.facebook.com/klinikpergigianhidentist"
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Hi-Dentist | Family dental clinic in Alam Damai, Cheras"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "General, children's and specialised dental treatment in a comfortable clinic, with flexible instalment payments."
+    }
+  },
+  "allow_scripts": []
+}

@@ -1,0 +1,14 @@
+/* Real Private Schools: design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #7b1e1e;
+  --c-on-primary: #ffffff;
+  --c-accent: #f4c430;
+  --c-on-accent: #1b1405;
+  --c-hero-from: #4a1010;
+  --c-hero-to: #7b1e1e;
+  --c-on-hero: #ffffff;
+  --c-surface: #fbf2f0;
+  --c-line: #efd6d2;
+  --font-head: var(--font-serif);
+  --font-body: var(--font-sans);
+}

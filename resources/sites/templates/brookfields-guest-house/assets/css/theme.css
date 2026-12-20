@@ -1,0 +1,14 @@
+/* Brookfields Guest House: design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #3d5a40;
+  --c-on-primary: #ffffff;
+  --c-accent: #e8c872;
+  --c-on-accent: #1b1b12;
+  --c-hero-from: #2a3f2c;
+  --c-hero-to: #47694b;
+  --c-on-hero: #ffffff;
+  --c-surface: #f4f7f2;
+  --c-line: #dde6da;
+  --font-head: var(--font-serif);
+  --font-body: var(--font-sans);
+}

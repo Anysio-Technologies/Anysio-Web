@@ -1,0 +1,245 @@
+{
+  "slug": "rsh-plumbing-heating",
+  "template_version": 1,
+  "name": "RSH Plumbing & Heating",
+  "business_type": "Plumber",
+  "category": "trade",
+  "schema_type": "Plumber",
+  "country": "GB",
+  "currency": "GBP",
+  "locale": "en-GB",
+  "city": "Leeds",
+  "initials": "RSH",
+  "theme": {
+    "palette": "orange",
+    "font": "sans",
+    "hero": "split",
+    "art": "pipes",
+    "color": "#b13a0b"
+  },
+  "sources": {
+    "content_from": "https://rshplumbing.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Plumbing and heating in Leeds and Yorkshire"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Emergency plumber in Leeds and Yorkshire"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Family-run since 2010. Gas Safe registered engineers for boilers, bathrooms and central heating. No call-out fees and free estimates."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "clock",
+          "text": "24/7, 365 days a year"
+        },
+        {
+          "icon": "shield",
+          "text": "Gas Safe registered"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "No call-out fees",
+        "Free estimates",
+        "Emergency callouts 24/7"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Local, family-run and fully insured"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>RSH Plumbing &amp; Heating is a family-run company in Leeds, established in 2010. We do domestic and commercial plumbing, heating and gas work across Leeds, Bradford and the rest of Yorkshire.</p><p>We don't charge call-out fees, estimates are free, and we're fully insured.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Why RSH"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "No call-out fees",
+        "Free estimates",
+        "Gas Safe registered engineers",
+        "Fully insured"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Services"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Boiler installation",
+          "text": "New boilers fitted by Gas Safe registered engineers.",
+          "icon": "flame"
+        },
+        {
+          "name": "Boiler repairs",
+          "text": "Fast fixes when your boiler lets you down.",
+          "icon": "wrench"
+        },
+        {
+          "name": "Central heating",
+          "text": "New central heating systems installed.",
+          "icon": "flame"
+        },
+        {
+          "name": "Bathroom installation",
+          "text": "Complete bathrooms, fitted.",
+          "icon": "droplet"
+        },
+        {
+          "name": "Emergency callouts",
+          "text": "24 hours a day, 7 days a week.",
+          "icon": "clock"
+        },
+        {
+          "name": "Drain blockages",
+          "text": "Blocked drains cleared.",
+          "icon": "droplet"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Need a hand?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Call us today for friendly advice and a quote."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Need a plumber?"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Office",
+          "display": "0113 808 0502",
+          "e164": "+441138080502",
+          "whatsapp": false
+        },
+        {
+          "label": "24-hour line",
+          "display": "07429 479870",
+          "e164": "+447429479870",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "info@rshplumbing.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": []
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": [
+        {
+          "days": "Every day",
+          "time": "24 hours, 365 days a year"
+        }
+      ]
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": "https://www.facebook.com/rshplumbing.co.uk"
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "RSH Plumbing & Heating | Plumbing and heating in Leeds and Yorkshire"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "Family-run since 2010. Gas Safe registered engineers for boilers, bathrooms and central heating. No call-out fees and free estimates."
+    }
+  },
+  "allow_scripts": []
+}

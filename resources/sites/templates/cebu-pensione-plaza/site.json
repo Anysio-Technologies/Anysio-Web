@@ -1,0 +1,234 @@
+{
+  "slug": "cebu-pensione-plaza",
+  "template_version": 1,
+  "name": "Cebu Pensione Plaza",
+  "business_type": "Budget hotel",
+  "category": "stay",
+  "schema_type": "Hotel",
+  "country": "PH",
+  "currency": "PHP",
+  "locale": "en-PH",
+  "city": "Cebu City",
+  "initials": "CP",
+  "theme": {
+    "palette": "coral",
+    "font": "sans",
+    "hero": "split",
+    "art": "city",
+    "color": "#a3303f"
+  },
+  "sources": {
+    "content_from": "https://cebupensioneplazaofficial.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Budget hotel on Escario, Cebu City"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Comfortable, affordable rooms in the heart of Cebu"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "A budget hotel on Escario for business and leisure travellers, near Fuente Osmeña, Cebu Doctors' Hospital, restaurants and shopping."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "wifi",
+          "text": "Free Wi-Fi"
+        },
+        {
+          "icon": "clock",
+          "text": "Open 24/7"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Free Wi-Fi",
+        "Parking",
+        "24/7 service"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Welcome to Cebu Pensione Plaza"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Cebu Pensione Plaza is a budget hotel on Escario in Cebu City. We offer affordable comfort and a convenient location for business and leisure travellers.</p><p>Tourist attractions, business districts, hospitals, restaurants and shopping centres are all nearby.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Nearby"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Fuente Osmeña Circle",
+        "Cebu Doctors' University Hospital",
+        "Restaurants and shopping"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Rooms and facilities"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Rooms",
+          "text": "Standard, Superior, Deluxe and Premier doubles, plus single rooms.",
+          "icon": "bed"
+        },
+        {
+          "name": "Restaurant",
+          "text": "Eat without leaving the hotel.",
+          "icon": "utensils"
+        },
+        {
+          "name": "Events place",
+          "text": "A venue for your gatherings.",
+          "icon": "users"
+        },
+        {
+          "name": "Parking",
+          "text": "On-site parking.",
+          "icon": "car"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Ready to book?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Book directly with us for the best rate and a personal reply."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Book your room"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Front desk",
+          "display": "(032) 253 7378",
+          "e164": "+63322537378",
+          "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "+63 928 338 7826",
+          "e164": "+639283387826",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "cebupensioneplazaofficial@gmail.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Address",
+          "address": "N. Escario Extension, Barangay Camputhaw, Cebu City"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": "https://www.facebook.com/CebuPensionePlazaofficial"
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Cebu Pensione Plaza | Budget hotel on Escario, Cebu City"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "A budget hotel on Escario for business and leisure travellers, near Fuente Osmeña, Cebu Doctors' Hospital, restaurants and shopping."
+    }
+  },
+  "allow_scripts": []
+}

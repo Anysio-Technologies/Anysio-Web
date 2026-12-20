@@ -1,0 +1,14 @@
+/* Chedi Home: design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #7a4419;
+  --c-on-primary: #ffffff;
+  --c-accent: #f0b94a;
+  --c-on-accent: #1c1206;
+  --c-hero-from: #4a2810;
+  --c-hero-to: #7a4419;
+  --c-on-hero: #ffffff;
+  --c-surface: #faf4ec;
+  --c-line: #eadccb;
+  --font-head: var(--font-serif);
+  --font-body: var(--font-sans);
+}

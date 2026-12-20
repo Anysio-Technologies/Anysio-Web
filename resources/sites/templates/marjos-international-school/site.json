@@ -1,0 +1,261 @@
+{
+  "slug": "marjos-international-school",
+  "template_version": 1,
+  "name": "Marjos International School",
+  "business_type": "School",
+  "category": "school",
+  "schema_type": "School",
+  "country": "NG",
+  "currency": "NGN",
+  "locale": "en-NG",
+  "city": "Lagos",
+  "initials": "MIS",
+  "theme": {
+    "palette": "royal",
+    "font": "humanist",
+    "hero": "split",
+    "art": "books",
+    "color": "#273b8a"
+  },
+  "sources": {
+    "content_from": "https://marjosintlschool.org/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Private co-educational school in Lagos"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "A world-class school you can bank on"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "A broad curriculum, ICT-supported teaching and strong values, preparing well-rounded, disciplined students for adult life."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "pin",
+          "text": "Five campuses in Lagos"
+        },
+        {
+          "icon": "users",
+          "text": "Co-educational"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "ICT-aided learning",
+        "CBT exam preparation",
+        "Music and sport"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "About Marjos International School"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Marjos International School is a private co-educational school in Lagos. We offer a broad curriculum with ICT-supported teaching.</p><p>Our core values include child safety, creativity, honesty and teamwork. We aim to develop well-rounded, disciplined students ready for adult life.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Our values"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Child safety",
+        "Creativity",
+        "Honesty",
+        "Teamwork"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Learning at Marjos"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Regular and remedial programmes",
+          "text": "Support for every learner, at their pace.",
+          "icon": "book"
+        },
+        {
+          "name": "Experienced tutors",
+          "text": "Experienced educators using ICT-aided learning.",
+          "icon": "users"
+        },
+        {
+          "name": "CBT exam preparation",
+          "text": "Practice for computer-based tests.",
+          "icon": "chart"
+        },
+        {
+          "name": "Music",
+          "text": "Musical instrument training.",
+          "icon": "music"
+        },
+        {
+          "name": "Sports",
+          "text": "Sport and exercise facilities.",
+          "icon": "award"
+        },
+        {
+          "name": "Library",
+          "text": "Computerised and manual library.",
+          "icon": "book"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Come and visit us"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "See our classrooms and meet our teachers. Call or email to arrange a visit."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Admissions enquiries"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Call or email us to arrange a visit to any of our campuses."
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Admissions",
+          "display": "080 3306 0649",
+          "e164": "+2348033060649",
+          "whatsapp": false
+        },
+        {
+          "label": "Admissions",
+          "display": "070 8180 0483",
+          "e164": "+2347081800483",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "info@marjosintlschool.org"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Lawanson campus",
+          "address": "6B Daniyan Street, Idi-Araba, Lawanson, Lagos"
+        },
+        {
+          "name": "Surulere campus",
+          "address": "11 Oke-Ona Street, Ikate, Surulere, Lagos"
+        },
+        {
+          "name": "Mushin campus",
+          "address": "35 Araromi Street, Mushin, Lagos"
+        },
+        {
+          "name": "Onipede campus",
+          "address": "18 Onipede Street, Lawanson, Lagos"
+        },
+        {
+          "name": "Itire campus",
+          "address": "12 Igbojuwo, Itire, Lagos"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": "https://www.facebook.com/Marjos"
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Marjos International School | Private co-educational school in Lagos"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "A broad curriculum, ICT-supported teaching and strong values, preparing well-rounded, disciplined students for adult life."
+    }
+  },
+  "allow_scripts": []
+}

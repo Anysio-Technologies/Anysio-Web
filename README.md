@@ -1,0 +1,82 @@
+# Anysio Web
+
+Customers build and manage an information website for their business (no shop or booking), and visitors see it at
+**`<name>.anysio.com`**. Accounts, plans, invoices and payment approval live in **Anysio Hub**; this app is the designer,
+the published websites, and the payment pop-up.
+
+Stack: Laravel 12, MySQL/MariaDB, Blade + Alpine + Tailwind, shared components from `anysio/ui` (`../anysio-ui`).
+
+## How it works
+
+| Step | What happens |
+|---|---|
+| Sign up / "Add Anysio Web" on Hub | Hub creates the account and a **trialing** subscription (WEB-MONTHLY, 30 days free), then opens `APP_URL/auth/hub/redirect`. |
+| Sign in | "Sign in with Anysio" (OAuth 2 + PKCE). Web stores no passwords; `users.hub_user_id` links to Hub. |
+| First visit | Each subscription without a website gets one (`SiteProvisioner`; Hub learns the site id as the subscription `reference`). One website: straight to **Choose a design**, then the designer. |
+| Designing | 50 designs in `resources/sites/templates/<slug>` (layout `index.php` + fields `site.json`). The editor builds its form from the fields; `ContentSchema` checks and cleans every value. Colours via `/site-theme/<primary>-<accent>.css`. |
+| Address | The customer picks `<name>` (3–40 chars, reserved names blocked, unique) in **Address & publish**. |
+| Publish | Copies the draft to `sites.published`. Visitors only ever see that copy. |
+| Free month ends | Hub's daily renewal issues the invoice (7 days before) and marks the subscription `pending` after the end date. Web hears it by webhook. The designer shows the **payment pop-up** (invoice, bank account, receipt upload) and cannot be closed; the public website shows "temporarily unavailable" (503). |
+| Receipt | Uploaded here, sent to Hub (`POST /api/v1/accounts/{user}/invoices/{invoice}/payments`, same id). Anysio approves it in Hub Admin → Payments; Hub's `invoice.updated` and `subscription.updated` webhooks unlock the website. |
+
+Access is checked from the copied subscription (`trialing`/`active` and end date in the future), the same rule as Hub,
+so a website locks on its end date even before Hub's daily job runs.
+
+## Security
+
+- Portal (`APP_URL`) and websites (`WEB_PUBLIC_URL`) are routed by host name. Website routes have **no session,
+  cookies or CSRF** (`site` middleware group), and session cookies are host-only (`SESSION_DOMAIN=null`): never set it
+  to `.anysio.com`.
+- Websites are data, not code: layouts escape every value, rich text is sanitised (`RichText`), links and phone numbers
+  are checked, and pages are served with a strict CSP (no inline styles, scripts only with a nonce, no framing).
+- Websites are routed to their owner only (`Route::bind('site')` scoped to the signed-in user; others get 404).
+  Changes need the free month or a paid period (`SitePolicy::update`).
+- Hub webhooks are HMAC-signed, time-limited and applied once; older events never overwrite newer data.
+- Receipts are kept on the private disk and sent to Hub; only JPG, PNG or PDF up to 5 MB.
+
+## Run it on your computer (Docker, Windows)
+
+Folders side by side: `AnysioHub`, `anysio-ui`, `AnysioWeb` (this repository). Start PMS and Hub first.
+
+```bash
+cp .env.example .env                       # then fill in the HUB_* lines (next step)
+docker compose up -d --build
+docker compose exec app composer install
+docker compose exec app php artisan key:generate
+docker compose exec app php artisan migrate
+npm install && npm run build               # or: npm run dev
+```
+
+Link it to Hub, in the **Hub** folder:
+
+```bash
+docker compose exec app php artisan hub:product-client web --url=http://anysio-web.localhost:8090 --webhook-url=http://web-app/hub/webhook
+```
+
+Copy the four printed lines into this `.env`, then open <http://anysio-web.localhost:8090>. Published websites open at
+`http://<name>.anysio.localhost:8090` (Chrome, Edge and Firefox send every `*.localhost` to your own computer).
+
+Database: `anysio_web`, from your computer at `127.0.0.1:3308` (inside Docker `mysql:3306`).
+
+## Going live
+
+- Portal at `https://web.anysio.com` (`APP_URL`), websites at `https://{name}.anysio.com` (`WEB_PUBLIC_URL`).
+- DNS: `A`/`CNAME` for `web.anysio.com` and a wildcard `*.anysio.com` to this server. Keep explicit records for
+  `hub`, `pms`, `www` and the rest, which win over the wildcard.
+- TLS: one wildcard certificate for `*.anysio.com` (Let's Encrypt DNS-01, or Cloudflare).
+- Web server: send `web.anysio.com` and `*.anysio.com` to `public/`. Set `TRUSTED_PROXIES` behind a proxy.
+- On Hub: `hub:product-client web --url=https://web.anysio.com` and set the product's address in Admin → Products.
+
+## Commands
+
+| Command | What |
+|---|---|
+| `php artisan test` | All tests (Hub calls are faked). |
+| `php artisan sites:build-css` | Rebuild each design's `site.css` after changing `resources/sites/css/base.css` or a `theme.css`. `--check` for CI. |
+
+## Where to look
+
+- Hub: `app/Services/Hub` (`HubClient`, `HubSync`), `HubLoginController`, `HubWebhookController`.
+- Designer: `SiteController`, `resources/views/sites`, `app/Services/Sites` (`TemplateCatalog`, `ContentSchema`, `SiteRenderer`, `EditorFields`).
+- Payment: `BillingController`, `resources/views/components/billing`, `resources/views/sites/_billing.blade.php`.
+- Published websites: `routes/sites.php`, `PublicSiteController`.

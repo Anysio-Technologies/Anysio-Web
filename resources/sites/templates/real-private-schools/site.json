@@ -1,0 +1,243 @@
+{
+  "slug": "real-private-schools",
+  "template_version": 1,
+  "name": "Real Private Schools",
+  "business_type": "School",
+  "category": "school",
+  "schema_type": "School",
+  "country": "NG",
+  "currency": "NGN",
+  "locale": "en-NG",
+  "city": "Igando, Lagos",
+  "initials": "RPS",
+  "theme": {
+    "palette": "maroon",
+    "font": "serif",
+    "hero": "split",
+    "art": "books",
+    "color": "#7b1e1e"
+  },
+  "sources": {
+    "content_from": "https://realprivateschools.com.ng/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Crèche, nursery, primary and secondary school in Igando, Lagos"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "A centre of high academic excellence and pragmatic education"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Child-friendly classrooms, Montessori materials and qualified, experienced teachers, from crèche to secondary school."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "users",
+          "text": "Crèche to secondary"
+        },
+        {
+          "icon": "truck",
+          "text": "School transport"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Montessori materials",
+        "Fully equipped science and ICT labs",
+        "Organised school transport"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "About Real Private Schools"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Real Private Schools in Igando, Lagos, has crèche, nursery, primary and secondary sections. Our child-friendly classrooms support each child's social, emotional, physical and cognitive development.</p><p>We use Montessori materials in the nursery and primary sections, and our qualified, experienced teachers and caregivers work as teams.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Sections"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Crèche",
+        "Nursery",
+        "Primary",
+        "Secondary"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Our facilities"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Purpose-built school",
+          "text": "A purpose-built building with a calm, focused learning environment.",
+          "icon": "home"
+        },
+        {
+          "name": "Science laboratories",
+          "text": "Fully equipped labs for practical science.",
+          "icon": "flask"
+        },
+        {
+          "name": "ICT lab",
+          "text": "Modern computers and facilities.",
+          "icon": "chart"
+        },
+        {
+          "name": "Montessori materials",
+          "text": "The latest Montessori materials in nursery and primary.",
+          "icon": "book"
+        },
+        {
+          "name": "Team teaching",
+          "text": "Qualified teachers and caregivers working together.",
+          "icon": "users"
+        },
+        {
+          "name": "Transport",
+          "text": "An organised school transport system.",
+          "icon": "truck"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Come and visit us"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "See our classrooms and meet our teachers. Call or email to arrange a visit."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Admissions enquiries"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Call us to book a visit to the school."
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Admissions",
+          "display": "0802 352 1391",
+          "e164": "+2348023521391",
+          "whatsapp": false
+        },
+        {
+          "label": "Admissions",
+          "display": "0805 585 8718",
+          "e164": "+2348055858718",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": []
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "School",
+          "address": "KM 42, Isheri-LASU Road (Plot 234B), opposite Rosellas Amusement Park, Oko Filling Bus Stop, Igando, Lagos"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": "https://www.facebook.com/realprivateschools"
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Real Private Schools | Igando, Lagos"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "Child-friendly classrooms, Montessori materials and qualified, experienced teachers, from crèche to secondary school."
+    }
+  },
+  "allow_scripts": []
+}

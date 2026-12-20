@@ -1,0 +1,14 @@
+/* Cebu Pensione Plaza: design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #a3303f;
+  --c-on-primary: #ffffff;
+  --c-accent: #ffd166;
+  --c-on-accent: #1b1405;
+  --c-hero-from: #6e1a26;
+  --c-hero-to: #a3303f;
+  --c-on-hero: #ffffff;
+  --c-surface: #fdf2f2;
+  --c-line: #f0d6d8;
+  --font-head: var(--font-sans);
+  --font-body: var(--font-sans);
+}

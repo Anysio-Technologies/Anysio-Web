@@ -1,0 +1,233 @@
+{
+  "slug": "corona-schools",
+  "template_version": 1,
+  "name": "Corona Schools",
+  "business_type": "School",
+  "category": "school",
+  "schema_type": "EducationalOrganization",
+  "country": "NG",
+  "currency": "NGN",
+  "locale": "en-NG",
+  "city": "Lagos and Ogun",
+  "initials": "CS",
+  "theme": {
+    "palette": "royal",
+    "font": "humanist",
+    "hero": "split",
+    "art": "books",
+    "color": "#273b8a"
+  },
+  "sources": {
+    "content_from": "https://coronaschools.org/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Corona Schools Trust Council · Lagos and Ogun"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Recognised among the best schools in Nigeria"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "World-class education, strong moral and ethical values, and preparation for lifelong learning, service and fulfilment, for over 70 years."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "award",
+          "text": "70+ years"
+        },
+        {
+          "icon": "users",
+          "text": "35,000+ students"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Over 70 years",
+        "8 schools",
+        "35,000+ students"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "About Corona Schools"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Corona Schools Trust Council builds world-class schools across Lagos and Ogun State. Our mission is to provide world-class education, instil high moral and ethical values, and prepare students for lifelong learning, service and fulfilment.</p><p>Our vision is to be Nigeria's leading educational institution. Over more than 70 years, our 8 schools have taught over 35,000 students.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Our schools"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "8 schools in Lagos and Ogun",
+        "Nursery, primary and secondary",
+        "Corona Secondary School Agbara is NEASC accredited"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Curriculum"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Nursery",
+          "text": "A Montessori-based curriculum.",
+          "icon": "heart"
+        },
+        {
+          "name": "Primary",
+          "text": "Nigerian and international curricula, aligned with the IPC.",
+          "icon": "book"
+        },
+        {
+          "name": "Secondary",
+          "text": "Nigerian and British curricula. Agbara is NEASC accredited.",
+          "icon": "award"
+        },
+        {
+          "name": "Co-curricular",
+          "text": "Music, sports and STEAM.",
+          "icon": "music"
+        },
+        {
+          "name": "Online shop",
+          "text": "Uniforms, books and stationery.",
+          "icon": "box"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Come and visit us"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "See our classrooms and meet our teachers. Call or email to arrange a visit."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Admissions enquiries"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Central office",
+          "display": "+234 903 111 0555",
+          "e164": "+2349031110555",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "info@coronaschools.org"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Central office",
+          "address": "72 Raymond Njoku Street, Ikoyi, Lagos"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": ""
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Corona Schools | Corona Schools Trust Council · Lagos and Ogun"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "World-class education, strong moral and ethical values, and preparation for lifelong learning, service and fulfilment, for over 70 years."
+    }
+  },
+  "allow_scripts": []
+}

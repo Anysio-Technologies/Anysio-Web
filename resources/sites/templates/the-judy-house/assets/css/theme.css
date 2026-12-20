@@ -1,0 +1,14 @@
+/* The Judy House: design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #9d2f5c;
+  --c-on-primary: #ffffff;
+  --c-accent: #ffb347;
+  --c-on-accent: #1b1405;
+  --c-hero-from: #5a1a3c;
+  --c-hero-to: #9d2f5c;
+  --c-on-hero: #ffffff;
+  --c-surface: #fcf1f5;
+  --c-line: #efd3df;
+  --font-head: var(--font-rounded);
+  --font-body: var(--font-sans);
+}

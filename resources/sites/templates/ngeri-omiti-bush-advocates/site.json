@@ -1,0 +1,230 @@
+{
+  "slug": "ngeri-omiti-bush-advocates",
+  "template_version": 1,
+  "name": "Ngeri Omiti & Bush Advocates",
+  "business_type": "Law firm",
+  "category": "pro",
+  "schema_type": "LegalService",
+  "country": "KE",
+  "currency": "KES",
+  "locale": "en-KE",
+  "city": "Upper Hill, Nairobi",
+  "initials": "NOB",
+  "theme": {
+    "palette": "emerald",
+    "font": "humanist",
+    "hero": "split",
+    "art": "columns",
+    "color": "#0f4c3a"
+  },
+  "sources": {
+    "content_from": "https://nobadvocates.co.ke/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Full-service law firm in Upper Hill, Nairobi"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "The law firm of choice for quality work"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "A dynamic team of experienced, dedicated advocates who are passionate about the law and committed to making a difference for clients."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "pin",
+          "text": "Shelter Afrique Centre"
+        },
+        {
+          "icon": "scale",
+          "text": "Full-service firm"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Full-service law firm",
+        "Experienced advocates",
+        "Upper Hill, Nairobi"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "About Ngeri, Omiti & Bush"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Ngeri, Omiti &amp; Bush Advocates LLP is a full-service law firm based in Nairobi.</p><p>Our team of experienced, dedicated advocates and support staff is passionate about the legal profession and committed to making a difference for our clients.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": ""
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": []
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Practice areas"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Corporate and commercial law",
+          "text": "",
+          "icon": "briefcase"
+        },
+        {
+          "name": "Dispute resolution",
+          "text": "",
+          "icon": "scale"
+        },
+        {
+          "name": "Media, technology and IP",
+          "text": "",
+          "icon": "shield"
+        },
+        {
+          "name": "Real estate, banking and finance",
+          "text": "",
+          "icon": "home"
+        },
+        {
+          "name": "Employment and labour relations",
+          "text": "",
+          "icon": "users"
+        },
+        {
+          "name": "Policy and legislative drafting",
+          "text": "",
+          "icon": "book"
+        }
+      ]
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Speak to an advocate"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Office",
+          "display": "+254 720 516 612",
+          "e164": "+254720516612",
+          "whatsapp": false
+        },
+        {
+          "label": "Office",
+          "display": "+254 755 775 765",
+          "e164": "+254755775765",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "info@nobadvocates.co.ke"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Office",
+          "address": "Shelter Afrique Centre, Wing A, 2nd Floor, Longonot Road, Upper Hill, Nairobi"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": ""
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Ngeri Omiti & Bush Advocates | Upper Hill, Nairobi"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "A dynamic team of experienced, dedicated advocates who are passionate about the law and committed to making a difference for clients."
+    }
+  },
+  "allow_scripts": []
+}

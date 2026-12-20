@@ -1,0 +1,221 @@
+{
+  "slug": "diamonds-family-restaurant",
+  "template_version": 1,
+  "name": "Diamonds Family Restaurant",
+  "business_type": "Restaurant",
+  "category": "food",
+  "schema_type": "Restaurant",
+  "country": "US",
+  "currency": "USD",
+  "locale": "en-US",
+  "city": "Decatur, Illinois",
+  "initials": "D",
+  "theme": {
+    "palette": "tomato",
+    "font": "rounded",
+    "hero": "split",
+    "art": "food",
+    "color": "#a1361b"
+  },
+  "sources": {
+    "content_from": "https://diamondsfamilyrestaurant.net/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Family restaurant in Decatur, Illinois"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Home-cooked meals. We work to make you happy!"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "A family-owned, owner-operated restaurant serving breakfast, lunch and dinner, with daily lunch and dinner specials."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "clock",
+          "text": "Open from 6 am every day"
+        },
+        {
+          "icon": "truck",
+          "text": "Order on DoorDash"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Breakfast, lunch and dinner",
+        "Daily specials",
+        "Delivery through DoorDash"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Family owned, community minded"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Diamonds Family Restaurant is family owned and owner operated. We took over in May 2012 and specialise in home-cooked meals.</p><p>Our staff work hard to take care of every customer, and we're proud to support our community.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": ""
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": []
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "On the menu"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Breakfast",
+          "text": "Served from 6 am.",
+          "icon": "coffee"
+        },
+        {
+          "name": "Lunch",
+          "text": "With daily lunch specials.",
+          "icon": "utensils"
+        },
+        {
+          "name": "Dinner",
+          "text": "With dinner specials.",
+          "icon": "utensils"
+        },
+        {
+          "name": "Delivery",
+          "text": "Order through DoorDash.",
+          "icon": "truck"
+        }
+      ]
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Come and eat with us"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Phone",
+          "display": "(217) 875-6051",
+          "e164": "+12178756051",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": []
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Address",
+          "address": "2959 N Oakland Ave, Decatur, IL 62526"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": [
+        {
+          "days": "Sunday to Thursday",
+          "time": "6:00 am to 9:00 pm"
+        },
+        {
+          "days": "Friday and Saturday",
+          "time": "6:00 am to 10:00 pm"
+        }
+      ]
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": "https://www.facebook.com/DiamondsFamilyRestaurant"
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Diamonds Family Restaurant | Family restaurant in Decatur, Illinois"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "A family-owned, owner-operated restaurant serving breakfast, lunch and dinner, with daily lunch and dinner specials."
+    }
+  },
+  "allow_scripts": []
+}

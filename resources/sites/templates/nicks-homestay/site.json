@@ -1,0 +1,224 @@
+{
+  "slug": "nicks-homestay",
+  "template_version": 1,
+  "name": "Nick's Homestay",
+  "business_type": "Homestay",
+  "category": "stay",
+  "schema_type": "LodgingBusiness",
+  "country": "ID",
+  "currency": "IDR",
+  "locale": "en",
+  "city": "Ubud, Bali",
+  "initials": "NH",
+  "theme": {
+    "palette": "sage",
+    "font": "rounded",
+    "hero": "split",
+    "art": "rice",
+    "color": "#3d5a40"
+  },
+  "sources": {
+    "content_from": "https://nickshomestayubud.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Homestay in central Ubud, Bali"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "A quiet homestay in a Balinese family compound"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "In central Ubud, a short walk from the Monkey Forest and the Yoga Barn."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "pin",
+          "text": "Jalan Hanoman, Ubud"
+        },
+        {
+          "icon": "droplet",
+          "text": "Pool access included"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Private bathroom and fan in every room",
+        "Free pool access",
+        "Walk to Monkey Forest"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Welcome to Nick's Homestay"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Nick's Homestay is a quiet place to stay in central Ubud, inside a Balinese family compound.</p><p>The Monkey Forest and the Yoga Barn are a short walk away. Guests can also use the pool at Nick's Pension or Nick's Hidden Cottages at no extra cost.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Rooms"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Deluxe Double",
+        "Deluxe Triple",
+        "Deluxe Twin",
+        "Smoking and non-smoking rooms"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Rooms and packages"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Deluxe rooms",
+          "text": "Double, triple and twin rooms, each with a private bathroom and fan.",
+          "icon": "bed"
+        },
+        {
+          "name": "Pool access",
+          "text": "Use the pool at Nick's Pension or Nick's Hidden Cottages for free.",
+          "icon": "droplet"
+        },
+        {
+          "name": "Special packages",
+          "text": "Ask about our Jineng, Bale Delod, Bale Dauh and Bale Dangin packages.",
+          "icon": "star"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Ready to book?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Book directly with us for the best rate and a personal reply."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Book your room"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Phone",
+          "display": "+62 361 975526",
+          "e164": "+62361975526",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "info@nickshomestayubud.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Address",
+          "address": "Jalan Hanoman No. 57, Padang Tegal Kelod, Ubud 80571, Bali"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": ""
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Nick's Homestay | Homestay in central Ubud, Bali"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "In central Ubud, a short walk from the Monkey Forest and the Yoga Barn."
+    }
+  },
+  "allow_scripts": []
+}

@@ -1,0 +1,207 @@
+{
+  "slug": "horizon-complex",
+  "template_version": 1,
+  "name": "Horizon Complex",
+  "business_type": "Hotel & restaurant",
+  "category": "stay",
+  "schema_type": "Hotel",
+  "country": "MT",
+  "currency": "EUR",
+  "locale": "en-MT",
+  "city": "Gozo, Malta",
+  "initials": "H",
+  "theme": {
+    "palette": "ocean",
+    "font": "serif",
+    "hero": "split",
+    "art": "beach",
+    "color": "#035a75"
+  },
+  "sources": {
+    "content_from": "https://www.horizongozo.com/en/home.htm",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Hotel and restaurant in Gozo, Malta"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Stay and dine at Horizon, Gozo"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "A hotel and restaurant on the island of Gozo. Email us with your dates or to book a table."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "bed",
+          "text": "Hotel"
+        },
+        {
+          "icon": "utensils",
+          "text": "Restaurant"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Hotel and restaurant together",
+        "On the island of Gozo",
+        "Book direct by email"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Welcome to Horizon Complex"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Horizon Complex is a hotel and restaurant on Gozo, Malta's quieter sister island.</p><p>Write to us to ask about rooms or to book a table, and we'll reply personally.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": ""
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": []
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "At Horizon"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Rooms",
+          "text": "Ask us about room types and rates for your dates.",
+          "icon": "bed"
+        },
+        {
+          "name": "Restaurant",
+          "text": "Book a table by email.",
+          "icon": "utensils"
+        },
+        {
+          "name": "Direct booking",
+          "text": "Book with us, with no middleman.",
+          "icon": "mail"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Ready to book?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Book directly with us for the best rate and a personal reply."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Book your stay"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": []
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "info@horizongozo.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": []
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": ""
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Horizon Complex | Hotel and restaurant in Gozo, Malta"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "A hotel and restaurant on the island of Gozo. Email us with your dates or to book a table."
+    }
+  },
+  "allow_scripts": []
+}

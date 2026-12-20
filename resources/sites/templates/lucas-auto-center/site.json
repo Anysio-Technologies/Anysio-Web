@@ -1,0 +1,237 @@
+{
+  "slug": "lucas-auto-center",
+  "template_version": 1,
+  "name": "Lucas Auto Center",
+  "business_type": "Auto repair",
+  "category": "trade",
+  "schema_type": "AutoRepair",
+  "country": "US",
+  "currency": "USD",
+  "locale": "en-US",
+  "city": "Lakewood, Ohio",
+  "initials": "LA",
+  "theme": {
+    "palette": "slate",
+    "font": "geometric",
+    "hero": "split",
+    "art": "car",
+    "color": "#2b3a4a"
+  },
+  "sources": {
+    "content_from": "https://www.lucasautocenterohio.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Auto repair, car wash and gas in Lakewood, Ohio"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Family owned since 1975"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Auto repair and tires, a soft-touch drive-through car wash, and a convenience store with gas, all on Madison Avenue."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "pin",
+          "text": "14005 Madison Avenue"
+        },
+        {
+          "icon": "clock",
+          "text": "Open 7 days"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Family owned since 1975",
+        "Repairs and tires",
+        "Drive-through car wash"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Everything for your car in one stop"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Lucas Auto Center in Lakewood, Ohio has been family owned since 1975.</p><p>Bring your car in for repairs or tires, run it through the car wash, and fill up with gas and coffee while you're here. Limited service is available evenings, Sundays and most holidays, so call us for details.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": ""
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": []
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Services"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Auto service",
+          "text": "General repairs, specialist repairs and tires.",
+          "icon": "wrench"
+        },
+        {
+          "name": "Car wash",
+          "text": "Soft-touch automated drive-through wash.",
+          "icon": "droplet"
+        },
+        {
+          "name": "Gas station",
+          "text": "Sunoco gas.",
+          "icon": "car"
+        },
+        {
+          "name": "Convenience store",
+          "text": "Groceries, snacks, fresh coffee, lottery and beer.",
+          "icon": "coffee"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Need a hand?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Call us today for friendly advice and a quote."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Visit or call us"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Limited service evenings, Sundays and most holidays. Call for details."
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Service",
+          "display": "(216) 521-3017",
+          "e164": "+12165213017",
+          "whatsapp": false
+        },
+        {
+          "label": "Store",
+          "display": "(216) 521-3019",
+          "e164": "+12165213019",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": []
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Address",
+          "address": "14005 Madison Avenue, Lakewood, OH 44107"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": [
+        {
+          "days": "Monday to Saturday",
+          "time": "6:30 to 8:00"
+        },
+        {
+          "days": "Sunday",
+          "time": "8:00 to 7:00"
+        }
+      ]
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": ""
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Lucas Auto Center | Auto repair, car wash and gas in Lakewood, Ohio"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "Auto repair and tires, a soft-touch drive-through car wash, and a convenience store with gas, all on Madison Avenue."
+    }
+  },
+  "allow_scripts": []
+}

@@ -1,0 +1,235 @@
+{
+  "slug": "ago-advocates",
+  "template_version": 1,
+  "name": "AGO Advocates",
+  "business_type": "Law firm",
+  "category": "pro",
+  "schema_type": "LegalService",
+  "country": "KE",
+  "currency": "KES",
+  "locale": "en-KE",
+  "city": "Upper Hill, Nairobi",
+  "initials": "AGO",
+  "theme": {
+    "palette": "navy",
+    "font": "serif",
+    "hero": "split",
+    "art": "columns",
+    "color": "#1d3557"
+  },
+  "sources": {
+    "content_from": "https://agoadvocates.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Abdullahi Gitari & Odhiambo Advocates LLP, Nairobi"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "We fight fiercely for our clients"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "A youthful, specialised law firm in Upper Hill, Nairobi, giving tailor-made legal solutions to companies, banks, developers, SMEs and individuals."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "pin",
+          "text": "Fortis Suites, Upper Hill"
+        },
+        {
+          "icon": "briefcase",
+          "text": "Corporate and commercial"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Tailor-made solutions",
+        "Specialised team",
+        "Regional partnerships"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "About AGO Advocates"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Abdullahi Gitari &amp; Odhiambo Advocates LLP is a law firm in Upper Hill, Nairobi. We act for private and public companies, banks, real estate developers, SMEs and individuals.</p><p>We're youthful and specialised, we focus on tailor-made solutions, and we work with other professionals locally and across the region.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Our clients"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Private and public companies",
+        "Banks",
+        "Real estate developers",
+        "SMEs and individuals"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Practice areas"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Property and real estate development",
+          "text": "",
+          "icon": "home"
+        },
+        {
+          "name": "Commercial law",
+          "text": "",
+          "icon": "briefcase"
+        },
+        {
+          "name": "Banking law and securitisation",
+          "text": "",
+          "icon": "chart"
+        },
+        {
+          "name": "Corporate secretarial",
+          "text": "",
+          "icon": "book"
+        },
+        {
+          "name": "Dispute resolution and debt recovery",
+          "text": "",
+          "icon": "scale"
+        },
+        {
+          "name": "Regulatory compliance",
+          "text": "",
+          "icon": "shield"
+        }
+      ]
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Speak to an advocate"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Office",
+          "display": "020 221 1122",
+          "e164": "+254202211122",
+          "whatsapp": false
+        },
+        {
+          "label": "Office",
+          "display": "0100 211 122",
+          "e164": "+254100211122",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "info@agoadvocates.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Office",
+          "address": "4th Floor, Fortis Suites, Hospital Road, Upper Hill, Nairobi"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": ""
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "AGO Advocates | Abdullahi Gitari & Odhiambo Advocates LLP, Nairobi"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "A youthful, specialised law firm in Upper Hill, Nairobi, giving tailor-made legal solutions to companies, banks, developers, SMEs and individuals."
+    }
+  },
+  "allow_scripts": []
+}

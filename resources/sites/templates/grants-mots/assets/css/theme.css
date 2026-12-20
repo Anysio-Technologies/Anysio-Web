@@ -1,0 +1,14 @@
+/* Grant's MOT's: design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #a51d1d;
+  --c-on-primary: #ffffff;
+  --c-accent: #facc15;
+  --c-on-accent: #1b1405;
+  --c-hero-from: #5c1010;
+  --c-hero-to: #a51d1d;
+  --c-on-hero: #ffffff;
+  --c-surface: #fdf2f2;
+  --c-line: #f0d5d5;
+  --font-head: var(--font-geometric);
+  --font-body: var(--font-sans);
+}

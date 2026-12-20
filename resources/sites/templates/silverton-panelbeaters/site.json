@@ -1,0 +1,220 @@
+{
+  "slug": "silverton-panelbeaters",
+  "template_version": 1,
+  "name": "Silverton Panelbeaters",
+  "business_type": "Panel beater",
+  "category": "trade",
+  "schema_type": "AutoBodyShop",
+  "country": "ZA",
+  "currency": "ZAR",
+  "locale": "en-ZA",
+  "city": "Pretoria",
+  "initials": "SP",
+  "theme": {
+    "palette": "red",
+    "font": "geometric",
+    "hero": "split",
+    "art": "car",
+    "color": "#a51d1d"
+  },
+  "sources": {
+    "content_from": "https://silvertonpanelbeaters.co.za/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Panel beaters in Pretoria"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Accident repairs and panel beating in Pretoria"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Bring your car to Silverton Panelbeaters for panel beating and spray painting. Call or WhatsApp us for a quote."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "whatsapp",
+          "text": "WhatsApp for a quote"
+        },
+        {
+          "icon": "car",
+          "text": "Panel beating and paint"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Panel beating",
+        "Spray painting",
+        "Quotes on WhatsApp"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "About Silverton Panelbeaters"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Silverton Panelbeaters repairs accident damage in Pretoria. Send us photos of the damage on WhatsApp and we'll get back to you about a quote.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": ""
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": []
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Services"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Panel beating",
+          "text": "Accident and dent repairs.",
+          "icon": "car"
+        },
+        {
+          "name": "Spray painting",
+          "text": "A finish that matches your car.",
+          "icon": "droplet"
+        },
+        {
+          "name": "Quotes",
+          "text": "Send photos on WhatsApp for a quick quote.",
+          "icon": "whatsapp"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Need a hand?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Call us today for friendly advice and a quote."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Get a quote"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Office",
+          "display": "012 803 7450",
+          "e164": "+27128037450",
+          "whatsapp": false
+        },
+        {
+          "label": "WhatsApp",
+          "display": "072 703 3448",
+          "e164": "+27727033448",
+          "whatsapp": true
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "silverton.pb@mweb.co.za"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": []
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": ""
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Silverton Panelbeaters | Panel beaters in Pretoria"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "Bring your car to Silverton Panelbeaters for panel beating and spray painting. Call or WhatsApp us for a quote."
+    }
+  },
+  "allow_scripts": []
+}

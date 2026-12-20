@@ -1,0 +1,230 @@
+{
+  "slug": "seagreen-guesthouse",
+  "template_version": 1,
+  "name": "Seagreen Guesthouse",
+  "business_type": "Guesthouse",
+  "category": "stay",
+  "schema_type": "LodgingBusiness",
+  "country": "LK",
+  "currency": "LKR",
+  "locale": "en",
+  "city": "Sri Lanka",
+  "initials": "SG",
+  "theme": {
+    "palette": "ocean",
+    "font": "humanist",
+    "hero": "split",
+    "art": "beach",
+    "color": "#035a75"
+  },
+  "sources": {
+    "content_from": "https://www.seagreen-guesthouse.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Guesthouse, restaurant and rooftop bar in Sri Lanka"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Good vibes. Ocean breeze. Sri Lankan soul."
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Comfortable rooms, breakfast, a restaurant and a rooftop bar, plus day tours and tuk-tuk rides arranged for you."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "coffee",
+          "text": "Breakfast"
+        },
+        {
+          "icon": "sun",
+          "text": "Rooftop bar"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Restaurant",
+        "Rooftop bar",
+        "Day tours"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Welcome to Seagreen"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Seagreen Guesthouse brings together comfortable rooms, a restaurant and a rooftop bar, with day tours to help you see more of Sri Lanka.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": ""
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": []
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "At Seagreen"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Restaurant",
+          "text": "Meals served at the guesthouse.",
+          "icon": "utensils"
+        },
+        {
+          "name": "Rooftop bar",
+          "text": "Drinks with a view on our roof.",
+          "icon": "sun"
+        },
+        {
+          "name": "Breakfast",
+          "text": "Start the day well.",
+          "icon": "coffee"
+        },
+        {
+          "name": "Day tours",
+          "text": "Trips arranged for you.",
+          "icon": "map"
+        },
+        {
+          "name": "Tuk-tuk",
+          "text": "Get around easily.",
+          "icon": "car"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Ready to book?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Book directly with us for the best rate and a personal reply."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Book your stay"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Office",
+          "display": "+94 91 224 2754",
+          "e164": "+94912242754",
+          "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "+94 77 762 6571",
+          "e164": "+94777626571",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "seagreen_tours@yahoo.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": []
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": "https://www.facebook.com/SeagreenGuesthouse"
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Seagreen Guesthouse | Sri Lanka"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "Comfortable rooms, breakfast, a restaurant and a rooftop bar, plus day tours and tuk-tuk rides arranged for you."
+    }
+  },
+  "allow_scripts": []
+}

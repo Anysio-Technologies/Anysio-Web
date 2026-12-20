@@ -1,0 +1,235 @@
+{
+  "slug": "teofel-pension-house",
+  "template_version": 1,
+  "name": "Teofel Pension House",
+  "business_type": "Pension house",
+  "category": "stay",
+  "schema_type": "Hotel",
+  "country": "PH",
+  "currency": "PHP",
+  "locale": "en-PH",
+  "city": "Cebu City, Philippines",
+  "initials": "TP",
+  "theme": {
+    "palette": "jungle",
+    "font": "humanist",
+    "hero": "split",
+    "art": "city",
+    "color": "#2c6236"
+  },
+  "sources": {
+    "content_from": "https://teofelhouse.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Pension house and café in downtown Cebu City"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Affordable, home-like accommodation in downtown Cebu"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "A family-run pension house with modest, laid-back rooms. A quiet, safe place to rest after a busy day in the city."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "bed",
+          "text": "28 rooms"
+        },
+        {
+          "icon": "coffee",
+          "text": "Café with Filipino meals"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "28 rooms with private baths",
+        "Filipino meals in our café",
+        "Coffee lounge on every floor"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Family-run, with a home-like feel"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Teofel Pension House is a family-run pension house in downtown Cebu City. Our rooms are modest and laid-back, and furnished with locally made rattan.</p><p>Start the day with coffee in the lounge on your floor, and enjoy traditional Filipino meals in our café.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "In every room"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Cable TV, Wi-Fi and telephone",
+        "Private bathroom",
+        "Locally made rattan furniture"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Stay and eat"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Rooms",
+          "text": "28 rooms furnished with local rattan, each with a private bath.",
+          "icon": "bed"
+        },
+        {
+          "name": "Café",
+          "text": "Traditional Filipino meals served in our café.",
+          "icon": "utensils"
+        },
+        {
+          "name": "Morning coffee",
+          "text": "Lounges on each floor for your morning coffee.",
+          "icon": "coffee"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Ready to book?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Book directly with us for the best rate and a personal reply."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Book your room"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Phone",
+          "display": "(032) 253 2488",
+          "e164": "+63322532488",
+          "whatsapp": false
+        },
+        {
+          "label": "Phone",
+          "display": "(032) 253 2482",
+          "e164": "+63322532482",
+          "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "+63 942 452 9752",
+          "e164": "+639424529752",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "teofelpension@gmail.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Address",
+          "address": "4 Junquera Extension Street, Cebu City 6000"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": "https://www.facebook.com/Teofel-Pension-HOUSE-and-CAFE-258429227666867"
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Teofel Pension House | Pension house and café in downtown Cebu City"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "A family-run pension house with modest, laid-back rooms. A quiet, safe place to rest after a busy day in the city."
+    }
+  },
+  "allow_scripts": []
+}

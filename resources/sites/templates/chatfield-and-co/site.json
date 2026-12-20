@@ -1,0 +1,246 @@
+{
+  "slug": "chatfield-and-co",
+  "template_version": 1,
+  "name": "Chatfield & Co",
+  "business_type": "Accountant",
+  "category": "pro",
+  "schema_type": "AccountingService",
+  "country": "NZ",
+  "currency": "NZD",
+  "locale": "en-NZ",
+  "city": "Auckland and Pukekohe",
+  "initials": "C&C",
+  "theme": {
+    "palette": "navy",
+    "font": "humanist",
+    "hero": "split",
+    "art": "chart",
+    "color": "#1d3557"
+  },
+  "sources": {
+    "content_from": "https://www.chatfield.co.nz/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Chartered accountants in Auckland and Pukekohe"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "We know business, and we care"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Accounting, tax, business advisory and audit for small and medium businesses and individuals across New Zealand since 1964."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "award",
+          "text": "Since 1964"
+        },
+        {
+          "icon": "pin",
+          "text": "Auckland and Pukekohe"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Chartered accountants",
+        "Serving New Zealand since 1964",
+        "Farm accounting specialists"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Personal, one-on-one service"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Chatfield &amp; Co is a chartered accountancy firm with offices in Auckland and Pukekohe. We've served small and medium businesses and individuals across New Zealand since 1964.</p><p>Whatever the job, you get personal, one-on-one service.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Our offices"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Auckland: Level 7, 57 Symonds Street",
+        "Pukekohe: 3/233 Manukau Road"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Services"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Accounting",
+          "text": "Annual accounts and bookkeeping support.",
+          "icon": "chart"
+        },
+        {
+          "name": "Tax",
+          "text": "Tax returns and planning.",
+          "icon": "book"
+        },
+        {
+          "name": "Business advisory",
+          "text": "Advice to help your business grow.",
+          "icon": "briefcase"
+        },
+        {
+          "name": "Audit",
+          "text": "Independent audits.",
+          "icon": "check"
+        },
+        {
+          "name": "Farm accounting",
+          "text": "For rural and farming clients.",
+          "icon": "leaf"
+        },
+        {
+          "name": "Trusts",
+          "text": "Trust administration and accounts.",
+          "icon": "shield"
+        }
+      ]
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Talk to an accountant"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Auckland",
+          "display": "09 303 2200",
+          "e164": "+6493032200",
+          "whatsapp": false
+        },
+        {
+          "label": "Pukekohe",
+          "display": "09 238 8077",
+          "e164": "+6492388077",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "office@chatfield.co.nz"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Auckland office",
+          "address": "Level 7, 57 Symonds Street, Auckland"
+        },
+        {
+          "name": "Pukekohe office",
+          "address": "3/233 Manukau Road, Pukekohe"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": [
+        {
+          "days": "Monday to Friday",
+          "time": "8:30 am to 5:00 pm"
+        },
+        {
+          "days": "Saturday and Sunday",
+          "time": "Closed"
+        }
+      ]
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": ""
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Chatfield & Co | Chartered accountants in Auckland and Pukekohe"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "Accounting, tax, business advisory and audit for small and medium businesses and individuals across New Zealand since 1964."
+    }
+  },
+  "allow_scripts": []
+}

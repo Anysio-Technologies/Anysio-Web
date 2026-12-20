@@ -1,0 +1,244 @@
+{
+  "slug": "elsas-homestay",
+  "template_version": 1,
+  "name": "Elsa's Homestay",
+  "business_type": "Homestay",
+  "category": "stay",
+  "schema_type": "LodgingBusiness",
+  "country": "IN",
+  "currency": "INR",
+  "locale": "en-IN",
+  "city": "Alleppey, Kerala",
+  "initials": "E",
+  "theme": {
+    "palette": "lagoon",
+    "font": "serif",
+    "hero": "center",
+    "art": "backwaters",
+    "color": "#0b6170"
+  },
+  "sources": {
+    "content_from": "https://elsashomestay.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Homestay in Alleppey, the Venice of the East"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "The perfect choice for visitors to Alleppey"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "A cozy stay in the Kerala backwaters, with home-style Kerala cooking and a warm, personal welcome."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "leaf",
+          "text": "Kerala backwaters"
+        },
+        {
+          "icon": "utensils",
+          "text": "Home-style Kerala food"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Comfortable rooms",
+        "Delicious Kerala cuisine",
+        "Friendly hospitality"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Welcome to Elsa's Homestay"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Elsa's Homestay in Alappuzha offers a cozy stay in the Kerala backwaters. Our rooms look out over the nature around us, and we cook home-style Kerala food.</p><p>Staying longer? Ask about our 2 to 7 night packages with Ayurveda treatments and a houseboat cruise.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Packages"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "2 to 7 nights",
+        "Ayurveda treatments",
+        "Houseboat cruise"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Why guests choose us"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Great location",
+          "text": "Near Cullen Bridge, close to the beach and backwaters.",
+          "icon": "pin"
+        },
+        {
+          "name": "Comfortable rooms",
+          "text": "Rooms that look out over nature.",
+          "icon": "bed"
+        },
+        {
+          "name": "Kerala cuisine",
+          "text": "Home-style cooking.",
+          "icon": "utensils"
+        },
+        {
+          "name": "Cultural activities",
+          "text": "Experience local Kerala life.",
+          "icon": "heart"
+        },
+        {
+          "name": "Ayurveda packages",
+          "text": "Treatments with 2 to 7 night stays.",
+          "icon": "leaf"
+        },
+        {
+          "name": "Houseboat cruise",
+          "text": "Included in our packages.",
+          "icon": "anchor"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Ready to book?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Book directly with us for the best rate and a personal reply."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Book your stay"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Phone",
+          "display": "+91 98460 45386",
+          "e164": "+919846045386",
+          "whatsapp": false
+        },
+        {
+          "label": "Phone",
+          "display": "+91 94465 45386",
+          "e164": "+919446545386",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "elsashomestay@gmail.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Address",
+          "address": "Edayadil House, No. 19/743 B, AVT Colony, Bazar P.O., near Cullen Bridge, Alleppey 688012"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": ""
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Elsa's Homestay | Homestay in Alleppey, the Venice of the East"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "A cozy stay in the Kerala backwaters, with home-style Kerala cooking and a warm, personal welcome."
+    }
+  },
+  "allow_scripts": []
+}

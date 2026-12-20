@@ -1,0 +1,234 @@
+{
+  "slug": "boutique-meats-kitchen",
+  "template_version": 1,
+  "name": "Boutique Meats Kitchen",
+  "business_type": "Butcher",
+  "category": "food",
+  "schema_type": "ButcherShop",
+  "country": "AU",
+  "currency": "AUD",
+  "locale": "en-AU",
+  "city": "Kenmore, Brisbane",
+  "initials": "BM",
+  "theme": {
+    "palette": "tomato",
+    "font": "slab",
+    "hero": "split",
+    "art": "food",
+    "color": "#a1361b"
+  },
+  "sources": {
+    "content_from": "https://boutiquemeatskitchen.com.au/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Premium butcher in Kenmore, Brisbane"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Premium butcher, family owned since 1994"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Quality meat for Brisbane's western suburbs, with friendly advice on cuts and cooking from people who know their product."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "clock",
+          "text": "Open 7 am to 5 pm"
+        },
+        {
+          "icon": "pin",
+          "text": "841 Moggill Road, Kenmore"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Family owned since 1994",
+        "Exclusive Queensland supplier of Yagaburne beef",
+        "Handmade gourmet pies and pastries"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Your local family butcher"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Boutique Meats Kitchen is a family-owned and operated butcher in Kenmore, established in 1994 and serving Brisbane's western suburbs.</p><p>Ask our staff about any cut. We're happy to share what we know about choosing and cooking it.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Our suppliers"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Yagaburne beef (exclusive Queensland supplier)",
+        "Cape Grim beef",
+        "Free-range, grass-fed lamb",
+        "Chemical and hormone-free chicken"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "In the shop"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Yagaburne beef",
+          "text": "We're the exclusive Queensland supplier.",
+          "icon": "star"
+        },
+        {
+          "name": "Cape Grim beef",
+          "text": "Grass-fed beef from Tasmania.",
+          "icon": "leaf"
+        },
+        {
+          "name": "Free-range lamb",
+          "text": "Free-range, grass-fed lamb.",
+          "icon": "leaf"
+        },
+        {
+          "name": "Chicken",
+          "text": "Chemical and hormone free.",
+          "icon": "check"
+        },
+        {
+          "name": "Gourmet pies, quiches and curries",
+          "text": "Ready to heat and eat.",
+          "icon": "utensils"
+        },
+        {
+          "name": "Handmade pastries",
+          "text": "Gourmet pastries that change regularly.",
+          "icon": "utensils"
+        }
+      ]
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Visit the shop"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Shop",
+          "display": "07 3378 3065",
+          "e164": "+61733783065",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "manager@boutiquemeatskitchen.com.au"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Address",
+          "address": "841 Moggill Road, Kenmore QLD 4069"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": [
+        {
+          "days": "Opening hours",
+          "time": "7:00 am to 5:00 pm"
+        }
+      ]
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": "https://www.facebook.com/314980995327777"
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Boutique Meats Kitchen | Premium butcher in Kenmore, Brisbane"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "Quality meat for Brisbane's western suburbs, with friendly advice on cuts and cooking from people who know their product."
+    }
+  },
+  "allow_scripts": []
+}

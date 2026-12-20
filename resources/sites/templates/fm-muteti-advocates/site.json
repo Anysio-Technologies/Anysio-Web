@@ -1,0 +1,243 @@
+{
+  "slug": "fm-muteti-advocates",
+  "template_version": 1,
+  "name": "F.M. Muteti & Co Advocates",
+  "business_type": "Law firm",
+  "category": "pro",
+  "schema_type": "LegalService",
+  "country": "KE",
+  "currency": "KES",
+  "locale": "en-KE",
+  "city": "Nairobi and Mombasa",
+  "initials": "FM",
+  "theme": {
+    "palette": "burgundy",
+    "font": "serif",
+    "hero": "split",
+    "art": "columns",
+    "color": "#6d1a36"
+  },
+  "sources": {
+    "content_from": "https://fmlawadvocates.co.ke/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Advocates in Nairobi and Mombasa"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Full legal support, including for Chinese-speaking clients"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "High-quality, cost-effective legal services from LSK-registered advocates in Nairobi and Mombasa, with over 30 years of combined experience."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "pin",
+          "text": "Nairobi and Mombasa"
+        },
+        {
+          "icon": "award",
+          "text": "30+ years' combined experience"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "LSK-registered advocates",
+        "Support for Chinese-speaking clients",
+        "Cost-effective"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "A client-centred law firm"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>F.M. Muteti &amp; Company Advocates is a law firm with LSK-registered advocates in Nairobi and Mombasa.</p><p>Our team has over 30 years of combined legal experience. We aim to provide high-quality, cost-effective legal services with a client-centred approach, including full support for Chinese-speaking clients.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Offices"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Nairobi: Embassy House, Harambee Avenue",
+        "Mombasa: TSS Tower, Nkrumah Road"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Practice areas"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Corporate law",
+          "text": "",
+          "icon": "briefcase"
+        },
+        {
+          "name": "Property law",
+          "text": "",
+          "icon": "home"
+        },
+        {
+          "name": "Immigration law",
+          "text": "",
+          "icon": "map"
+        },
+        {
+          "name": "Employment law",
+          "text": "",
+          "icon": "users"
+        },
+        {
+          "name": "Family law",
+          "text": "",
+          "icon": "heart"
+        },
+        {
+          "name": "Civil litigation",
+          "text": "",
+          "icon": "scale"
+        }
+      ]
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Book a consultation"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Nairobi",
+          "display": "+254 769 554 444",
+          "e164": "+254769554444",
+          "whatsapp": false
+        },
+        {
+          "label": "Nairobi",
+          "display": "+254 117 333 222",
+          "e164": "+254117333222",
+          "whatsapp": false
+        },
+        {
+          "label": "Mombasa",
+          "display": "+254 790 008 888",
+          "e164": "+254790008888",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "admin@fmlawadvocates.co.ke"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Nairobi office",
+          "address": "Embassy House, 3rd Floor, Suite 305, Harambee Avenue, Nairobi"
+        },
+        {
+          "name": "Mombasa office",
+          "address": "TSS Tower, 7th Floor, FM Law Chambers, Nkrumah Road, Mombasa CBD"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": "https://www.facebook.com/FMLawAdvocates"
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "F.M. Muteti & Co Advocates | Advocates in Nairobi and Mombasa"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "High-quality, cost-effective legal services from LSK-registered advocates in Nairobi and Mombasa, with over 30 years of combined experience."
+    }
+  },
+  "allow_scripts": []
+}

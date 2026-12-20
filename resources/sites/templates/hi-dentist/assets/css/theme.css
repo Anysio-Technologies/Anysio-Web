@@ -1,0 +1,14 @@
+/* Hi-Dentist: design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #1d4ed8;
+  --c-on-primary: #ffffff;
+  --c-accent: #facc15;
+  --c-on-accent: #1b1405;
+  --c-hero-from: #1e3a8a;
+  --c-hero-to: #1d4ed8;
+  --c-on-hero: #ffffff;
+  --c-surface: #eff4ff;
+  --c-line: #d3defa;
+  --font-head: var(--font-rounded);
+  --font-body: var(--font-sans);
+}

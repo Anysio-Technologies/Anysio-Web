@@ -1,0 +1,230 @@
+{
+  "slug": "anri-pension-house",
+  "template_version": 1,
+  "name": "ANRI Pension House",
+  "business_type": "Pension house",
+  "category": "stay",
+  "schema_type": "Hotel",
+  "country": "PH",
+  "currency": "PHP",
+  "locale": "en-PH",
+  "city": "Lahug, Cebu",
+  "initials": "AP",
+  "theme": {
+    "palette": "coral",
+    "font": "geometric",
+    "hero": "center",
+    "art": "city",
+    "color": "#a3303f"
+  },
+  "sources": {
+    "content_from": "https://www.anripensionhouse.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Pension house in Apas, Lahug, Cebu City"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Clean. Comfortable. Affordable."
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Budget-friendly rooms for business and leisure travellers, close to Cebu's business district, attractions and major universities."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "pin",
+          "text": "Apas, Lahug"
+        },
+        {
+          "icon": "car",
+          "text": "Van and car rental"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Air-conditioned rooms",
+        "Near the business district",
+        "Van and car rental"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Cebu's newest pension house"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>ANRI Pension House offers budget-friendly accommodation for business and leisure travellers.</p><p>We're close to popular landmarks, the business district, tourist attractions and major universities in Cebu.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Every room has"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Air conditioning",
+        "Shower",
+        "Cable TV",
+        "Telephone"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Rooms and services"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Air-conditioned rooms",
+          "text": "With shower, cable TV and telephone.",
+          "icon": "bed"
+        },
+        {
+          "name": "Van and car rental",
+          "text": "Get around Cebu easily.",
+          "icon": "car"
+        },
+        {
+          "name": "Great location",
+          "text": "Close to the business district, attractions and universities.",
+          "icon": "pin"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Ready to book?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Book directly with us for the best rate and a personal reply."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Reserve your room"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Phone",
+          "display": "+63 32 416 0200",
+          "e164": "+63324160200",
+          "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "+63 977 621 0516",
+          "e164": "+639776210516",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "reservations@anripensionhouse.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Address",
+          "address": "2nd Villa Amores Street, Apas, Lahug, Cebu City"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": "https://www.facebook.com/anripensionhouse"
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "ANRI Pension House | Pension house in Apas, Lahug, Cebu City"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "Budget-friendly rooms for business and leisure travellers, close to Cebu's business district, attractions and major universities."
+    }
+  },
+  "allow_scripts": []
+}

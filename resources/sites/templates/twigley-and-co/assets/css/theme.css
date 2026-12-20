@@ -1,0 +1,14 @@
+/* Twigley & Co: design tokens. Layout and components come from resources/sites/css/base.css. */
+:root {
+  --c-primary: #5b2a86;
+  --c-on-primary: #ffffff;
+  --c-accent: #f4b942;
+  --c-on-accent: #1b1405;
+  --c-hero-from: #361950;
+  --c-hero-to: #5b2a86;
+  --c-on-hero: #ffffff;
+  --c-surface: #f6f2fb;
+  --c-line: #e2d8ef;
+  --font-head: var(--font-geometric);
+  --font-body: var(--font-sans);
+}

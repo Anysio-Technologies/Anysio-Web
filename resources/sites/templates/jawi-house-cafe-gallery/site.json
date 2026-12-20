@@ -1,0 +1,223 @@
+{
+  "slug": "jawi-house-cafe-gallery",
+  "template_version": 1,
+  "name": "Jawi House Cafe Gallery",
+  "business_type": "Restaurant",
+  "category": "food",
+  "schema_type": "Restaurant",
+  "country": "MY",
+  "currency": "MYR",
+  "locale": "en-MY",
+  "city": "George Town, Penang",
+  "initials": "JH",
+  "theme": {
+    "palette": "burgundy",
+    "font": "serif",
+    "hero": "banner",
+    "art": "food",
+    "color": "#6d1a36"
+  },
+  "sources": {
+    "content_from": "https://www.jawihouse.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Jawi Peranakan cuisine in George Town, Penang"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Simply unforgettable. Food for feasting."
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Heritage Jawi Peranakan cooking from the Karim family, six generations in George Town, made modern with local, sustainable ingredients."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "pin",
+          "text": "85 Lebuh Armenian"
+        },
+        {
+          "icon": "clock",
+          "text": "Closed Tuesdays"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Heritage Jawi Peranakan cuisine",
+        "Chef Nurilkarim",
+        "Local, sustainable ingredients"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Six generations of Jawi Peranakan cooking"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Jawi House was established by the Karim family, of Punjabi-Jawi Peranakan ancestry going back six generations in George Town. Four generations of women created the cuisine we serve.</p><p>The Malays call Jawi Peranakan cooking 'food for feasting'. Chef Nurilkarim develops it into modern fine dining, using local and sustainable ingredients from Malaysia's equatorial gardens and rainforests.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Our kitchen"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Jawi Peranakan heritage recipes",
+        "Fresh local ingredients",
+        "Balanced flavours",
+        "Local and sustainable sourcing"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Dining at Jawi House"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Food for feasting",
+          "text": "Dishes from the family's Jawi Peranakan heritage.",
+          "icon": "utensils"
+        },
+        {
+          "name": "Café and gallery",
+          "text": "In a heritage shophouse on Armenian Street.",
+          "icon": "heart"
+        },
+        {
+          "name": "Reservations",
+          "text": "Book a table by email or phone.",
+          "icon": "calendar"
+        }
+      ]
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Reserve a table"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Reservations",
+          "display": "+60 4-261 3680",
+          "e164": "+6042613680",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "reservation@jawihouse.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Restaurant",
+          "address": "85 Lebuh Armenian, George Town, Penang"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": [
+        {
+          "days": "Wednesday to Monday",
+          "time": "11:00 am to 9:30 pm"
+        },
+        {
+          "days": "Tuesday",
+          "time": "Closed"
+        }
+      ]
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": "https://www.facebook.com/jawihouse"
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Jawi House Cafe Gallery | George Town, Penang"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "Heritage Jawi Peranakan cooking from the Karim family, six generations in George Town, made modern with local, sustainable ingredients."
+    }
+  },
+  "allow_scripts": []
+}

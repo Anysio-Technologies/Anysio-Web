@@ -1,0 +1,250 @@
+{
+  "slug": "fort-dew-guest-house",
+  "template_version": 1,
+  "name": "Fort Dew Guest House",
+  "business_type": "Guesthouse",
+  "category": "stay",
+  "schema_type": "LodgingBusiness",
+  "country": "LK",
+  "currency": "LKR",
+  "locale": "en",
+  "city": "Galle Fort, Sri Lanka",
+  "initials": "FD",
+  "theme": {
+    "palette": "terracotta",
+    "font": "serif",
+    "hero": "split",
+    "art": "fort",
+    "color": "#9a3f1f"
+  },
+  "sources": {
+    "content_from": "https://fortdew.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Guesthouse and restaurant in Galle Fort"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "A family guesthouse 100 metres from the ocean"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Family owned since 2006, inside Galle Fort, with comfortable air-conditioned rooms and an ocean-view restaurant."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "wave",
+          "text": "100 m from the ocean"
+        },
+        {
+          "icon": "utensils",
+          "text": "Restaurant 8 am to 11 pm"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Inside Galle Fort",
+        "Ocean-view restaurant",
+        "Family owned since 2006"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Welcome to Fort Dew"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Fort Dew is a family-owned guesthouse and restaurant in Galle Fort, open since 2006 and about 100 metres from the ocean.</p><p>Our rooms combine European comfort with Sri Lankan charm. The restaurant has ocean views and a vegetarian option, and the city, bus and railway stations are about ten minutes' walk away.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Getting around"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "10 minutes' walk to the bus station",
+        "10 minutes' walk to the railway station",
+        "Inside Galle Fort"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Rooms and services"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Air-conditioned rooms",
+          "text": "With in-room safe; TV in three rooms.",
+          "icon": "bed"
+        },
+        {
+          "name": "Restaurant",
+          "text": "Ocean views and vegetarian options, open 8 am to 11 pm.",
+          "icon": "utensils"
+        },
+        {
+          "name": "Sri Lankan food",
+          "text": "Cooked on request.",
+          "icon": "heart"
+        },
+        {
+          "name": "Free Wi-Fi",
+          "text": "Throughout the guesthouse.",
+          "icon": "wifi"
+        },
+        {
+          "name": "Laundry",
+          "text": "Laundry service available.",
+          "icon": "droplet"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Ready to book?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Book directly with us for the best rate and a personal reply."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Book your room"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Mobile",
+          "display": "072 752 6260",
+          "e164": "+94727526260",
+          "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "077 752 6260",
+          "e164": "+94777526260",
+          "whatsapp": false
+        },
+        {
+          "label": "Phone",
+          "display": "091 222 4365",
+          "e164": "+94912224365",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "fortdew@yahoo.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Address",
+          "address": "No. 22, Sri Sudharmalaya Road, Fort, Galle, Sri Lanka"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": [
+        {
+          "days": "Restaurant",
+          "time": "8:00 am to 11:00 pm daily"
+        }
+      ]
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": ""
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Fort Dew Guest House | Guesthouse and restaurant in Galle Fort"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "Family owned since 2006, inside Galle Fort, with comfortable air-conditioned rooms and an ocean-view restaurant."
+    }
+  },
+  "allow_scripts": []
+}

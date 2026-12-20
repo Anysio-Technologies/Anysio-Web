@@ -1,0 +1,221 @@
+{
+  "slug": "sams-tailor",
+  "template_version": 1,
+  "name": "Sam's Tailor",
+  "business_type": "Tailor",
+  "category": "tailor",
+  "schema_type": "ClothingStore",
+  "country": "HK",
+  "currency": "HKD",
+  "locale": "en-HK",
+  "city": "Tsim Sha Tsui, Hong Kong",
+  "initials": "S",
+  "theme": {
+    "palette": "charcoal",
+    "font": "serif",
+    "hero": "banner",
+    "art": "stripes",
+    "color": "#2a2724"
+  },
+  "sources": {
+    "content_from": "https://samstailor.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Bespoke tailor in Tsim Sha Tsui since 1957"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Legendary tailoring"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "One of Hong Kong's longest-standing bespoke tailors, in the same place since 1957 and now in its third generation."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "award",
+          "text": "Since 1957"
+        },
+        {
+          "icon": "pin",
+          "text": "Burlington Arcade, TST"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Since 1957",
+        "Third-generation family business",
+        "Fabrics from Italy, Japan and the UK"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Three generations of tailoring"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Sam's Tailor has worked from the same location since opening in 1957, passed down through three generations.</p><p>We're known for fine service, fine fabrics and discretion. Our fabrics come from Italy, Japan and the UK.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Our fabrics"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Italy",
+        "Japan",
+        "United Kingdom"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "What we make"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Custom suits",
+          "text": "Cut and made for you.",
+          "icon": "scissors"
+        },
+        {
+          "name": "Made-to-measure shirts",
+          "text": "In fabrics you choose.",
+          "icon": "scissors"
+        },
+        {
+          "name": "Bespoke evening wear",
+          "text": "For your special occasions.",
+          "icon": "star"
+        },
+        {
+          "name": "Wedding attire",
+          "text": "For the groom and his party.",
+          "icon": "heart"
+        },
+        {
+          "name": "Accessories",
+          "text": "Pocket squares, ties and cufflinks.",
+          "icon": "briefcase"
+        }
+      ]
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Book a fitting"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "WhatsApp",
+          "display": "+852 9883 5727",
+          "e164": "+85298835727",
+          "whatsapp": true
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": []
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Shop",
+          "address": "Burlington Arcade, Tsim Sha Tsui, Kowloon, Hong Kong"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": "https://www.facebook.com/samstailor"
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Sam's Tailor | Bespoke tailor in Tsim Sha Tsui since 1957"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "One of Hong Kong's longest-standing bespoke tailors, in the same place since 1957 and now in its third generation."
+    }
+  },
+  "allow_scripts": []
+}

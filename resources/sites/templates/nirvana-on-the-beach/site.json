@@ -1,0 +1,254 @@
+{
+  "slug": "nirvana-on-the-beach",
+  "template_version": 1,
+  "name": "Nirvana on the Beach",
+  "business_type": "Beach cottages",
+  "category": "stay",
+  "schema_type": "Resort",
+  "country": "JM",
+  "currency": "JMD",
+  "locale": "en-JM",
+  "city": "Negril, Jamaica",
+  "initials": "N",
+  "theme": {
+    "palette": "lagoon",
+    "font": "humanist",
+    "hero": "banner",
+    "art": "beach",
+    "color": "#0b6170"
+  },
+  "sources": {
+    "content_from": "https://www.nirvananegril.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Beachfront cottages on Negril Beach, Jamaica"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "An intimate, unique 'un-hotel' on Negril Beach"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Eight secluded rental units in a two-acre tropical garden on the beach. Rent one, several, or the whole property."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "wave",
+          "text": "Private beach area"
+        },
+        {
+          "icon": "shield",
+          "text": "24-hour security"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "On Negril Beach",
+        "Two-acre tropical garden",
+        "24-hour security"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Privacy, security and personal service"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Nirvana is a small beachfront property on Negril Beach, with eight secluded units set in a two-acre tropical garden.</p><p>It suits couples, singles, families and groups. Rent a single unit, a few, or the whole property for a wedding, reunion or retreat.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Who stays here"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Couples and singles",
+        "Families, with nanny and babysitting on request",
+        "Groups renting the whole property"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Places to stay"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Verandah Suites",
+          "text": "Air-conditioned suites with a kitchenette and a verandah facing the beach.",
+          "icon": "sun"
+        },
+        {
+          "name": "Cottages",
+          "text": "Cottages with full kitchens, and maid or cook service.",
+          "icon": "home"
+        },
+        {
+          "name": "Accessible cottage",
+          "text": "A wheelchair-accessible two-bedroom cottage.",
+          "icon": "heart"
+        }
+      ]
+    },
+    "extra_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Extras on request"
+    },
+    "extra": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Private beach area",
+          "text": "Lounge chairs on our own stretch of sand.",
+          "icon": "wave"
+        },
+        {
+          "name": "Nanny and babysitting",
+          "text": "Ask us when you book.",
+          "icon": "users"
+        },
+        {
+          "name": "Laundry service",
+          "text": "Available on request.",
+          "icon": "droplet"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Ready to book?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Book directly with us for the best rate and a personal reply."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Plan your stay"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Call or email us about dates, units and group bookings."
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "US booking line (ask for Lonnie Gottlieb)",
+          "display": "+1 941 708 0203",
+          "e164": "+19417080203",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "info@nirvananegril.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Location",
+          "address": "Negril Beach, Negril, Jamaica"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": "https://www.facebook.com/nirvananegril"
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Nirvana on the Beach | Beachfront cottages on Negril Beach, Jamaica"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "Eight secluded rental units in a two-acre tropical garden on the beach. Rent one, several, or the whole property."
+    }
+  },
+  "allow_scripts": []
+}

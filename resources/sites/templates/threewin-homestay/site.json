@@ -1,0 +1,242 @@
+{
+  "slug": "threewin-homestay",
+  "template_version": 1,
+  "name": "Threewin Homestay",
+  "business_type": "Homestay",
+  "category": "stay",
+  "schema_type": "BedAndBreakfast",
+  "country": "ID",
+  "currency": "IDR",
+  "locale": "en",
+  "city": "Ubud, Bali",
+  "initials": "3W",
+  "theme": {
+    "palette": "jungle",
+    "font": "serif",
+    "hero": "banner",
+    "art": "rice",
+    "color": "#2c6236"
+  },
+  "sources": {
+    "content_from": "https://www.threewinhomestay.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Bed and breakfast in central Ubud, Bali"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "A quiet, natural oasis in the middle of Ubud"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "A bed and breakfast run by a Balinese family since 2014, with four king-bed rooms and breakfast served on your own terrace."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "bed",
+          "text": "Four king-bed rooms"
+        },
+        {
+          "icon": "coffee",
+          "text": "Breakfast included"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "King-size beds",
+        "Breakfast on your private terrace",
+        "Airport shuttle on request"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "A Balinese family welcome"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Threewin Homestay is a bed and breakfast run by a Balinese family in a quiet backwater of central Ubud. We opened in April 2014 with four bedrooms, and we live next door with our three children.</p><p>Check-in is from 2 pm to 10 pm and check-out is before 12 noon.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Included"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Air conditioning",
+        "Daily room service",
+        "Breakfast on your terrace",
+        "Free Wi-Fi, parking and luggage storage"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Your stay"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": ""
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Four bedrooms",
+          "text": "Each with a king-size bed and air conditioning.",
+          "icon": "bed"
+        },
+        {
+          "name": "Breakfast",
+          "text": "Served on your private terrace.",
+          "icon": "coffee"
+        },
+        {
+          "name": "Airport shuttle",
+          "text": "Arranged on request.",
+          "icon": "car"
+        },
+        {
+          "name": "Free extras",
+          "text": "Wi-Fi, parking and luggage storage.",
+          "icon": "wifi"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Ready to book?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Book directly with us for the best rate and a personal reply."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Book your room"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": [
+        {
+          "label": "Windi (WhatsApp)",
+          "display": "+62 812 3819 7835",
+          "e164": "+6281238197835",
+          "whatsapp": true
+        },
+        {
+          "label": "Sampo",
+          "display": "+62 821 4681 3186",
+          "e164": "+6282146813186",
+          "whatsapp": false
+        }
+      ]
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": []
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": [
+        {
+          "name": "Address",
+          "address": "Gang Anila 13, Ubud, Bali 80571"
+        }
+      ]
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": [
+        {
+          "days": "Check-in",
+          "time": "2:00 pm to 10:00 pm"
+        },
+        {
+          "days": "Check-out",
+          "time": "Before 12:00 noon"
+        }
+      ]
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": "https://www.facebook.com/Threewin.Homestay"
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Threewin Homestay | Bed and breakfast in central Ubud, Bali"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "A bed and breakfast run by a Balinese family since 2014, with four king-bed rooms and breakfast served on your own terrace."
+    }
+  },
+  "allow_scripts": []
+}

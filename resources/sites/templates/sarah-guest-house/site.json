@@ -1,0 +1,212 @@
+{
+  "slug": "sarah-guest-house",
+  "template_version": 1,
+  "name": "Sarah Guest House",
+  "business_type": "Guesthouse",
+  "category": "stay",
+  "schema_type": "LodgingBusiness",
+  "country": "TH",
+  "currency": "THB",
+  "locale": "en",
+  "city": "Chiang Mai",
+  "initials": "SG",
+  "theme": {
+    "palette": "teak",
+    "font": "serif",
+    "hero": "split",
+    "art": "hills",
+    "color": "#7a4419"
+  },
+  "sources": {
+    "content_from": "http://www.sarahguesthousechiangmai.com/",
+    "read_on": "2026-12-20",
+    "photos": "placeholder illustration until the owner supplies photos"
+  },
+  "fields": {
+    "tagline": {
+      "type": "text",
+      "max": 90,
+      "default": "Guesthouse in Chiang Mai, Thailand"
+    },
+    "hero_title": {
+      "type": "text",
+      "max": 90,
+      "default": "A friendly place to stay in Chiang Mai"
+    },
+    "hero_text": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Sarah Guest House welcomes travellers to Chiang Mai. Tell us your dates and we'll reply personally with rooms and rates."
+    },
+    "hero_facts": {
+      "type": "list",
+      "max_items": 3,
+      "item": {
+        "icon": "icon",
+        "text": "text"
+      },
+      "default": [
+        {
+          "icon": "pin",
+          "text": "Chiang Mai, Thailand"
+        },
+        {
+          "icon": "mail",
+          "text": "Book direct by email"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "list",
+      "max_items": 4,
+      "item": "text",
+      "default": [
+        "Book directly with the owners",
+        "In Chiang Mai, northern Thailand",
+        "Personal replies to every email"
+      ]
+    },
+    "about_title": {
+      "type": "text",
+      "max": 90,
+      "default": "Welcome to Sarah Guest House"
+    },
+    "about_html": {
+      "type": "richtext",
+      "max": 4000,
+      "default": "<p>Sarah Guest House is a guesthouse in Chiang Mai in northern Thailand, a good base for exploring the city's temples, markets and the mountains around it.</p><p>We answer every enquiry ourselves. Email us with your dates and the number of guests, and we'll come back to you with what's available.</p>"
+    },
+    "aside_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Booking with us"
+    },
+    "aside_items": {
+      "type": "list",
+      "max_items": 6,
+      "item": "text",
+      "default": [
+        "Write to us directly, with no booking site in between",
+        "Personal replies from the guesthouse",
+        "Ask us anything about Chiang Mai before you arrive"
+      ]
+    },
+    "services_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Your stay"
+    },
+    "services_intro": {
+      "type": "textarea",
+      "max": 300,
+      "default": "Rooms and rates change with the season, so email us for current availability."
+    },
+    "services": {
+      "type": "list",
+      "max_items": 9,
+      "item": {
+        "name": "text",
+        "text": "text",
+        "icon": "icon"
+      },
+      "default": [
+        {
+          "name": "Guest rooms",
+          "text": "Comfortable rooms for travellers. Ask us which rooms are free for your dates.",
+          "icon": "bed"
+        },
+        {
+          "name": "Local tips",
+          "text": "We're happy to suggest places to see, eat and visit around Chiang Mai.",
+          "icon": "map"
+        },
+        {
+          "name": "Direct booking",
+          "text": "Book by email with the guesthouse, so you know exactly who you're dealing with.",
+          "icon": "mail"
+        }
+      ]
+    },
+    "cta_title": {
+      "type": "text",
+      "max": 80,
+      "default": "Ready to book?"
+    },
+    "cta_text": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Book directly with us for the best rate and a personal reply."
+    },
+    "contact_title": {
+      "type": "text",
+      "max": 60,
+      "default": "Book your stay"
+    },
+    "contact_intro": {
+      "type": "textarea",
+      "max": 240,
+      "default": "Email us with your dates and number of guests."
+    },
+    "contact_note": {
+      "type": "textarea",
+      "max": 240,
+      "default": ""
+    },
+    "phones": {
+      "type": "list",
+      "max_items": 5,
+      "item": {
+        "label": "text",
+        "display": "text",
+        "e164": "phone",
+        "whatsapp": "boolean"
+      },
+      "default": []
+    },
+    "emails": {
+      "type": "list",
+      "max_items": 3,
+      "item": "email",
+      "default": [
+        "sarah@sarahguesthousechiangmai.com",
+        "sarahguesthouse@hotmail.com"
+      ]
+    },
+    "locations": {
+      "type": "list",
+      "max_items": 6,
+      "item": {
+        "name": "text",
+        "address": "text"
+      },
+      "default": []
+    },
+    "hours": {
+      "type": "list",
+      "max_items": 7,
+      "item": {
+        "days": "text",
+        "time": "text"
+      },
+      "default": []
+    },
+    "facebook": {
+      "type": "url",
+      "hosts": [
+        "www.facebook.com"
+      ],
+      "default": ""
+    },
+    "seo_title": {
+      "type": "text",
+      "max": 70,
+      "default": "Sarah Guest House | Guesthouse in Chiang Mai, Thailand"
+    },
+    "seo_description": {
+      "type": "textarea",
+      "max": 160,
+      "default": "Sarah Guest House welcomes travellers to Chiang Mai. Tell us your dates and we'll reply personally with rooms and rates."
+    }
+  },
+  "allow_scripts": []
+}
