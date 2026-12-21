@@ -3,10 +3,10 @@
 #   docker network create anysio-dev        (once per computer, shared with Anysio PMS and Hub)
 #   start Anysio PMS and Anysio Hub first   (PMS's "edge" container answers https://anysio-hub.local)
 #   docker compose up -d --build
-#   open http://anysio-web.localhost:8090                 the designer (portal)
+#   open https://anysio-web.local                         the designer (portal), through PMS's "edge" container
 #        http://<name>.anysio.localhost:8090              each published website
 #
-# *.localhost always points at your own computer in Chrome, Edge and Firefox: no hosts-file changes needed.
+# anysio-web.local needs a hosts-file line and a certificate (README). *.localhost needs neither.
 # Folders side by side: ..\AnysioHub (Hub, for its local certificate), ..\anysio-ui (shared components), this folder.
 
 name: anysio-web
@@ -27,6 +27,8 @@ x-web-app: &web-app
     - ../anysio-ui:/var/www/anysio-ui:ro
     # Hub's mkcert root certificate (mkcert-rootCA.crt), so calls to https://anysio-hub.local are trusted.
     - ${HUB_CERTS_DIR:-../AnysioHub/docker/certs}:/etc/ssl/anysio:ro
+    # This app's own certificate for https://anysio-web.local (README; never committed).
+    - ./docker/certs:/etc/ssl/anysio-web:ro
   environment:
     DB_HOST: mysql
     DB_PORT: 3306
@@ -49,24 +51,8 @@ services:
     networks:
       default:
       anysio-dev:
-        # Hub sends webhooks to http://web-app/hub/webhook
-        aliases: [web-app]
-
-  mysql:
-      condition: service_healthy
-  restart: unless-stopped
-
-services:
-  app:
-    <<: *web-app
-    command: ["apache2-foreground"]
-    ports:
-      - "127.0.0.1:${WEB_HTTP_PORT:-8090}:80"
-    networks:
-      default:
-      anysio-dev:
-        # Hub sends webhooks to http://web-app/hub/webhook
-        aliases: [web-app]
+        # Hub sends webhooks to https://anysio-web.local/hub/webhook, the same address as your browser.
+        aliases: [web-app, anysio-web.local]
 
   queue:
     <<: *web-app

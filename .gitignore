@@ -12,6 +12,8 @@
 /.vscode
 /.zed
 /auth.json
+/docker/certs/*
+!/docker/certs/.gitkeep
 /node_modules
 /public/build
 /public/hot

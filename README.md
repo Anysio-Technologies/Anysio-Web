@@ -47,13 +47,22 @@ docker compose exec app php artisan migrate
 npm install && npm run build               # or: npm run dev
 ```
 
+Before `docker compose up`, make the certificate for `https://anysio-web.local` (needs [mkcert](https://github.com/FiloSottile/mkcert)):
+
+```bash
+mkcert -cert-file docker/certs/anysio-web.local.pem -key-file docker/certs/anysio-web.local-key.pem anysio-web.local
+```
+
+Add `127.0.0.1 anysio-web.local` to `C:\Windows\System32\drivers\etc\hosts` (as administrator), and
+`anysio-web.local web-app:443;` to the `map` in PMS's `docker/edge/nginx.conf`, then restart PMS's `edge` container.
+
 Link it to Hub, in the **Hub** folder:
 
 ```bash
-docker compose exec app php artisan hub:product-client web --url=http://anysio-web.localhost:8090 --webhook-url=http://web-app/hub/webhook
+docker compose exec app php artisan hub:product-client web --url=https://anysio-web.local
 ```
 
-Copy the four printed lines into this `.env`, then open <http://anysio-web.localhost:8090>. Published websites open at
+Copy the four printed lines into this `.env`, then open <https://anysio-web.local>. Published websites open at
 `http://<name>.anysio.localhost:8090` (Chrome, Edge and Firefox send every `*.localhost` to your own computer).
 
 Database: `anysio_web`, from your computer at `127.0.0.1:3308` (inside Docker `mysql:3306`).
