@@ -43,7 +43,7 @@ cp .env.example .env                       # then fill in the HUB_* lines (next 
 docker compose up -d --build
 docker compose exec app composer install
 docker compose exec app php artisan key:generate
-docker compose exec app php artisan migrate
+docker compose exec -u www-data app php artisan migrate
 npm install && npm run build               # or: npm run dev
 ```
 
@@ -80,7 +80,7 @@ Database: `anysio_web`, from your computer at `127.0.0.1:3308` (inside Docker `m
 
 | Command | What |
 |---|---|
-| `php artisan test` | All tests (Hub calls are faked). |
+| `docker compose exec -u www-data app php artisan test` | All tests (Hub calls are faked). Without `-u www-data` the log file belongs to root and pages fail with "Permission denied" (fix: `docker compose restart app`). |
 | `php artisan sites:build-css` | Rebuild each design's `site.css` after changing `resources/sites/css/base.css` or a `theme.css`. `--check` for CI. |
 
 ## Where to look
