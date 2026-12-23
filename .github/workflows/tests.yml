@@ -10,11 +10,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       # composer.json installs anysio/ui from ../anysio-ui (the shared component package), so put it there.
-      # ANYSIO_UI_TOKEN is a GitHub token that can read Anysio-Technologies/anysio-ui (same secret as Hub).
+      # anysio-ui is public, so the workflow's own token is enough; ANYSIO_UI_TOKEN is used if it is set (e.g. if it goes private).
       - uses: actions/checkout@v4
         with:
           repository: Anysio-Technologies/anysio-ui
-          token: ${{ secrets.ANYSIO_UI_TOKEN }}
+          token: ${{ secrets.ANYSIO_UI_TOKEN || github.token }}
           path: anysio-ui
       - run: mv anysio-ui ../anysio-ui
       - uses: shivammathur/setup-php@v2
