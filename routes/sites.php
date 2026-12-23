@@ -18,7 +18,16 @@ Route::get('site-assets/{template}/{path}', [PublicSiteController::class, 'asset
 Route::get('site-theme/{primary}-{accent}.css', [PublicSiteController::class, 'theme'])
     ->where(['primary' => '[0-9a-fA-F]{6}', 'accent' => '[0-9a-fA-F]{6}'])->name('site-theme');
 
+// The web server asks here before issuing an HTTPS certificate for a customer's own domain.
+Route::get('_tls/ask', [PublicSiteController::class, 'tlsAsk'])->middleware('throttle:120,1')->name('tls-ask');
+
 Route::domain('{subdomain}.'.config('sites.public_domain'))->where(['subdomain' => '[a-z0-9-]{1,63}'])->group(function () {
     Route::get('/', [PublicSiteController::class, 'show'])->name('public-site');
     Route::get('robots.txt', [PublicSiteController::class, 'robots']);
+    Route::get('sitemap.xml', [PublicSiteController::class, 'sitemap']);
 });
+
+// Any other host is a customer's own domain (checked against verified site_domains).
+Route::get('/', [PublicSiteController::class, 'showOwnDomain'])->name('own-domain-site');
+Route::get('robots.txt', [PublicSiteController::class, 'robots']);
+Route::get('sitemap.xml', [PublicSiteController::class, 'sitemap']);

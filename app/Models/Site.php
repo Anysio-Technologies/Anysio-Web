@@ -21,7 +21,7 @@ class Site extends Model
 {
     use HasFactory, HasUlids, SoftDeletes;
 
-    protected $fillable = ['name', 'template', 'subdomain', 'content', 'theme'];
+    protected $fillable = ['name', 'template', 'subdomain', 'content', 'theme', 'google_verification'];
 
     protected function casts(): array
     {
@@ -61,7 +61,20 @@ class Site extends Model
             || $this->published['theme'] != ($this->theme ?? []);
     }
 
+    public function domain(): HasOne
+    {
+        return $this->hasOne(SiteDomain::class);
+    }
+
+    /** Where visitors and Google should find it: the customer's own domain once verified, else <name>.anysio.com. */
     public function publicUrl(): ?string
+    {
+        $domain = $this->domain;
+
+        return $domain?->isVerified() ? $domain->url() : $this->subdomainUrl();
+    }
+
+    public function subdomainUrl(): ?string
     {
         return $this->subdomain ? str_replace('{name}', $this->subdomain, config('sites.public_url')) : null;
     }

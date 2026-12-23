@@ -15,6 +15,17 @@ return [
     // The part after {name}, e.g. anysio.com. Requests for <name>.<this> show that customer's website.
     'public_domain' => $publicDomain ?: 'anysio.com',
 
+    /*
+     * Customers' own domains. They point www at the CNAME target and the bare domain at the server address,
+     * then prove ownership with a TXT record. HTTPS certificates are issued on demand (README: "Own domains").
+     */
+    'custom_domains' => [
+        'cname_target' => env('WEB_CUSTOM_DOMAIN_CNAME', 'sites.anysio.com'),
+        'server_ip' => env('WEB_CUSTOM_DOMAIN_IP'),
+        // Who may ask /_tls/ask (the web server on this machine).
+        'tls_ask_ips' => array_filter(explode(',', (string) env('WEB_TLS_ASK_IPS', '127.0.0.1,::1'))),
+    ],
+
     // Names nobody may take, because Anysio uses them or they mislead visitors.
     'reserved_names' => [
         'www', 'web', 'hub', 'api', 'app', 'apps', 'admin', 'administrator', 'root', 'mail', 'email', 'smtp', 'imap', 'pop', 'ftp', 'sftp',

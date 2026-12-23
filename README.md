@@ -75,6 +75,21 @@ Database: `anysio_web`, from your computer at `127.0.0.1:3308` (inside Docker `m
 - TLS: one wildcard certificate for `*.anysio.com` (Let's Encrypt DNS-01, or Cloudflare).
 - Web server: send `web.anysio.com` and `*.anysio.com` to `public/`. Set `TRUSTED_PROXIES` behind a proxy.
 - On Hub: `hub:product-client web --url=https://web.anysio.com` and set the product's address in Admin → Products.
+- Own domains: point `sites.anysio.com` (`WEB_CUSTOM_DOMAIN_CNAME`) at this server, set `WEB_CUSTOM_DOMAIN_IP`, and use
+  on-demand TLS (`deploy/Caddyfile`).
+
+## Own domains and Google
+
+- **Own domain:** in **Address & publish → Your own domain** the customer enters `mybusiness.com` or `www.mybusiness.com`.
+  They add a TXT record `_anysio.<domain>` = `anysio-site-verification=<code>` (proves ownership), a CNAME for `www`
+  to `WEB_CUSTOM_DOMAIN_CNAME` and, for the bare domain, an A record to `WEB_CUSTOM_DOMAIN_IP`, then press **Check DNS**.
+  Only verified domains are served and get a certificate. The other spelling (with or without `www.`) and
+  `<name>.anysio.com` redirect (301) to it, so Google lists one address.
+- **HTTPS for own domains:** Caddy on-demand TLS, which asks `/_tls/ask?domain=` (answers only to `WEB_TLS_ASK_IPS`,
+  default this machine). Example: `deploy/Caddyfile`.
+- **Google:** every published page has its title and description, `rel=canonical` and `og:url` (own domain, else
+  `<name>.anysio.com`), schema.org data, `/robots.txt` with the sitemap and `/sitemap.xml`. Previews, demos, unpublished and
+  unpaid websites are `noindex` or `Disallow`. Customers can paste their Google Search Console "HTML tag" code.
 
 ## Commands
 

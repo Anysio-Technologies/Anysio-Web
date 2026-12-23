@@ -62,13 +62,14 @@ class SiteController extends Controller
         $template = $this->templates->find($site->template);
 
         return view('sites.edit', [
-            'site' => $site->load('subscription'),
+            'site' => $site->load(['subscription', 'domain']),
             'template' => $template,
             'content' => array_replace($template->defaults(), (array) $site->content),
             'theme' => array_replace($template->themeTokens(), (array) $site->theme),
             'icons' => $icons->names(),
             'sampleFields' => $samples->unchangedFields($template, (array) $site->content),
             'publicDomain' => config('sites.public_domain'),
+            'dns' => config('sites.custom_domains'),
         ]);
     }
 
@@ -111,7 +112,7 @@ class SiteController extends Controller
         $this->authorize('update', $site);
         $site->update(['subdomain' => $request->validated('subdomain')]);
 
-        return back()->with('status', 'Your website address is now '.$site->publicUrl());
+        return back()->with('tab', 'publish')->with('status', 'Your website address is now '.$site->publicUrl());
     }
 
     public function publish(Request $request, Site $site, SamplePolicy $samples): RedirectResponse
@@ -136,7 +137,7 @@ class SiteController extends Controller
             'published_at' => now(),
         ])->save();
 
-        return back()->with('status', 'Published. Visitors now see it at '.$site->publicUrl());
+        return back()->with('tab', 'publish')->with('status', 'Published. Visitors now see it at '.$site->publicUrl());
     }
 
     public function unpublish(Site $site): RedirectResponse

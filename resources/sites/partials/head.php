@@ -31,14 +31,20 @@ $schema = array_filter([
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title><?= e($pageTitle) ?></title>
   <meta name="description" content="<?= e($description) ?>">
-<?php if ($isDemo): ?>
+<?php if ($isDemo || $site->canonicalUrl === null): ?>
   <meta name="robots" content="noindex, nofollow">
+<?php else: ?>
+  <link rel="canonical" href="<?= e(rtrim($site->canonicalUrl, '/') . '/') ?>">
+  <meta property="og:url" content="<?= e(rtrim($site->canonicalUrl, '/') . '/') ?>">
+<?php endif; ?>
+<?php if ($site->googleVerification !== null && $site->googleVerification !== ''): ?>
+  <meta name="google-site-verification" content="<?= e($site->googleVerification) ?>">
 <?php endif; ?>
   <meta name="theme-color" content="<?= e($site->themeColor) ?>">
   <meta property="og:type" content="website">
   <meta property="og:title" content="<?= e($pageTitle) ?>">
   <meta property="og:description" content="<?= e($description) ?>">
-  <meta property="og:image" content="<?= e($asset('img/hero.svg')) ?>">
+  <meta property="og:image" content="<?= e($site->absolute($asset('img/hero.svg'))) ?>">
   <link rel="icon" href="<?= e($asset('img/favicon.svg')) ?>" type="image/svg+xml">
   <link rel="stylesheet" href="<?= e($asset('css/site.css')) ?>">
 <?php if ($site->themeCssUrl !== null): ?>

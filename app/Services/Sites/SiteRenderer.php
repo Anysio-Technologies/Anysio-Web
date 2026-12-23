@@ -22,7 +22,8 @@ class SiteRenderer
     {
         $published = (array) $site->published;
 
-        return $this->render($published['template'], $published['name'], (array) $published['content'], (array) $published['theme'], $nonce);
+        return $this->render($published['template'], $published['name'], (array) $published['content'], (array) $published['theme'], $nonce,
+            canonicalUrl: $site->publicUrl(), googleVerification: $site->google_verification);
     }
 
     /** The editor's preview of unpublished changes. */
@@ -37,8 +38,10 @@ class SiteRenderer
         return $this->render($slug, null, [], [], $nonce, isDemo: true, claimUrl: $claimUrl);
     }
 
-    public function render(string $slug, ?string $name, array $content, array $theme, string $nonce, bool $isDemo = false, ?string $claimUrl = null): string
-    {
+    public function render(
+        string $slug, ?string $name, array $content, array $theme, string $nonce, bool $isDemo = false, ?string $claimUrl = null,
+        ?string $canonicalUrl = null, ?string $googleVerification = null,
+    ): string {
         $template = $this->templates->find($slug);
         $data = $template->data;
         $name = $name ?? $data['name'];
@@ -59,6 +62,8 @@ class SiteRenderer
                 lead: $isDemo ? ($data['lead'] ?? []) : [],
                 claimUrl: $claimUrl,
                 themeCssUrl: ThemeCss::url($theme, $template->themeTokens()),
+                canonicalUrl: $isDemo ? null : $canonicalUrl,
+                googleVerification: $isDemo ? null : $googleVerification,
             ),
             'content' => array_replace($template->defaults(), $content),
             'asset' => $this->assetResolver($slug),

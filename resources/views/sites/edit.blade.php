@@ -22,7 +22,7 @@
         </div>
     </div>
 
-    <div class="grid gap-6 lg:grid-cols-[minmax(0,26rem)_minmax(0,1fr)]" x-data="{ tab: @js($errors->address->any() || $errors->publish->any() ? 'publish' : 'content'), device: 'desktop' }">
+    <div class="grid gap-6 lg:grid-cols-[minmax(0,26rem)_minmax(0,1fr)]" x-data="{ tab: @js($errors->address->any() || $errors->publish->any() || $errors->domain->any() || $errors->google->any() || session('tab') === 'publish' ? 'publish' : 'content'), device: 'desktop' }">
         {{-- Left: the forms --}}
         <div class="space-y-4">
             <div class="flex rounded-lg bg-white p-1 shadow-sm" role="tablist">
@@ -119,6 +119,8 @@
                         </x-form.form>
                     @endif
                 </x-ui.card>
+
+                @include('sites._domain')
             </div>
         </div>
 
