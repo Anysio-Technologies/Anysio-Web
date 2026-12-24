@@ -57,6 +57,39 @@ class DesignerTest extends TestCase
         $this->assertStringContainsString("frame-ancestors 'self'", $preview->headers->get('Content-Security-Policy'));
     }
 
+    public function test_live_preview_shows_unsaved_changes_without_saving_them(): void
+    {
+        $site = Site::factory()->onTrial()->create();
+        $before = $site->content;
+
+        $this->actingAs($site->user)->get(route('sites.edit', $site))->assertOk()
+            ->assertSee('data-live-preview-url="'.route('sites.preview.live', $site).'"', false);
+
+        $response = $this->put(route('sites.preview.live', $site), [
+            'name' => 'Typing Now Sdn Bhd',
+            'present' => ['hero_title', 'facebook'],
+            'content' => ['hero_title' => '<b>Half typed</b>', 'facebook' => 'https://evil.example/page'],
+            'theme' => ['primary' => '#112233', 'accent' => '#ffcc00'],
+        ])->assertOk();
+
+        $response->assertSee('Typing Now Sdn Bhd')->assertSee('&lt;b&gt;Half typed&lt;/b&gt;', false)
+            ->assertSee('/site-theme/112233-ffcc00.css', false)
+            ->assertDontSee('evil.example', false); // not valid yet: left out of the preview
+        $this->assertStringContainsString("frame-ancestors 'self'", $response->headers->get('Content-Security-Policy'));
+        $this->assertSame($before, $site->refresh()->content, 'nothing is saved');
+        $this->assertNull($site->theme);
+    }
+
+    public function test_live_preview_is_only_for_the_owner_while_the_website_can_be_changed(): void
+    {
+        $site = Site::factory()->onTrial()->create();
+        $this->actingAs(User::factory()->create())->put(route('sites.preview.live', $site), ['name' => 'x'])->assertNotFound();
+
+        $lapsed = Site::factory()->lapsed()->create();
+        $this->actingAs($lapsed->user)->put(route('sites.preview.live', $lapsed), ['name' => 'x'])->assertForbidden();
+        $this->get(route('sites.edit', $lapsed))->assertDontSee('data-live-preview', false);
+    }
+
     public function test_bad_values_are_refused(): void
     {
         $site = Site::factory()->onTrial()->create();

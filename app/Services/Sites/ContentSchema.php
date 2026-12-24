@@ -45,6 +45,32 @@ class ContentSchema
         return $out;
     }
 
+    /**
+     * Like clean(), but leaves out fields that are not valid yet instead of refusing all of them.
+     * For the editor's live preview, where a field can be half typed.
+     *
+     * @param  array<string, array<string, mixed>>  $fields
+     * @param  array<string, mixed>  $input
+     * @return array<string, mixed>
+     */
+    public function cleanValid(array $fields, array $input): array
+    {
+        $out = [];
+        foreach ($fields as $key => $field) {
+            if (! array_key_exists($key, $input)) {
+                continue;
+            }
+            $this->errors = [];
+            $value = $this->value($key, $field, $input[$key]);
+            if ($this->errors === []) {
+                $out[$key] = $value;
+            }
+        }
+        $this->errors = [];
+
+        return $out;
+    }
+
     private function value(string $key, array $field, mixed $value): mixed
     {
         return match ($field['type']) {

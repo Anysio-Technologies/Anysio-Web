@@ -33,7 +33,8 @@
                 @endforeach
             </div>
 
-            <x-form.form method="PUT" action="{{ route('sites.content.update', $site) }}" :autofocus="false" :preserve-textarea-enter="true" x-show="tab !== 'publish'" class="space-y-4">
+            <x-form.form method="PUT" action="{{ route('sites.content.update', $site) }}" :autofocus="false" :preserve-textarea-enter="true" x-show="tab !== 'publish'" class="space-y-4"
+                         :data-live-preview="$site->isUsable() ? 'site-preview' : null" :data-live-preview-url="$site->isUsable() ? route('sites.preview.live', $site) : null">
                 <div x-show="tab === 'content'" class="space-y-4">
                     @if ($sampleFields !== [])
                         <div class="rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
@@ -124,17 +125,19 @@
             </div>
         </div>
 
-        {{-- Right: live preview of the saved draft --}}
-        <div class="lg:sticky lg:top-4 lg:h-[calc(100vh-2rem)]">
+        {{-- Right: live preview; it follows the form as they type (not saved until they press Save) --}}
+        <div class="lg:sticky lg:top-4 lg:h-[calc(100vh-2rem)]" x-data="{ updating: false }" @live-preview.window="updating = $event.detail.busy">
             <div class="mb-2 flex items-center justify-between">
-                <span class="text-xs font-semibold uppercase tracking-widest text-gray-500">Preview (saved changes)</span>
+                <span class="text-xs font-semibold uppercase tracking-widest text-gray-500">
+                    Preview <span x-show="updating" x-cloak class="normal-case tracking-normal text-indigo-600">· updating…</span>
+                </span>
                 <div class="flex gap-1">
                     <button type="button" @click="device = 'desktop'" :class="device === 'desktop' ? 'bg-indigo-600 text-white' : 'bg-white text-gray-600'" class="rounded-md px-2 py-1 text-xs font-semibold uppercase">Computer</button>
                     <button type="button" @click="device = 'phone'" :class="device === 'phone' ? 'bg-indigo-600 text-white' : 'bg-white text-gray-600'" class="rounded-md px-2 py-1 text-xs font-semibold uppercase">Phone</button>
                 </div>
             </div>
             <div class="flex h-[70vh] justify-center overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm lg:h-[calc(100%-2rem)]">
-                <iframe src="{{ route('sites.preview', $site) }}?v={{ $site->updated_at?->timestamp }}" title="Preview of {{ $site->name }}"
+                <iframe id="site-preview" src="{{ route('sites.preview', $site) }}?v={{ $site->updated_at?->timestamp }}" title="Preview of {{ $site->name }}"
                         :class="device === 'phone' ? 'w-[390px] border-x border-gray-200' : 'w-full'" class="h-full" sandbox="allow-same-origin allow-popups"></iframe>
             </div>
         </div>
