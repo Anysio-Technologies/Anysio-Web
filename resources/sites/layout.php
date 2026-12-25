@@ -24,5 +24,6 @@
 <?php $partial('anysio-ad') ?>
 <?php $partial('footer') ?>
 <?php $partial('float-button') ?>
+<?php $partial('anysio-tab') ?>
 </body>
 </html>
