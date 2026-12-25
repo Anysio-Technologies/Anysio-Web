@@ -14,7 +14,7 @@ class UpdateSiteAddressRequest extends FormRequest
         $this->merge(['subdomain' => strtolower(trim((string) $this->input('subdomain')))]);
     }
 
-    /** Only the owner, and only during the free month or a paid period. */
+    /** The owner during the free month or a paid period, or a system admin (SitePolicy). */
     public function authorize(): bool
     {
         return $this->user()->can('update', $this->route('site'));

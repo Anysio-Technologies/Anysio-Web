@@ -17,11 +17,14 @@ class WebsiteController extends Controller
 {
     /**
      * Straight into the designer: a subscription without a website gets one, and a customer with
-     * one website goes directly to it.
+     * one website goes directly to it. A system admin starts at every customer's websites.
      */
     public function home(Request $request, SiteProvisioner $provisioner): RedirectResponse|View
     {
         $user = $request->user();
+        if ($user->is_platform_admin && ! $request->boolean('all')) {
+            return redirect()->route('admin.websites.index');
+        }
         try {
             $provisioner->ensureSites($user);
         } catch (HubException $e) {

@@ -22,6 +22,7 @@ use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Http\Response;
+use Illuminate\Support\Facades\Gate;
 use Illuminate\Validation\ValidationException;
 use Illuminate\View\View;
 
@@ -82,7 +83,7 @@ class SiteController extends Controller
                 'media' => $site->media()->latest()->get()->map->toEditor(),
                 'designAssets' => array_values(array_filter(['img/hero.svg'], $template->hasAsset(...))),
                 'assetBase' => '/site-assets/'.$template->slug().'/',
-                'canEdit' => $site->isUsable(),
+                'canEdit' => Gate::allows('update', $site),
                 'urls' => [
                     'save' => route('sites.content.update', $site),
                     'preview' => route('sites.preview.live', $site),
@@ -141,7 +142,7 @@ class SiteController extends Controller
 
     public function publish(Request $request, Site $site, SamplePolicy $samples, FreeMonthGuard $freeMonth): RedirectResponse
     {
-        $this->authorize('update', $site);
+        $this->authorize('publish', $site);
         if (! $site->subdomain) {
             throw ValidationException::withMessages(['subdomain' => 'Choose your website address first.'])->errorBag('address');
         }

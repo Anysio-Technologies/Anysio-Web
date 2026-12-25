@@ -13,13 +13,13 @@ class User extends Authenticatable
 
     public const STATUS_ACTIVE = 'active';
 
-    protected $fillable = ['hub_user_id', 'name', 'email', 'country', 'status', 'email_verified_at', 'is_platform_admin'];
+    protected $fillable = ['hub_user_id', 'name', 'email', 'country', 'status', 'email_verified_at', 'is_platform_admin', 'hub_updated_at'];
 
     protected $hidden = ['remember_token'];
 
     protected function casts(): array
     {
-        return ['email_verified_at' => 'datetime', 'is_platform_admin' => 'boolean'];
+        return ['email_verified_at' => 'datetime', 'is_platform_admin' => 'boolean', 'hub_updated_at' => 'datetime'];
     }
 
     public function sites(): HasMany

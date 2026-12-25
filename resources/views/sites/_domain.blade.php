@@ -7,7 +7,7 @@
             <x-form.text-input id="host" name="host" :value="old('host')" placeholder="www.mybusiness.com" maxlength="253" autocomplete="off" spellcheck="false" />
             <x-form.input-error :messages="$errors->domain->get('host')" />
             <div class="flex justify-end">
-                <x-form.primary-button loading="loading" :disabled="! $site->isUsable()">Connect domain</x-form.primary-button>
+                <x-form.primary-button loading="loading" :disabled="! Gate::allows('update', $site)">Connect domain</x-form.primary-button>
             </div>
         </x-form.form>
     @else
@@ -52,7 +52,7 @@
             </x-form.form>
             @unless ($domain->isVerified())
                 <x-form.form method="POST" action="{{ route('sites.domain.verify', $site) }}" :autofocus="false">
-                    <x-form.primary-button size="sm" loading="loading" :disabled="! $site->isUsable()">Check DNS</x-form.primary-button>
+                    <x-form.primary-button size="sm" loading="loading" :disabled="! Gate::allows('update', $site)">Check DNS</x-form.primary-button>
                 </x-form.form>
             @endunless
         </div>
@@ -71,7 +71,7 @@
         <x-form.text-input id="google_verification" name="google_verification" :value="old('google_verification', $site->google_verification)" maxlength="300" autocomplete="off" spellcheck="false" placeholder="Paste the HTML tag, or only its code" />
         <x-form.input-error :messages="$errors->google->get('google_verification')" />
         <div class="flex justify-end">
-            <x-form.primary-button size="sm" loading="loading" :disabled="! $site->isUsable()">Save</x-form.primary-button>
+            <x-form.primary-button size="sm" loading="loading" :disabled="! Gate::allows('update', $site)">Save</x-form.primary-button>
         </div>
     </x-form.form>
 </x-ui.card>

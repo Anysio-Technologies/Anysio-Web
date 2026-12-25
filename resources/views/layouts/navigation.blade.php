@@ -1,21 +1,27 @@
 {{-- Same bar as Anysio Hub and PMS (shared anysio/ui logo, nav links and dropdown); only the links differ. --}}
 @php
-    $links = [
-        ['href' => route('home', ['all' => 1]), 'match' => ['home', 'sites.*'], 'label' => 'My websites'],
-        ['href' => route('websites.create'), 'match' => 'websites.create', 'label' => 'Add website'],
-    ];
+    $user = Auth::user();
+    $managing = $user->is_platform_admin && ! (request()->route('site') instanceof \App\Models\Site && request()->route('site')->isOwnedBy($user));
+    $links = [];
+    if ($user->is_platform_admin) {
+        $links[] = ['href' => route('admin.websites.index'), 'active' => request()->routeIs('admin.*') || ($managing && request()->routeIs('sites.*')), 'label' => 'All websites'];
+    }
+    if (! $user->is_platform_admin || $user->sites()->exists()) {
+        $links[] = ['href' => route('home', ['all' => 1]), 'active' => request()->routeIs('home') || (! $managing && request()->routeIs('sites.*')), 'label' => 'My websites'];
+        $links[] = ['href' => route('websites.create'), 'active' => request()->routeIs('websites.create'), 'label' => 'Add website'];
+    }
 @endphp
 <nav x-data="{ open: false }" class="bg-white border-b border-gray-100">
     <div class="max-w-page mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex justify-between h-16">
             <div class="flex">
-                <a href="{{ route('home', ['all' => 1]) }}" class="shrink-0 flex items-center gap-2">
+                <a href="{{ route('home') }}" class="shrink-0 flex items-center gap-2">
                     <x-application-logo class="block h-9 w-auto fill-current text-gray-800" />
                     <span class="text-[10px] font-semibold uppercase tracking-widest text-indigo-600">Web</span>
                 </a>
                 <div class="hidden space-x-8 lg:-my-px lg:ms-10 lg:flex">
                     @foreach ($links as $link)
-                        <x-nav-link :href="$link['href']" :active="request()->routeIs($link['match'])">{{ $link['label'] }}</x-nav-link>
+                        <x-nav-link :href="$link['href']" :active="$link['active']">{{ $link['label'] }}</x-nav-link>
                     @endforeach
                 </div>
             </div>
@@ -53,7 +59,7 @@
     <div :class="{'block': open, 'hidden': ! open}" class="hidden lg:hidden">
         <div class="pt-2 pb-3 space-y-1">
             @foreach ($links as $link)
-                <x-responsive-nav-link :href="$link['href']" :active="request()->routeIs($link['match'])">{{ $link['label'] }}</x-responsive-nav-link>
+                <x-responsive-nav-link :href="$link['href']" :active="$link['active']">{{ $link['label'] }}</x-responsive-nav-link>
             @endforeach
         </div>
         <div class="pt-4 pb-1 border-t border-gray-200">

@@ -27,11 +27,12 @@ class AppServiceProvider extends ServiceProvider
     public function boot(): void
     {
         // {site} in the portal only finds the signed-in person's own websites: anyone else's id gives 404.
+        // A system admin finds every website; SitePolicy decides what they may do with it.
         Route::bind('site', function (string $value) {
             $user = Auth::user();
             abort_unless($user, 404);
 
-            return $user->sites()->whereKey($value)->firstOrFail();
+            return ($user->is_platform_admin ? Site::query() : $user->sites())->whereKey($value)->firstOrFail();
         });
     }
 }

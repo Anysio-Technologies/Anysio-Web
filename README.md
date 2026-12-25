@@ -18,6 +18,7 @@ Stack: Laravel 12, MySQL/MariaDB, Blade + Alpine + Tailwind, shared components f
 | Publish | Copies the draft to `sites.published`. Visitors only ever see that copy. |
 | One free month per business | Before a website goes live (publish, new address, own domain) `FreeMonthGuard` sends its address, phone numbers and emails to Hub. In a free month, Hub refuses them when another account already used one; the customer can keep designing and **Pay now** (early invoice) to go live. Paid websites are never stopped. |
 | Free month ends | Hub's daily renewal issues the invoice (7 days before) and marks the subscription `pending` after the end date. Web hears it by webhook. The designer shows the **payment pop-up** (invoice, bank account, receipt upload) and cannot be closed; the public website shows "temporarily unavailable" (503). |
+| System admin | An account with admin access on Hub signs in the same way and starts at **All websites** (`/admin/websites`): search every customer's website, open its designer and draft preview, take it offline, and jump to the account or plan in Hub. No plan is needed. |
 | Receipt | Uploaded here, sent to Hub (`POST /api/v1/accounts/{user}/invoices/{invoice}/payments`, same id). Anysio approves it in Hub Admin → Payments; Hub's `invoice.updated` and `subscription.updated` webhooks unlock the website. |
 
 Access is checked from the copied subscription (`trialing`/`active` and end date in the future), the same rule as Hub,
@@ -32,6 +33,9 @@ so a website locks on its end date even before Hub's daily job runs.
   are checked, and pages are served with a strict CSP (no inline styles, scripts only with a nonce, no framing).
 - Websites are routed to their owner only (`Route::bind('site')` scoped to the signed-in user; others get 404).
   Changes need the free month or a paid period (`SitePolicy::update`).
+- System admins (`users.is_platform_admin`, copied from Hub at sign-in and by webhook) can open and edit every website, but
+  publishing still needs a running free month or paid period, and paying stays with the customer. `/admin/*` is 404 for
+  everyone else. Their changes on customers' websites are kept in `admin_activities` (`RecordAdminActivity`).
 - Hub webhooks are HMAC-signed, time-limited and applied once; older events never overwrite newer data.
 - Receipts are kept on the private disk and sent to Hub; only JPG, PNG or PDF up to 5 MB.
 
@@ -103,5 +107,6 @@ Database: `anysio_web`, from your computer at `127.0.0.1:3308` (inside Docker `m
 
 - Hub: `app/Services/Hub` (`HubClient`, `HubSync`), `HubLoginController`, `HubWebhookController`.
 - Designer: `SiteController`, `resources/views/sites`, `app/Services/Sites` (`TemplateCatalog`, `ContentSchema`, `SiteRenderer`, `Builder/*` for sections, presets and the document, `MediaUploader`); editor `resources/js/builder.js`.
+- System admin: `Admin\WebsiteController`, `resources/views/admin`, `SitePolicy`, middleware `platform.admin` and `admin.activity`.
 - Payment: `BillingController`, `resources/views/components/billing`, `resources/views/sites/_billing.blade.php`.
 - Published websites: `routes/sites.php`, `PublicSiteController`.

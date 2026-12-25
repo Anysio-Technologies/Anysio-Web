@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
@@ -60,6 +61,13 @@ class Subscription extends Model
     {
         return in_array($this->status, self::ACCESS_STATUSES, true)
             && ($this->end_date === null || $this->end_date->isAfter(today()));
+    }
+
+    /** The same rule as grantsAccess(), for queries. */
+    public function scopeGrantingAccess(Builder $query): Builder
+    {
+        return $query->whereIn('status', self::ACCESS_STATUSES)
+            ->where(fn (Builder $q) => $q->whereNull('end_date')->orWhereDate('end_date', '>', today()));
     }
 
     public function isOnTrial(): bool

@@ -1,7 +1,9 @@
 <?php
 
 use App\Http\Middleware\EnsureAccountActive;
+use App\Http\Middleware\EnsurePlatformAdmin;
 use App\Http\Middleware\PortalSecurityHeaders;
+use App\Http\Middleware\RecordAdminActivity;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
@@ -21,7 +23,7 @@ return Application::configure(basePath: dirname(__DIR__))
             SubstituteBindings::class,
         ]);
         $middleware->web(append: [PortalSecurityHeaders::class]);
-        $middleware->alias(['account.active' => EnsureAccountActive::class]);
+        $middleware->alias(['account.active' => EnsureAccountActive::class, 'platform.admin' => EnsurePlatformAdmin::class, 'admin.activity' => RecordAdminActivity::class]);
         $middleware->trustProxies(at: env('TRUSTED_PROXIES') ? explode(',', (string) env('TRUSTED_PROXIES')) : null);
         $middleware->redirectGuestsTo(fn () => route('login'));
     })
