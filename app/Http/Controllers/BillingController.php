@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Http\Requests\SubmitPaymentRequest;
 use App\Models\Invoice;
 use App\Models\InvoicePayment;
+use App\Models\Site;
 use App\Services\Hub\HubClient;
 use App\Services\Hub\HubException;
 use App\Services\Hub\HubSync;
@@ -45,6 +46,20 @@ class BillingController extends Controller
         DB::transaction(fn () => $invoice->payments()->save($payment));
 
         return back()->with('status', 'Thank you. Your receipt was sent. Anysio usually checks it within 1 to 2 working hours.');
+    }
+
+    /** "Pay now" during the free month: gets the first invoice from Hub and opens the payment pop-up. */
+    public function payEarly(Site $site, HubClient $hub, HubSync $sync): RedirectResponse
+    {
+        $this->authorize('update', $site);
+        try {
+            $sync->syncInvoice($hub->earlyInvoice($site->user->hub_user_id, $site->subscription->id), $site->user);
+        } catch (HubException $e) {
+            throw ValidationException::withMessages(['hub' => $e->getMessage()])->errorBag('publish');
+        }
+
+        return back()->with('tab', 'publish')->with('open_payment', true)
+            ->with('status', 'Your invoice is ready. You can publish as soon as Anysio has approved your receipt.');
     }
 
     /** "Check again": pulls the latest subscription and invoice state from Hub. */

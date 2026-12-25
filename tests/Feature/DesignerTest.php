@@ -7,11 +7,12 @@ use App\Models\User;
 use App\Services\Sites\Builder\SitePages;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Http;
+use Tests\Concerns\FakesHub;
 use Tests\TestCase;
 
 class DesignerTest extends TestCase
 {
-    use RefreshDatabase;
+    use FakesHub, RefreshDatabase;
 
     public function test_choosing_a_design_starts_from_its_sections_and_sample_text(): void
     {
@@ -160,6 +161,7 @@ class DesignerTest extends TestCase
         $this->post(route('sites.publish', $site))->assertSessionHasErrorsIn('publish', 'confirm_sample');
         $this->assertNull($site->fresh()->published);
 
+        $this->fakeHubGoLive();
         $this->post(route('sites.publish', $site), ['confirm_sample' => '1'])->assertSessionHasNoErrors();
         $site->refresh();
         $this->assertTrue($site->isPublished());

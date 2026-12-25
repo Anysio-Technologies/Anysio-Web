@@ -4,7 +4,9 @@ namespace App\Http\Controllers;
 
 use App\Http\Requests\StoreSiteDomainRequest;
 use App\Models\Site;
+use App\Services\Sites\Builder\SitePages;
 use App\Services\Sites\DnsLookup;
+use App\Services\Sites\FreeMonthGuard;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Str;
@@ -25,13 +27,17 @@ class SiteDomainController extends Controller
         return back()->with('tab', 'publish')->with('status', 'Domain added. Add the DNS records shown, then press Check DNS.');
     }
 
-    public function verify(Site $site, DnsLookup $dns): RedirectResponse
+    public function verify(Site $site, DnsLookup $dns, FreeMonthGuard $freeMonth, SitePages $pages): RedirectResponse
     {
         $this->authorize('update', $site);
         $domain = $site->domain;
         abort_unless($domain, 404);
 
         $found = in_array($domain->txtValue(), array_map('trim', $dns->txt($domain->txtName())), true);
+        if ($found && $site->isPublished()) {
+            // The domain is live at once.
+            $freeMonth->check($site, (array) ($pages->published($site)['page']['settings'] ?? []), [...$site->publicHosts(), $domain->host]);
+        }
         $domain->forceFill(['last_checked_at' => now(), 'verified_at' => $found ? ($domain->verified_at ?? now()) : null])->save();
 
         if (! $found) {

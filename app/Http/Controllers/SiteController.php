@@ -12,6 +12,7 @@ use App\Services\Sites\Builder\DesignPreset;
 use App\Services\Sites\Builder\EditorPayload;
 use App\Services\Sites\Builder\PageSchema;
 use App\Services\Sites\Builder\SitePages;
+use App\Services\Sites\FreeMonthGuard;
 use App\Services\Sites\IconSet;
 use App\Services\Sites\SamplePolicy;
 use App\Services\Sites\SiteRenderer;
@@ -125,25 +126,33 @@ class SiteController extends Controller
         ]);
     }
 
-    public function updateAddress(UpdateSiteAddressRequest $request, Site $site): RedirectResponse
+    public function updateAddress(UpdateSiteAddressRequest $request, Site $site, FreeMonthGuard $freeMonth): RedirectResponse
     {
         $this->authorize('update', $site);
-        $site->update(['subdomain' => $request->validated('subdomain')]);
+        $site->fill(['subdomain' => $request->validated('subdomain')]);
+        if ($site->isPublished()) {
+            // The new address is live at once.
+            $freeMonth->check($site, (array) ($this->pages->published($site)['page']['settings'] ?? []), $site->publicHosts());
+        }
+        $site->save();
 
         return back()->with('tab', 'publish')->with('status', 'Your website address is now '.$site->publicUrl());
     }
 
-    public function publish(Request $request, Site $site, SamplePolicy $samples): RedirectResponse
+    public function publish(Request $request, Site $site, SamplePolicy $samples, FreeMonthGuard $freeMonth): RedirectResponse
     {
         $this->authorize('update', $site);
         if (! $site->subdomain) {
             throw ValidationException::withMessages(['subdomain' => 'Choose your website address first.'])->errorBag('address');
         }
         $template = $this->templates->find((string) $site->template);
-        $sample = $samples->unchangedFields($template, (array) ($this->pages->draft($site)['settings'] ?? []));
+        $settings = (array) ($this->pages->draft($site)['settings'] ?? []);
+        $sample = $samples->unchangedFields($template, $settings);
         if ($sample !== [] && ! $request->boolean('confirm_sample')) {
             throw ValidationException::withMessages(['confirm_sample' => 'Some contact details are still the sample ones. Change them, or tick the box if they really are yours.'])->errorBag('publish');
         }
+
+        $freeMonth->check($site, $settings, $site->publicHosts());
 
         $site->forceFill(['published' => $this->pages->snapshot($site), 'published_at' => now()])->save();
 

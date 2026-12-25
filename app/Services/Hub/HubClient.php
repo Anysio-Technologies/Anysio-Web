@@ -92,6 +92,29 @@ class HubClient
         ))->json('subscription');
     }
 
+    /**
+     * Tells Hub what identifies the business before its website goes live.
+     *
+     * @param  array<string, list<string>>  $identifiers  host, phone and email
+     * @return list<string> what another account already used, when this free month may not go live; else empty
+     */
+    public function claimTrial(string $hubUserId, string $subscriptionId, array $identifiers): array
+    {
+        $response = $this->send(fn () => $this->server()->post(
+            $this->account($hubUserId).'/subscriptions/'.rawurlencode($subscriptionId).'/trial-claims', ['identifiers' => $identifiers]
+        ));
+
+        return $response->json('allowed') === true ? [] : (array) ($response->json('matched') ?: ['host']);
+    }
+
+    /** The first invoice now, for a customer who pays before the free month ends. */
+    public function earlyInvoice(string $hubUserId, string $subscriptionId): array
+    {
+        return (array) $this->send(fn () => $this->server()->post(
+            $this->account($hubUserId).'/subscriptions/'.rawurlencode($subscriptionId).'/invoice'
+        ))->json('invoice');
+    }
+
     /** Sends an uploaded bank-transfer receipt to Hub, where Anysio reviews it. The id makes retries safe. */
     public function submitPayment(string $hubUserId, string $invoiceId, string $paymentId, string $contents, string $fileName, ?string $reference): array
     {
