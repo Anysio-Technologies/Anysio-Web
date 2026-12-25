@@ -39,7 +39,7 @@ $social = array_filter([
     </div>
     <div class="site-footer__legal">
       <span>&copy; <?= e(date('Y')) ?> <?= e($site->name) ?>. All rights reserved.</span>
-      <span>Website by Anysio Web</span>
+      <a href="<?= e($site->productUrl) ?>" rel="nofollow noopener" target="_blank">Website by Anysio Web</a>
     </div>
   </div>
 </footer>

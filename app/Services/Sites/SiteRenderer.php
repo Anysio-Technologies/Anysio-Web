@@ -25,6 +25,8 @@ class SiteRenderer
         private readonly string $sitesRoot,
         private readonly SitePages $pages,
         private readonly DesignPreset $presets,
+        private readonly string $productUrl,
+        private readonly bool $showAd,
     ) {}
 
     /** What visitors see: the copy taken when the customer last published. */
@@ -81,6 +83,8 @@ class SiteRenderer
                 canonicalUrl: $isDemo ? null : $canonicalUrl,
                 googleVerification: $isDemo ? null : $googleVerification,
                 bodyClass: self::bodyClass($template->category(), $theme),
+                productUrl: $this->productUrl,
+                showAd: $this->showAd,
             ),
             'page' => ['sections' => $sections],
             'settings' => $settings,

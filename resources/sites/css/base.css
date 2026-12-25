@@ -465,6 +465,17 @@ a { text-underline-offset: .18em; }
 .font-rounded { --font-head: var(--font-rounded); --font-body: var(--font-rounded); }
 .font-slab { --font-head: var(--font-slab); --font-body: var(--font-sans); }
 
+/* Anysio's ad: Anysio's own colours and font, the same on every website. */
+.anysio-ad { background: #eef2ff; color: #312e81; border-top: 1px solid #c7d2fe; padding-block: 1.75rem; font-family: var(--font-sans); }
+.anysio-ad__inner { display: grid; justify-items: center; gap: 1rem; text-align: center; }
+.anysio-ad__logo { width: 5.5rem; height: 5.5rem; padding: .4rem; object-fit: contain; background: #fff; border-radius: 12px; }
+.anysio-ad__text p { margin: 0; }
+.anysio-ad__label { font-size: .75rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #4338ca; }
+.anysio-ad__text .anysio-ad__title { margin-block: .15rem .25rem; font-size: 1.25rem; font-weight: 700; line-height: 1.3; }
+.anysio-ad__button { display: inline-flex; align-items: center; min-height: 2.9rem; padding: .7rem 1.4rem; border-radius: 8px; background: #4f46e5; color: #fff; font-size: .9rem; font-weight: 650; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; }
+.anysio-ad__button:hover { background: #4338ca; }
+@media (min-width: 48rem) { .anysio-ad__inner { grid-template-columns: auto 1fr auto; align-items: center; justify-items: start; gap: 1.5rem; text-align: left; } }
+
 /* Footer */
 .site-footer { background: #0f1419; color: #cfd6de; padding-block: 3rem 6rem; font-size: .95rem; }
 .site-footer__inner { display: grid; gap: 1.5rem; }

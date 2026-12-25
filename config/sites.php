@@ -26,6 +26,10 @@ return [
         'tls_ask_ips' => array_filter(explode(',', (string) env('WEB_TLS_ASK_IPS', '127.0.0.1,::1'))),
     ],
 
+    // "Website by Anysio Web" in every website's footer, and Anysio's ad above it, go here.
+    'product_url' => env('WEB_PRODUCT_URL', 'https://anysio.com/products/web'),
+    'show_ad' => (bool) env('WEB_SHOW_AD', true),
+
     // Names nobody may take, because Anysio uses them or they mislead visitors.
     'reserved_names' => [
         'www', 'web', 'hub', 'api', 'app', 'apps', 'admin', 'administrator', 'root', 'mail', 'email', 'smtp', 'imap', 'pop', 'ftp', 'sftp',

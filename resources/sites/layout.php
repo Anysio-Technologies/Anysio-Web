@@ -21,6 +21,7 @@
   <section class="block bg-plain align-center"><div class="container"><p>This website has no sections yet.</p></div></section>
 <?php endif; ?>
 </main>
+<?php $partial('anysio-ad') ?>
 <?php $partial('footer') ?>
 <?php $partial('float-button') ?>
 </body>
