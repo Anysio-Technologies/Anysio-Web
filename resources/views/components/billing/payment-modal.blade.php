@@ -8,7 +8,7 @@
     $pending = $payment?->status === 'pending';
     $title = $dismissible ? 'Pay in advance' : ($site->subscription?->trial_ends_at ? 'Your free month has ended' : 'Payment needed');
 @endphp
-<div x-data="{ open: @js(! $dismissible || $errors->payment->any()), dismissible: @js($dismissible), shake: false }"
+<div x-data="{ open: @js(! $dismissible || $errors->payment->any() || session('open_payment')), dismissible: @js($dismissible), shake: false }"
      x-init="$watch('open', v => document.body.style.overflow = v ? 'hidden' : ''); if (open) document.body.style.overflow = 'hidden'"
      @open-payment.window="open = true"
      @keydown.escape.window="if (dismissible) open = false">
@@ -22,7 +22,9 @@
                     <div>
                         <h3 id="payment-title" class="text-xl font-black text-slate-800">{{ $title }}</h3>
                         <p class="mt-1 text-sm text-slate-500">
-                            @if ($dismissible)
+                            @if ($dismissible && session('open_payment'))
+                                Once Anysio approves your receipt, your paid month starts and you can publish {{ $site->name }}.
+                            @elseif ($dismissible)
                                 Pay before {{ $site->subscription?->end_date?->format('d/m/Y') }} to keep {{ $site->name }} online without a break.
                             @else
                                 Pay the invoice to keep designing <strong>{{ $site->name }}</strong> and to put it back online for visitors.

@@ -70,6 +70,15 @@ class Site extends Model
         return $domain?->isVerified() ? $domain->url() : $this->subdomainUrl();
     }
 
+    /** Host names visitors can open: <name>.anysio.com and the own domain once verified. @return list<string> */
+    public function publicHosts(): array
+    {
+        return array_values(array_filter([
+            $this->subdomain ? $this->subdomain.'.'.config('sites.public_domain') : null,
+            $this->domain?->isVerified() ? $this->domain->host : null,
+        ]));
+    }
+
     public function subdomainUrl(): ?string
     {
         return $this->subdomain ? str_replace('{name}', $this->subdomain, config('sites.public_url')) : null;

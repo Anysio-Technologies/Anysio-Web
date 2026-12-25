@@ -29,6 +29,11 @@
                         </x-form.primary-button>
                         @unless ($site->subdomain)<p class="text-xs text-gray-500">Choose the address above first.</p>@endunless
                     </x-form.form>
+                    @if ($errors->publish->has('free_month'))
+                        <x-form.form method="POST" action="{{ route('sites.pay-early', $site) }}" :autofocus="false" class="mt-3">
+                            <x-form.secondary-button type="submit" class="w-full">Pay now</x-form.secondary-button>
+                        </x-form.form>
+                    @endif
                     @if ($site->isPublished())
                         <x-form.form method="DELETE" action="{{ route('sites.unpublish', $site) }}" :autofocus="false" class="mt-3">
                             <x-form.secondary-button type="submit" size="sm">Take offline</x-form.secondary-button>

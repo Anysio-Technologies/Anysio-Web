@@ -43,6 +43,7 @@ Route::domain(config('app.portal_host'))->group(function () {
         Route::delete('sites/{site}/domain', [SiteDomainController::class, 'destroy'])->name('sites.domain.destroy');
         Route::put('sites/{site}/google', [SiteDomainController::class, 'updateGoogle'])->name('sites.google.update');
 
+        Route::post('sites/{site}/pay-early', [BillingController::class, 'payEarly'])->middleware('throttle:10,1')->name('sites.pay-early');
         Route::post('billing/refresh', [BillingController::class, 'refresh'])->middleware('throttle:10,1')->name('billing.refresh');
         Route::post('invoices/{invoice}/payments', [BillingController::class, 'submitPayment'])->middleware('throttle:10,1')->name('invoices.payments.store');
     });

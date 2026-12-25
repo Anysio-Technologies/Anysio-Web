@@ -5,11 +5,12 @@ namespace Tests\Feature;
 use App\Models\Site;
 use App\Services\Sites\DnsLookup;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Tests\Concerns\FakesHub;
 use Tests\TestCase;
 
 class OwnDomainAndSeoTest extends TestCase
 {
-    use RefreshDatabase;
+    use FakesHub, RefreshDatabase;
 
     /** @var array<string, list<string>> */
     private array $txt = [];
@@ -46,6 +47,7 @@ class OwnDomainAndSeoTest extends TestCase
         $this->assertFalse($domain->fresh()->isVerified());
 
         $this->txt['_anysio.sarahguesthouse.com'] = ['other', $domain->txtValue()];
+        $this->fakeHubGoLive();
         $this->post(route('sites.domain.verify', $site))->assertSessionHasNoErrors();
         $this->assertTrue($domain->fresh()->isVerified());
 
