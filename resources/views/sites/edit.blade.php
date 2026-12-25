@@ -159,19 +159,18 @@
                         </div>
                         <button type="button" class="mt-3 text-xs font-semibold uppercase text-indigo-600" x-show="doc.theme.primary || doc.theme.accent" @click="resetColours()">Use the design's colours</button>
                     </x-ui.card>
-                    <x-ui.card title="Header, corners and fonts">
+                    <x-ui.card title="Header" subtitle="Where your logo and menu sit at the top of every page.">
                         <div class="space-y-4">
-                            @foreach (['header' => 'Header', 'corners' => 'Corners'] as $key => $label)
-                                <div>
-                                    <x-form.input-label :value="$label" />
-                                    <div class="mt-2 flex flex-wrap gap-2">
-                                        <template x-for="[value, label] in Object.entries(cfg.library.theme.{{ $key }})" :key="value">
-                                            <button type="button" @click="doc.theme.{{ $key }} = value" x-text="label" :aria-pressed="doc.theme.{{ $key }} === value"
-                                                    :class="doc.theme.{{ $key }} === value ? 'border-indigo-600 bg-indigo-50 text-indigo-700' : 'border-gray-200 bg-white text-gray-600'"
-                                                    class="rounded-md border px-2.5 py-1.5 text-xs font-semibold uppercase"></button>
-                                        </template>
-                                    </div>
-                                </div>
+                            @foreach (['logo_at' => 'Logo position', 'menu_at' => 'Menu', 'logo_size' => 'Logo size', 'brand_text' => 'Beside the logo', 'header_button' => 'Contact button', 'header' => 'Colour'] as $key => $label)
+                                @include('sites.builder.theme-choice', ['key' => $key, 'label' => $label])
+                            @endforeach
+                            <p class="text-xs text-gray-500">On phones the menu always sits on its own line under the logo.</p>
+                        </div>
+                    </x-ui.card>
+                    <x-ui.card title="Corners and fonts">
+                        <div class="space-y-4">
+                            @foreach (['corners' => 'Corners'] as $key => $label)
+                                @include('sites.builder.theme-choice', ['key' => $key, 'label' => $label])
                             @endforeach
                             <div>
                                 <x-form.input-label for="theme-font" value="Fonts" />

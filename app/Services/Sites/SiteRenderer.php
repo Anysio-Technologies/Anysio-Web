@@ -103,11 +103,17 @@ class SiteRenderer
     {
         $pick = static fn (string $key, array $options, string $default): string => is_string($theme[$key] ?? null) && array_key_exists($theme[$key], $options) ? $theme[$key] : $default;
         $font = $pick('font', PageSchema::FONTS, '');
+        $header = PageSchema::headerLook($theme);
 
         return implode(' ', array_filter([
             'site', 'site--'.$category,
             'style-'.$pick('style', PageSchema::STYLES, 'classic'),
-            'header-'.$pick('header', PageSchema::HEADERS, 'bar'),
+            'header-'.$header['header'],
+            'logo-'.$header['logo_at'],
+            'menu-'.$header['menu_at'],
+            'logo-size-'.$header['logo_size'],
+            'brand-'.$header['brand_text'],
+            'header-button-'.$header['header_button'],
             'corners-'.$pick('corners', PageSchema::CORNERS, 'round'),
             $font !== '' ? 'font-'.$font : null,
         ]));

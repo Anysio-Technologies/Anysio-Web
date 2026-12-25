@@ -43,7 +43,7 @@ class DesignPreset
             'theme' => [
                 'style' => $design['style'] ?? 'classic',
                 'font' => $design['font'] ?? '',
-                'header' => $design['header'] ?? 'bar',
+                ...PageSchema::headerLook($design),
                 'corners' => $design['corners'] ?? 'round',
                 'primary' => $colours['primary'] ?? null,
                 'accent' => $colours['accent'] ?? null,

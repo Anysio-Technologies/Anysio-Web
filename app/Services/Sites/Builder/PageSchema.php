@@ -30,7 +30,18 @@ class PageSchema
         'geometric' => 'Geometric', 'rounded' => 'Rounded', 'slab' => 'Strong',
     ];
 
-    public const HEADERS = ['bar' => 'Light bar', 'center' => 'Name in the middle', 'dark' => 'Coloured bar'];
+    /** Header colour. Older pages may say "center": that is now logo_at=center + menu_at=below (see headerLook). */
+    public const HEADERS = ['bar' => 'Light', 'dark' => 'Coloured'];
+
+    public const LOGO_AT = ['left' => 'Left', 'center' => 'Middle', 'right' => 'Right'];
+
+    public const MENU_AT = ['beside' => 'Same line', 'below' => 'Own line'];
+
+    public const LOGO_SIZES = ['s' => 'Small', 'm' => 'Medium', 'l' => 'Large', 'xl' => 'Extra large'];
+
+    public const BRAND_TEXT = ['both' => 'Name and words', 'name' => 'Name only', 'none' => 'Logo only'];
+
+    public const HEADER_BUTTON = ['show' => 'Show', 'hide' => 'Hide'];
 
     public const CORNERS = ['round' => 'Round', 'soft' => 'Slightly round', 'square' => 'Square'];
 
@@ -62,7 +73,32 @@ class PageSchema
     /** @return array<string, array<string, string>> the look options, for the editor */
     public static function themeOptions(): array
     {
-        return ['style' => self::STYLES, 'font' => self::FONTS, 'header' => self::HEADERS, 'corners' => self::CORNERS];
+        return [
+            'style' => self::STYLES, 'font' => self::FONTS, 'header' => self::HEADERS, 'logo_at' => self::LOGO_AT,
+            'menu_at' => self::MENU_AT, 'logo_size' => self::LOGO_SIZES, 'brand_text' => self::BRAND_TEXT,
+            'header_button' => self::HEADER_BUTTON, 'corners' => self::CORNERS,
+        ];
+    }
+
+    /**
+     * The header choices, each one of its list (the first, or medium for the logo size, by default). The old "center" header becomes a light header
+     * with the logo in the middle and the menu on its own line.
+     *
+     * @param  array<string, mixed>  $theme
+     * @return array{header: string, logo_at: string, menu_at: string, logo_size: string, brand_text: string, header_button: string}
+     */
+    public static function headerLook(array $theme): array
+    {
+        $centred = ($theme['header'] ?? null) === 'center';
+
+        return [
+            'header' => self::pick($theme['header'] ?? null, self::HEADERS),
+            'logo_at' => self::pick($theme['logo_at'] ?? ($centred ? 'center' : null), self::LOGO_AT),
+            'menu_at' => self::pick($theme['menu_at'] ?? ($centred ? 'below' : null), self::MENU_AT),
+            'logo_size' => self::pick($theme['logo_size'] ?? null, self::LOGO_SIZES, 'm'),
+            'brand_text' => self::pick($theme['brand_text'] ?? null, self::BRAND_TEXT),
+            'header_button' => self::pick($theme['header_button'] ?? null, self::HEADER_BUTTON),
+        ];
     }
 
     /**
@@ -98,7 +134,7 @@ class PageSchema
             'theme' => [
                 'style' => self::pick($theme['style'] ?? null, self::STYLES),
                 'font' => self::pick($theme['font'] ?? null, self::FONTS),
-                'header' => self::pick($theme['header'] ?? null, self::HEADERS),
+                ...self::headerLook($theme),
                 'corners' => self::pick($theme['corners'] ?? null, self::CORNERS),
                 'primary' => ThemeCss::color($theme['primary'] ?? null),
                 'accent' => ThemeCss::color($theme['accent'] ?? null),
@@ -158,8 +194,8 @@ class PageSchema
     }
 
     /** @param  array<string, string>  $options */
-    private static function pick(mixed $value, array $options): string
+    private static function pick(mixed $value, array $options, ?string $default = null): string
     {
-        return is_string($value) && array_key_exists($value, $options) ? $value : (string) array_key_first($options);
+        return is_string($value) && array_key_exists($value, $options) ? $value : ($default ?? (string) array_key_first($options));
     }
 }

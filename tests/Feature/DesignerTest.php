@@ -55,7 +55,7 @@ class DesignerTest extends TestCase
         $page['sections'][] = ['id' => 'x', 'type' => 'php-include', 'props' => []];
         $page['sections'][] = ['type' => 'text', 'variant' => 'nope', 'bg' => 'url(evil)', 'props' => ['body' => "First <b>para</b>\n\nSecond para", 'evil' => 'dropped']];
         $page['settings']['phones'] = [['label' => 'Office', 'display' => '03-1234 5678', 'e164' => '+60 3-1234 5678', 'whatsapp' => '1']];
-        $page['theme'] = ['style' => 'elegant', 'header' => 'dark', 'corners' => 'square', 'font' => 'slab', 'primary' => '#112233', 'accent' => '#FFCC00'];
+        $page['theme'] = ['style' => 'elegant', 'header' => 'dark', 'logo_at' => 'right', 'menu_at' => 'below', 'logo_size' => 'xl', 'brand_text' => 'none', 'header_button' => 'hide', 'corners' => 'square', 'font' => 'slab', 'primary' => '#112233', 'accent' => '#FFCC00'];
 
         $this->actingAs($site->user)->putJson(route('sites.content.update', $site), ['name' => 'AGO Advocates LLP', 'page' => $page])
             ->assertOk()->assertJson(['saved' => true]);
@@ -74,12 +74,12 @@ class DesignerTest extends TestCase
         $this->assertArrayNotHasKey('evil', $text['props']);
         $this->assertMatchesRegularExpression('/^s[a-z0-9]{7}$/', $text['id'], 'a section without an id gets one');
         $this->assertSame('+60312345678', $saved['settings']['phones'][0]['e164']);
-        $this->assertSame(['style' => 'elegant', 'font' => 'slab', 'header' => 'dark', 'corners' => 'square', 'primary' => '#112233', 'accent' => '#ffcc00'], $saved['theme']);
+        $this->assertSame(['style' => 'elegant', 'font' => 'slab', 'header' => 'dark', 'logo_at' => 'right', 'menu_at' => 'below', 'logo_size' => 'xl', 'brand_text' => 'none', 'header_button' => 'hide', 'corners' => 'square', 'primary' => '#112233', 'accent' => '#ffcc00'], $saved['theme']);
         $this->assertSame('AGO Advocates LLP', $site->name);
 
         $preview = $this->get(route('sites.preview', $site))->assertOk();
         $preview->assertSee('&lt;script&gt;alert(1)&lt;/script&gt;FAQ', false)->assertDontSee('<script>alert(1)', false)
-            ->assertSee('style-elegant header-dark corners-square font-slab', false)
+            ->assertSee('style-elegant header-dark logo-right menu-below logo-size-xl brand-none header-button-hide corners-square font-slab', false)
             ->assertSee('/site-theme/112233-ffcc00.css', false)
             ->assertSee('href="#faq">Questions</a>', false);
         $this->assertStringContainsString("frame-ancestors 'self'", $preview->headers->get('Content-Security-Policy'));

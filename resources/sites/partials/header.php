@@ -1,7 +1,8 @@
 <?php
 /**
  * Skip link, icon sprite and the header: logo (or initials), name, menu built from the sections the customer
- * gave a menu label, and one button. Looks: header-bar, header-center, header-dark (classes on <body>).
+ * gave a menu label, and one button. Colour, where the logo and menu sit, logo size, name and button are classes
+ * on <body> (header-*, logo-*, menu-*, logo-size-*, brand-*, header-button-*), so this markup never changes.
  * Works without JavaScript.
  *
  * @var \App\Services\Sites\SiteViewModel $site
@@ -38,7 +39,7 @@ $tagline = (string) (($settings['tagline'] ?? '') !== '' ? $settings['tagline'] 
 <?php else: ?>
       <span class="brand__mark" aria-hidden="true"><?= e($site->initials) ?></span>
 <?php endif; ?>
-      <span><?= e($site->name) ?><span class="brand__sub"><?= e($tagline) ?></span></span>
+      <span class="brand__text"><?= e($site->name) ?><span class="brand__sub"><?= e($tagline) ?></span></span>
     </a>
 <?php if ($nav !== []): ?>
     <nav class="site-nav" aria-label="Main">

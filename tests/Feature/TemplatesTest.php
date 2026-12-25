@@ -59,7 +59,7 @@ class TemplatesTest extends TestCase
                 $page = app(DesignPreset::class)->build($template, $flat);
                 $page['sections'] = array_merge($page['sections'], $extra);
                 $page['settings'] = $hostileProps(PageSchema::settingsFields());
-                $page['theme'] = ['style' => $evil, 'header' => $evil, 'corners' => 'round', 'font' => $evil];
+                $page['theme'] = ['style' => $evil, 'header' => $evil, 'logo_at' => $evil, 'menu_at' => $evil, 'logo_size' => $evil, 'brand_text' => $evil, 'header_button' => $evil, 'corners' => 'round', 'font' => $evil];
 
                 $live = $renderer->render($template->slug(), $evil, $page, 'nonce123');
                 $this->assertStringNotContainsString('<script>alert', $live, $template->slug());
@@ -87,6 +87,15 @@ class TemplatesTest extends TestCase
         }
         $this->assertCount(6, array_unique(array_map(fn ($l) => explode('|', $l)[0], $looks)), 'six styles in use');
         $this->assertGreaterThan(40, count(array_unique($looks)), 'almost every design has its own look and layout');
+    }
+
+    public function test_the_old_centred_header_keeps_its_look(): void
+    {
+        $this->assertSame(
+            ['header' => 'bar', 'logo_at' => 'center', 'menu_at' => 'below', 'logo_size' => 'm', 'brand_text' => 'both', 'header_button' => 'show'],
+            PageSchema::headerLook(['header' => 'center']),
+        );
+        $this->assertSame('left', PageSchema::headerLook(['header' => 'dark', 'logo_at' => 'nope'])['logo_at']);
     }
 
     public function test_built_stylesheets_are_up_to_date(): void
