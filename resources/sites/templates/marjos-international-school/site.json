@@ -257,5 +257,88 @@
       "default": "A broad curriculum, ICT-supported teaching and strong values, preparing well-rounded, disciplined students for adult life."
     }
   },
-  "allow_scripts": []
+  "allow_scripts": [],
+  "design": {
+    "style": "modern",
+    "header": "bar",
+    "corners": "soft",
+    "font": "",
+    "float_button": "none",
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split",
+        "bg": "dark",
+        "align": "left",
+        "props": {
+          "primary": {
+            "label": "Admissions enquiry",
+            "to": "#contact"
+          },
+          "secondary": {
+            "label": "Our programmes",
+            "to": "#programmes"
+          }
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "image-right",
+        "bg": "plain",
+        "menu": "About",
+        "align": "left",
+        "props": {
+          "kicker": "About us"
+        }
+      },
+      {
+        "id": "programmes",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "soft",
+        "menu": "Programmes",
+        "align": "left",
+        "props": {
+          "kicker": "Learning"
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center"
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "split",
+        "bg": "accent",
+        "align": "left",
+        "props": {
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "menu": "Contact",
+        "align": "left",
+        "props": {
+          "kicker": "Admissions"
+        }
+      }
+    ]
+  }
 }

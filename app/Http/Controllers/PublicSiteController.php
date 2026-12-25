@@ -3,20 +3,82 @@
 namespace App\Http\Controllers;
 
 use App\Models\Site;
+use App\Models\SiteDomain;
+use App\Rules\CustomDomain;
 use App\Services\Sites\SiteRenderer;
 use App\Services\Sites\TemplateCatalog;
 use App\Services\Sites\ThemeCss;
 use App\Support\Csp;
+use Illuminate\Http\RedirectResponse;
+use Illuminate\Http\Request;
 use Illuminate\Http\Response;
 use Symfony\Component\HttpFoundation\BinaryFileResponse;
 
 /** What visitors get at <name>.anysio.com. No session, no cookies, strict CSP. */
 class PublicSiteController extends Controller
 {
-    public function show(string $subdomain, SiteRenderer $renderer): Response
+    /** <name>.anysio.com. Once the customer's own domain works, visitors and Google are sent there (301). */
+    public function show(string $subdomain, SiteRenderer $renderer): Response|RedirectResponse
     {
-        $site = Site::with('subscription')->where('subdomain', strtolower($subdomain))->first();
+        $site = Site::with(['subscription', 'domain'])->where('subdomain', strtolower($subdomain))->first();
+        if ($site?->domain?->isVerified() && $site->isPublished() && $site->isUsable()) {
+            return redirect()->away($site->domain->url().'/', 301);
+        }
 
+        return $this->render($site, $renderer);
+    }
+
+    /** The customer's own domain (any host that is not the portal or an anysio name). */
+    public function showOwnDomain(Request $request, SiteRenderer $renderer): Response|RedirectResponse
+    {
+        $domain = SiteDomain::serving($request->getHost())->with(['site.subscription', 'site.domain'])->first();
+        if ($domain && $domain->host !== strtolower($request->getHost())) {
+            return redirect()->away($domain->url().'/', 301); // www. and bare domain: one address for Google
+        }
+
+        return $this->render($domain?->site, $renderer);
+    }
+
+    public function robots(Request $request, ?string $subdomain = null): Response
+    {
+        $site = $this->siteFor($request, $subdomain);
+        $body = $site?->isPublished() && $site->isUsable()
+            ? "User-agent: *\nAllow: /\nSitemap: ".$site->publicUrl()."/sitemap.xml\n"
+            : "User-agent: *\nDisallow: /\n";
+
+        return response($body, 200, ['Content-Type' => 'text/plain; charset=utf-8']);
+    }
+
+    /** One page per website for now: its home page, dated by the last publish. */
+    public function sitemap(Request $request, ?string $subdomain = null): Response
+    {
+        $site = $this->siteFor($request, $subdomain);
+        abort_unless($site?->isPublished() && $site->isUsable(), 404);
+
+        return response()->view('sites.public.sitemap', ['site' => $site], 200, ['Content-Type' => 'application/xml; charset=utf-8']);
+    }
+
+    /**
+     * Asked by the web server (Caddy on-demand TLS) before it gets an HTTPS certificate for a host:
+     * yes only for verified own domains, so nobody can make us issue certificates for other names.
+     */
+    public function tlsAsk(Request $request): Response
+    {
+        abort_unless(in_array($request->ip(), config('sites.custom_domains.tls_ask_ips'), true), 403);
+        $host = CustomDomain::normalize((string) $request->query('domain'));
+
+        return response('', $host !== '' && SiteDomain::serving($host)->exists() ? 200 : 404);
+    }
+
+    private function siteFor(Request $request, ?string $subdomain): ?Site
+    {
+        return $subdomain !== null
+            ? Site::with(['subscription', 'domain'])->where('subdomain', strtolower($subdomain))->first()
+            : SiteDomain::serving($request->getHost())->with(['site.subscription', 'site.domain'])->first()?->site;
+    }
+
+    private function render(?Site $site, SiteRenderer $renderer): Response
+    {
         if (! $site || ! $site->isPublished()) {
             return $this->page('sites.public.missing', 404);
         }
@@ -30,13 +92,6 @@ class PublicSiteController extends Controller
 
         return Csp::apply(response($renderer->published($site, $nonce)), $nonce)
             ->header('Cache-Control', 'public, max-age=60');
-    }
-
-    public function robots(string $subdomain): Response
-    {
-        $published = Site::where('subdomain', strtolower($subdomain))->whereNotNull('published')->exists();
-
-        return response($published ? "User-agent: *\nAllow: /\n" : "User-agent: *\nDisallow: /\n", 200, ['Content-Type' => 'text/plain']);
     }
 
     /** CSS, SVG and image files of a design, e.g. /site-assets/sarah-guest-house/css/site.css. */

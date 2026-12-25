@@ -3,6 +3,7 @@
 namespace Tests\Feature;
 
 use App\Models\Site;
+use App\Services\Sites\Builder\SitePages;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
@@ -26,7 +27,10 @@ class PublicSiteTest extends TestCase
     public function test_visitors_see_the_published_copy_not_the_draft(): void
     {
         $site = Site::factory()->onTrial()->published('draft-check')->create();
-        $site->update(['content' => ['hero_title' => 'Unpublished headline']]);
+        $page = app(SitePages::class)->draft($site);
+        $page['sections'][0]['props']['title'] = 'Unpublished headline';
+        $site->update(['page' => $page]);
+        $this->get('http://draft-check.anysio.test/')->assertOk()->assertSee('We fight fiercely'); // published copy, from before the page builder
 
         $this->get('http://draft-check.anysio.test/')->assertOk()->assertDontSee('Unpublished headline');
     }

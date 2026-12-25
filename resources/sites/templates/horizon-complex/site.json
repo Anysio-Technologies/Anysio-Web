@@ -203,5 +203,88 @@
       "default": "A hotel and restaurant on the island of Gozo. Email us with your dates or to book a table."
     }
   },
-  "allow_scripts": []
+  "allow_scripts": [],
+  "design": {
+    "style": "bold",
+    "header": "dark",
+    "corners": "square",
+    "font": "",
+    "float_button": "whatsapp",
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "banner",
+        "bg": "primary",
+        "align": "left",
+        "props": {
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Rooms and services",
+            "to": "#stay"
+          }
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "text",
+        "bg": "plain",
+        "menu": "About",
+        "align": "left",
+        "props": {
+          "kicker": "About us"
+        }
+      },
+      {
+        "id": "stay",
+        "type": "cards",
+        "variant": "list",
+        "bg": "soft",
+        "menu": "Your stay",
+        "align": "left",
+        "props": {
+          "kicker": "Stay with us"
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "big",
+        "bg": "accent",
+        "align": "center"
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "band",
+        "bg": "dark",
+        "align": "center",
+        "props": {
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "menu": "Contact",
+        "align": "left",
+        "props": {
+          "kicker": "Bookings"
+        }
+      }
+    ]
+  }
 }

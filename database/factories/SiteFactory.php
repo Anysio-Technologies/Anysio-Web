@@ -16,7 +16,7 @@ class SiteFactory extends Factory
             'user_id' => User::factory(),
             'name' => fake()->company(),
             'template' => 'ago-advocates',
-            'content' => [],
+            'page' => null,
         ];
     }
 

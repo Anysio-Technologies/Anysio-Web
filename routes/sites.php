@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\Hub\HubWebhookController;
 use App\Http\Controllers\PublicSiteController;
+use App\Http\Controllers\SiteMediaController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -18,7 +19,19 @@ Route::get('site-assets/{template}/{path}', [PublicSiteController::class, 'asset
 Route::get('site-theme/{primary}-{accent}.css', [PublicSiteController::class, 'theme'])
     ->where(['primary' => '[0-9a-fA-F]{6}', 'accent' => '[0-9a-fA-F]{6}'])->name('site-theme');
 
+// Pictures customers uploaded (ids are unguessable; served only while the website is paid for or on trial).
+Route::get('site-media/{media}', [SiteMediaController::class, 'show'])->where('media', '[0-9a-hjkmnp-tv-z]{26}')->name('site-media');
+
+// The web server asks here before issuing an HTTPS certificate for a customer's own domain.
+Route::get('_tls/ask', [PublicSiteController::class, 'tlsAsk'])->middleware('throttle:120,1')->name('tls-ask');
+
 Route::domain('{subdomain}.'.config('sites.public_domain'))->where(['subdomain' => '[a-z0-9-]{1,63}'])->group(function () {
     Route::get('/', [PublicSiteController::class, 'show'])->name('public-site');
     Route::get('robots.txt', [PublicSiteController::class, 'robots']);
+    Route::get('sitemap.xml', [PublicSiteController::class, 'sitemap']);
 });
+
+// Any other host is a customer's own domain (checked against verified site_domains).
+Route::get('/', [PublicSiteController::class, 'showOwnDomain'])->name('own-domain-site');
+Route::get('robots.txt', [PublicSiteController::class, 'robots']);
+Route::get('sitemap.xml', [PublicSiteController::class, 'sitemap']);

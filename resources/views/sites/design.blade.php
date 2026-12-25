@@ -1,7 +1,7 @@
 <x-layouts.app title="Choose a design">
     @include('sites._billing')
     <x-ui.page-header :title="$site->template ? 'Change the design of '.$site->name : 'Choose a design for '.$site->name"
-        subtitle="Every design works on phones and computers. You can change your text, colours and design at any time." />
+        subtitle="Each design is a starting point: its own look and sections. After choosing, you can move, add or remove sections, change every layout, your colours and pictures. Changing design later keeps your text and pictures." />
 
     <div x-data="{ category: 'all' }">
         <div class="mb-5 flex flex-wrap gap-2" role="tablist">
@@ -18,12 +18,16 @@
                     <div class="p-4">
                         <h2 class="font-semibold">{{ $template->businessType() }}</h2>
                         <p class="text-sm text-gray-500">Sample: {{ $template->name() }}</p>
+                        <p class="mt-2 flex flex-wrap gap-1">
+                            <span class="inline-flex items-center rounded-full border border-indigo-200 bg-indigo-50 px-2.5 py-0.5 text-xs font-semibold uppercase text-indigo-700">{{ $styles[$template->design()['style'] ?? 'classic'] ?? 'Classic' }}</span>
+                            <span class="inline-flex items-center rounded-full border border-slate-200 bg-slate-100 px-2.5 py-0.5 text-xs font-semibold uppercase text-slate-700">{{ count($template->design()['sections'] ?? []) }} sections</span>
+                        </p>
                         <div class="mt-4 flex gap-2">
                             <x-form.secondary-button size="sm" href="{{ route('demo', $template->slug()) }}" target="_blank" rel="noopener">Preview</x-form.secondary-button>
                             <x-form.form method="PUT" action="{{ route('sites.design.update', $site) }}" :autofocus="false">
                                 <input type="hidden" name="template" value="{{ $template->slug() }}">
                                 <x-form.primary-button size="sm" :disabled="! $site->isUsable() || $site->template === $template->slug()">
-                                    {{ $site->template === $template->slug() ? 'In use' : 'Use this design' }}
+                                    {{ $site->template === $template->slug() ? 'In use' : ($site->template ? 'Use this look' : 'Use this design') }}
                                 </x-form.primary-button>
                             </x-form.form>
                         </div>

@@ -33,7 +33,7 @@ class PaymentWallTest extends TestCase
         $site = Site::factory()->lapsed()->create(['subdomain' => 'locked-site']);
         $this->actingAs($site->user);
 
-        $this->put(route('sites.content.update', $site), ['name' => 'New', 'content' => []])->assertForbidden();
+        $this->putJson(route('sites.content.update', $site), ['name' => 'New', 'page' => ['sections' => []]])->assertForbidden();
         $this->put(route('sites.address.update', $site), ['subdomain' => 'other-name'])->assertForbidden();
         $this->post(route('sites.publish', $site))->assertForbidden();
         $this->put(route('sites.design.update', $site), ['template' => 'sarah-guest-house'])->assertForbidden();

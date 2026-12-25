@@ -242,5 +242,71 @@
       "default": "Accounting, tax, business advisory and audit for small and medium businesses and individuals across New Zealand since 1964."
     }
   },
-  "allow_scripts": []
+  "allow_scripts": [],
+  "design": {
+    "style": "classic",
+    "header": "bar",
+    "corners": "round",
+    "font": "",
+    "float_button": "none",
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split-left",
+        "bg": "primary",
+        "align": "left",
+        "props": {
+          "primary": {
+            "label": "Book a consultation",
+            "to": "#contact"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "practice",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "menu": "Services",
+        "align": "left",
+        "props": {
+          "kicker": "How we help"
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left"
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "soft",
+        "menu": "About",
+        "align": "left",
+        "props": {
+          "kicker": "About us"
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "split",
+        "bg": "plain",
+        "menu": "Contact",
+        "align": "left",
+        "props": {
+          "kicker": "Contact"
+        }
+      }
+    ]
+  }
 }

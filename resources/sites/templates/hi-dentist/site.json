@@ -251,5 +251,88 @@
       "default": "General, children's and specialised dental treatment in a comfortable clinic, with flexible instalment payments."
     }
   },
-  "allow_scripts": []
+  "allow_scripts": [],
+  "design": {
+    "style": "modern",
+    "header": "dark",
+    "corners": "soft",
+    "font": "",
+    "float_button": "whatsapp",
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split-left",
+        "bg": "dark",
+        "align": "left",
+        "props": {
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Treatments",
+            "to": "#treatments"
+          }
+        }
+      },
+      {
+        "id": "treatments",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "menu": "Treatments",
+        "align": "left",
+        "props": {
+          "kicker": "Treatments"
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center"
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "soft",
+        "menu": "About",
+        "align": "left",
+        "props": {
+          "kicker": "About us"
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "split",
+        "bg": "accent",
+        "align": "left",
+        "props": {
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "menu": "Contact",
+        "align": "left",
+        "props": {
+          "kicker": "Appointments"
+        }
+      }
+    ]
+  }
 }

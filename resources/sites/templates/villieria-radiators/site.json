@@ -247,5 +247,88 @@
       "default": "44 years of cleaning, repairing and supplying radiators and coolers for domestic, commercial and earth-moving vehicles."
     }
   },
-  "allow_scripts": []
+  "allow_scripts": [],
+  "design": {
+    "style": "classic",
+    "header": "center",
+    "corners": "round",
+    "font": "",
+    "float_button": "call",
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "banner",
+        "bg": "dark",
+        "align": "left",
+        "props": {
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Our services",
+            "to": "#services"
+          }
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "menu": "About",
+        "align": "left",
+        "props": {
+          "kicker": "About us"
+        }
+      },
+      {
+        "id": "services",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "menu": "Services",
+        "align": "left",
+        "props": {
+          "kicker": "What we do"
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left"
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "band",
+        "bg": "primary",
+        "align": "center",
+        "props": {
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "split",
+        "bg": "plain",
+        "menu": "Contact",
+        "align": "left",
+        "props": {
+          "kicker": "Contact"
+        }
+      }
+    ]
+  }
 }

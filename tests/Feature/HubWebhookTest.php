@@ -51,6 +51,20 @@ class HubWebhookTest extends TestCase
         $this->get('http://back-online.anysio.test/')->assertOk();
     }
 
+    public function test_a_newer_event_wins_when_hub_runs_in_another_timezone(): void
+    {
+        $site = Site::factory()->onTrial()->create();
+        $event = fn (string $status, \DateTimeInterface $at) => $this->sendEvent('subscription.updated', [
+            'id' => $site->subscription->id, 'product' => 'web', 'user_id' => $site->user->hub_user_id, 'reference' => $site->id,
+            'status' => $status, 'end_date' => today()->addMonth()->toDateString(), 'updated_at' => $at->format(DATE_ATOM),
+        ])->assertOk();
+
+        $event('pending', now()->subMinute()->setTimezone('+14:00'));
+        $event('active', now()->setTimezone('+14:00'));
+
+        $this->assertSame('active', $site->subscription->fresh()->status);
+    }
+
     public function test_events_are_applied_once_and_old_ones_never_win(): void
     {
         $site = Site::factory()->onTrial()->create();

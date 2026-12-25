@@ -2,6 +2,9 @@
 
 namespace Tests\Feature;
 
+use App\Services\Sites\Builder\DesignPreset;
+use App\Services\Sites\Builder\PageSchema;
+use App\Services\Sites\Builder\SectionLibrary;
 use App\Services\Sites\SiteRenderer;
 use App\Services\Sites\TemplateCatalog;
 use Tests\TestCase;
@@ -17,19 +20,48 @@ class TemplatesTest extends TestCase
         $this->assertCount(50, $templates);
         $evil = '"><script>alert(1)</script><img src=x onerror=alert(2)>';
 
+        // Every block type, every layout, every field hostile, on top of the design's own sections.
+        $hostileProps = function (array $fields) use ($evil): array {
+            $props = [];
+            foreach ($fields as $key => $field) {
+                $props[$key] = match ($field['type']) {
+                    'list' => [is_string($field['item']) ? $evil : array_map(fn () => $evil, $field['item'])],
+                    'richtext' => '<p>safe</p>',
+                    'action' => ['label' => $evil, 'to' => 'https://example.com/"><script>alert(1)</script>'],
+                    'toggle' => true,
+                    default => $evil,
+                };
+            }
+
+            return $props;
+        };
+        $extra = [];
+        foreach (SectionLibrary::all() as $type => $def) {
+            foreach (array_keys($def['variants']) as $variant) {
+                foreach (['plain', 'dark'] as $bg) {
+                    $extra[] = ['id' => "{$type}-{$variant}-{$bg}", 'type' => $type, 'variant' => $variant, 'bg' => $bg, 'align' => 'center',
+                        'menu' => $evil, 'hidden' => false, 'props' => $hostileProps($def['fields'])];
+                }
+            }
+        }
+
         set_error_handler(fn ($no, $msg, $file, $line) => throw new \ErrorException($msg, 0, $no, $file, $line));
         try {
             foreach ($templates as $template) {
-                $hostile = [];
+                $flat = [];
                 foreach ($template->fields() as $key => $field) {
-                    $hostile[$key] = match ($field['type']) {
+                    $flat[$key] = match ($field['type']) {
                         'list' => [is_string($field['item']) ? $evil : array_map(fn () => $evil, $field['item'])],
                         'richtext' => '<p>safe</p>',
                         default => $evil,
                     };
                 }
+                $page = app(DesignPreset::class)->build($template, $flat);
+                $page['sections'] = array_merge($page['sections'], $extra);
+                $page['settings'] = $hostileProps(PageSchema::settingsFields());
+                $page['theme'] = ['style' => $evil, 'header' => $evil, 'logo_at' => $evil, 'menu_at' => $evil, 'logo_size' => $evil, 'brand_text' => $evil, 'header_button' => $evil, 'corners' => 'round', 'font' => $evil];
 
-                $live = $renderer->render($template->slug(), $evil, $hostile, [], 'nonce123');
+                $live = $renderer->render($template->slug(), $evil, $page, 'nonce123');
                 $this->assertStringNotContainsString('<script>alert', $live, $template->slug());
                 $this->assertStringNotContainsString('<img src=x', $live, $template->slug());
                 $this->assertStringNotContainsString('style="', $live, $template->slug().' has an inline style');
@@ -43,6 +75,27 @@ class TemplatesTest extends TestCase
         } finally {
             restore_error_handler();
         }
+    }
+
+    public function test_the_designs_really_differ(): void
+    {
+        $looks = [];
+        foreach (app(TemplateCatalog::class)->all() as $template) {
+            $page = app(DesignPreset::class)->build($template);
+            $looks[] = implode('|', [$page['theme']['style'], $page['theme']['header'],
+                implode(',', array_map(fn ($s) => $s['type'].':'.$s['variant'].':'.$s['bg'], $page['sections']))]);
+        }
+        $this->assertCount(6, array_unique(array_map(fn ($l) => explode('|', $l)[0], $looks)), 'six styles in use');
+        $this->assertGreaterThan(40, count(array_unique($looks)), 'almost every design has its own look and layout');
+    }
+
+    public function test_the_old_centred_header_keeps_its_look(): void
+    {
+        $this->assertSame(
+            ['header' => 'bar', 'logo_at' => 'center', 'menu_at' => 'below', 'logo_size' => 'm', 'brand_text' => 'both', 'header_button' => 'show'],
+            PageSchema::headerLook(['header' => 'center']),
+        );
+        $this->assertSame('left', PageSchema::headerLook(['header' => 'dark', 'logo_at' => 'nope'])['logo_at']);
     }
 
     public function test_built_stylesheets_are_up_to_date(): void

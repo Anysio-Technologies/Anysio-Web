@@ -236,5 +236,88 @@
       "default": "Nursery, primary and high school programmes under the National Curriculum, with extra-curricular activities that develop the whole child."
     }
   },
-  "allow_scripts": []
+  "allow_scripts": [],
+  "design": {
+    "style": "bold",
+    "header": "dark",
+    "corners": "square",
+    "font": "",
+    "float_button": "none",
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "center",
+        "bg": "primary",
+        "align": "center",
+        "props": {
+          "primary": {
+            "label": "Admissions enquiry",
+            "to": "#contact"
+          },
+          "secondary": {
+            "label": "Our programmes",
+            "to": "#programmes"
+          }
+        }
+      },
+      {
+        "id": "programmes",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "menu": "Programmes",
+        "align": "left",
+        "props": {
+          "kicker": "Learning"
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "big",
+        "bg": "accent",
+        "align": "center"
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "soft",
+        "menu": "About",
+        "align": "left",
+        "props": {
+          "kicker": "About us"
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "band",
+        "bg": "dark",
+        "align": "center",
+        "props": {
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "split",
+        "bg": "plain",
+        "menu": "Contact",
+        "align": "left",
+        "props": {
+          "kicker": "Admissions"
+        }
+      }
+    ]
+  }
 }

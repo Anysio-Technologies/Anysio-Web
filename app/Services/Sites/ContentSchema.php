@@ -15,8 +15,22 @@ class ContentSchema
 
     private const DEFAULT_MAX = 300;
 
+    /** Picture values: an upload of this website, or one of the design's own pictures. */
+    public const MEDIA_PATTERN = '/^media:[0-9a-hjkmnp-tv-z]{26}$/';
+
+    public const ASSET_PATTERN = '/^asset:img\/[a-z0-9][a-z0-9_-]*\.(svg|png|jpe?g|webp)$/';
+
+    /** Where a button can go: one of the contact shortcuts, a section of the page, or a web link. */
+    public const ACTION_SHORTCUTS = ['call', 'whatsapp', 'email'];
+
     /** @var array<string, string> */
     private array $errors = [];
+
+    /** @var list<string> media ids the website owns (lower case) */
+    private array $media = [];
+
+    /** @var (callable(string): bool)|null */
+    private $assetExists = null;
 
     public function __construct(private readonly RichText $richText, private readonly IconSet $icons) {}
 
@@ -45,6 +59,47 @@ class ContentSchema
         return $out;
     }
 
+    /**
+     * Like clean(), but leaves out fields that are not valid yet instead of refusing all of them.
+     * For the editor's live preview, where a field can be half typed.
+     *
+     * @param  array<string, array<string, mixed>>  $fields
+     * @param  array<string, mixed>  $input
+     * @return array<string, mixed>
+     */
+    /**
+     * The pictures fields may use: this website's uploads and the design's own pictures.
+     *
+     * @param  list<string>  $mediaIds
+     * @param  callable(string): bool  $assetExists  given e.g. "img/hero.svg"
+     */
+    public function withPictures(array $mediaIds, callable $assetExists): static
+    {
+        $clone = clone $this;
+        $clone->media = array_map('strtolower', $mediaIds);
+        $clone->assetExists = $assetExists;
+
+        return $clone;
+    }
+
+    public function cleanValid(array $fields, array $input): array
+    {
+        $out = [];
+        foreach ($fields as $key => $field) {
+            if (! array_key_exists($key, $input)) {
+                continue;
+            }
+            $this->errors = [];
+            $value = $this->value($key, $field, $input[$key]);
+            if ($this->errors === []) {
+                $out[$key] = $value;
+            }
+        }
+        $this->errors = [];
+
+        return $out;
+    }
+
     private function value(string $key, array $field, mixed $value): mixed
     {
         return match ($field['type']) {
@@ -52,8 +107,59 @@ class ContentSchema
             'richtext' => $this->richText->clean(RichText::fromPlain($this->text($key, $value, (int) ($field['max'] ?? 4000)))),
             'url' => $this->url($key, $value, (array) ($field['hosts'] ?? [])),
             'email' => $this->email($key, $value),
+            'image' => $this->image($key, $value),
+            'icon' => $this->icon($key, $value),
+            'toggle' => filter_var($value, FILTER_VALIDATE_BOOLEAN),
+            'select' => $this->select($key, $value, (array) ($field['options'] ?? [])),
+            'action' => $this->action($key, $value),
             default => $this->text($key, $value, (int) ($field['max'] ?? self::DEFAULT_MAX)),
         };
+    }
+
+    private function image(string $path, mixed $value): string
+    {
+        $ref = is_string($value) ? strtolower(trim($value)) : '';
+        if ($ref === '') {
+            return '';
+        }
+        $ok = (preg_match(self::MEDIA_PATTERN, $ref) === 1 && in_array(substr($ref, 6), $this->media, true))
+            || (preg_match(self::ASSET_PATTERN, $ref) === 1 && $this->assetExists !== null && ($this->assetExists)(substr($ref, 6)));
+        if (! $ok) {
+            $this->errors[$path] = 'Choose one of your pictures.';
+
+            return '';
+        }
+
+        return $ref;
+    }
+
+    /** @param  array<string, string>  $options */
+    private function select(string $path, mixed $value, array $options): string
+    {
+        if (is_string($value) && array_key_exists($value, $options)) {
+            return $value;
+        }
+        if ($value !== null && $value !== '') {
+            $this->errors[$path] = 'Choose one of the options.';
+        }
+
+        return (string) array_key_first($options);
+    }
+
+    /** @return array{label: string, to: string} */
+    private function action(string $path, mixed $value): array
+    {
+        $value = is_array($value) ? $value : [];
+        $label = $this->text("{$path}.label", $value['label'] ?? '', 40);
+        $to = $this->text("{$path}.to", $value['to'] ?? '', 300);
+        if ($to !== '' && ! in_array($to, self::ACTION_SHORTCUTS, true) && preg_match('/^#[a-z0-9][a-z0-9-]{0,39}$/', $to) !== 1) {
+            $to = $this->url("{$path}.to", $to, []);
+        }
+        if ($label !== '' && $to === '') {
+            $this->errors["{$path}.to"] = 'Choose where this button goes.';
+        }
+
+        return ['label' => $label, 'to' => $to];
     }
 
     private function list(string $key, array $field, mixed $value): array
@@ -97,6 +203,8 @@ class ContentSchema
             'icon' => $this->icon($path, $value),
             'phone' => $this->phone($path, $value),
             'email' => $this->email($path, $value),
+            'image' => $this->image($path, $value),
+            'textarea' => $this->text($path, $value, 600),
             default => $this->text($path, $value, 200),
         };
     }

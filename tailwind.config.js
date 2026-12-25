@@ -14,6 +14,8 @@ export default {
     theme: {
         extend: {
             fontFamily: { sans: ['Figtree', ...defaultTheme.fontFamily.sans] },
+            // Same page width as Anysio Hub: the whole screen on large monitors.
+            maxWidth: { page: '100%' },
         },
     },
     plugins: [forms],

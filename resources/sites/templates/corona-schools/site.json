@@ -229,5 +229,88 @@
       "default": "World-class education, strong moral and ethical values, and preparation for lifelong learning, service and fulfilment, for over 70 years."
     }
   },
-  "allow_scripts": []
+  "allow_scripts": [],
+  "design": {
+    "style": "soft",
+    "header": "bar",
+    "corners": "round",
+    "font": "",
+    "float_button": "none",
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split",
+        "bg": "soft",
+        "align": "left",
+        "props": {
+          "primary": {
+            "label": "Admissions enquiry",
+            "to": "#contact"
+          },
+          "secondary": {
+            "label": "Our programmes",
+            "to": "#programmes"
+          }
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "menu": "About",
+        "align": "left",
+        "props": {
+          "kicker": "About us"
+        }
+      },
+      {
+        "id": "programmes",
+        "type": "cards",
+        "variant": "photos",
+        "bg": "soft",
+        "menu": "Programmes",
+        "align": "center",
+        "props": {
+          "kicker": "Learning"
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left"
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "boxed",
+        "bg": "primary",
+        "align": "center",
+        "props": {
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "menu": "Contact",
+        "align": "left",
+        "props": {
+          "kicker": "Admissions"
+        }
+      }
+    ]
+  }
 }

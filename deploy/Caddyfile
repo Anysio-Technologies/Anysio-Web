@@ -1,0 +1,38 @@
+# Live web server for Anysio Web (example). Caddy gets HTTPS certificates by itself.
+#
+# web.anysio.com and *.anysio.com use one wildcard certificate (DNS challenge: build Caddy with your DNS provider's
+# module, e.g. caddy-dns/cloudflare, and set CF_API_TOKEN). Customers' own domains get a certificate the first time a
+# visitor opens them, but only after Anysio Web answers "yes" at /_tls/ask (verified domains only).
+
+{
+	on_demand_tls {
+		ask http://127.0.0.1:8080/_tls/ask
+	}
+}
+
+(anysio_web) {
+	root * /var/www/anysio-web/public
+	php_fastcgi unix//run/php/php8.4-fpm.sock
+	file_server
+	encode zstd gzip
+}
+
+web.anysio.com, *.anysio.com {
+	tls {
+		dns cloudflare {env.CF_API_TOKEN}
+	}
+	import anysio_web
+}
+
+# Every other host name: customers' own domains.
+https:// {
+	tls {
+		on_demand
+	}
+	import anysio_web
+}
+
+# Local-only listener for the /_tls/ask question.
+http://127.0.0.1:8080 {
+	import anysio_web
+}
