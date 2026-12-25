@@ -93,7 +93,7 @@ class OwnDomainAndSeoTest extends TestCase
         $page = $this->get('http://sarah.anysio.test/')->assertOk();
         $page->assertSee('<link rel="canonical" href="http://sarah.anysio.test/">', false)
             ->assertSee('<meta name="google-site-verification" content="abcDEF123_-xyz">', false)
-            ->assertSee('content="http://sarah.anysio.test/site-assets/ago-advocates/img/hero.svg"', false)
+            ->assertSee('content="http://sarah.anysio.test/site-assets/ago-advocates/img/hero.svg', false)
             ->assertDontSee('noindex');
 
         $this->get('http://sarah.anysio.test/robots.txt')->assertOk()->assertSee('Sitemap: http://sarah.anysio.test/sitemap.xml');

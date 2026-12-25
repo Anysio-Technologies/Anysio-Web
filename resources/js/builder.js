@@ -211,6 +211,7 @@ export default function siteBuilder() {
             this.uploadError = '';
             const body = new FormData();
             body.append('file', file);
+            if (this.picker?.key === 'logo') body.append('purpose', 'logo');
             try {
                 const res = await fetch(this.cfg.urls.upload, { method: 'POST', body, headers: this.headers(), credentials: 'same-origin' });
                 const data = await res.json().catch(() => ({}));

@@ -131,7 +131,8 @@ a { text-underline-offset: .18em; }
 }
 .site-header__inner { display: flex; align-items: center; gap: 1rem; min-height: 4.25rem; flex-wrap: wrap; }
 .brand { display: flex; align-items: center; gap: .65rem; flex: 1 1 0; min-width: 0; text-decoration: none; font-family: var(--font-head); font-weight: 750; font-size: 1.15rem; line-height: 1.15; margin-right: auto; }
-.brand__logo { width: 2.75rem; height: 2.75rem; object-fit: contain; flex: none; border-radius: calc(var(--radius) / 2); }
+.brand__logo { width: auto; height: 2.75rem; max-width: 10rem; object-fit: contain; object-position: left center; flex: none; }
+.header-center .brand__logo { height: 3.5rem; max-width: 14rem; object-position: center; }
 .brand__mark {
   display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: calc(var(--radius) / 1.6); flex: none;
   background: var(--c-primary); color: var(--c-on-primary); font-size: 1rem; letter-spacing: .02em;

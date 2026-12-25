@@ -43,6 +43,21 @@ class SiteMediaTest extends TestCase
             ->assertHeader('Content-Type', 'image/webp')->assertHeader('X-Content-Type-Options', 'nosniff');
     }
 
+    public function test_a_logo_is_made_small(): void
+    {
+        $site = Site::factory()->onTrial()->create();
+
+        $this->actingAs($site->user)->post(route('sites.media.store', $site), [
+            'file' => UploadedFile::fake()->image('logo.png', 2400, 800), 'purpose' => 'logo',
+        ], ['Accept' => 'application/json'])->assertCreated();
+
+        $media = $site->media()->sole();
+        $this->assertSame([600, 200], [$media->width, $media->height]);
+
+        $this->post(route('sites.media.store', $site), ['file' => UploadedFile::fake()->image('a.png'), 'purpose' => 'script'], ['Accept' => 'application/json'])
+            ->assertUnprocessable();
+    }
+
     public function test_files_that_are_not_pictures_are_refused(): void
     {
         $site = Site::factory()->onTrial()->create();

@@ -44,7 +44,7 @@ class PageSchema
     {
         return [
             'tagline' => ['type' => 'text', 'label' => 'What you do, in a few words', 'max' => 90, 'help' => 'Shown under your name, e.g. Family-run guest house in Penang.'],
-            'logo' => ['type' => 'image', 'label' => 'Logo', 'help' => 'Square pictures look best. Without one, your initials are shown.'],
+            'logo' => ['type' => 'image', 'label' => 'Logo', 'help' => 'Any shape works: it is made smaller to fit the header. Without one, your initials are shown.'],
             'phones' => ['type' => 'list', 'label' => 'Phone numbers', 'max_items' => 5, 'item' => ['label' => 'text', 'display' => 'text', 'e164' => 'phone', 'whatsapp' => 'boolean'],
                 'help' => 'International format, e.g. +60123456789. Tick WhatsApp if the number takes WhatsApp.'],
             'emails' => ['type' => 'list', 'label' => 'Email addresses', 'max_items' => 3, 'item' => 'email'],

@@ -23,7 +23,7 @@ class SiteMediaController extends Controller
 
     public function store(StoreSiteMediaRequest $request, Site $site): JsonResponse
     {
-        $media = $this->uploader->store($site, $request->file('file'));
+        $media = $this->uploader->store($site, $request->file('file'), $request->maxEdge());
 
         return response()->json(['media' => $media->toEditor()], 201);
     }

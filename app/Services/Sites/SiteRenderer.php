@@ -169,13 +169,17 @@ class SiteRenderer
     private function assetResolver(string $slug): callable
     {
         $base = '/site-assets/'.rawurlencode($slug).'/';
+        $folder = config('sites.templates_path').'/'.$slug.'/assets/';
 
-        return static function (string $path) use ($base): string {
+        return static function (string $path) use ($base, $folder): string {
             if (preg_match('#^[a-z0-9][a-z0-9_./-]*$#', $path) !== 1 || str_contains($path, '..')) {
                 throw new InvalidArgumentException('Invalid asset path.');
             }
 
-            return $base.$path;
+            // Browsers keep design files for a day: a version from the file's date makes them fetch a changed file at once.
+            $modified = @filemtime($folder.$path);
+
+            return $base.$path.($modified ? '?v='.base_convert((string) $modified, 10, 36) : '');
         };
     }
 

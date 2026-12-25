@@ -45,7 +45,7 @@
         <template x-if="field.type === 'image'">
             <div class="flex items-center gap-3">
                 <button type="button" @click="openPicker(o, key)" class="flex h-20 w-28 shrink-0 items-center justify-center overflow-hidden rounded-md border border-dashed border-gray-300 bg-gray-50 hover:border-indigo-500" :aria-label="o[key] ? 'Change picture' : 'Add a picture'">
-                    <img x-show="pictureUrl(o[key])" :src="pictureUrl(o[key])" alt="" class="h-full w-full object-cover">
+                    <img x-show="pictureUrl(o[key])" :src="pictureUrl(o[key])" alt="" class="h-full w-full" :class="key === 'logo' ? 'object-contain p-1' : 'object-cover'">
                     <span x-show="!pictureUrl(o[key])" class="text-xs font-semibold uppercase text-gray-500">Add</span>
                 </button>
                 <div class="flex flex-col gap-2">

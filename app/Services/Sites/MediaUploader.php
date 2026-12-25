@@ -18,11 +18,14 @@ class MediaUploader
 {
     public const MAX_EDGE = 2000;
 
+    /** Logos are shown small (about 44px high, wider for wide logos), so they are kept small too. */
+    public const LOGO_EDGE = 600;
+
     public const MAX_PER_SITE = 200;
 
     private const DISK = 'local';
 
-    public function store(Site $site, UploadedFile $file): SiteMedia
+    public function store(Site $site, UploadedFile $file, int $maxEdge = self::MAX_EDGE): SiteMedia
     {
         if ($site->media()->count() >= self::MAX_PER_SITE) {
             throw ValidationException::withMessages(['file' => 'You can keep up to '.self::MAX_PER_SITE.' pictures. Delete some you no longer use first.']);
@@ -30,7 +33,7 @@ class MediaUploader
 
         $image = $this->decode($file);
         $image = $this->orient($image, $file);
-        $image = $this->shrink($image);
+        $image = $this->shrink($image, $maxEdge);
 
         ob_start();
         imagewebp($image, null, 82);
@@ -96,10 +99,10 @@ class MediaUploader
         return $angle === 0 ? $image : (imagerotate($image, $angle, 0) ?: $image);
     }
 
-    private function shrink(GdImage $image): GdImage
+    private function shrink(GdImage $image, int $maxEdge): GdImage
     {
         [$w, $h] = [imagesx($image), imagesy($image)];
-        $scale = min(1, self::MAX_EDGE / max($w, $h));
+        $scale = min(1, $maxEdge / max($w, $h));
         if ($scale >= 1) {
             return $image;
         }
