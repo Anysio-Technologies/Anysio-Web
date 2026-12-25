@@ -1,14 +1,14 @@
 /* Sarah Guest House: design tokens. Layout and components come from resources/sites/css/base.css. */
 :root {
-  --c-primary: #7a4419;
+  --c-primary: #1c5a52;
   --c-on-primary: #ffffff;
-  --c-accent: #f0b94a;
-  --c-on-accent: #1c1206;
-  --c-hero-from: #4a2810;
-  --c-hero-to: #7a4419;
+  --c-accent: #eba83a;
+  --c-on-accent: #1f1503;
+  --c-hero-from: #0f3632;
+  --c-hero-to: #1c5a52;
   --c-on-hero: #ffffff;
-  --c-surface: #faf4ec;
-  --c-line: #eadccb;
+  --c-surface: #fbf4e6;
+  --c-line: #e8dcc3;
   --font-head: var(--font-serif);
   --font-body: var(--font-sans);
 }

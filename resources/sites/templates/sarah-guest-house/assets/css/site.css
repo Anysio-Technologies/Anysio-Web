@@ -255,6 +255,11 @@ a { text-underline-offset: .18em; }
 .block--hero-banner.align-center::before { background: rgb(0 0 0 / .55); }
 .block--hero-banner { color: #fff; }
 .block--hero-banner .hero__eyebrow { color: inherit; }
+@media (min-width: 60rem) {
+  /* Wide screens: the text keeps to one side, so the picture stays bright on the other. */
+  .block--hero-banner:not(.align-center) .hero__text { max-width: 38rem; }
+  .block--hero-banner:not(.align-center)::before { background: linear-gradient(90deg, rgb(0 0 0 / .74), rgb(0 0 0 / .62) 40%, rgb(0 0 0 / .08) 72%); }
+}
 @media (max-width: 52rem) {
   .hero__art img { max-height: 16rem; }
 }
@@ -291,6 +296,7 @@ a { text-underline-offset: .18em; }
 .checklist { list-style: none; padding: 0; margin: 0; display: grid; gap: .6rem; }
 .checklist li { display: flex; gap: .6rem; align-items: flex-start; text-align: left; }
 .checklist .icon { color: var(--c-primary); margin-top: .2rem; }
+.bg-primary .about__body .checklist .icon, .bg-dark .about__body .checklist .icon, .bg-accent .about__body .checklist .icon { color: inherit; }
 
 /* ---------- Cards (services, rooms, products) ---------- */
 .cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); }
@@ -301,7 +307,7 @@ a { text-underline-offset: .18em; }
 }
 .card { display: flex; flex-direction: column; gap: .6rem; padding: 1.6rem; background: var(--c-bg); border: var(--card-border); border-radius: var(--radius); box-shadow: var(--card-shadow); overflow: hidden; }
 .card h3 { font-size: 1.15rem; }
-.card p { color: var(--c-muted); }
+.card p { color: var(--c-muted); white-space: pre-line; }
 .card__price { font-weight: 700; color: var(--c-primary) !important; }
 .card__icon { display: grid; place-items: center; width: 2.9rem; height: 2.9rem; border-radius: calc(var(--radius) * .75); background: color-mix(in srgb, var(--c-primary) 12%, transparent); color: var(--c-primary); margin-bottom: .3rem; flex: none; }
 .card__icon .icon { width: 1.45rem; height: 1.45rem; }
@@ -487,15 +493,15 @@ a { text-underline-offset: .18em; }
 /* ---------- Design theme (assets/css/theme.css) ---------- */
 /* Sarah Guest House: design tokens. Layout and components come from resources/sites/css/base.css. */
 :root {
-  --c-primary: #7a4419;
+  --c-primary: #1c5a52;
   --c-on-primary: #ffffff;
-  --c-accent: #f0b94a;
-  --c-on-accent: #1c1206;
-  --c-hero-from: #4a2810;
-  --c-hero-to: #7a4419;
+  --c-accent: #eba83a;
+  --c-on-accent: #1f1503;
+  --c-hero-from: #0f3632;
+  --c-hero-to: #1c5a52;
   --c-on-hero: #ffffff;
-  --c-surface: #faf4ec;
-  --c-line: #eadccb;
+  --c-surface: #fbf4e6;
+  --c-line: #e8dcc3;
   --font-head: var(--font-serif);
   --font-body: var(--font-sans);
 }
