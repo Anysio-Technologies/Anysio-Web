@@ -114,6 +114,10 @@ only with details the business publishes itself. The command gives each one its 
 email, so nobody is contacted. Nothing is published, and the free month has not started: at handover a system admin sets the
 owner's email on Hub and presses "Start free trial today". `HUB_PREPARED_PLAN_CODE` picks the package (default `WEB-MONTHLY`).
 
+The businesses' own pictures belong to them, so they are never in this repository. A file names them as `picture:003.jpg`; put
+them in `storage/app/private/prepared-pictures/<key>/` before running the command, and they become uploads of that website.
+Pictures that are not there are left out (or show the design's own drawing). Ask the business before publishing its pictures.
+
 ## Where to look
 
 - Hub: `app/Services/Hub` (`HubClient`, `HubSync`), `HubLoginController`, `HubWebhookController`.

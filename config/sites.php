@@ -44,6 +44,8 @@ return [
     'templates_path' => resource_path('sites/templates'),
     // Websites Anysio prepared for businesses, one JSON file each (sites:prepare-customers).
     'customers_path' => database_path('customers'),
+    // The businesses' own pictures for them, <key>/<file>. Never in Git: they belong to the businesses.
+    'customers_pictures_path' => storage_path('app/private/prepared-pictures'),
     'partials_path' => resource_path('sites/partials'),
     'sites_path' => resource_path('sites'),
     'base_css_path' => resource_path('sites/css/base.css'),

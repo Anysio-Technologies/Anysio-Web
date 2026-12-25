@@ -3,6 +3,7 @@
 namespace Tests\Feature;
 
 use App\Models\Site;
+use App\Models\SiteMedia;
 use App\Models\User;
 use App\Services\Hub\HubException;
 use App\Services\Hub\HubSync;
@@ -13,7 +14,10 @@ use App\Services\Sites\Prepared\PreparedWebsites;
 use App\Services\Sites\TemplateCatalog;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\Client\Request;
+use Illuminate\Http\UploadedFile;
+use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Sleep;
 use Tests\TestCase;
 
@@ -122,6 +126,38 @@ class PrepareCustomersTest extends TestCase
         $this->artisan('sites:prepare-customers', $run)->expectsOutputToContain('deleted')->assertSuccessful();
         $this->assertSoftDeleted($site);
         $this->assertSame(1, Site::withTrashed()->count());
+    }
+
+    public function test_the_business_pictures_become_uploads_of_the_website(): void
+    {
+        Storage::fake('local');
+        $root = sys_get_temp_dir().'/prepared-'.bin2hex(random_bytes(4));
+        File::ensureDirectoryExists("{$root}/pictures/a-shop");
+        $picture = UploadedFile::fake()->image('001.jpg', 400, 300);
+        copy($picture->getRealPath(), "{$root}/pictures/a-shop/001.jpg");
+        file_put_contents("{$root}/a-shop.json", json_encode(['name' => 'A Shop', 'country' => 'MY', 'design' => 'sarah-guest-house', 'address' => 'a-shop',
+            'page' => ['sections' => [
+                ['id' => 'top', 'type' => 'hero', 'props' => ['title' => 'A Shop', 'image' => 'picture:001.jpg|asset:img/hero.svg']],
+                ['id' => 'photos', 'type' => 'gallery', 'props' => ['images' => [['image' => 'picture:001.jpg', 'caption' => 'One'], ['image' => 'picture:002.jpg', 'caption' => 'Two']]]],
+                ['id' => 'about', 'type' => 'about', 'props' => ['title' => 'About', 'image' => 'picture:002.jpg|asset:img/hero.svg']],
+            ]]]));
+        config(['sites.customers_path' => $root, 'sites.customers_pictures_path' => "{$root}/pictures"]);
+
+        try {
+            $this->artisan('sites:prepare-customers')->expectsOutputToContain('1 picture(s) are not on this computer')->assertSuccessful();
+            $media = SiteMedia::sole();
+            $sections = Site::sole()->page['sections'];
+            $this->assertSame($media->ref(), $sections[0]['props']['image']);
+            $this->assertSame([$media->ref(), ''], array_column($sections[1]['props']['images'], 'image'));
+            $this->assertSame('asset:img/hero.svg', $sections[2]['props']['image']);
+            Storage::disk('local')->assertExists($media->path);
+
+            $this->artisan('sites:prepare-customers', ['--refresh' => true])
+                ->expectsConfirmation('This replaces the drafts of 1 website(s). Changes made in the editor are lost. Continue?', 'yes')->assertSuccessful();
+            $this->assertSame($media->id, SiteMedia::sole()->id, 'the same picture is not stored twice');
+        } finally {
+            File::deleteDirectory($root);
+        }
     }
 
     public function test_an_address_somebody_has_is_left_empty(): void
