@@ -21,7 +21,7 @@ class PublicSiteController extends Controller
     public function show(string $subdomain, SiteRenderer $renderer): Response|RedirectResponse
     {
         $site = Site::with(['subscription', 'domain'])->where('subdomain', strtolower($subdomain))->first();
-        if ($site?->domain?->isVerified() && $site->isPublished() && $site->isUsable()) {
+        if ($site?->domain?->isVerified() && $site->isPublished() && $site->canBeLive()) {
             return redirect()->away($site->domain->url().'/', 301);
         }
 
@@ -42,7 +42,7 @@ class PublicSiteController extends Controller
     public function robots(Request $request, ?string $subdomain = null): Response
     {
         $site = $this->siteFor($request, $subdomain);
-        $body = $site?->isPublished() && $site->isUsable()
+        $body = $site?->isPublished() && $site->canBeLive()
             ? "User-agent: *\nAllow: /\nSitemap: ".$site->publicUrl()."/sitemap.xml\n"
             : "User-agent: *\nDisallow: /\n";
 
@@ -53,7 +53,7 @@ class PublicSiteController extends Controller
     public function sitemap(Request $request, ?string $subdomain = null): Response
     {
         $site = $this->siteFor($request, $subdomain);
-        abort_unless($site?->isPublished() && $site->isUsable(), 404);
+        abort_unless($site?->isPublished() && $site->canBeLive(), 404);
 
         return response()->view('sites.public.sitemap', ['site' => $site], 200, ['Content-Type' => 'application/xml; charset=utf-8']);
     }
@@ -82,8 +82,8 @@ class PublicSiteController extends Controller
         if (! $site || ! $site->isPublished()) {
             return $this->page('sites.public.missing', 404);
         }
-        // Free month over and not paid yet (or paused): the website is off until the invoice is paid.
-        if (! $site->isUsable()) {
+        // Free month not started, or over and not paid yet (or paused): the website is off.
+        if (! $site->canBeLive()) {
             return $this->page('sites.public.unavailable', 503, ['name' => $site->published['name'] ?? $site->name])
                 ->header('Retry-After', '86400');
         }

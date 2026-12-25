@@ -22,10 +22,10 @@ class SitePolicy
         return $user->is_platform_admin || ($site->isOwnedBy($user) && $site->isUsable());
     }
 
-    /** Going live always needs the free month or a paid period, for admins too. */
+    /** Going live always needs a running free month (not one still to be started) or a paid period, for admins too. */
     public function publish(User $user, Site $site): bool
     {
-        return $this->view($user, $site) && $site->isUsable();
+        return $this->view($user, $site) && $site->canBeLive();
     }
 
     /** Asking for an invoice is the customer's own decision; admins issue invoices on Hub. */

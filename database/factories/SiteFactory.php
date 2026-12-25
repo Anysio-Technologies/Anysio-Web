@@ -29,6 +29,15 @@ class SiteFactory extends Factory
         ]));
     }
 
+    /** Prepared by Anysio for a business that has not taken over yet: the free month has not started. */
+    public function freeMonthNotStarted(): static
+    {
+        return $this->afterCreating(fn ($site) => Subscription::factory()->for($site->user)->create([
+            'site_id' => $site->id, 'reference' => $site->id, 'status' => 'trialing',
+            'trial_ends_at' => null, 'start_date' => null, 'end_date' => null,
+        ]));
+    }
+
     /** Free month over and unpaid. */
     public function lapsed(): static
     {

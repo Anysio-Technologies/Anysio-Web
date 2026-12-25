@@ -58,6 +58,12 @@ class Site extends Model
         return (bool) $this->subscription?->grantsAccess();
     }
 
+    /** Whether visitors may see it. A prepared website can be edited before its free month starts, but not shown. */
+    public function canBeLive(): bool
+    {
+        return (bool) $this->subscription?->allowsLive();
+    }
+
     public function isPublished(): bool
     {
         return $this->published !== null && $this->subdomain !== null;
@@ -112,11 +118,11 @@ class Site extends Model
             ->orWhereHas('user', fn (Builder $q) => $q->whereLike('name', $like)->orWhereLike('email', $like)));
     }
 
-    /** Where a website stands, see STANDINGS; the same rules as isPublished() and Subscription::grantsAccess(). */
+    /** Where a website stands, see STANDINGS; the same rules as isPublished(), Subscription::grantsAccess() and allowsLive(). */
     public function scopeStanding(Builder $query, string $standing): Builder
     {
         return match ($standing) {
-            'live' => $query->whereNotNull('published')->whereNotNull('subdomain')->whereHas('subscription', fn (Builder $q) => $q->grantingAccess()),
+            'live' => $query->whereNotNull('published')->whereNotNull('subdomain')->whereHas('subscription', fn (Builder $q) => $q->allowingLive()),
             'draft' => $query->where(fn (Builder $q) => $q->whereNull('published')->orWhereNull('subdomain')),
             'trial' => $query->whereHas('subscription', fn (Builder $q) => $q->grantingAccess()->where('status', Subscription::STATUS_TRIALING)),
             'paid' => $query->whereHas('subscription', fn (Builder $q) => $q->grantingAccess()->where('status', Subscription::STATUS_ACTIVE)),

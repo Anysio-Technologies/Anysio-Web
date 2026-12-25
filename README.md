@@ -34,7 +34,7 @@ so a website locks on its end date even before Hub's daily job runs.
 - Websites are routed to their owner only (`Route::bind('site')` scoped to the signed-in user; others get 404).
   Changes need the free month or a paid period (`SitePolicy::update`).
 - System admins (`users.is_platform_admin`, copied from Hub at sign-in and by webhook) can open and edit every website, but
-  publishing still needs a running free month or paid period, and paying stays with the customer. `/admin/*` is 404 for
+  publishing still needs a running free month (`Site::canBeLive`; a prepared website's month that has not started does not count) or paid period, and paying stays with the customer. `/admin/*` is 404 for
   everyone else. Their changes on customers' websites are kept in `admin_activities` (`RecordAdminActivity`).
 - Hub webhooks are HMAC-signed, time-limited and applied once; older events never overwrite newer data.
 - Receipts are kept on the private disk and sent to Hub; only JPG, PNG or PDF up to 5 MB.

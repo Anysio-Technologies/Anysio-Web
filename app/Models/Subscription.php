@@ -75,6 +75,25 @@ class Subscription extends Model
         return $this->status === self::STATUS_TRIALING && $this->grantsAccess();
     }
 
+    /** Prepared by Anysio and not handed over yet: a free month without an end date, until an admin starts it on Hub. */
+    public function isWaitingToStart(): bool
+    {
+        return $this->status === self::STATUS_TRIALING && $this->end_date === null;
+    }
+
+    /** Lets visitors see the website: like grantsAccess(), but a free month has to be running. */
+    public function allowsLive(): bool
+    {
+        return $this->grantsAccess() && ! $this->isWaitingToStart();
+    }
+
+    /** The same rule as allowsLive(), for queries. */
+    public function scopeAllowingLive(Builder $query): Builder
+    {
+        return $query->grantingAccess()
+            ->where(fn (Builder $q) => $q->where('status', '!=', self::STATUS_TRIALING)->orWhereNotNull('end_date'));
+    }
+
     /** The invoice the customer should pay now: the oldest one still open. */
     public function openInvoice(): ?Invoice
     {
