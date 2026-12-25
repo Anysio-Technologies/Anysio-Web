@@ -1,0 +1,287 @@
+{
+  "name": "Wins Pension House",
+  "country": "PH",
+  "design": "wins-pension-house",
+  "address": "wins-pension-house",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "modern",
+      "font": "",
+      "header": "bar",
+      "corners": "soft",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Pension house in Zapatera, Cebu City",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Aiza",
+          "display": "+63 32 256 1977",
+          "e164": "+63322561977",
+          "whatsapp": false
+        },
+        {
+          "label": "Wing-wing",
+          "display": "+63 925 725 1202",
+          "e164": "+639257251202",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "inquiry@winspensionhouse.com.ph",
+        "booking@winspensionhouse.com.ph"
+      ],
+      "locations": [
+        {
+          "name": "Address",
+          "address": "90 Rahman Street, Barangay Zapatera, Cebu City"
+        }
+      ],
+      "hours": [],
+      "facebook": "https://www.facebook.com/Wins-Pension-House-445668492437344",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "Wins Pension House | Pension house in Zapatera, Cebu City",
+      "seo_description": "17 air-conditioned rooms with a 24-hour front desk, parking and a 24/7 mini mart, with easy access to local attractions."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "stacked",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Pension house in Zapatera, Cebu City",
+          "title": "Relaxing pleasure in Cebu City",
+          "text": "17 air-conditioned rooms with a 24-hour front desk, parking and a 24/7 mini mart, with easy access to local attractions.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "clock",
+              "text": "24-hour front desk"
+            },
+            {
+              "icon": "car",
+              "text": "Car park"
+            }
+          ],
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Rooms and services",
+            "to": "#stay"
+          }
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "24-hour front desk",
+            "24/7 mini mart",
+            "Free Wi-Fi in public areas"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "image-right",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Welcome to Win's Pension House",
+          "body": "Win's Pension House is in the Zapatera area of Cebu City, with easy access to local attractions. We have 17 rooms over three floors.",
+          "list_title": "Rooms",
+          "list": [
+            "Single",
+            "Twin",
+            "Deluxe",
+            "All air-conditioned"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "stay",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Your stay",
+        "props": {
+          "title": "Rooms",
+          "intro": "17 air-conditioned rooms over three floors.",
+          "items": [
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Single room",
+              "text": "One single bed.",
+              "price": ""
+            },
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Twin room",
+              "text": "Two single beds.",
+              "price": ""
+            },
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Deluxe room",
+              "text": "One queen bed.",
+              "price": ""
+            }
+          ],
+          "kicker": "Stay with us"
+        }
+      },
+      {
+        "id": "facilities",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Facilities",
+        "props": {
+          "kicker": "For every guest",
+          "title": "Facilities",
+          "intro": "",
+          "items": [
+            {
+              "icon": "clock",
+              "image": "",
+              "name": "24-hour front desk",
+              "text": "Someone is always here.",
+              "price": ""
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "24/7 mini mart",
+              "text": "Snacks and essentials at any time.",
+              "price": ""
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Car park",
+              "text": "Parking for guests.",
+              "price": ""
+            },
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Luggage storage",
+              "text": "Leave your bags with us.",
+              "price": ""
+            },
+            {
+              "icon": "wifi",
+              "image": "",
+              "name": "Wi-Fi",
+              "text": "In the public areas.",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "TV in selected rooms",
+              "text": "With cable or satellite channels.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "Are all rooms air-conditioned?",
+              "answer": "Yes, every room."
+            },
+            {
+              "question": "Do you have non-smoking rooms?",
+              "answer": "Yes, selected rooms are non-smoking, and there is a separate smoking area."
+            },
+            {
+              "question": "How do I book?",
+              "answer": "Call us or email booking@winspensionhouse.com.ph with your dates."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "split",
+        "bg": "accent",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Ready to book?",
+          "text": "Contact us with your dates to check availability and book.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Bookings",
+          "title": "Book your room",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

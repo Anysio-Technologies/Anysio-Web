@@ -1,0 +1,325 @@
+{
+  "name": "ANRI Pension House",
+  "country": "PH",
+  "design": "anri-pension-house",
+  "address": "anri-pension-house",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "modern",
+      "font": "",
+      "header": "bar",
+      "corners": "soft",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Pension house in Apas, Lahug, Cebu City",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Phone",
+          "display": "+63 32 416 0200",
+          "e164": "+63324160200",
+          "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "+63 977 621 0516",
+          "e164": "+639776210516",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "reservations@anripensionhouse.com"
+      ],
+      "locations": [
+        {
+          "name": "Address",
+          "address": "2nd Villa Amores Street, Apas, Lahug, Cebu City"
+        }
+      ],
+      "hours": [
+        {
+          "days": "Check-in",
+          "time": "From 2:00 pm"
+        },
+        {
+          "days": "Check-out",
+          "time": "By 12:00 noon"
+        }
+      ],
+      "facebook": "https://www.facebook.com/anripensionhouse",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "ANRI Pension House | Pension house in Apas, Lahug, Cebu City",
+      "seo_description": "Budget-friendly rooms for business and leisure travellers, close to Cebu's business district, attractions and major universities."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split-left",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Pension house in Apas, Lahug, Cebu City",
+          "title": "Clean. Comfortable. Affordable.",
+          "text": "Budget-friendly rooms for business and leisure travellers, close to Cebu's business district, attractions and major universities.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "pin",
+              "text": "Apas, Lahug"
+            },
+            {
+              "icon": "car",
+              "text": "Van and car rental"
+            }
+          ],
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Rooms and services",
+            "to": "#stay"
+          }
+        }
+      },
+      {
+        "id": "stay",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Your stay",
+        "props": {
+          "title": "Rooms and location",
+          "intro": "",
+          "items": [
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Air-conditioned rooms",
+              "text": "With shower, cable TV and telephone.",
+              "price": ""
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Close to everything",
+              "text": "Near the business district, tourist attractions and major universities.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Business and leisure",
+              "text": "Budget-friendly rates for every kind of traveller.",
+              "price": ""
+            }
+          ],
+          "kicker": "Stay with us"
+        }
+      },
+      {
+        "id": "rates",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Rates",
+        "props": {
+          "kicker": "Prices",
+          "title": "Room rates",
+          "intro": "Per room, per night.",
+          "items": [
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Standard Room, one guest",
+              "text": "Regular shower. On the 4th floor, no elevator",
+              "price": "₱780"
+            },
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Standard Room, two guests",
+              "text": "Regular shower. On the 4th floor, no elevator",
+              "price": "₱880"
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Deluxe Room, one guest",
+              "text": "Hot and cold shower",
+              "price": "₱880"
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Deluxe Room, two guests",
+              "text": "Hot and cold shower",
+              "price": "₱980"
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Extra person",
+              "text": "With an extra bed ₱350",
+              "price": "₱250"
+            }
+          ]
+        }
+      },
+      {
+        "type": "cards",
+        "id": "van-and-car",
+        "menu": "Van and car",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "props": {
+          "kicker": "Get around",
+          "title": "Van and car rental",
+          "intro": "With transfers to or from the airport and seaport.",
+          "items": [
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Car (Vios or Accent)",
+              "text": "4 hours ₱2,500 · 8 hours ₱3,600",
+              "price": "Transfer ₱900"
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Innova, up to 5 passengers",
+              "text": "4 hours ₱3,200 · 8 hours ₱4,500",
+              "price": "Transfer ₱1,200"
+            },
+            {
+              "icon": "truck",
+              "image": "",
+              "name": "Van, up to 12 passengers",
+              "text": "4 hours ₱4,000 · 8 hours ₱5,200",
+              "price": "Transfer ₱1,600"
+            }
+          ]
+        },
+        "hidden": false
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Air-conditioned rooms",
+            "Near the business district",
+            "Van and car rental"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "image-right",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Cebu's newest pension house",
+          "body": "ANRI Pension House offers budget-friendly accommodation for business and leisure travellers.\n\nWe're close to popular landmarks, the business district, tourist attractions and major universities in Cebu.",
+          "list_title": "Every room has",
+          "list": [
+            "Air conditioning",
+            "Shower",
+            "Cable TV",
+            "Telephone"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "What time is check-in?",
+              "answer": "From 2:00 pm. You can check in earlier if your room is free."
+            },
+            {
+              "question": "What time is check-out?",
+              "answer": "12:00 noon."
+            },
+            {
+              "question": "Do children stay free?",
+              "answer": "Yes, children aged 8 and under stay free with an adult. An extra bed is charged."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "split",
+        "bg": "accent",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Ready to book?",
+          "text": "Contact us with your dates to check availability and book.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Bookings",
+          "title": "Reserve your room",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

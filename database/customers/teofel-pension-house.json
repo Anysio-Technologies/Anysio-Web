@@ -1,0 +1,241 @@
+{
+  "name": "Teofel Pension House",
+  "country": "PH",
+  "design": "teofel-pension-house",
+  "address": "teofel-pension-house",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "soft",
+      "font": "",
+      "header": "center",
+      "corners": "round",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Pension house and café in downtown Cebu City",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Phone",
+          "display": "(032) 253 2488",
+          "e164": "+63322532488",
+          "whatsapp": false
+        },
+        {
+          "label": "Phone",
+          "display": "(032) 253 2482",
+          "e164": "+63322532482",
+          "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "+63 942 452 9752",
+          "e164": "+639424529752",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "teofelpension@gmail.com"
+      ],
+      "locations": [
+        {
+          "name": "Address",
+          "address": "4 Junquera Extension Street, Cebu City 6000"
+        }
+      ],
+      "hours": [],
+      "facebook": "https://www.facebook.com/Teofel-Pension-HOUSE-and-CAFE-258429227666867",
+      "instagram": "https://www.instagram.com/teofelpensionhouse",
+      "float_button": "call",
+      "seo_title": "Teofel Pension House | Pension house and café in downtown Cebu City",
+      "seo_description": "A family-run pension house with modest, laid-back rooms. A quiet, safe place to rest after a busy day in the city."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "stacked",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Pension house and café in downtown Cebu City",
+          "title": "Affordable, home-like accommodation in downtown Cebu",
+          "text": "A family-run pension house with modest, laid-back rooms. A quiet, safe place to rest after a busy day in the city.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "bed",
+              "text": "28 rooms"
+            },
+            {
+              "icon": "coffee",
+              "text": "Café with Filipino meals"
+            }
+          ],
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Rooms and services",
+            "to": "#stay"
+          }
+        }
+      },
+      {
+        "id": "stay",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "Your stay",
+        "props": {
+          "title": "Rooms and café",
+          "intro": "Every room has a private toilet and bath, Wi-Fi, cable TV and a telephone.",
+          "items": [
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Standard Room",
+              "text": "For one guest, 13 square metres.",
+              "price": ""
+            },
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Superior Room",
+              "text": "For two guests, 16 square metres.",
+              "price": ""
+            },
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Deluxe Room",
+              "text": "For two guests, 18 square metres.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Café",
+              "text": "Traditional Filipino meals, served in our own café.",
+              "price": ""
+            },
+            {
+              "icon": "coffee",
+              "image": "",
+              "name": "Morning coffee",
+              "text": "Lounges on each floor for your first cup of the day.",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Made in Cebu",
+              "text": "Our 28 rooms are furnished with traditional rattan made in Cebu.",
+              "price": ""
+            }
+          ],
+          "kicker": "Stay with us"
+        }
+      },
+      {
+        "id": "getting-here",
+        "type": "text",
+        "variant": "columns",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Getting here",
+        "props": {
+          "kicker": "Directions",
+          "title": "How to find us",
+          "body": "From Mactan-Cebu International Airport\nAbout 40 minutes by car. Cross Osmeña Bridge, continue on A. C. Cortes Avenue and Ouano Avenue, then follow Imus Avenue to Pelaez Street.\n\nFrom Cebu City Port\nAbout 15 minutes by car. Take M. J. Cuenco Avenue, then A. Bonifacio, Dionisio Jakosalem and R. Landon Streets."
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "28 rooms with private baths",
+            "Filipino meals in our café",
+            "Coffee lounge on every floor"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "image-left",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Family-run, with a home-like feel",
+          "body": "Teofel Pension House is a family-run pension house in downtown Cebu City. Our rooms are modest and laid-back, and furnished with locally made rattan.\n\nStart the day with coffee in the lounge on your floor, and enjoy traditional Filipino meals in our café.",
+          "list_title": "In every room",
+          "list": [
+            "Cable TV, Wi-Fi and telephone",
+            "Private bathroom",
+            "Locally made rattan furniture"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "boxed",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Ready to book?",
+          "text": "Contact us with your dates to check availability and book.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Bookings",
+          "title": "Book your room",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

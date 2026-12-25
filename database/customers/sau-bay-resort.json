@@ -1,0 +1,305 @@
+{
+  "name": "Sau Bay Resort (Fiji Dive Resort)",
+  "country": "FJ",
+  "design": "sau-bay-resort",
+  "address": "sau-bay-resort",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "modern",
+      "font": "",
+      "header": "bar",
+      "corners": "soft",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Boutique dive resort on Fiji's Rainbow Reef",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Reservations and WhatsApp",
+          "display": "+1 949 532 0224",
+          "e164": "+19495320224",
+          "whatsapp": true
+        }
+      ],
+      "emails": [
+        "info@divesaubay.com"
+      ],
+      "locations": [
+        {
+          "name": "Postal address",
+          "address": "PO Box 52, Waiyevo, Taveuni, Fiji"
+        }
+      ],
+      "hours": [],
+      "facebook": "https://www.facebook.com/SauBayFijiRetreat",
+      "instagram": "https://www.instagram.com/saubayresort",
+      "float_button": "whatsapp",
+      "seo_title": "Sau Bay Resort (Fiji Dive Resort) | Vanua Levu, Fiji",
+      "seo_description": "A boat-access-only resort on Vanua Levu, five minutes by boat from the Rainbow Reef, with oceanfront bures and small-group diving."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split-left",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Boutique dive resort on Fiji's Rainbow Reef",
+          "title": "Luxury boutique diving on the Rainbow Reef",
+          "text": "A boat-access-only resort on Vanua Levu, five minutes by boat from the Rainbow Reef, with oceanfront bures and small-group diving.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "award",
+              "text": "PADI 5-Star Dive Resort"
+            },
+            {
+              "icon": "users",
+              "text": "Max 7 divers per boat"
+            }
+          ],
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Rooms and services",
+            "to": "#stay"
+          }
+        }
+      },
+      {
+        "id": "stay",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Your stay",
+        "props": {
+          "title": "At Sau Bay",
+          "intro": "",
+          "items": [
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Eight bures",
+              "text": "Deluxe Oceanfront, two-bedroom Oceanfront, Luxury Oceanview and a tented treehouse, with air conditioning and Wi-Fi.",
+              "price": ""
+            },
+            {
+              "icon": "fish",
+              "image": "",
+              "name": "Small-group diving",
+              "text": "Up to seven divers a boat, about five minutes from the Rainbow Reef.",
+              "price": ""
+            },
+            {
+              "icon": "flask",
+              "image": "",
+              "name": "Nitrox and courses",
+              "text": "A Nitrox facility and PADI courses on site.",
+              "price": ""
+            },
+            {
+              "icon": "wave",
+              "image": "",
+              "name": "House reef",
+              "text": "Snorkel steps from the beach. Kayaks and paddleboards are free.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Waterfront spa",
+              "text": "Fijian Bobo massage, deep tissue and more.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "The Castaway floating bar",
+              "text": "Plus Lovo nights and private waterfront dining.",
+              "price": ""
+            }
+          ],
+          "kicker": "Stay with us"
+        }
+      },
+      {
+        "id": "rates",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Rates",
+        "props": {
+          "kicker": "Prices",
+          "title": "Packages",
+          "intro": "US dollars per person, sharing a room, before tax. A 10% surcharge applies in peak season.",
+          "items": [
+            {
+              "icon": "fish",
+              "image": "",
+              "name": "5-Night Mega Dive",
+              "text": "8 dives",
+              "price": "from $2,400"
+            },
+            {
+              "icon": "fish",
+              "image": "",
+              "name": "7-Night Mega Dive",
+              "text": "12 dives",
+              "price": "from $3,090"
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "5-Night Dive and Relax",
+              "text": "Dives and a massage",
+              "price": "from $2,550"
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "All You Can Dive",
+              "text": "",
+              "price": "from $3,800"
+            },
+            {
+              "icon": "wave",
+              "image": "",
+              "name": "5-Night Rainbow Reef Snorkel",
+              "text": "",
+              "price": "from $2,050"
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "7-Night Manta Madness",
+              "text": "Book directly with us",
+              "price": "from $2,375"
+            }
+          ]
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "5 minutes to the Rainbow Reef",
+            "All-inclusive packages",
+            "Oceanfront bures"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "image-right",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Welcome to Sau Bay",
+          "body": "Sau Bay Resort & Spa is a boat-access-only dive resort on Vanua Levu, about five minutes by boat from Fiji's Rainbow Reef.\n\nWe take no more than seven divers per boat. Stay in an oceanfront bure on an all-inclusive package.",
+          "list_title": "Diving",
+          "list": [
+            "PADI 5-Star Dive Resort",
+            "Fiji's first PADI Eco Center",
+            "Nitrox facility",
+            "Small groups, up to 7 per boat"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "How do I get there?",
+              "answer": "By boat only. We are about 20 minutes from Taveuni, on Vanua Levu."
+            },
+            {
+              "question": "What is included?",
+              "answer": "Packages are all-inclusive."
+            },
+            {
+              "question": "Can I dive the Great White Wall?",
+              "answer": "Yes, on certain dates and when conditions allow."
+            },
+            {
+              "question": "What can I do besides diving?",
+              "answer": "Paddleboarding, kayaking and sailing are free. We also arrange trips to waterfalls, a pearl farm, birding and horseback riding."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "split",
+        "bg": "accent",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Ready to book?",
+          "text": "Contact us with your dates to check availability and book.",
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Bookings",
+          "title": "Plan your dive trip",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

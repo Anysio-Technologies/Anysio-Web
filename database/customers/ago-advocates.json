@@ -1,0 +1,301 @@
+{
+  "name": "AGO Advocates",
+  "country": "KE",
+  "design": "ago-advocates",
+  "address": "ago-advocates",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "classic",
+      "font": "",
+      "header": "bar",
+      "corners": "round",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Abdullahi Gitari & Odhiambo Advocates LLP, Nairobi",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Office",
+          "display": "020 221 1122",
+          "e164": "+254202211122",
+          "whatsapp": false
+        },
+        {
+          "label": "Office",
+          "display": "0100 211 122",
+          "e164": "+254100211122",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "info@agoadvocates.com"
+      ],
+      "locations": [
+        {
+          "name": "Office",
+          "address": "4th Floor, Fortis Suites, Hospital Road, Upper Hill, Nairobi"
+        }
+      ],
+      "hours": [],
+      "facebook": "",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "AGO Advocates | Abdullahi Gitari & Odhiambo Advocates LLP, Nairobi",
+      "seo_description": "A youthful, specialised law firm in Upper Hill, Nairobi, giving tailor-made legal solutions to companies, banks, developers, SMEs and individuals."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split",
+        "bg": "primary",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Abdullahi Gitari & Odhiambo Advocates LLP, Nairobi",
+          "title": "We fight fiercely for our clients",
+          "text": "A youthful, specialised law firm in Upper Hill, Nairobi, giving tailor-made legal solutions to companies, banks, developers, SMEs and individuals.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "pin",
+              "text": "Fortis Suites, Upper Hill"
+            },
+            {
+              "icon": "briefcase",
+              "text": "Corporate and commercial"
+            }
+          ],
+          "primary": {
+            "label": "Book a consultation",
+            "to": "#contact"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Tailor-made solutions",
+            "Specialised team",
+            "Regional partnerships"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "About AGO Advocates",
+          "body": "Abdullahi Gitari & Odhiambo Advocates LLP is a law firm in Upper Hill, Nairobi. We act for private and public companies, banks, real estate developers, SMEs and individuals.\n\nWe're youthful and specialised, we focus on tailor-made solutions, and we work with other professionals locally and across the region.",
+          "list_title": "Our clients",
+          "list": [
+            "Private and public companies",
+            "Banks",
+            "Real estate developers",
+            "SMEs and individuals"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "practice",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Practice areas",
+        "props": {
+          "title": "Practice areas",
+          "intro": "",
+          "items": [
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Property and real estate development",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "chart",
+              "image": "",
+              "name": "Banking law and securitisation",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Commercial law",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Corporate secretarial",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Intellectual property and ICT",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Immigration law",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Employment and employee benefits",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "scale",
+              "image": "",
+              "name": "Dispute resolution and debt recovery",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "scale",
+              "image": "",
+              "name": "Litigation and arbitration",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Family law and succession",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Regulatory compliance and insurance",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Natural resources and environment",
+              "text": "",
+              "price": ""
+            }
+          ],
+          "kicker": "How we help"
+        }
+      },
+      {
+        "id": "people",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "People",
+        "props": {
+          "kicker": "People",
+          "intro": "",
+          "title": "Our people",
+          "items": [
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Mohamed Abdullahi",
+              "text": "Senior Partner",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Silas Gitari",
+              "text": "Managing Partner",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Benah Nicole Mukobi",
+              "text": "Principal Associate",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Haroba Jamila Hassan",
+              "text": "Principal Associate",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "insights",
+        "type": "text",
+        "variant": "narrow",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "What we write about",
+          "title": "Recent topics",
+          "body": "• Is the due diligence burden borne by prospective property purchasers becoming heavier?\n• Sectional property rights: can a developer change the deal after you buy?\n• Dina Management Limited v County Government of Mombasa and 5 others"
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "split",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Contact",
+          "title": "Speak to an advocate",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

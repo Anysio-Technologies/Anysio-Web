@@ -1,0 +1,224 @@
+{
+  "name": "Mwale & Co Advocates",
+  "country": "KE",
+  "design": "mwale-and-co-advocates",
+  "address": "mwale-and-co-advocates",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "bold",
+      "font": "",
+      "header": "dark",
+      "corners": "square",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Advocates in Parklands, Nairobi",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Office",
+          "display": "(020) 240 0043",
+          "e164": "+254202400043",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "info@mwalelegal.co.ke"
+      ],
+      "locations": [
+        {
+          "name": "Office",
+          "address": "Internet Building Centre, Plums Lane, Parklands, Nairobi"
+        }
+      ],
+      "hours": [],
+      "facebook": "https://www.facebook.com/Mwale-Company-Advocates-1483643198553021",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "Mwale & Co Advocates | Advocates in Parklands, Nairobi",
+      "seo_description": "An established Kenyan law firm advising multinationals, private equity firms, banks, government, institutional investors and private clients."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split",
+        "bg": "accent",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Advocates in Parklands, Nairobi",
+          "title": "For expertise. For tenacity. For results.",
+          "text": "An established Kenyan law firm advising multinationals, private equity firms, banks, government, institutional investors and private clients.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "pin",
+              "text": "Parklands, Nairobi"
+            },
+            {
+              "icon": "briefcase",
+              "text": "Corporate and commercial"
+            }
+          ],
+          "primary": {
+            "label": "Book a consultation",
+            "to": "#contact"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "big",
+        "bg": "accent",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Corporate and capital markets",
+            "Technology and IP",
+            "Litigation and ADR"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "About Mwale & Company",
+          "body": "Mwale & Company Advocates is a law firm in Parklands, Nairobi, led by two partners who are advocates of the High Court of Kenya, with a support team of eight.\n\nWe work in small teams, so you deal with people who know your matter. We care about detail, prompt answers, integrity and practical advice.",
+          "list_title": "Our clients",
+          "list": [
+            "Multinationals",
+            "Private equity firms",
+            "Banks and institutional investors",
+            "Government",
+            "High net worth individuals"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "practice",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Practice areas",
+        "props": {
+          "title": "Practice areas",
+          "intro": "",
+          "items": [
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Intellectual property and ICT",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Real estate and conveyancing",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "scale",
+              "image": "",
+              "name": "Litigation and ADR",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "chart",
+              "image": "",
+              "name": "Corporate finance and capital markets",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Corporate and commercial law",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Competition and antitrust",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Employment and labour relations",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Family and succession",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "Energy and environment",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Insurance, regulatory and tax",
+              "text": "",
+              "price": ""
+            }
+          ],
+          "kicker": "How we help"
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "split",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Contact",
+          "title": "Speak to an advocate",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

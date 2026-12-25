@@ -1,0 +1,248 @@
+{
+  "name": "Elsa's Homestay",
+  "country": "IN",
+  "design": "elsas-homestay",
+  "address": "elsas-homestay",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "modern",
+      "font": "",
+      "header": "bar",
+      "corners": "soft",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Homestay in Alleppey, the Venice of the East",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Phone",
+          "display": "+91 98460 45386",
+          "e164": "+919846045386",
+          "whatsapp": false
+        },
+        {
+          "label": "Phone",
+          "display": "+91 94465 45386",
+          "e164": "+919446545386",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "elsashomestay@gmail.com"
+      ],
+      "locations": [
+        {
+          "name": "Address",
+          "address": "Edayadil House, No. 19/743 B, AVT Colony, Bazar P.O., near Cullen Bridge, Alleppey 688012"
+        }
+      ],
+      "hours": [],
+      "facebook": "",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "Elsa's Homestay | Homestay in Alleppey, the Venice of the East",
+      "seo_description": "A cozy stay in the Kerala backwaters, with home-style Kerala cooking and a warm, personal welcome."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "stacked",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Homestay in Alleppey, the Venice of the East",
+          "title": "The perfect choice for visitors to Alleppey",
+          "text": "A cozy stay in the Kerala backwaters, with home-style Kerala cooking and a warm, personal welcome.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "leaf",
+              "text": "Kerala backwaters"
+            },
+            {
+              "icon": "utensils",
+              "text": "Home-style Kerala food"
+            }
+          ],
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Rooms and services",
+            "to": "#stay"
+          }
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "15+ years of service",
+            "300+ tour packages",
+            "1,100+ guests"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "image-right",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Welcome to Elsa's Homestay",
+          "body": "Elsa and her team have welcomed guests to Alappuzha for more than 15 years. Our rooms look out over the nature around us, and we cook home-style Kerala food with local ingredients.\n\nStaying longer? Ask about our 2 to 7 night packages with Ayurveda treatments and a houseboat cruise.",
+          "list_title": "Packages",
+          "list": [
+            "2 to 7 nights",
+            "Ayurveda treatments",
+            "Houseboat cruise"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "stay",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Your stay",
+        "props": {
+          "title": "Why guests choose us",
+          "intro": "",
+          "items": [
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Beach and backwaters",
+              "text": "Near Cullen Bridge, close to Alleppey Beach and the backwater cruises.",
+              "price": ""
+            },
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Comfortable rooms",
+              "text": "Spacious rooms with views of nature.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Kerala home cooking",
+              "text": "Made with local ingredients.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Ayurveda packages",
+              "text": "Treatments with 2 to 7 night stays.",
+              "price": ""
+            },
+            {
+              "icon": "wave",
+              "image": "",
+              "name": "Houseboat cruise",
+              "text": "A night or a day on a traditional kettuvallam.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Garden and birds",
+              "text": "Relax in the garden, or go bird watching.",
+              "price": ""
+            }
+          ],
+          "kicker": "Stay with us"
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "How long are the tour packages?",
+              "answer": "From 2 to 7 nights, with Ayurveda treatments and a houseboat cruise."
+            },
+            {
+              "question": "Can you help us plan day trips?",
+              "answer": "Yes, tell us what you like and we'll help you plan."
+            },
+            {
+              "question": "Where are you?",
+              "answer": "Edayadil House in AVT Colony, near Cullen Bridge in Alleppey."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "split",
+        "bg": "accent",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Ready to book?",
+          "text": "Contact us with your dates to check availability and book.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Bookings",
+          "title": "Book your stay",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

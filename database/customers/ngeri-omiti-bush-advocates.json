@@ -1,0 +1,289 @@
+{
+  "name": "Ngeri Omiti & Bush Advocates",
+  "country": "KE",
+  "design": "ngeri-omiti-bush-advocates",
+  "address": "ngeri-omiti-bush-advocates",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "elegant",
+      "font": "",
+      "header": "center",
+      "corners": "square",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Full-service law firm in Upper Hill, Nairobi",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Office",
+          "display": "+254 720 516 612",
+          "e164": "+254720516612",
+          "whatsapp": false
+        },
+        {
+          "label": "Office",
+          "display": "+254 755 775 765",
+          "e164": "+254755775765",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "info@nobadvocates.co.ke"
+      ],
+      "locations": [
+        {
+          "name": "Office",
+          "address": "Shelter Afrique Centre, Wing A, 2nd Floor, Longonot Road, Upper Hill, Nairobi"
+        }
+      ],
+      "hours": [],
+      "facebook": "",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "Ngeri Omiti & Bush Advocates | Upper Hill, Nairobi",
+      "seo_description": "A dynamic team of experienced, dedicated advocates who are passionate about the law and committed to making a difference for clients."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "banner",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Full-service law firm in Upper Hill, Nairobi",
+          "title": "The law firm of choice for quality work",
+          "text": "A dynamic team of experienced, dedicated advocates who are passionate about the law and committed to making a difference for clients.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "pin",
+              "text": "Shelter Afrique Centre"
+            },
+            {
+              "icon": "scale",
+              "text": "Full-service firm"
+            }
+          ],
+          "primary": {
+            "label": "Book a consultation",
+            "to": "#contact"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "practice",
+        "type": "cards",
+        "variant": "list",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "Practice areas",
+        "props": {
+          "title": "Practice areas",
+          "intro": "",
+          "items": [
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Corporate and commercial",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "scale",
+              "image": "",
+              "name": "Dispute resolution",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Media, technology and IP",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Real estate, banking and finance",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Policy and legislative drafting",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Employment and labour relations",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Family law",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Energy, natural resources and climate change",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Regional integration",
+              "text": "",
+              "price": ""
+            }
+          ],
+          "kicker": "How we help"
+        }
+      },
+      {
+        "id": "people",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "People",
+        "props": {
+          "kicker": "People",
+          "intro": "",
+          "title": "Our team",
+          "items": [
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Tom Ngeri",
+              "text": "Conveyancing",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Herman Omiti",
+              "text": "Partner. LL.B., Moi University",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Collins Bush Wanjala",
+              "text": "Advises companies and other clients",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Catherine Wanja Kamau",
+              "text": "Senior Associate, Head of Real Estate, Banking and Finance",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Martha Gichuki",
+              "text": "Associate, Family Law",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Job Musembi Titus",
+              "text": "Associate, Employment and Labour Relations",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "values",
+        "type": "text",
+        "variant": "narrow",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Values",
+        "props": {
+          "kicker": "What we stand for",
+          "title": "Our mission and values",
+          "body": "Our mission is to provide legal solutions that are innovative, practical, precise and diligent.\n\n• Godliness and integrity\n• Excellence and quality\n• Expeditiousness and keenness\n• Flexibility and innovation\n• Unity and fairness"
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Full-service law firm",
+            "Experienced advocates",
+            "Upper Hill, Nairobi"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "text",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "About Ngeri, Omiti & Bush",
+          "body": "Ngeri, Omiti & Bush Advocates LLP is a full-service law firm based in Nairobi.\n\nOur team of experienced, dedicated advocates and support staff is passionate about the legal profession and committed to making a difference for our clients.",
+          "list_title": "",
+          "list": [],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "centered",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Contact",
+          "title": "Speak to an advocate",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

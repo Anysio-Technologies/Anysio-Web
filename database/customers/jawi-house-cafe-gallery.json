@@ -1,0 +1,290 @@
+{
+  "name": "Jawi House Cafe Gallery",
+  "country": "MY",
+  "design": "jawi-house-cafe-gallery",
+  "address": "jawi-house-cafe-gallery",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "elegant",
+      "font": "",
+      "header": "center",
+      "corners": "square",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Jawi Peranakan cuisine in George Town, Penang",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Reservations",
+          "display": "+60 4-261 3680",
+          "e164": "+6042613680",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "reservation@jawihouse.com"
+      ],
+      "locations": [
+        {
+          "name": "Restaurant",
+          "address": "85 Lebuh Armenian, George Town, Penang"
+        }
+      ],
+      "hours": [
+        {
+          "days": "Wednesday to Monday",
+          "time": "11:00 am to 9:30 pm"
+        },
+        {
+          "days": "Tuesday",
+          "time": "Closed"
+        }
+      ],
+      "facebook": "https://www.facebook.com/jawihouse",
+      "instagram": "https://www.instagram.com/jawihouse",
+      "float_button": "call",
+      "seo_title": "Jawi House Cafe Gallery | George Town, Penang",
+      "seo_description": "Heritage Jawi Peranakan cooking from the Karim family, six generations in George Town, made modern with local, sustainable ingredients."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "center",
+        "bg": "dark",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Jawi Peranakan cuisine in George Town, Penang",
+          "title": "Simply unforgettable. Food for feasting.",
+          "text": "Heritage Jawi Peranakan cooking from the Karim family, six generations in George Town, made modern with local, sustainable ingredients.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "pin",
+              "text": "85 Lebuh Armenian"
+            },
+            {
+              "icon": "clock",
+              "text": "Closed Tuesdays"
+            }
+          ],
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Opening hours",
+            "to": "#contact"
+          }
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Heritage Jawi Peranakan cuisine",
+            "Chef Nurilkarim",
+            "Local, sustainable ingredients"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Six generations of Jawi Peranakan cooking",
+          "body": "Jawi House was established by the Karim family, of Punjabi-Jawi Peranakan ancestry going back six generations in George Town. Four generations of women created the cuisine we serve.\n\nThe Malays call Jawi Peranakan cooking 'food for feasting'. Chef Nurilkarim develops it into modern fine dining, using local and sustainable ingredients from Malaysia's equatorial gardens and rainforests.",
+          "list_title": "Our kitchen",
+          "list": [
+            "Jawi Peranakan heritage recipes",
+            "Fresh local ingredients",
+            "Balanced flavours",
+            "Local and sustainable sourcing"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "menu",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "Menu",
+        "props": {
+          "title": "From our kitchen",
+          "intro": "A few favourites. Ask us for the full menu.",
+          "items": [
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Prawn biryani",
+              "text": "Grilled prawns with basmati biryani and sides",
+              "price": "RM 42"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Mutton biryani",
+              "text": "Spiced lamb biryani with sides",
+              "price": "RM 38"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Jawi bamieh",
+              "text": "Lamb, tomato, okra and Peranakan herbs, with Benggali bread",
+              "price": "RM 31"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Chicken biryani",
+              "text": "Spiced chicken biryani with sides",
+              "price": "RM 28"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Jackfruit biryani",
+              "text": "Green jackfruit in yogurt masala, vegetarian",
+              "price": "RM 25"
+            },
+            {
+              "icon": "fish",
+              "image": "",
+              "name": "Jawi laksa lemak",
+              "text": "Tuna and mackerel in coconut and spice broth",
+              "price": "RM 24"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Beef rendang",
+              "text": "Coconut, lemongrass and chili",
+              "price": "RM 20"
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Lemuni rice",
+              "text": "With lemuni leaves and blue telang flowers",
+              "price": "RM 10"
+            }
+          ],
+          "kicker": "Food"
+        }
+      },
+      {
+        "id": "starters",
+        "type": "cards",
+        "variant": "list",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "Starters and sweets",
+        "props": {
+          "kicker": "Also on the menu",
+          "title": "Starters, desserts and drinks",
+          "intro": "",
+          "items": [
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Roti surai",
+              "text": "Lacy pancake with chicken and potato curry",
+              "price": "RM 16"
+            },
+            {
+              "icon": "fish",
+              "image": "",
+              "name": "Cucur udang",
+              "text": "Crispy prawn and vegetable fritters with peanut sauce",
+              "price": "RM 20"
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Kerabu mangga",
+              "text": "Green mango salad with dried shrimp and peanuts",
+              "price": "RM 20"
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Sago pudding",
+              "text": "Coconut milk and palm sugar",
+              "price": "RM 8"
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Colonial lemon tart",
+              "text": "",
+              "price": "RM 15"
+            },
+            {
+              "icon": "coffee",
+              "image": "",
+              "name": "Penang nutmeg",
+              "text": "Nutmeg drink with honey and lime",
+              "price": "RM 12"
+            },
+            {
+              "icon": "coffee",
+              "image": "",
+              "name": "Arabian sherbet",
+              "text": "Spiced rose drink with milk",
+              "price": "RM 12"
+            },
+            {
+              "icon": "coffee",
+              "image": "",
+              "name": "Teh tarik",
+              "text": "",
+              "price": "RM 10"
+            }
+          ]
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "centered",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Visit us",
+          "title": "Reserve a table",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

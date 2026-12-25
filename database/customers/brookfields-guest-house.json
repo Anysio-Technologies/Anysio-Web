@@ -1,0 +1,315 @@
+{
+  "name": "Brookfields Guest House",
+  "country": "GB",
+  "design": "brookfields-guest-house",
+  "address": "brookfields-guest-house",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "soft",
+      "font": "",
+      "header": "center",
+      "corners": "round",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Bed and breakfast in Church Stretton, Shropshire",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Phone",
+          "display": "01694 722314",
+          "e164": "+441694722314",
+          "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "07733 028861",
+          "e164": "+447733028861",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "info@churchstretton-guesthouse.co.uk"
+      ],
+      "locations": [
+        {
+          "name": "Address",
+          "address": "Brookfields Guest House, Watling Street North, Church Stretton, Shropshire SY6 7AR"
+        }
+      ],
+      "hours": [],
+      "facebook": "",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "Brookfields Guest House | Church Stretton, Shropshire",
+      "seo_description": "Quality bed and breakfast in a friendly, relaxing home, set in spacious grounds a five-minute walk from the centre of Church Stretton."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "stacked",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Bed and breakfast in Church Stretton, Shropshire",
+          "title": "An Edwardian guest house with views of the Long Mynd",
+          "text": "Quality bed and breakfast in a friendly, relaxing home, set in spacious grounds a five-minute walk from the centre of Church Stretton.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "award",
+              "text": "ETC 5 Star Silver Award"
+            },
+            {
+              "icon": "bed",
+              "text": "Seven bedrooms"
+            }
+          ],
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Rooms and services",
+            "to": "#stay"
+          }
+        }
+      },
+      {
+        "id": "stay",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "Your stay",
+        "props": {
+          "title": "Rooms and comforts",
+          "intro": "Seven rooms, each with an en-suite or its own private bathroom.",
+          "items": [
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Five double rooms",
+              "text": "Four en-suite and one with its own bathroom. One is on the ground floor.",
+              "price": ""
+            },
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Twin and single",
+              "text": "An en-suite twin, and a single with a private shower room across the landing.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Breakfast",
+              "text": "Full English or something lighter, with local produce where we can. Special diets catered for.",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "In your room",
+              "text": "TV, tea and coffee, radio alarm, hairdryer, shaver point and toiletries.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Garden and lounge",
+              "text": "A large garden to sit in, and a lounge with walking and cycling guides to borrow.",
+              "price": ""
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Walkers and cyclists",
+              "text": "A drying room, secure bike storage and packed lunches on request.",
+              "price": ""
+            }
+          ],
+          "kicker": "Stay with us"
+        }
+      },
+      {
+        "id": "rates",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "Rates",
+        "props": {
+          "kicker": "Prices",
+          "title": "Room rates",
+          "intro": "Per room, per night, with breakfast. The first price is for 1 to 3 nights, the second for 4 nights or more.",
+          "items": [
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Luxury double en-suite",
+              "text": "One person: £60 / £55",
+              "price": "£80 / £75"
+            },
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Double en-suite",
+              "text": "One person: £55 / £50",
+              "price": "£75 / £70"
+            },
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Twin en-suite",
+              "text": "One person: £55 / £50",
+              "price": "£80 / £75"
+            },
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Double with private bathroom",
+              "text": "One person: £50 / £45",
+              "price": "£70 / £65"
+            },
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Single with private shower room",
+              "text": "",
+              "price": "£45 / £40"
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Extra bed",
+              "text": "Adult £30, child under 12 £20, per night",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Panoramic views of the Long Mynd",
+            "Five-minute walk to town and station",
+            "Free station pick-up"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "image-left",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Welcome from James and Julie",
+          "body": "Brookfields is an Edwardian guest house in Church Stretton, run by James and Julie Evans. It stands in spacious grounds with panoramic views of the Long Mynd hills.\n\nWe're in a quiet residential area, about five minutes' walk from the town's shops, pubs and cafés, the golf course and the railway station. Arriving by train? We're happy to collect you and your luggage from the station.",
+          "list_title": "Good to know",
+          "list": [
+            "ETC 5 Star Silver Award",
+            "Quiet residential location",
+            "Station pick-up for guests and luggage",
+            "Five minutes' walk to town"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "Is there parking?",
+              "answer": "Yes, there is plenty of off-street parking."
+            },
+            {
+              "question": "Can we bring children?",
+              "answer": "Children are welcome. Ask us about the cot and highchair when you book."
+            },
+            {
+              "question": "Do you take pets?",
+              "answer": "Sorry, no pets, but guide dogs are welcome."
+            },
+            {
+              "question": "Can groups eat in the evening?",
+              "answer": "Yes. We cook a three-course meal for groups by arrangement, at £27.50 a person. You can bring your own wine and there is no corkage charge."
+            },
+            {
+              "question": "How do I find you by car?",
+              "answer": "From the A49, at the Church Stretton traffic lights turn left if you come from Shrewsbury or right if you come from Ludlow. Take the first left into Watling Street North. We are about 50 metres along on the left."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "boxed",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Ready to book?",
+          "text": "Contact us with your dates to check availability and book.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Bookings",
+          "title": "Book your stay",
+          "intro": "Call or email us to check availability.",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

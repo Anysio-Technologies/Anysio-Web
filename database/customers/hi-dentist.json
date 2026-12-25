@@ -1,0 +1,324 @@
+{
+  "name": "Hi-Dentist",
+  "country": "MY",
+  "design": "hi-dentist",
+  "address": "hi-dentist",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "modern",
+      "font": "",
+      "header": "dark",
+      "corners": "soft",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Family dental clinic in Alam Damai, Cheras",
+      "logo": "",
+      "phones": [
+        {
+          "label": "WhatsApp",
+          "display": "+60 18-239 6678",
+          "e164": "+60182396678",
+          "whatsapp": true
+        }
+      ],
+      "emails": [
+        "klinikpergigianhidentist@gmail.com"
+      ],
+      "locations": [
+        {
+          "name": "Clinic",
+          "address": "45, Jalan Damai Niaga 1, Alam Damai, 56000 Cheras, Kuala Lumpur"
+        }
+      ],
+      "hours": [
+        {
+          "days": "Monday to Friday",
+          "time": "9:30 am to 1:00 pm, 2:00 pm to 6:30 pm"
+        },
+        {
+          "days": "Saturday",
+          "time": "9:00 am to 1:00 pm, 2:00 pm to 6:00 pm"
+        },
+        {
+          "days": "Sunday",
+          "time": "Closed"
+        },
+        {
+          "days": "Selected public holidays",
+          "time": "9:00 am to 5:00 pm"
+        }
+      ],
+      "facebook": "https://www.facebook.com/klinikpergigianhidentist",
+      "instagram": "https://www.instagram.com/klinik_pergigian_hidentist",
+      "float_button": "whatsapp",
+      "seo_title": "Hi-Dentist | Family dental clinic in Alam Damai, Cheras",
+      "seo_description": "General, children's and specialised dental treatment in a comfortable clinic, with flexible instalment payments."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split-left",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Family dental clinic in Alam Damai, Cheras",
+          "title": "Your smile is our passion",
+          "text": "General, children's and specialised dental treatment in a comfortable clinic, with flexible instalment payments.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "calendar",
+              "text": "Open Monday to Saturday"
+            },
+            {
+              "icon": "heart",
+              "text": "Flexible instalments"
+            }
+          ],
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Treatments",
+            "to": "#treatments"
+          }
+        }
+      },
+      {
+        "id": "treatments",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Treatments",
+        "props": {
+          "title": "Treatments",
+          "intro": "",
+          "items": [
+            {
+              "icon": "tooth",
+              "image": "",
+              "name": "Braces",
+              "text": "Straighten your teeth.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Clear aligners",
+              "text": "Discreet teeth straightening.",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Teeth whitening",
+              "text": "A brighter smile.",
+              "price": ""
+            },
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "Wisdom tooth extraction",
+              "text": "Removal of wisdom teeth.",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "Crowns and bridges",
+              "text": "For damaged or missing teeth.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Dentures",
+              "text": "Complete and partial.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Root canal treatment",
+              "text": "To save a damaged tooth.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Veneers",
+              "text": "Composite or porcelain.",
+              "price": ""
+            },
+            {
+              "icon": "anchor",
+              "image": "",
+              "name": "Dental implants",
+              "text": "To replace missing teeth.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Children's dentistry",
+              "text": "A gentle start for young patients.",
+              "price": ""
+            }
+          ],
+          "kicker": "Treatments"
+        }
+      },
+      {
+        "id": "people",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "People",
+        "props": {
+          "kicker": "People",
+          "intro": "",
+          "title": "Our dentists",
+          "items": [
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Dr. Sriyatasini Rada",
+              "text": "Orthodontics and general dentistry",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Dr. Chan Sze Seng",
+              "text": "Oral and maxillofacial surgery",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Dr. Muhesh Rao A/L Balakrishnan",
+              "text": "General dentistry, oral and maxillofacial surgery",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "General and children's dentistry",
+            "Braces and clear aligners",
+            "Flexible instalments"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "A family dental clinic",
+          "body": "Hi-Dentist is a family dental clinic in Alam Damai, Cheras. Our team of dentists aims to make every visit a positive experience in a comfortable setting.\n\nWe offer general, children's and specialised dental treatments, and you can pay in flexible instalments.",
+          "list_title": "Good to know",
+          "list": [
+            "Children welcome",
+            "Flexible instalment payments",
+            "Open on selected public holidays"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "Can I pay in instalments?",
+              "answer": "Yes, we offer flexible instalment payments."
+            },
+            {
+              "question": "Are you open on public holidays?",
+              "answer": "On selected public holidays, from 9:00 am to 5:00 pm. Please message us first."
+            },
+            {
+              "question": "How do I make an appointment?",
+              "answer": "WhatsApp or call us on 018-239 6678."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "split",
+        "bg": "accent",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Time for a check-up?",
+          "text": "Message us on WhatsApp and we'll find a time that suits you.",
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Appointments",
+          "title": "Book an appointment",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

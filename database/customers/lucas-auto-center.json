@@ -1,0 +1,265 @@
+{
+  "name": "Lucas Auto Center",
+  "country": "US",
+  "design": "lucas-auto-center",
+  "address": "lucas-auto-center",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "classic",
+      "font": "",
+      "header": "bar",
+      "corners": "round",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Auto repair, car wash and gas in Lakewood, Ohio",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Service",
+          "display": "(216) 521-3017",
+          "e164": "+12165213017",
+          "whatsapp": false
+        },
+        {
+          "label": "Store",
+          "display": "(216) 521-3019",
+          "e164": "+12165213019",
+          "whatsapp": false
+        }
+      ],
+      "emails": [],
+      "locations": [
+        {
+          "name": "Address",
+          "address": "14005 Madison Avenue, Lakewood, OH 44107"
+        }
+      ],
+      "hours": [
+        {
+          "days": "Monday to Saturday",
+          "time": "6:30 to 8:00"
+        },
+        {
+          "days": "Sunday",
+          "time": "8:00 to 7:00"
+        }
+      ],
+      "facebook": "https://www.facebook.com/lucasautocenter",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "Lucas Auto Center | Auto repair, car wash and gas in Lakewood, Ohio",
+      "seo_description": "Auto repair and tires, a soft-touch drive-through car wash, and a convenience store with gas, all on Madison Avenue."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split-left",
+        "bg": "primary",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Auto repair, car wash and gas in Lakewood, Ohio",
+          "title": "Family owned since 1975",
+          "text": "Auto repair and tires, a soft-touch drive-through car wash, and a convenience store with gas, all on Madison Avenue.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "pin",
+              "text": "14005 Madison Avenue"
+            },
+            {
+              "icon": "clock",
+              "text": "Open 7 days"
+            }
+          ],
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Our services",
+            "to": "#services"
+          }
+        }
+      },
+      {
+        "id": "services",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Services",
+        "props": {
+          "title": "Services",
+          "intro": "",
+          "items": [
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Tires",
+              "text": "Firestone and other major brands, with a road hazard warranty and a 90-day Firestone \"buy and try\" guarantee.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "Tire care",
+              "text": "Rotation, balancing, repairs, alignment and TPMS service.",
+              "price": ""
+            },
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "Maintenance",
+              "text": "Oil changes, brakes, belts, hoses, filters, fluids, timing belts and A/C checks.",
+              "price": ""
+            },
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "Engine repair",
+              "text": "Preventive care and repairs.",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "Car wash",
+              "text": "Soft-touch automated drive-through.",
+              "price": ""
+            },
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "Sunoco gas station",
+              "text": "Fill up while you're here.",
+              "price": ""
+            },
+            {
+              "icon": "coffee",
+              "image": "",
+              "name": "Convenience store",
+              "text": "Groceries, snacks, fresh coffee, lottery and beer.",
+              "price": ""
+            },
+            {
+              "icon": "truck",
+              "image": "",
+              "name": "Towing",
+              "text": "For vehicles we are repairing, during business hours.",
+              "price": ""
+            }
+          ],
+          "kicker": "What we do"
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Family owned since 1975",
+            "Repairs and tires",
+            "Drive-through car wash"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Everything for your car in one stop",
+          "body": "Lucas Auto Center in Lakewood, Ohio has been family owned since 1975.\n\nBring your car in for repairs or tires, run it through the car wash, and fill up with gas and coffee while you're here. Limited service is available evenings, Sundays and most holidays, so call us for details.",
+          "list_title": "",
+          "list": [],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "Can you tow my car?",
+              "answer": "Yes, if you are bringing it in for repair, during business hours."
+            },
+            {
+              "question": "Can you fix a flat?",
+              "answer": "Often, yes: valve stems, punctures and slow leaks, when a repair is possible."
+            },
+            {
+              "question": "Are you open in the evening and on Sunday?",
+              "answer": "Yes, with limited service in the evenings, on Sundays and on most holidays. Call us for details."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "band",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Need a hand?",
+          "text": "Call us today for friendly advice and a quote.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "",
+            "to": ""
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "split",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Contact",
+          "title": "Visit or call us",
+          "intro": "",
+          "note": "Limited service evenings, Sundays and most holidays. Call for details.",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

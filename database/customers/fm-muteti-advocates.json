@@ -1,0 +1,310 @@
+{
+  "name": "F.M. Muteti & Co Advocates",
+  "country": "KE",
+  "design": "fm-muteti-advocates",
+  "address": "fm-muteti-advocates",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "elegant",
+      "font": "",
+      "header": "center",
+      "corners": "square",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Advocates in Nairobi and Mombasa",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Nairobi",
+          "display": "+254 769 554 444",
+          "e164": "+254769554444",
+          "whatsapp": false
+        },
+        {
+          "label": "Nairobi",
+          "display": "+254 117 333 222",
+          "e164": "+254117333222",
+          "whatsapp": false
+        },
+        {
+          "label": "Mombasa",
+          "display": "+254 790 008 888",
+          "e164": "+254790008888",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "admin@fmlawadvocates.co.ke",
+        "legal@fmlawadvocates.co.ke",
+        "mombasa@fmlawadvocates.co.ke"
+      ],
+      "locations": [
+        {
+          "name": "Nairobi office",
+          "address": "Embassy House, 3rd Floor, Suite 305, Harambee Avenue, Nairobi"
+        },
+        {
+          "name": "Mombasa office",
+          "address": "TSS Tower, 7th Floor, FM Law Chambers, Nkrumah Road, Mombasa CBD"
+        }
+      ],
+      "hours": [],
+      "facebook": "https://www.facebook.com/FMLawAdvocates",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "F.M. Muteti & Co Advocates | Advocates in Nairobi and Mombasa",
+      "seo_description": "High-quality, cost-effective legal services from LSK-registered advocates in Nairobi and Mombasa, with over 30 years of combined experience."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split-left",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Advocates in Nairobi and Mombasa",
+          "title": "Full legal support, including for Chinese-speaking clients",
+          "text": "High-quality, cost-effective legal services from LSK-registered advocates in Nairobi and Mombasa, with over 30 years of combined experience.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "pin",
+              "text": "Nairobi and Mombasa"
+            },
+            {
+              "icon": "award",
+              "text": "30+ years' combined experience"
+            }
+          ],
+          "primary": {
+            "label": "Book a consultation",
+            "to": "#contact"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "text",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "A client-centred law firm",
+          "body": "F.M. Muteti & Company Advocates is a law firm with LSK-registered advocates in Nairobi and Mombasa.\n\nOur team has over 30 years of combined legal experience. We aim to provide high-quality, cost-effective legal services with a client-centred approach, including full support for Chinese-speaking clients.",
+          "list_title": "Offices",
+          "list": [
+            "Nairobi: Embassy House, Harambee Avenue",
+            "Mombasa: TSS Tower, Nkrumah Road"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "practice",
+        "type": "cards",
+        "variant": "list",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "Practice areas",
+        "props": {
+          "title": "Practice areas",
+          "intro": "",
+          "items": [
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Corporate law",
+              "text": "Corporate counsel for local and international companies.",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Property law",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Immigration law",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Employment law",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Family law",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "scale",
+              "image": "",
+              "name": "Civil litigation",
+              "text": "Civil disputes and court representation.",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Criminal cases",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Due diligence and compliance",
+              "text": "Advisory and transactional work.",
+              "price": ""
+            }
+          ],
+          "kicker": "How we help"
+        }
+      },
+      {
+        "id": "people",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "People",
+        "props": {
+          "kicker": "People",
+          "intro": "",
+          "title": "Who leads our work",
+          "items": [
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Festus Muteti",
+              "text": "Principal Attorney and Head of Legal Services",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Njuguna Mungai",
+              "text": "Quality Assurance and Client Care",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Josphat Mutua",
+              "text": "Litigation and Departmental Affairs",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Collins Mitugo",
+              "text": "Advisory and Transactional Departments",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Jeff Stephen Orao",
+              "text": "Head of the Mombasa Office",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Mophine Odiwuor",
+              "text": "Acting Head of Diaspora and Global Client Services",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "LSK-registered advocates",
+            "Support for Chinese-speaking clients",
+            "Cost-effective"
+          ]
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "Do I need an appointment?",
+              "answer": "No, you can walk in to our offices."
+            },
+            {
+              "question": "Do you help clients living abroad?",
+              "answer": "Yes, we have a desk for diaspora and global clients."
+            },
+            {
+              "question": "Can you help in Chinese?",
+              "answer": "Yes, we give full legal support to Chinese-speaking clients."
+            }
+          ]
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "centered",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Contact",
+          "title": "Book a consultation",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

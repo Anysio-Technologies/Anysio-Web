@@ -1,0 +1,307 @@
+{
+  "name": "Corona Schools",
+  "country": "NG",
+  "design": "corona-schools",
+  "address": "corona-schools",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "soft",
+      "font": "",
+      "header": "bar",
+      "corners": "round",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Corona Schools Trust Council · Lagos and Ogun",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Central office",
+          "display": "+234 903 111 0555",
+          "e164": "+2349031110555",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "info@coronaschools.org"
+      ],
+      "locations": [
+        {
+          "name": "Central office",
+          "address": "72 Raymond Njoku Street, Ikoyi, Lagos"
+        }
+      ],
+      "hours": [],
+      "facebook": "https://www.facebook.com/coronastc",
+      "instagram": "https://www.instagram.com/coronaschoolstrustcouncil",
+      "float_button": "call",
+      "seo_title": "Corona Schools | Corona Schools Trust Council · Lagos and Ogun",
+      "seo_description": "World-class education, strong moral and ethical values, and preparation for lifelong learning, service and fulfilment, for over 70 years."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Corona Schools Trust Council · Lagos and Ogun",
+          "title": "Recognised among the best schools in Nigeria",
+          "text": "World-class education, strong moral and ethical values, and preparation for lifelong learning, service and fulfilment, for over 70 years.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "award",
+              "text": "70+ years"
+            },
+            {
+              "icon": "users",
+              "text": "35,000+ students"
+            }
+          ],
+          "primary": {
+            "label": "Admissions enquiry",
+            "to": "#contact"
+          },
+          "secondary": {
+            "label": "Our programmes",
+            "to": "#programmes"
+          }
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "About Corona Schools",
+          "body": "Corona Schools Trust Council builds world-class schools across Lagos and Ogun State. Our mission is to provide world-class education, instil high moral and ethical values, and prepare students for lifelong learning, service and fulfilment.\n\nOur vision is to be Nigeria's leading educational institution. Over more than 70 years, our 8 schools have taught over 35,000 students.",
+          "list_title": "Our schools",
+          "list": [
+            "8 schools in Lagos and Ogun",
+            "Nursery, primary and secondary",
+            "Corona Secondary School Agbara is NEASC accredited"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "programmes",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "Programmes",
+        "props": {
+          "title": "Curriculum",
+          "intro": "",
+          "items": [
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Nursery",
+              "text": "The Montessori method.",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Primary",
+              "text": "Nigerian and international curricula, aligned with the International Primary Curriculum (IPC).",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "Secondary",
+              "text": "Nigerian and British curricula. Our school in Agbara is accredited by NEASC.",
+              "price": ""
+            },
+            {
+              "icon": "music",
+              "image": "",
+              "name": "Co-curricular",
+              "text": "Sports, arts, languages, STEAM, debating, Model UN and rugby.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "Technology",
+              "text": "A Microsoft Showcase school, with a tech hub at our Lekki campus.",
+              "price": ""
+            }
+          ],
+          "kicker": "Learning"
+        }
+      },
+      {
+        "id": "schools",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "Our schools",
+        "props": {
+          "kicker": "Lagos and Ogun",
+          "title": "Our eight schools",
+          "intro": "",
+          "items": [
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Corona Day Nursery School, Ikoyi",
+              "text": "Early years",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Corona School, Ikoyi",
+              "text": "Primary",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Corona School, Gbagada",
+              "text": "Early years to primary",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Corona School, Lekki (Abijo)",
+              "text": "Early years to primary",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Corona School, Victoria Island",
+              "text": "Early years to primary",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "Corona Secondary School, Agbara",
+              "text": "Ogun State",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "Corona Day Secondary School, Lekki (Abijo)",
+              "text": "Secondary",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "Corona Secondary School, Gbagada",
+              "text": "Secondary",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Over 70 years",
+            "8 schools",
+            "35,000+ students"
+          ]
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Admissions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Admissions",
+          "items": [
+            {
+              "question": "When can my child join?",
+              "answer": "We admit children to all classes throughout the year."
+            },
+            {
+              "question": "Is there an entrance exam?",
+              "answer": "Yes, for Years 7 to 11, for day and boarding places."
+            },
+            {
+              "question": "How do I apply?",
+              "answer": "Choose a school, then ask for an admission form. Email info@coronaschools.org and we reply within one or two working days."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "boxed",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Come and visit us",
+          "text": "See our classrooms and meet our teachers. Call or email to arrange a visit.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Admissions",
+          "title": "Admissions enquiries",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "name": "Villieria Radiators",
+  "country": "ZA",
+  "design": "villieria-radiators",
+  "address": "villieria-radiators",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "classic",
+      "font": "",
+      "header": "center",
+      "corners": "round",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Radiator and vehicle cooling specialists, Pretoria",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Office",
+          "display": "012 327 1734",
+          "e164": "+27123271734",
+          "whatsapp": false
+        },
+        {
+          "label": "Louis",
+          "display": "082 551 1775",
+          "e164": "+27825511775",
+          "whatsapp": false
+        },
+        {
+          "label": "Martin",
+          "display": "082 561 6546",
+          "e164": "+27825616546",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "info@vilrad.co.za"
+      ],
+      "locations": [
+        {
+          "name": "Address",
+          "address": "296 Soutter Street, Pretoria West"
+        }
+      ],
+      "hours": [],
+      "facebook": "",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "Villieria Radiators | Pretoria West",
+      "seo_description": "44 years of cleaning, repairing and supplying radiators and coolers for domestic, commercial and earth-moving vehicles."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "banner",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Radiator and vehicle cooling specialists, Pretoria",
+          "title": "Your one point of supply for all your vehicle cooling needs",
+          "text": "44 years of cleaning, repairing and supplying radiators and coolers for domestic, commercial and earth-moving vehicles.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "award",
+              "text": "44 years in the industry"
+            },
+            {
+              "icon": "truck",
+              "text": "Collection and delivery"
+            }
+          ],
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Our services",
+            "to": "#services"
+          }
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Vehicle cooling, done properly",
+          "body": "Villieria Radiators has been in the vehicle cooling industry for 44 years. We clean, repair and supply radiators, condensers, intercoolers, oil coolers and fuel tanks for domestic, commercial and earth-moving clients.\n\nWe also repair and maintain genset radiators and intercoolers of any make or model, and we collect and deliver in Gauteng and North West.",
+          "list_title": "Who we work for",
+          "list": [
+            "Domestic vehicles",
+            "Commercial fleets",
+            "Earth-moving equipment",
+            "Generator sets"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "services",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Services",
+        "props": {
+          "title": "What we do",
+          "intro": "",
+          "items": [
+            {
+              "icon": "truck",
+              "image": "",
+              "name": "Supply and fitment",
+              "text": "New and second-hand radiators, oil coolers, intercoolers, condensers and condenser fans.",
+              "price": ""
+            },
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "Reconditioning",
+              "text": "Copper and aluminium radiators, oil coolers and intercoolers, including recoring.",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "Clean and repair",
+              "text": "Radiators, oil coolers, intercoolers and steel or aluminium fuel tanks.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "Gensets",
+              "text": "Radiator and intercooler repair and maintenance for any make or model.",
+              "price": ""
+            },
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "Soldering and welding",
+              "text": "Soldering and wire welding in our workshop.",
+              "price": ""
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Collection and delivery",
+              "text": "In Gauteng and North West.",
+              "price": ""
+            }
+          ],
+          "kicker": "What we do"
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "44 years in vehicle cooling",
+            "Any make or model",
+            "Collect and deliver in Gauteng and North West"
+          ]
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "Who do you work for?",
+              "answer": "Workshops, panel beaters, logistics companies, emergency generator suppliers and private owners."
+            },
+            {
+              "question": "Do you collect and deliver?",
+              "answer": "Yes, in Gauteng and North West."
+            },
+            {
+              "question": "Do you supply new radiators?",
+              "answer": "Yes, for all makes, including commercial and industrial vehicles."
+            },
+            {
+              "question": "Can you repair my fuel tank?",
+              "answer": "Yes, we clean and repair steel and aluminium tanks."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "band",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Need a hand?",
+          "text": "Call us today for friendly advice and a quote.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "split",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Contact",
+          "title": "Get a quote",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

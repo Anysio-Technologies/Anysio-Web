@@ -1,0 +1,257 @@
+{
+  "name": "Chatfield & Co",
+  "country": "NZ",
+  "design": "chatfield-and-co",
+  "address": "chatfield-and-co",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "classic",
+      "font": "",
+      "header": "bar",
+      "corners": "round",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Chartered accountants in Auckland and Pukekohe",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Auckland",
+          "display": "09 303 2200",
+          "e164": "+6493032200",
+          "whatsapp": false
+        },
+        {
+          "label": "Pukekohe",
+          "display": "09 238 8077",
+          "e164": "+6492388077",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "office@chatfield.co.nz"
+      ],
+      "locations": [
+        {
+          "name": "Auckland office",
+          "address": "Level 7, 57 Symonds Street, Auckland"
+        },
+        {
+          "name": "Pukekohe office",
+          "address": "3/233 Manukau Road, Pukekohe"
+        }
+      ],
+      "hours": [
+        {
+          "days": "Monday to Friday",
+          "time": "8:30 am to 5:00 pm"
+        },
+        {
+          "days": "Saturday and Sunday",
+          "time": "Closed"
+        }
+      ],
+      "facebook": "",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "Chatfield & Co | Chartered accountants in Auckland and Pukekohe",
+      "seo_description": "Accounting, tax, business advisory and audit for small and medium businesses and individuals across New Zealand since 1964."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split-left",
+        "bg": "primary",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Chartered accountants in Auckland and Pukekohe",
+          "title": "We know business, and we care",
+          "text": "Accounting, tax, business advisory and audit for small and medium businesses and individuals across New Zealand since 1964.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "award",
+              "text": "Since 1964"
+            },
+            {
+              "icon": "pin",
+              "text": "Auckland and Pukekohe"
+            }
+          ],
+          "primary": {
+            "label": "Book a consultation",
+            "to": "#contact"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "practice",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Services",
+        "props": {
+          "title": "Services",
+          "intro": "",
+          "items": [
+            {
+              "icon": "chart",
+              "image": "",
+              "name": "Accounting",
+              "text": "Financial statements, bookkeeping, cashflow forecasting and budgeting.",
+              "price": ""
+            },
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Tax",
+              "text": "Personal and company returns, GST, PAYE and FBT, and help with IRD audits and disputes.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Business advisory",
+              "text": "Buying and selling, business planning and valuations.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Audit",
+              "text": "Including real estate agent audits for the Real Estate Act.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Farm accounting",
+              "text": "For rural and farming clients.",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Trusts and estates",
+              "text": "Trust management, asset protection, estate and succession planning.",
+              "price": ""
+            },
+            {
+              "icon": "scale",
+              "image": "",
+              "name": "Forensic accounting",
+              "text": "And due diligence.",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Company secretarial",
+              "text": "Regulatory and administration support.",
+              "price": ""
+            }
+          ],
+          "kicker": "How we help"
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Chartered accountants",
+            "Serving New Zealand since 1964",
+            "Farm accounting specialists"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Personal, one-on-one service",
+          "body": "Chatfield & Co is a chartered accountancy firm with offices in Auckland and Pukekohe. We've served small and medium businesses and individuals across New Zealand since 1964.\n\nWhatever the job, you get personal, one-on-one service.",
+          "list_title": "Our offices",
+          "list": [
+            "Auckland: Level 7, 57 Symonds Street",
+            "Pukekohe: 3/233 Manukau Road"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "Is the first meeting free?",
+              "answer": "Yes, the initial consultation is free."
+            },
+            {
+              "question": "Who do you work with?",
+              "answer": "Small and medium businesses, individuals, trusts, farms and real estate agencies."
+            },
+            {
+              "question": "Where can we meet?",
+              "answer": "At our offices in central Auckland and Pukekohe."
+            },
+            {
+              "question": "Do you speak other languages?",
+              "answer": "Yes, our team is multilingual."
+            }
+          ]
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "split",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Contact",
+          "title": "Talk to an accountant",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

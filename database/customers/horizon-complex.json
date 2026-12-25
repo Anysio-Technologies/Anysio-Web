@@ -1,0 +1,194 @@
+{
+  "name": "Horizon Complex",
+  "country": "MT",
+  "design": "horizon-complex",
+  "address": "horizon-complex",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "bold",
+      "font": "",
+      "header": "dark",
+      "corners": "square",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Apartments and restaurant in Gozo, Malta",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Phone",
+          "display": "+356 2156 3685",
+          "e164": "+35621563685",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "info@horizongozo.com"
+      ],
+      "locations": [
+        {
+          "name": "Address",
+          "address": "Il-Qolla l-Bajda Street, Qbajjar, Marsalforn, Gozo, Malta"
+        }
+      ],
+      "hours": [],
+      "facebook": "",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "Horizon Complex | Hotel and restaurant in Gozo, Malta",
+      "seo_description": "Self-catering apartments with sea views, and a restaurant by the water in Qbajjar, near Marsalforn."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "banner",
+        "bg": "primary",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Apartments and restaurant in Gozo, Malta",
+          "title": "Stay and dine at Horizon, Gozo",
+          "text": "Self-catering apartments with sea views, and a restaurant by the water in Qbajjar, near Marsalforn.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "wave",
+              "text": "Close to the beach"
+            },
+            {
+              "icon": "home",
+              "text": "Sea-view apartments"
+            },
+            {
+              "icon": "utensils",
+              "text": "Restaurant"
+            }
+          ],
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Rooms and services",
+            "to": "#stay"
+          }
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "text",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Welcome to Horizon Complex",
+          "body": "Horizon Complex is in Qbajjar, near Marsalforn on Gozo, Malta's quieter sister island.\n\nStay in an apartment with a balcony looking out to sea, and eat at our restaurant downstairs.",
+          "list_title": "",
+          "list": [],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "stay",
+        "type": "cards",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Your stay",
+        "props": {
+          "title": "At Horizon",
+          "intro": "",
+          "items": [
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Sea-view apartments",
+              "text": "A fully equipped kitchen, a large living and dining area with TV, and a balcony.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Restaurant",
+              "text": "Maltese and Mediterranean dishes, seafood and pizza, with a terrace facing the sea.",
+              "price": ""
+            },
+            {
+              "icon": "wifi",
+              "image": "",
+              "name": "Free Wi-Fi",
+              "text": "In the public areas.",
+              "price": ""
+            }
+          ],
+          "kicker": "Stay with us"
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "big",
+        "bg": "accent",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Sea views",
+            "Fully equipped kitchens",
+            "Mediterranean food"
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "band",
+        "bg": "dark",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Ready to book?",
+          "text": "Contact us with your dates to check availability and book.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Bookings",
+          "title": "Book your stay",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

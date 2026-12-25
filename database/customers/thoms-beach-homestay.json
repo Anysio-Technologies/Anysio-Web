@@ -1,0 +1,285 @@
+{
+  "name": "Thoms Beach Homestay",
+  "country": "IN",
+  "design": "thoms-beach-homestay",
+  "address": "thoms-beach-homestay",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "classic",
+      "font": "",
+      "header": "bar",
+      "corners": "round",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Homestay near Alleppey Beach, Kerala",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Phone",
+          "display": "+91 96562 81423",
+          "e164": "+919656281423",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "thomshomestay@gmail.com"
+      ],
+      "locations": [
+        {
+          "name": "Address",
+          "address": "Cullen Road, near Vijay Beach Park, Sea View Ward, Alleppey, Kerala 688012"
+        }
+      ],
+      "hours": [
+        {
+          "days": "Check-in",
+          "time": "12:00 noon"
+        },
+        {
+          "days": "Check-out",
+          "time": "10:00 am"
+        }
+      ],
+      "facebook": "https://www.facebook.com/thomshomestay",
+      "instagram": "https://www.instagram.com/thomshomestay",
+      "float_button": "call",
+      "seo_title": "Thoms Beach Homestay | Homestay near Alleppey Beach, Kerala",
+      "seo_description": "Our ancestral home near Alleppey Beach, ten minutes from the backwaters, with the privacy and comfort of a boutique hotel."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split-left",
+        "bg": "primary",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Homestay near Alleppey Beach, Kerala",
+          "title": "Stay with a local family in Alleppey",
+          "text": "Our ancestral home near Alleppey Beach, ten minutes from the backwaters, with the privacy and comfort of a boutique hotel.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "wave",
+              "text": "Near Alleppey Beach"
+            },
+            {
+              "icon": "leaf",
+              "text": "10 minutes to the backwaters"
+            }
+          ],
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Rooms and services",
+            "to": "#stay"
+          }
+        }
+      },
+      {
+        "id": "stay",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Your stay",
+        "props": {
+          "title": "Explore the backwaters",
+          "intro": "",
+          "items": [
+            {
+              "name": "Canoe rides",
+              "text": "Paddle through the narrow canals.",
+              "icon": "wave"
+            },
+            {
+              "name": "Shikara boats",
+              "text": "Sightseeing on a traditional covered boat.",
+              "icon": "anchor"
+            },
+            {
+              "name": "Houseboat stays",
+              "text": "Spend a night on the backwaters.",
+              "icon": "home"
+            }
+          ],
+          "kicker": "Stay with us"
+        }
+      },
+      {
+        "id": "rates",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Rates",
+        "props": {
+          "kicker": "Prices",
+          "title": "Rooms and prices",
+          "intro": "Per night. Private rooms have an en-suite shower, TV, Wi-Fi and toiletries.",
+          "items": [
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Deluxe room",
+              "text": "For up to 3 guests, king bed",
+              "price": "₹1,500 · with A/C ₹1,800"
+            },
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Super Deluxe room",
+              "text": "For up to 6 guests, private balcony",
+              "price": "₹2,500 · with A/C ₹2,800"
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Bamboo hut, single bed",
+              "text": "Shared dormitory",
+              "price": "₹400"
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Bamboo hut, double bed",
+              "text": "Shared dormitory",
+              "price": "₹750"
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Bamboo hut, private room",
+              "text": "For 2 guests, private bathroom",
+              "price": "₹1,000"
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Bamboo hut, budget room",
+              "text": "For 3 guests, private bathroom",
+              "price": "₹1,400"
+            }
+          ]
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Family home near the beach",
+            "Backwater trips arranged",
+            "A/C and non-A/C rooms"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "The Valuvuchirakkal family home",
+          "body": "Thoms Beach Homestay is the ancestral home of the Valuvuchirakkal family in Alleppey, close to the beach and about ten minutes from the backwaters.\n\nChoose a private room in the house or a bed in our bamboo huts. Everyone shares the deck with its beach view, the bamboo swing chairs and the common kitchen.",
+          "list_title": "Rooms",
+          "list": [
+            "Standard Room, A/C or non-A/C",
+            "Deluxe Suite, A/C or non-A/C"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "What time is check-in and check-out?",
+              "answer": "For private rooms, check-in is at 12:00 noon and check-out at 10:00 am."
+            },
+            {
+              "question": "Is there parking?",
+              "answer": "Yes, guests can park here."
+            },
+            {
+              "question": "Can I cook?",
+              "answer": "Yes, there is a common kitchen."
+            },
+            {
+              "question": "How far are the backwaters?",
+              "answer": "About ten minutes away. Ask us about canoe trips, shikara boats and houseboats."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "band",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Ready to book?",
+          "text": "Contact us with your dates to check availability and book.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "split",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Bookings",
+          "title": "Book your stay",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

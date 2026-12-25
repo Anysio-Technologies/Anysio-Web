@@ -1,0 +1,233 @@
+{
+  "name": "C.L. Meisner Plumbing & Heating",
+  "country": "US",
+  "design": "cl-meisner-plumbing-heating",
+  "address": "cl-meisner-plumbing-heating",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "elegant",
+      "font": "",
+      "header": "center",
+      "corners": "square",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Plumbing and heating in Natick and MetroWest",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Phone",
+          "display": "508-655-2568",
+          "e164": "+15086552568",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "jeff@clmeisnerplumbing.com"
+      ],
+      "locations": [
+        {
+          "name": "Address",
+          "address": "7 Lakeview Ave., Natick, MA 01760"
+        }
+      ],
+      "hours": [],
+      "facebook": "",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "C.L. Meisner Plumbing & Heating | Natick, Massachusetts",
+      "seo_description": "A family-owned, third-generation plumbing and heating company serving Natick and the MetroWest area. Clean, dependable and honest."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "banner",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Plumbing and heating in Natick and MetroWest",
+          "title": "Plumbing and heating needs since 1952",
+          "text": "A family-owned, third-generation plumbing and heating company serving Natick and the MetroWest area. Clean, dependable and honest.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "shield",
+              "text": "Licensed and insured"
+            },
+            {
+              "icon": "phone",
+              "text": "Free estimates over the phone"
+            }
+          ],
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Our services",
+            "to": "#services"
+          }
+        }
+      },
+      {
+        "id": "services",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "Services",
+        "props": {
+          "title": "Services",
+          "intro": "",
+          "items": [
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "Plumbing",
+              "text": "All areas of plumbing for homes in MetroWest.",
+              "price": ""
+            },
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "Heating",
+              "text": "All areas of heating, from the same family team.",
+              "price": ""
+            },
+            {
+              "icon": "phone",
+              "image": "",
+              "name": "Free estimates by phone",
+              "text": "Tell us about the job and we'll give you an estimate over the phone.",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Licensed and insured",
+              "text": "Peace of mind while we work in your home.",
+              "price": ""
+            }
+          ],
+          "kicker": "What we do"
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Family owned since 1952",
+            "Free phone estimates",
+            "Licensed and insured"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Three generations of service",
+          "body": "C.L. Meisner Plumbing & Heating is a family-owned company in Natick, Massachusetts. We've served the MetroWest area since 1952 and are now in our third generation.\n\nWe take care of every side of plumbing and heating, and our work is clean, dependable and honest. We return every phone call.",
+          "list_title": "Our promise",
+          "list": [
+            "Clean, dependable and honest",
+            "All phone calls returned",
+            "Licensed and insured",
+            "Free estimates over the phone"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "Which area do you serve?",
+              "answer": "We are based in Natick and work across the MetroWest area of Massachusetts."
+            },
+            {
+              "question": "How do I get an estimate?",
+              "answer": "Call 508-655-2568. Estimates over the phone are free."
+            },
+            {
+              "question": "What if nobody answers?",
+              "answer": "Leave a message. We return all phone calls."
+            },
+            {
+              "question": "Are you licensed and insured?",
+              "answer": "Yes, both."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "boxed",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Need a hand?",
+          "text": "Call us today for friendly advice and a quote.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "centered",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Contact",
+          "title": "Call for a free estimate",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

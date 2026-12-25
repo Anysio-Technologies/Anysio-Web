@@ -1,0 +1,227 @@
+{
+  "name": "Boutique Meats Kitchen",
+  "country": "AU",
+  "design": "boutique-meats-kitchen",
+  "address": "boutique-meats-kitchen",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "elegant",
+      "font": "",
+      "header": "center",
+      "corners": "square",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Premium butcher in Kenmore, Brisbane",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Shop",
+          "display": "07 3378 3065",
+          "e164": "+61733783065",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "manager@boutiquemeatskitchen.com.au"
+      ],
+      "locations": [
+        {
+          "name": "Address",
+          "address": "841 Moggill Road, Kenmore QLD 4069"
+        }
+      ],
+      "hours": [
+        {
+          "days": "Opening hours",
+          "time": "7:00 am to 5:00 pm"
+        }
+      ],
+      "facebook": "https://www.facebook.com/314980995327777",
+      "instagram": "https://www.instagram.com/boutiquemeatskitchen",
+      "float_button": "call",
+      "seo_title": "Boutique Meats Kitchen | Premium butcher in Kenmore, Brisbane",
+      "seo_description": "Quality meat for Brisbane's western suburbs, with friendly advice on cuts and cooking from people who know their product."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "center",
+        "bg": "dark",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Premium butcher in Kenmore, Brisbane",
+          "title": "Premium butcher, family owned since 1994",
+          "text": "Quality meat for Brisbane's western suburbs, with friendly advice on cuts and cooking from people who know their product.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "clock",
+              "text": "Open 7 am to 5 pm"
+            },
+            {
+              "icon": "pin",
+              "text": "841 Moggill Road, Kenmore"
+            }
+          ],
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Opening hours",
+            "to": "#contact"
+          }
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Family owned since 1994",
+            "Exclusive Queensland supplier of Yagaburne beef",
+            "Handmade gourmet pies and pastries"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "text",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Your local family butcher",
+          "body": "Boutique Meats Kitchen is a family-owned and operated butcher in Kenmore, established in 1994 and serving Brisbane's western suburbs.\n\nAsk our staff about any cut. We're happy to share what we know about choosing and cooking it.",
+          "list_title": "Our suppliers",
+          "list": [
+            "Yagaburne beef (exclusive Queensland supplier)",
+            "Cape Grim beef",
+            "Free-range, grass-fed lamb",
+            "Chemical and hormone-free chicken"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "menu",
+        "type": "cards",
+        "variant": "list",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "In the shop",
+        "props": {
+          "title": "In the shop",
+          "intro": "",
+          "items": [
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Yagaburne beef",
+              "text": "Free of chemicals and hormones. We are the exclusive supplier in Queensland.",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "Cape Grim beef",
+              "text": "From Tasmania.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Free-range lamb",
+              "text": "Free-range and grass-fed.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Chicken",
+              "text": "Chemical and hormone free.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Pies, quiches and curries",
+              "text": "Gourmet meals, ready to heat and eat.",
+              "price": ""
+            },
+            {
+              "icon": "coffee",
+              "image": "",
+              "name": "Handmade pastries",
+              "text": "Gourmet pastries that change regularly.",
+              "price": ""
+            }
+          ],
+          "kicker": "Food"
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "Can I order online?",
+              "answer": "Not yet. Call the shop on 07 3378 3065 and we'll help you."
+            },
+            {
+              "question": "Where does your beef come from?",
+              "answer": "We sell Yagaburne beef, which nobody else has in Queensland, and Cape Grim beef from Tasmania."
+            },
+            {
+              "question": "Can you help me choose a cut?",
+              "answer": "Yes. Tell us what you're cooking and we'll suggest a cut and how to cook it."
+            }
+          ]
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "centered",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Visit us",
+          "title": "Visit the shop",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

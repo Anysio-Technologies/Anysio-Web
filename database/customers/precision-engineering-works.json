@@ -1,0 +1,243 @@
+{
+  "name": "Precision Engineering Works",
+  "country": "IN",
+  "design": "precision-engineering-works",
+  "address": "precision-engineering-works",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "bold",
+      "font": "",
+      "header": "dark",
+      "corners": "square",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Precision machined components, Pune",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Office",
+          "display": "(020) 6614 2131",
+          "e164": "+912066142131",
+          "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "+91 90495 83043",
+          "e164": "+919049583043",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "laxmikant@pewpune.com",
+        "aypathan@pewpune.com"
+      ],
+      "locations": [
+        {
+          "name": "Works",
+          "address": "S-134, S-Block, MIDC, Bhosari, Pune, Maharashtra 411026"
+        }
+      ],
+      "hours": [],
+      "facebook": "",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "Precision Engineering Works | Precision machined components, Pune",
+      "seo_description": "Over 25 years manufacturing machined components for automotive and non-automotive customers. IATF 16949:2016 certified."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "center",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Precision machined components, Pune",
+          "title": "Machined components for automotive and industry",
+          "text": "Over 25 years manufacturing machined components for automotive and non-automotive customers. IATF 16949:2016 certified.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "award",
+              "text": "IATF 16949:2016"
+            },
+            {
+              "icon": "pin",
+              "text": "MIDC Bhosari, Pune"
+            }
+          ],
+          "primary": {
+            "label": "Request a quote",
+            "to": "#contact"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "products",
+        "type": "cards",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Products",
+        "props": {
+          "title": "Products and capabilities",
+          "intro": "",
+          "items": [
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Automotive components",
+              "text": "Machined parts, about two-thirds of our business.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "Two-wheeler EV shafts",
+              "text": "Shafts for electric two-wheelers.",
+              "price": ""
+            },
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "Non-automotive components",
+              "text": "Precision parts for other industries.",
+              "price": ""
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "Hydraulic manifold blocks",
+              "text": "Machined manifold blocks.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "Sliding head and VMC machining",
+              "text": "Citizen sliding head machines and vertical machining centres.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Inspection and testing",
+              "text": "Quality checked in-house.",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "Ultrasonic cleaning",
+              "text": "Components cleaned in-house.",
+              "price": ""
+            }
+          ],
+          "kicker": "Products"
+        }
+      },
+      {
+        "id": "quality",
+        "type": "text",
+        "variant": "narrow",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Quality",
+        "props": {
+          "kicker": "Certified",
+          "title": "Quality and recognition",
+          "body": "• IATF 16949:2016, certified by DNV\n• EcoVadis sustainability assessment, 2024\n• Approved as a Tier 2 Sustenance GREEN supplier by Maruti Suzuki\n\nWe practise TPM, and support customers with process development and value engineering. Approved partners handle heat treatment, surface treatment and forging."
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "big",
+        "bg": "accent",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "200+ employees",
+            "25+ years of experience",
+            "6 export markets"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "text",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "About Precision Engineering Works",
+          "body": "Precision Engineering Works was founded by first-generation entrepreneurs with more than 25 years of experience in machined components. Our plant in Bhosari, Pune, was set up in 2010, and more than 200 people work here, including 35 technical and engineering staff.\n\nWe machine alloy steel, stainless steel, aluminium and brass, and make our own bright bar through Vipul Bright Steels Pvt. Ltd. We export to the US, the UK, Brazil, Germany, the Netherlands and China.",
+          "list_title": "Quality",
+          "list": [
+            "IATF 16949:2016 certified",
+            "In-house inspection and testing",
+            "In-house ultrasonic cleaning"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "band",
+        "bg": "dark",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Have a project in mind?",
+          "text": "Send us your drawings or requirements and we'll prepare a quote.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Enquiries",
+          "title": "Send an enquiry",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

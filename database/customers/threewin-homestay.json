@@ -1,0 +1,294 @@
+{
+  "name": "Threewin Homestay",
+  "country": "ID",
+  "design": "threewin-homestay",
+  "address": "threewin-homestay",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "modern",
+      "font": "",
+      "header": "dark",
+      "corners": "soft",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Bed and breakfast in central Ubud, Bali",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Windi (WhatsApp)",
+          "display": "+62 812 3819 7835",
+          "e164": "+6281238197835",
+          "whatsapp": true
+        },
+        {
+          "label": "Sampo",
+          "display": "+62 821 4681 3186",
+          "e164": "+6282146813186",
+          "whatsapp": false
+        }
+      ],
+      "emails": [],
+      "locations": [
+        {
+          "name": "Address",
+          "address": "Gang Anila 13, Ubud, Bali 80571"
+        }
+      ],
+      "hours": [
+        {
+          "days": "Check-in",
+          "time": "2:00 pm to 10:00 pm"
+        },
+        {
+          "days": "Check-out",
+          "time": "Before 12:00 noon"
+        }
+      ],
+      "facebook": "https://www.facebook.com/Threewin.Homestay",
+      "instagram": "",
+      "float_button": "whatsapp",
+      "seo_title": "Threewin Homestay | Bed and breakfast in central Ubud, Bali",
+      "seo_description": "A bed and breakfast run by a Balinese family since 2014, with four king-bed rooms and breakfast served on your own terrace."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Bed and breakfast in central Ubud, Bali",
+          "title": "A quiet, natural oasis in the middle of Ubud",
+          "text": "A bed and breakfast run by a Balinese family since 2014, with four king-bed rooms and breakfast served on your own terrace.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "bed",
+              "text": "Four king-bed rooms"
+            },
+            {
+              "icon": "coffee",
+              "text": "Breakfast included"
+            }
+          ],
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Rooms and services",
+            "to": "#stay"
+          }
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "A Balinese family welcome",
+          "body": "Threewin Homestay is a bed and breakfast run by a Balinese family in a quiet backwater of central Ubud. We opened in April 2014 with four bedrooms, and we live next door with our three children.\n\nCheck-in is from 2 pm to 10 pm and check-out is before 12 noon.",
+          "list_title": "Included",
+          "list": [
+            "Air conditioning",
+            "Daily room service",
+            "Breakfast on your terrace",
+            "Free Wi-Fi, parking and luggage storage"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "stay",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Your stay",
+        "props": {
+          "title": "Your stay",
+          "intro": "",
+          "items": [
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "King-size beds",
+              "text": "With good cotton sheets, a desk and floor-to-ceiling patio doors.",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "Wet-room bathroom",
+              "text": "A powerful hot shower and fluffy towels.",
+              "price": ""
+            },
+            {
+              "icon": "coffee",
+              "image": "",
+              "name": "Breakfast on your terrace",
+              "text": "Included, with free tea and coffee all day.",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Safe and wardrobe",
+              "text": "A built-in wardrobe with a secure drawer for valuables.",
+              "price": ""
+            },
+            {
+              "icon": "wifi",
+              "image": "",
+              "name": "Free extras",
+              "text": "Fast Wi-Fi, parking and luggage storage.",
+              "price": ""
+            },
+            {
+              "icon": "music",
+              "image": "",
+              "name": "Local help",
+              "text": "Airport shuttle, Balinese dance tickets and advice.",
+              "price": ""
+            }
+          ],
+          "kicker": "Stay with us"
+        }
+      },
+      {
+        "id": "rates",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Rates",
+        "props": {
+          "kicker": "Prices",
+          "title": "Prices",
+          "intro": "Per room, per night, for up to two people. Tax, service, breakfast, air conditioning and Wi-Fi are included.",
+          "items": [
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Low season",
+              "text": "",
+              "price": "IDR 450,000"
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "High season",
+              "text": "",
+              "price": "IDR 550,000"
+            }
+          ]
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "King-size beds",
+            "Breakfast on your private terrace",
+            "Airport shuttle on request"
+          ]
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "How do I pay?",
+              "answer": "In cash, in Indonesian Rupiah."
+            },
+            {
+              "question": "Do you need a deposit?",
+              "answer": "No. If you can't come, please tell us as soon as possible."
+            },
+            {
+              "question": "What time is check-in and check-out?",
+              "answer": "Check-in is from 2:00 pm to 10:00 pm. Check-out is before 12:00 noon."
+            },
+            {
+              "question": "How far is the airport?",
+              "answer": "28 km. We can arrange a shuttle."
+            },
+            {
+              "question": "What is nearby?",
+              "answer": "Ubud Palace and the market are within 600 metres, and Yoga Barn is a few minutes on foot."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "split",
+        "bg": "accent",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Ready to book?",
+          "text": "Contact us with your dates to check availability and book.",
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Bookings",
+          "title": "Book your room",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

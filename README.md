@@ -102,6 +102,14 @@ Database: `anysio_web`, from your computer at `127.0.0.1:3308` (inside Docker `m
 |---|---|
 | `docker compose exec -u www-data app php artisan test` | All tests (Hub calls are faked). Without `-u www-data` the log file belongs to root and pages fail with "Permission denied" (fix: `docker compose restart app`). |
 | `php artisan sites:build-css` | Rebuild each design's `site.css` after changing `resources/sites/css/base.css` or a `theme.css`. `--check` for CI. |
+| `docker compose exec -u www-data app php artisan sites:prepare-customers` | Creates an account on Hub and a draft website for each business in `database/customers` (or only the ones named). Safe to run again: websites that exist are kept. `--check` only checks the files, `--refresh` puts the prepared draft back. |
+
+### Websites prepared for businesses
+
+`database/customers/<key>.json` holds one website per business (name, country, design, suggested address, page document),
+only with details the business publishes itself. The command gives each one its own Hub account without a password or a real
+email, so nobody is contacted. Nothing is published, and the free month has not started: at handover a system admin sets the
+owner's email on Hub and presses "Start free trial today". `HUB_PREPARED_PLAN_CODE` picks the package (default `WEB-MONTHLY`).
 
 ## Where to look
 

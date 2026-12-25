@@ -1,0 +1,281 @@
+{
+  "name": "RSH Plumbing & Heating",
+  "country": "GB",
+  "design": "rsh-plumbing-heating",
+  "address": "rsh-plumbing-heating",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "soft",
+      "font": "",
+      "header": "bar",
+      "corners": "round",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Plumbing and heating in Leeds and Yorkshire",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Office",
+          "display": "0113 808 0502",
+          "e164": "+441138080502",
+          "whatsapp": false
+        },
+        {
+          "label": "24-hour line",
+          "display": "07429 479870",
+          "e164": "+447429479870",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "info@rshplumbing.com"
+      ],
+      "locations": [],
+      "hours": [
+        {
+          "days": "Every day",
+          "time": "24 hours, 365 days a year"
+        }
+      ],
+      "facebook": "https://www.facebook.com/rshplumbing.co.uk",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "RSH Plumbing & Heating | Plumbing and heating in Leeds and Yorkshire",
+      "seo_description": "Family-run since 2010. Gas Safe registered engineers for boilers, bathrooms and central heating. No call-out fees and free estimates."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "center",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Plumbing and heating in Leeds and Yorkshire",
+          "title": "Emergency plumber in Leeds and Yorkshire",
+          "text": "Family-run since 2010. Gas Safe registered engineers for boilers, bathrooms and central heating. No call-out fees and free estimates.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "clock",
+              "text": "24/7, 365 days a year"
+            },
+            {
+              "icon": "shield",
+              "text": "Gas Safe registered"
+            }
+          ],
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Our services",
+            "to": "#services"
+          }
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "No call-out fees",
+            "Free estimates",
+            "Emergency callouts 24/7"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Local, family-run and fully insured",
+          "body": "RSH Plumbing & Heating is a family-run company in Leeds, established in 2010. We do domestic and commercial plumbing, heating and gas work across Leeds, Bradford and the rest of Yorkshire.\n\nWe don't charge call-out fees, estimates are free, and we're fully insured.",
+          "list_title": "Why RSH",
+          "list": [
+            "No call-out fees",
+            "Free estimates",
+            "Gas Safe registered engineers",
+            "Fully insured"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "services",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "Services",
+        "props": {
+          "title": "Services",
+          "intro": "",
+          "items": [
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "Boiler installation",
+              "text": "New boilers fitted by Gas Safe registered engineers, with 5, 7 or 10-year warranties.",
+              "price": ""
+            },
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "Boiler repairs and servicing",
+              "text": "Repairs, servicing and replacement.",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Central heating",
+              "text": "New systems and work on the one you have.",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "Bathroom installation",
+              "text": "Complete bathrooms, fitted.",
+              "price": ""
+            },
+            {
+              "icon": "clock",
+              "image": "",
+              "name": "Emergency plumbing",
+              "text": "24 hours a day, 7 days a week.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "Drain blockages",
+              "text": "Blocked drains cleared.",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Landlord certificates",
+              "text": "Gas safety checks for landlords.",
+              "price": ""
+            },
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Commercial work",
+              "text": "Plumbing and heating for business customers, nationwide.",
+              "price": ""
+            }
+          ],
+          "kicker": "What we do"
+        }
+      },
+      {
+        "id": "areas",
+        "type": "text",
+        "variant": "narrow",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Areas",
+        "props": {
+          "kicker": "Where we work",
+          "title": "Leeds and across Yorkshire",
+          "body": "We cover Leeds, Wakefield, Bradford, Halifax, Harrogate, Huddersfield, Keighley, Wetherby, York and the wider Yorkshire area.\n\nFor commercial customers we travel nationwide."
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "Do you charge a call-out fee?",
+              "answer": "No, there is no call-out charge."
+            },
+            {
+              "question": "Are estimates free?",
+              "answer": "Yes."
+            },
+            {
+              "question": "Are you insured?",
+              "answer": "Yes, with £2 million public liability cover."
+            },
+            {
+              "question": "Are you Gas Safe registered?",
+              "answer": "Yes, our engineers are Gas Safe registered."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "boxed",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Need a hand?",
+          "text": "Call us today for friendly advice and a quote.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Contact",
+          "title": "Need a plumber?",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

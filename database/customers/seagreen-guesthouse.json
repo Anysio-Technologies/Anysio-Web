@@ -1,0 +1,231 @@
+{
+  "name": "Seagreen Guesthouse",
+  "country": "LK",
+  "design": "seagreen-guesthouse",
+  "address": "seagreen-guesthouse",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "bold",
+      "font": "",
+      "header": "dark",
+      "corners": "square",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Guesthouse, restaurant and rooftop terrace in Galle Fort",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Office",
+          "display": "+94 91 224 2754",
+          "e164": "+94912242754",
+          "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "+94 77 762 6571",
+          "e164": "+94777626571",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "seagreen_tours@yahoo.com"
+      ],
+      "locations": [
+        {
+          "name": "Address",
+          "address": "Galle Fort, Galle, Sri Lanka"
+        }
+      ],
+      "hours": [],
+      "facebook": "https://www.facebook.com/SeagreenGuesthouse",
+      "instagram": "https://www.instagram.com/seagreen_guesthouse",
+      "float_button": "call",
+      "seo_title": "Seagreen Guesthouse | Sri Lanka",
+      "seo_description": "Comfortable rooms, breakfast, a restaurant and a rooftop bar, plus day tours and tuk-tuk rides arranged for you."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "banner",
+        "bg": "primary",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Guesthouse, restaurant and rooftop terrace in Galle Fort",
+          "title": "Good vibes. Ocean breeze. Sri Lankan soul.",
+          "text": "Comfortable rooms, breakfast, a restaurant and a rooftop bar, plus day tours and tuk-tuk rides arranged for you.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "coffee",
+              "text": "Breakfast"
+            },
+            {
+              "icon": "sun",
+              "text": "Rooftop bar"
+            }
+          ],
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Rooms and services",
+            "to": "#stay"
+          }
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Welcome to Seagreen",
+          "body": "Seagreen Guesthouse is in Galle Fort, with five double rooms, a Sri Lankan restaurant and a rooftop terrace over the Indian Ocean.\n\nWe also have our own tuk-tuk, so seeing the coast is easy.",
+          "list_title": "",
+          "list": [],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "stay",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Your stay",
+        "props": {
+          "title": "At Seagreen",
+          "intro": "",
+          "items": [
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Five double rooms",
+              "text": "Air conditioning, fan, free Wi-Fi and a private bathroom. Extra bed or baby cot on request.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Sri Lankan restaurant",
+              "text": "Traditional rice and curry, fried rice and freshly caught fish.",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Rooftop terrace",
+              "text": "Tropical juices and cold drinks with a sunset view of the ocean.",
+              "price": ""
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Our own tuk-tuk",
+              "text": "For short trips or a longer day out.",
+              "price": ""
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Transfers",
+              "text": "We can arrange transport to your next stop.",
+              "price": ""
+            },
+            {
+              "icon": "coffee",
+              "image": "",
+              "name": "Breakfast and half board",
+              "text": "Choose room only, breakfast or half board.",
+              "price": ""
+            }
+          ],
+          "kicker": "Stay with us"
+        }
+      },
+      {
+        "id": "tours",
+        "type": "text",
+        "variant": "narrow",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Tours",
+        "props": {
+          "kicker": "By tuk-tuk",
+          "title": "Where we can take you",
+          "body": "• Jungle Beach\n• The turtle farm\n• Koggala Lake\n• A tea factory\n• Galle railway station\n\nTell us where you'd like to go and we'll plan it with you."
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "big",
+        "bg": "accent",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Restaurant",
+            "Rooftop bar",
+            "Day tours"
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "band",
+        "bg": "dark",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Ready to book?",
+          "text": "Contact us with your dates to check availability and book.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "split",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Bookings",
+          "title": "Book your stay",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

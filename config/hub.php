@@ -12,6 +12,9 @@ return [
 
     'timeout' => 10,
 
+    // Hub package for the websites Anysio prepares for businesses (sites:prepare-customers).
+    'prepared_plan_code' => env('HUB_PREPARED_PLAN_CODE', 'WEB-MONTHLY'),
+
     // Where people without an Anysio account create one (Hub's Anysio Web sign-up with the package picker).
     'signup_url' => env('HUB_SIGNUP_URL') ?: rtrim((string) env('HUB_URL', ''), '/').'/register/web',
 ];

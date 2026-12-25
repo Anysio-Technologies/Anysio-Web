@@ -1,0 +1,240 @@
+{
+  "name": "Flora Schools",
+  "country": "NG",
+  "design": "flora-schools",
+  "address": "flora-schools",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "bold",
+      "font": "",
+      "header": "dark",
+      "corners": "square",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Nursery, primary and high school in Ogba, Lagos",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Admissions",
+          "display": "0803 347 8426",
+          "e164": "+2348033478426",
+          "whatsapp": false
+        },
+        {
+          "label": "Admissions",
+          "display": "0802 317 6620",
+          "e164": "+2348023176620",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "info@flora-schools.com"
+      ],
+      "locations": [
+        {
+          "name": "School",
+          "address": "Oke-Ira and Sunmonu Street, Aguda, Ogba, Lagos"
+        }
+      ],
+      "hours": [
+        {
+          "days": "Monday to Friday",
+          "time": "8:00 am to 5:00 pm"
+        }
+      ],
+      "facebook": "",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "Flora Schools | Nursery, primary and high school in Ogba, Lagos",
+      "seo_description": "Nursery, primary and high school programmes under the National Curriculum, with extra-curricular activities that develop the whole child."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "center",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Nursery, primary and high school in Ogba, Lagos",
+          "title": "Committed to academic excellence since 1985",
+          "text": "Nursery, primary and high school programmes under the National Curriculum, with extra-curricular activities that develop the whole child.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "award",
+              "text": "Since 1985"
+            },
+            {
+              "icon": "clock",
+              "text": "Mon to Fri, 8 am to 5 pm"
+            }
+          ],
+          "primary": {
+            "label": "Admissions enquiry",
+            "to": "#contact"
+          },
+          "secondary": {
+            "label": "Our programmes",
+            "to": "#programmes"
+          }
+        }
+      },
+      {
+        "id": "programmes",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Programmes",
+        "props": {
+          "title": "Programmes",
+          "intro": "",
+          "items": [
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Nursery",
+              "text": "A caring start to school life, from age 2.",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Primary",
+              "text": "Strong foundations under the National Curriculum.",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "High school",
+              "text": "Preparation for BECE, WAEC and NECO.",
+              "price": ""
+            },
+            {
+              "icon": "music",
+              "image": "",
+              "name": "Beyond class",
+              "text": "Art Day, Culture Day and inter-house sports.",
+              "price": ""
+            }
+          ],
+          "kicker": "Learning"
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "big",
+        "bg": "accent",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Since 1985",
+            "National Curriculum",
+            "WAEC and NECO preparation"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "About Flora Schools",
+          "body": "Flora School began with a nursery in 1985. The primary section followed in 1987, and Flora High School opened in September 2006. Today we teach children from 2 to 17 on our landscaped campus in Ogba, Lagos.\n\nOur mission is to work together to achieve excellent academic performance, and to build the total child. Our director is Ojomo Oluwatosin.",
+          "list_title": "Exam preparation",
+          "list": [
+            "Common Entrance",
+            "BECE",
+            "WAEC",
+            "NECO"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "Which ages do you teach?",
+              "answer": "From 2 to 17."
+            },
+            {
+              "question": "Which exams do students take?",
+              "answer": "Common Entrance, BECE, WAEC and NECO."
+            },
+            {
+              "question": "Can we visit the school?",
+              "answer": "Yes. Call us to arrange a tour, Monday to Friday, 8:00 am to 5:00 pm."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "band",
+        "bg": "dark",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Come and visit us",
+          "text": "See our classrooms and meet our teachers. Call or email to arrange a visit.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "split",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Admissions",
+          "title": "Admissions enquiries",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

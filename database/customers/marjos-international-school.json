@@ -1,0 +1,301 @@
+{
+  "name": "Marjos International School",
+  "country": "NG",
+  "design": "marjos-international-school",
+  "address": "marjos-international-school",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "modern",
+      "font": "",
+      "header": "bar",
+      "corners": "soft",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Private co-educational school in Lagos",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Admissions",
+          "display": "080 3306 0649",
+          "e164": "+2348033060649",
+          "whatsapp": false
+        },
+        {
+          "label": "Admissions",
+          "display": "070 8180 0483",
+          "e164": "+2347081800483",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "info@marjosintlschool.org"
+      ],
+      "locations": [
+        {
+          "name": "Lawanson campus",
+          "address": "6B Daniyan Street, Idi-Araba, Lawanson, Lagos"
+        },
+        {
+          "name": "Surulere campus",
+          "address": "11 Oke-Ona Street, Ikate, Surulere, Lagos"
+        },
+        {
+          "name": "Mushin campus",
+          "address": "35 Araromi Street, Mushin, Lagos"
+        },
+        {
+          "name": "Onipede campus",
+          "address": "18 Onipede Street, Lawanson, Lagos"
+        },
+        {
+          "name": "Itire campus",
+          "address": "12 Igbojuwo, Itire, Lagos"
+        }
+      ],
+      "hours": [],
+      "facebook": "https://www.facebook.com/Marjos",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "Marjos International School | Private co-educational school in Lagos",
+      "seo_description": "A broad curriculum, ICT-supported teaching and strong values, preparing well-rounded, disciplined students for adult life."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Private co-educational school in Lagos",
+          "title": "A world-class school you can bank on",
+          "text": "A broad curriculum, ICT-supported teaching and strong values, preparing well-rounded, disciplined students for adult life.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "pin",
+              "text": "Five campuses in Lagos"
+            },
+            {
+              "icon": "users",
+              "text": "Co-educational"
+            }
+          ],
+          "primary": {
+            "label": "Admissions enquiry",
+            "to": "#contact"
+          },
+          "secondary": {
+            "label": "Our programmes",
+            "to": "#programmes"
+          }
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "image-right",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "About Marjos International School",
+          "body": "Marjos International School is a private co-educational school in Lagos. We offer a broad curriculum with ICT-supported teaching.\n\nOur core values include child safety, creativity, honesty and teamwork. We aim to develop well-rounded, disciplined students ready for adult life.",
+          "list_title": "Our values",
+          "list": [
+            "Child safety",
+            "Creativity",
+            "Honesty",
+            "Teamwork"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "programmes",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Programmes",
+        "props": {
+          "title": "Learning at Marjos",
+          "intro": "",
+          "items": [
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Nursery and primary",
+              "text": "Pre-school from age 2, with Montessori teaching.",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "College",
+              "text": "Secondary education with ICT-supported teaching.",
+              "price": ""
+            },
+            {
+              "icon": "clock",
+              "image": "",
+              "name": "Regular and remedial classes",
+              "text": "Support for every learner over a term of 12 to 13 weeks.",
+              "price": ""
+            },
+            {
+              "icon": "chart",
+              "image": "",
+              "name": "CBT exam preparation",
+              "text": "Practice for computer-based tests such as JAMB.",
+              "price": ""
+            },
+            {
+              "icon": "flask",
+              "image": "",
+              "name": "Science and practical rooms",
+              "text": "A science laboratory and a catering practical room.",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Library",
+              "text": "A computerised and manual library.",
+              "price": ""
+            },
+            {
+              "icon": "music",
+              "image": "",
+              "name": "Music",
+              "text": "Musical instrument training.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Counselling",
+              "text": "A counselling unit for students.",
+              "price": ""
+            }
+          ],
+          "kicker": "Learning"
+        }
+      },
+      {
+        "id": "clubs",
+        "type": "text",
+        "variant": "wide",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Outside class",
+          "title": "Clubs and activities",
+          "body": "Students can join the JETS club, drama and art, literary and debating, music, young farmers and the press club, as well as sports and fitness training.\n\nWe have been recognised by Lagos State as Best Private School in the Mushin Zone (2009), and our students have won the KB Klub annual secondary school essay competition."
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "ICT-aided learning",
+            "CBT exam preparation",
+            "Music and sport"
+          ]
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Admissions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Admissions",
+          "items": [
+            {
+              "question": "How does my child join the nursery?",
+              "answer": "We arrange an interview with your child."
+            },
+            {
+              "question": "How does my child join another class?",
+              "answer": "Your child takes a written test, then has an oral interview."
+            },
+            {
+              "question": "When will we hear?",
+              "answer": "We send a provisional letter of admission within one week of the interview."
+            },
+            {
+              "question": "How do we accept the place?",
+              "answer": "Pay the fees at one of our banks and bring proof of payment to the business office. You then get a welcome pack."
+            },
+            {
+              "question": "Is boarding available?",
+              "answer": "We offer day and boarding places. Call us for details."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "split",
+        "bg": "accent",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Come and visit us",
+          "text": "See our classrooms and meet our teachers. Call or email to arrange a visit.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Admissions",
+          "title": "Admissions enquiries",
+          "intro": "Call or email us to arrange a visit to any of our campuses.",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

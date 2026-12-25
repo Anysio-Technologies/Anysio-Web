@@ -1,0 +1,286 @@
+{
+  "name": "The Judy House",
+  "country": "JM",
+  "design": "the-judy-house",
+  "address": "the-judy-house",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "minimal",
+      "font": "",
+      "header": "bar",
+      "corners": "soft",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Budget cottages, rooms and hostel in Negril",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Phone and WhatsApp",
+          "display": "+1 876 424 5481",
+          "e164": "+18764245481",
+          "whatsapp": true
+        }
+      ],
+      "emails": [
+        "judyhousenegril@gmail.com"
+      ],
+      "locations": [
+        {
+          "name": "Judy House Negril",
+          "address": "Westland Mountain Road, off West End, Negril, Westmoreland, Jamaica"
+        },
+        {
+          "name": "Judy House Two",
+          "address": "Brighton Sea Front, Brighton District, Westmoreland, Jamaica"
+        }
+      ],
+      "hours": [],
+      "facebook": "",
+      "instagram": "",
+      "float_button": "whatsapp",
+      "seo_title": "The Judy House | Budget cottages, rooms and hostel in Negril",
+      "seo_description": "Self-catering cottages, private rooms and backpacker hostel rooms in Negril and Brighton, with tropical gardens and 24-hour security."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Budget cottages, rooms and hostel in Negril",
+          "title": "Budget cottages and hostel rooms near the Caribbean Sea",
+          "text": "Self-catering cottages, private rooms and backpacker hostel rooms in Negril and Brighton, with tropical gardens and 24-hour security.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "users",
+              "text": "Guests from 50+ countries a year"
+            },
+            {
+              "icon": "shield",
+              "text": "24-hour security"
+            }
+          ],
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Rooms and services",
+            "to": "#stay"
+          }
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "text",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Welcome to the Judy House",
+          "body": "The Judy House offers self-catering budget cottages, private rooms and backpacker hostel rooms in Negril and Brighton, Westmoreland, near the Caribbean Sea.\n\nWe have tropical gardens, 24-hour security and a no-visitors policy, and we welcome guests from more than 50 countries every year.",
+          "list_title": "Two locations",
+          "list": [
+            "Judy House Negril, Westland Mountain Road",
+            "Judy House Two, Brighton Sea Front"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "stay",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Your stay",
+        "props": {
+          "title": "Places to stay",
+          "intro": "",
+          "items": [
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Private cottages",
+              "text": "With air conditioning, en-suite bathroom and full kitchen.",
+              "price": ""
+            },
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Private rooms",
+              "text": "Double and single rooms with their own gardens.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Backpacker rooms",
+              "text": "Basic single and double hostel rooms.",
+              "price": ""
+            }
+          ],
+          "kicker": "Stay with us"
+        }
+      },
+      {
+        "id": "included",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "What you get",
+        "props": {
+          "kicker": "Good value",
+          "title": "Included and on request",
+          "intro": "",
+          "items": [
+            {
+              "icon": "wifi",
+              "image": "",
+              "name": "Free Wi-Fi and Netflix",
+              "text": "With USB charging ports in every room.",
+              "price": ""
+            },
+            {
+              "icon": "coffee",
+              "image": "",
+              "name": "Honesty bar, café and shop",
+              "text": "Open 24/7.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Garden and hammocks",
+              "text": "A sun terrace, and fruit to pick in the grounds.",
+              "price": ""
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Airport transfers",
+              "text": "Low-cost, on request.",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "Laundry",
+              "text": "Available for guests.",
+              "price": ""
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Free parking",
+              "text": "On site.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Free Wi-Fi with USB ports in every room",
+            "24/7 honesty bar, café and shop",
+            "Free parking"
+          ]
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "Is it safe?",
+              "answer": "The garden is fenced and gated, with 24-hour security."
+            },
+            {
+              "question": "Can I bring visitors?",
+              "answer": "No, we have a no-visitors policy."
+            },
+            {
+              "question": "Can I cook?",
+              "answer": "The cottages have full kitchens, and there are private and shared places to eat outdoors."
+            },
+            {
+              "question": "Can you arrange tours?",
+              "answer": "Yes, we organise tours and give travel advice."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "split",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Ready to book?",
+          "text": "Contact us with your dates to check availability and book.",
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "split",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Bookings",
+          "title": "Book your bed",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}
