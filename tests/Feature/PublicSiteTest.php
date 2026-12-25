@@ -4,6 +4,7 @@ namespace Tests\Feature;
 
 use App\Models\Site;
 use App\Services\Sites\Builder\SitePages;
+use App\Services\Sites\SiteRenderer;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
@@ -22,6 +23,21 @@ class PublicSiteTest extends TestCase
         $this->assertStringContainsString("frame-ancestors 'none'", $response->headers->get('Content-Security-Policy'));
         $this->assertEmpty($response->headers->getCookies(), 'customer websites never get or set portal cookies');
         $response->assertDontSee('Demo prepared by Anysio');
+    }
+
+    public function test_every_website_links_to_anysio_web_and_shows_its_ad(): void
+    {
+        Site::factory()->onTrial()->published('with-ad')->create();
+        $link = 'href="https://anysio.com/products/web"';
+
+        $html = $this->get('http://with-ad.anysio.test/')->assertOk()
+            ->assertSee('Website by Anysio Web')->assertSee('Ad by Anysio')->getContent();
+        $this->assertSame(2, substr_count($html, $link));
+
+        config(['sites.show_ad' => false]);
+        $this->app->forgetInstance(SiteRenderer::class);
+        $html = $this->get('http://with-ad.anysio.test/')->assertDontSee('Ad by Anysio')->getContent();
+        $this->assertSame(1, substr_count($html, $link));
     }
 
     public function test_visitors_see_the_published_copy_not_the_draft(): void

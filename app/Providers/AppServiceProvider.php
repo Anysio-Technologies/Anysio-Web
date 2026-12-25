@@ -23,6 +23,7 @@ class AppServiceProvider extends ServiceProvider
         $this->app->singleton(SiteRenderer::class, fn ($app) => new SiteRenderer(
             $app->make(TemplateCatalog::class), config('sites.partials_path'), config('sites.sites_path'),
             $app->make(SitePages::class), $app->make(DesignPreset::class),
+            config('sites.product_url'), config('sites.show_ad'),
         ));
     }
 

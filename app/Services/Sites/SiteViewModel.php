@@ -25,6 +25,9 @@ final class SiteViewModel
         public readonly ?string $googleVerification = null,
         // Look classes on <body>: style-*, header-*, corners-*, font-* (see resources/sites/css/base.css).
         public readonly string $bodyClass = 'site',
+        // Anysio's credit link in the footer, and its ad above it.
+        public readonly string $productUrl = 'https://anysio.com/products/web',
+        public readonly bool $showAd = true,
     ) {}
 
     /** Turns a root-relative path into a full URL on the canonical address (Open Graph needs full URLs). */

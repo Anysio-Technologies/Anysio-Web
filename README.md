@@ -83,6 +83,9 @@ Database: `anysio_web`, from your computer at `127.0.0.1:3308` (inside Docker `m
 - Own domains: point `sites.anysio.com` (`WEB_CUSTOM_DOMAIN_CNAME`) at this server, set `WEB_CUSTOM_DOMAIN_IP`, and use
   on-demand TLS (`deploy/Caddyfile`).
 
+- Anysio credit and ad: every website links "Website by Anysio Web" to `WEB_PRODUCT_URL` and shows Anysio's ad above the footer
+  (`partials/anysio-ad.php`). `WEB_SHOW_AD=false` hides the ad everywhere. Demo pages show their demo bar instead.
+
 ## Own domains and Google
 
 - **Own domain:** in **Address & publish → Your own domain** the customer enters `mybusiness.com` or `www.mybusiness.com`.
