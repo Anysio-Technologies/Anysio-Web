@@ -84,6 +84,19 @@ class HubClient
         ], fn ($value) => $value !== null)))->json('subscription');
     }
 
+    /**
+     * Opens an account for a business that has not signed up yet, with a free month that has not started.
+     * The same key always gives the same account.
+     *
+     * @return array{user: array, subscription: array}
+     */
+    public function prepareAccount(string $key, string $name, string $country, string $planCode): array
+    {
+        return $this->send(fn () => $this->server()->post(config('hub.url').'/api/v1/accounts/prepare', [
+            'key' => $key, 'name' => $name, 'country' => $country, 'plan_code' => $planCode,
+        ]))->json();
+    }
+
     /** Links a subscription made on Hub (sign-up) to a website here, or renames it. */
     public function updateSubscription(string $hubUserId, string $subscriptionId, array $changes): array
     {

@@ -1,0 +1,273 @@
+{
+  "name": "Fort Dew Guest House",
+  "country": "LK",
+  "design": "fort-dew-guest-house",
+  "address": "fort-dew-guest-house",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "soft",
+      "font": "",
+      "header": "center",
+      "corners": "round",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Guesthouse and restaurant in Galle Fort",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Mobile",
+          "display": "072 752 6260",
+          "e164": "+94727526260",
+          "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "077 752 6260",
+          "e164": "+94777526260",
+          "whatsapp": false
+        },
+        {
+          "label": "Phone",
+          "display": "091 222 4365",
+          "e164": "+94912224365",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "fortdew@yahoo.com"
+      ],
+      "locations": [
+        {
+          "name": "Address",
+          "address": "No. 22, Sri Sudharmalaya Road, Fort, Galle, Sri Lanka"
+        }
+      ],
+      "hours": [
+        {
+          "days": "Restaurant",
+          "time": "8:00 am to 11:00 pm daily"
+        }
+      ],
+      "facebook": "",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "Fort Dew Guest House | Guesthouse and restaurant in Galle Fort",
+      "seo_description": "Family owned since 2006, inside Galle Fort, with comfortable air-conditioned rooms and an ocean-view restaurant."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "center",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Guesthouse and restaurant in Galle Fort",
+          "title": "A family guesthouse 100 metres from the ocean",
+          "text": "Family owned since 2006, inside Galle Fort, with comfortable air-conditioned rooms and an ocean-view restaurant.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "wave",
+              "text": "100 m from the ocean"
+            },
+            {
+              "icon": "utensils",
+              "text": "Restaurant 8 am to 11 pm"
+            }
+          ],
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Rooms and services",
+            "to": "#stay"
+          }
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Inside Galle Fort",
+            "Ocean-view restaurant",
+            "Family owned since 2006"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "image-left",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Welcome to Fort Dew",
+          "body": "Fort Dew is a family-owned guesthouse and restaurant in Galle Fort, open since 2006 and about 100 metres from the ocean.\n\nOur rooms combine European comfort with Sri Lankan charm. The restaurant has ocean views and a vegetarian option, and the city, bus and railway stations are about ten minutes' walk away.",
+          "list_title": "Getting around",
+          "list": [
+            "10 minutes' walk to the bus station",
+            "10 minutes' walk to the railway station",
+            "Inside Galle Fort"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "stay",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "Your stay",
+        "props": {
+          "title": "Rooms and services",
+          "intro": "",
+          "items": [
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "A/C and fan rooms",
+              "text": "Four-poster beds, hot water and your own sitting area.",
+              "price": ""
+            },
+            {
+              "icon": "wave",
+              "image": "",
+              "name": "Premium rooms",
+              "text": "With a bath and a view of the ocean. Some rooms have a balcony.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Restaurant",
+              "text": "On the second floor, with ocean views and vegetarian options.",
+              "price": ""
+            },
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "Sri Lankan food",
+              "text": "Cooked on request.",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "In your room",
+              "text": "Safe box. TV in three of the rooms.",
+              "price": ""
+            },
+            {
+              "icon": "wifi",
+              "image": "",
+              "name": "Free Wi-Fi and laundry",
+              "text": "Wi-Fi is free, and we can do your laundry.",
+              "price": ""
+            }
+          ],
+          "kicker": "Stay with us"
+        }
+      },
+      {
+        "id": "location",
+        "type": "text",
+        "variant": "narrow",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Location",
+        "props": {
+          "kicker": "Inside Galle Fort",
+          "title": "Next to the ramparts",
+          "body": "• The ocean: about 100 metres\n• The city, bus station and railway station: about 10 minutes on foot\n• Unawatuna beach: about 10 minutes by tuk-tuk"
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "How much is a room?",
+              "answer": "Email or call us with your dates and we'll send you our best rate."
+            },
+            {
+              "question": "When is the restaurant open?",
+              "answer": "Every day from 8:00 am to 11:00 pm."
+            },
+            {
+              "question": "Is there vegetarian food?",
+              "answer": "Yes."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "boxed",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Ready to book?",
+          "text": "Contact us with your dates to check availability and book.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Bookings",
+          "title": "Book your room",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

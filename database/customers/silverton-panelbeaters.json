@@ -1,0 +1,214 @@
+{
+  "name": "Silverton Panelbeaters",
+  "country": "ZA",
+  "design": "silverton-panelbeaters",
+  "address": "silverton-panelbeaters",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "elegant",
+      "font": "",
+      "header": "center",
+      "corners": "square",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Panel beaters in Pretoria",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Office",
+          "display": "012 803 7450",
+          "e164": "+27128037450",
+          "whatsapp": false
+        },
+        {
+          "label": "WhatsApp",
+          "display": "072 703 3448",
+          "e164": "+27727033448",
+          "whatsapp": true
+        }
+      ],
+      "emails": [
+        "silverton.pb@mweb.co.za"
+      ],
+      "locations": [],
+      "hours": [],
+      "facebook": "",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "Silverton Panelbeaters | Panel beaters in Pretoria",
+      "seo_description": "Bring your car to Silverton Panelbeaters for panel beating and spray painting. Call or WhatsApp us for a quote."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "center",
+        "bg": "dark",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Panel beaters in Pretoria",
+          "title": "Accident repairs and panel beating in Pretoria",
+          "text": "Bring your car to Silverton Panelbeaters for panel beating and spray painting. Call or WhatsApp us for a quote.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "whatsapp",
+              "text": "WhatsApp for a quote"
+            },
+            {
+              "icon": "car",
+              "text": "Panel beating and paint"
+            }
+          ],
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Our services",
+            "to": "#services"
+          }
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Panel beating",
+            "Spray painting",
+            "Quotes on WhatsApp"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "text",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "About Silverton Panelbeaters",
+          "body": "Silverton Panelbeaters repairs accident damage in Pretoria. Send us photos of the damage on WhatsApp and we'll get back to you about a quote.",
+          "list_title": "",
+          "list": [],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "services",
+        "type": "cards",
+        "variant": "list",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "Services",
+        "props": {
+          "title": "Services",
+          "intro": "Call or WhatsApp us about your vehicle.",
+          "items": [
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Panel beating",
+              "text": "Accident and dent repairs.",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "Spray painting",
+              "text": "A finish to match your car.",
+              "price": ""
+            },
+            {
+              "icon": "whatsapp",
+              "image": "",
+              "name": "Quotes by WhatsApp",
+              "text": "Send photos of the damage and we'll get back to you.",
+              "price": ""
+            }
+          ],
+          "kicker": "What we do"
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "How do I get a quote?",
+              "answer": "Send photos of the damage to +27 72 703 3448 on WhatsApp, or call 012 803 7450."
+            },
+            {
+              "question": "What should I photograph?",
+              "answer": "The whole car, then the damage close up and from the side."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "boxed",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Need a hand?",
+          "text": "Call us today for friendly advice and a quote.",
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "centered",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Contact",
+          "title": "Get a quote",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

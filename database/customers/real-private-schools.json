@@ -1,0 +1,255 @@
+{
+  "name": "Real Private Schools",
+  "country": "NG",
+  "design": "real-private-schools",
+  "address": "real-private-schools",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "elegant",
+      "font": "",
+      "header": "center",
+      "corners": "square",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Crèche, nursery, primary and secondary school in Igando, Lagos",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Admissions",
+          "display": "0802 352 1391",
+          "e164": "+2348023521391",
+          "whatsapp": false
+        },
+        {
+          "label": "Admissions",
+          "display": "0805 585 8718",
+          "e164": "+2348055858718",
+          "whatsapp": false
+        }
+      ],
+      "emails": [],
+      "locations": [
+        {
+          "name": "School",
+          "address": "KM 42, Isheri-LASU Road (Plot 234B), opposite Rosellas Amusement Park, Oko Filling Bus Stop, Igando, Lagos"
+        }
+      ],
+      "hours": [],
+      "facebook": "https://www.facebook.com/realprivateschools",
+      "instagram": "https://www.instagram.com/realprivateschools",
+      "float_button": "call",
+      "seo_title": "Real Private Schools | Igando, Lagos",
+      "seo_description": "Child-friendly classrooms, Montessori materials and qualified, experienced teachers, from crèche to secondary school."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split-left",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Crèche, nursery, primary and secondary school in Igando, Lagos",
+          "title": "A centre of high academic excellence and pragmatic education",
+          "text": "Child-friendly classrooms, Montessori materials and qualified, experienced teachers, from crèche to secondary school.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "users",
+              "text": "Crèche to secondary"
+            },
+            {
+              "icon": "truck",
+              "text": "School transport"
+            }
+          ],
+          "primary": {
+            "label": "Admissions enquiry",
+            "to": "#contact"
+          },
+          "secondary": {
+            "label": "Our programmes",
+            "to": "#programmes"
+          }
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "About Real Private Schools",
+          "body": "Mr. and Mrs. Anthony Etim founded the school out of their passion for children. The primary school opened on 27 September 2004 with four pupils and seven staff, and was approved by the Lagos State Ministry of Education in 2007. The secondary section, Real Private College, followed in September 2006.\n\nToday we have crèche, nursery, primary and secondary sections in Igando. Our child-friendly classrooms support each child's social, emotional, physical and cognitive development.",
+          "list_title": "Sections",
+          "list": [
+            "Crèche",
+            "Nursery",
+            "Primary",
+            "Secondary"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "programmes",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "Programmes",
+        "props": {
+          "title": "Our facilities",
+          "intro": "",
+          "items": [
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Purpose-built school",
+              "text": "A calm, focused place to learn.",
+              "price": ""
+            },
+            {
+              "icon": "flask",
+              "image": "",
+              "name": "Science laboratories",
+              "text": "Fully equipped labs for practical science.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "ICT lab",
+              "text": "Modern computers and facilities.",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Montessori materials",
+              "text": "Used in our nursery and primary sections.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Team teaching",
+              "text": "Qualified, experienced teachers and caregivers working together.",
+              "price": ""
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "School transport",
+              "text": "An organised transport system.",
+              "price": ""
+            }
+          ],
+          "kicker": "Learning"
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Montessori materials",
+            "Fully equipped science and ICT labs",
+            "Organised school transport"
+          ]
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Admissions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Admissions",
+          "items": [
+            {
+              "question": "How do I apply?",
+              "answer": "Collect an admission form from the school and return it completed."
+            },
+            {
+              "question": "Is there a test?",
+              "answer": "Yes, a written and an oral test for every class except the crèche."
+            },
+            {
+              "question": "How does crèche admission work?",
+              "answer": "We talk with you first. The place is confirmed once the tuition fee is received."
+            },
+            {
+              "question": "How old must my child be for JSS 1?",
+              "answer": "At least 10 years old at admission."
+            },
+            {
+              "question": "How will I know the result?",
+              "answer": "Successful candidates get an admission letter, and the list goes up on the school notice board."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "boxed",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Come and visit us",
+          "text": "See our classrooms and meet our teachers. Call or email to arrange a visit.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "",
+            "to": ""
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "centered",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Admissions",
+          "title": "Admissions enquiries",
+          "intro": "Call us to book a visit to the school.",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

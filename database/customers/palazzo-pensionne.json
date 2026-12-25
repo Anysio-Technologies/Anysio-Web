@@ -1,0 +1,248 @@
+{
+  "name": "Palazzo Pensionne",
+  "country": "PH",
+  "design": "palazzo-pensionne",
+  "address": "palazzo-pensionne",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "modern",
+      "font": "",
+      "header": "dark",
+      "corners": "soft",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Small hotel in Cebu City, Philippines",
+      "logo": "",
+      "phones": [],
+      "emails": [
+        "palazzo_pensionne@hotmail.com"
+      ],
+      "locations": [
+        {
+          "name": "Address",
+          "address": "49 Sepulveda Street, Cebu City, Philippines"
+        }
+      ],
+      "hours": [
+        {
+          "days": "Check-in",
+          "time": "From 2:00 pm"
+        },
+        {
+          "days": "Check-out",
+          "time": "By 12:00 noon"
+        },
+        {
+          "days": "Reception",
+          "time": "24 hours"
+        }
+      ],
+      "facebook": "https://www.facebook.com/pages/Palazzo-Pensionne/168685010970",
+      "instagram": "",
+      "float_button": "none",
+      "seo_title": "Palazzo Pensionne | Small hotel in Cebu City, Philippines",
+      "seo_description": "A small pension in a safe, quiet residential area, close to Downtown, Uptown and Midtown Cebu, and away from the worst of the traffic."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "stacked",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Small hotel in Cebu City, Philippines",
+          "title": "Your homey residence in Cebu",
+          "text": "A small pension in a safe, quiet residential area, close to Downtown, Uptown and Midtown Cebu, and away from the worst of the traffic.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "wifi",
+              "text": "Fiber Wi-Fi throughout"
+            },
+            {
+              "icon": "star",
+              "text": "Best rate when you book direct"
+            }
+          ],
+          "primary": {
+            "label": "Email us",
+            "to": "email"
+          },
+          "secondary": {
+            "label": "Rooms and services",
+            "to": "#stay"
+          }
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Fiber Wi-Fi in the whole hotel",
+            "Best Rate Guarantee",
+            "Central, quiet location"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Quiet, central and comfortable",
+          "body": "Palazzo Pensionne is a small pension with 24 rooms on Sepulveda Street, in a residential part of Cebu City. You're close to Downtown, Uptown and Midtown, with less traffic than the commercial districts.\n\nOur rooms are simple and warm, with earthy tones and soft lighting. Book with us directly for our Best Rate Guarantee.",
+          "list_title": "Why book direct",
+          "list": [
+            "Best Rate Guarantee on direct bookings",
+            "Fiber Wi-Fi in every room",
+            "Central but quiet location"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "stay",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Your stay",
+        "props": {
+          "title": "Rooms and comforts",
+          "intro": "",
+          "items": [
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Suites",
+              "text": "Spacious suites with simple urban touches.",
+              "price": ""
+            },
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Cozy rooms",
+              "text": "Earthy tones and warm lighting, with air conditioning and a private bathroom.",
+              "price": ""
+            },
+            {
+              "icon": "wifi",
+              "image": "",
+              "name": "Fiber Wi-Fi",
+              "text": "Free, in every room and all over the hotel.",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "Hot and cold showers",
+              "text": "In every room.",
+              "price": ""
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Free parking",
+              "text": "For guests who drive.",
+              "price": ""
+            },
+            {
+              "icon": "clock",
+              "image": "",
+              "name": "24-hour reception",
+              "text": "Someone is here whenever you arrive.",
+              "price": ""
+            }
+          ],
+          "kicker": "Stay with us"
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "What time is check-in and check-out?",
+              "answer": "Check-in is from 2:00 pm and check-out is by 12:00 noon."
+            },
+            {
+              "question": "I arrive very early. What can I do?",
+              "answer": "Reserve from the night before to go straight to your room, or leave your bags with us until check-in."
+            },
+            {
+              "question": "How do I get the best rate?",
+              "answer": "Email us or message us on Facebook. We guarantee our best rate when you book directly."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "split",
+        "bg": "accent",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Ready to book?",
+          "text": "Book directly with us for the best rate and a personal reply.",
+          "primary": {
+            "label": "Email us",
+            "to": "email"
+          },
+          "secondary": {
+            "label": "",
+            "to": ""
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Bookings",
+          "title": "Book direct",
+          "intro": "Email us for rates and availability.",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

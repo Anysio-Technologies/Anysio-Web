@@ -1,0 +1,292 @@
+{
+  "name": "Chedi Home",
+  "country": "TH",
+  "design": "chedi-home",
+  "address": "chedi-home",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "modern",
+      "font": "",
+      "header": "dark",
+      "corners": "soft",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Lanna-style guesthouse in Chiang Mai's Old City",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Phone",
+          "display": "053 232 126",
+          "e164": "+6653232126",
+          "whatsapp": false
+        },
+        {
+          "label": "WhatsApp",
+          "display": "+66 64 269 7946",
+          "e164": "+66642697946",
+          "whatsapp": true
+        }
+      ],
+      "emails": [
+        "chedihome@gmail.com"
+      ],
+      "locations": [
+        {
+          "name": "Address",
+          "address": "22/5 Chaiyaphum Road, Soi 1, Chang Moi, Mueang, Chiang Mai 50300"
+        }
+      ],
+      "hours": [],
+      "facebook": "https://www.facebook.com/Chedihomechiangmai",
+      "instagram": "",
+      "float_button": "whatsapp",
+      "seo_title": "Chedi Home | Lanna-style guesthouse in Chiang Mai's Old City",
+      "seo_description": "A family-owned guesthouse with 20 rooms and a swimming pool in Chiang Mai's Old City, a short walk from the Night Market."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Lanna-style guesthouse in Chiang Mai's Old City",
+          "title": "Traditional Lanna style with boutique interiors",
+          "text": "A family-owned guesthouse with 20 rooms and a swimming pool in Chiang Mai's Old City, a short walk from the Night Market.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "droplet",
+              "text": "Swimming pool"
+            },
+            {
+              "icon": "users",
+              "text": "Thai, Chinese and English spoken"
+            }
+          ],
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Rooms and services",
+            "to": "#stay"
+          }
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Welcome to Chedi Home",
+          "body": "Chedi Home is a family-owned guesthouse in Chiang Mai's Old City, built in traditional northern Lanna style with boutique interior design.\n\nWe have 20 rooms. The airport is about ten minutes away and the Night Market is a short walk. Our staff speak Thai, Chinese and English.",
+          "list_title": "Getting here",
+          "list": [
+            "About 10 minutes from Chiang Mai airport",
+            "Short walk to the Night Market",
+            "In the Old City"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "stay",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Your stay",
+        "props": {
+          "title": "Rooms",
+          "intro": "20 rooms with free Wi-Fi, air conditioning, a fridge and a shower.",
+          "items": [
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Standard Double",
+              "text": "With or without breakfast.",
+              "price": ""
+            },
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Superior Double",
+              "text": "With or without breakfast.",
+              "price": ""
+            },
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Triple",
+              "text": "For three guests.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Family room",
+              "text": "For the whole family.",
+              "price": ""
+            }
+          ],
+          "kicker": "Stay with us"
+        }
+      },
+      {
+        "id": "facilities",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Facilities",
+        "props": {
+          "kicker": "At the guesthouse",
+          "title": "Facilities",
+          "intro": "",
+          "items": [
+            {
+              "icon": "wave",
+              "image": "",
+              "name": "Swimming pool",
+              "text": "Cool off after a day of temples.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Thai massage",
+              "text": "Traditional massage at the guesthouse.",
+              "price": ""
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Tour guides",
+              "text": "We arrange tours for you.",
+              "price": ""
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Car parking",
+              "text": "For guests who drive.",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "24-hour security",
+              "text": "Day and night.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Three languages",
+              "text": "Our staff speak Thai, Chinese and English.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Swimming pool",
+            "Free Wi-Fi in every room",
+            "24-hour security"
+          ]
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "How far is the airport?",
+              "answer": "About 10 minutes by car."
+            },
+            {
+              "question": "Is breakfast included?",
+              "answer": "You can choose a rate with or without breakfast."
+            },
+            {
+              "question": "Can I pay by credit card?",
+              "answer": "Yes, with a 3% charge."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "split",
+        "bg": "accent",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Ready to book?",
+          "text": "Contact us with your dates to check availability and book.",
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Bookings",
+          "title": "Book your room",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

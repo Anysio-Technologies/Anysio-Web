@@ -1,0 +1,343 @@
+{
+  "name": "Nirvana on the Beach",
+  "country": "JM",
+  "design": "nirvana-on-the-beach",
+  "address": "nirvana-on-the-beach",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "minimal",
+      "font": "",
+      "header": "bar",
+      "corners": "soft",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Beachfront cottages on Negril Beach, Jamaica",
+      "logo": "",
+      "phones": [
+        {
+          "label": "US booking line (ask for Lonnie Gottlieb)",
+          "display": "+1 941 708 0203",
+          "e164": "+19417080203",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "info@nirvananegril.com"
+      ],
+      "locations": [
+        {
+          "name": "Location",
+          "address": "Negril Beach, Negril, Jamaica"
+        }
+      ],
+      "hours": [],
+      "facebook": "https://www.facebook.com/nirvananegril",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "Nirvana on the Beach | Beachfront cottages on Negril Beach, Jamaica",
+      "seo_description": "Eight secluded rental units in a two-acre tropical garden on the beach. Rent one, several, or the whole property."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "center",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Beachfront cottages on Negril Beach, Jamaica",
+          "title": "An intimate, unique 'un-hotel' on Negril Beach",
+          "text": "Eight secluded rental units in a two-acre tropical garden on the beach. Rent one, several, or the whole property.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "wave",
+              "text": "Private beach area"
+            },
+            {
+              "icon": "shield",
+              "text": "24-hour security"
+            }
+          ],
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Rooms and services",
+            "to": "#stay"
+          }
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "On Negril Beach",
+            "Two-acre tropical garden",
+            "24-hour security"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "text",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Privacy, security and personal service",
+          "body": "Nirvana is a small beachfront property on Negril Beach, with eight secluded units set in a two-acre tropical garden.\n\nIt suits couples, singles, families and groups. Rent a single unit, a few, or the whole property for a wedding, reunion or retreat.",
+          "list_title": "Who stays here",
+          "list": [
+            "Couples and singles",
+            "Families, with nanny and babysitting on request",
+            "Groups renting the whole property"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "stay",
+        "type": "cards",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Your stay",
+        "props": {
+          "title": "Places to stay",
+          "intro": "",
+          "items": [
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Cottages 1 to 5",
+              "text": "Two and three-bedroom family cottages with full kitchens, and a maid or cook who can prepare your meals.",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Verandah Suites",
+              "text": "Air-conditioned suites with a kitchenette and a large verandah facing the beach.",
+              "price": ""
+            },
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Garden Studio and Garden Bedroom",
+              "text": "Set in our tropical garden, a few steps from the sand.",
+              "price": ""
+            },
+            {
+              "icon": "wave",
+              "image": "",
+              "name": "Sundeck Studios",
+              "text": "Two studios with a sundeck.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Owner's Villa",
+              "text": "Our largest place to stay.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Accessible cottage",
+              "text": "Our newest two-bedroom cottage is wheelchair accessible.",
+              "price": ""
+            }
+          ],
+          "kicker": "Stay with us"
+        }
+      },
+      {
+        "id": "rates",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Rates",
+        "props": {
+          "kicker": "Prices",
+          "title": "Rates",
+          "intro": "US dollars a night for two guests. Winter is 15 December to 15 April, summer is 16 April to 14 December.",
+          "items": [
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Cottages 1 to 5",
+              "text": "",
+              "price": "Winter $320 · Summer $208"
+            },
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Garden Studio",
+              "text": "",
+              "price": "Winter $301 · Summer $196"
+            },
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Garden Bedroom",
+              "text": "",
+              "price": "Winter $264 · Summer $172"
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Verandah Suites",
+              "text": "",
+              "price": "Winter $382 · Summer $248"
+            },
+            {
+              "icon": "wave",
+              "image": "",
+              "name": "Sundeck I and II Studios",
+              "text": "",
+              "price": "Winter $350 · Summer $228"
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Owner's Villa",
+              "text": "",
+              "price": "Winter $534 · Summer $347"
+            }
+          ]
+        }
+      },
+      {
+        "id": "extras",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Extras",
+        "props": {
+          "title": "Extras on request",
+          "intro": "",
+          "items": [
+            {
+              "name": "Private beach area",
+              "text": "Lounge chairs on our own stretch of sand.",
+              "icon": "wave"
+            },
+            {
+              "name": "Nanny and babysitting",
+              "text": "Ask us when you book.",
+              "icon": "users"
+            },
+            {
+              "name": "Laundry service",
+              "text": "Available on request.",
+              "icon": "droplet"
+            }
+          ],
+          "kicker": "Extras"
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "What is not included in the rate?",
+              "answer": "10% GCT tax and a room tax of $1 a night for each unit. Each extra guest is $35 a night."
+            },
+            {
+              "question": "Is there a minimum stay?",
+              "answer": "Seven nights from 15 December to 15 April, unless there is a gap between bookings."
+            },
+            {
+              "question": "How do I hold a booking?",
+              "answer": "A 50% deposit holds your reservation. The balance is due 30 days before you arrive."
+            },
+            {
+              "question": "What if I need to cancel?",
+              "answer": "Tell us at least 60 days before arrival and we refund your deposit less one night. Later cancellations are refunded only if we can rent the unit again. For December to March, tell us by 1 October."
+            },
+            {
+              "question": "Can you arrange airport transfers?",
+              "answer": "Yes. We recommend licensed, insured drivers, by reservation."
+            },
+            {
+              "question": "Is it secure?",
+              "answer": "There is 24-hour security, with a beach guard and a night watchman."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "split",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Ready to book?",
+          "text": "Contact us with your dates to check availability and book.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "split",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Bookings",
+          "title": "Plan your stay",
+          "intro": "Call or email us about dates, units and group bookings.",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

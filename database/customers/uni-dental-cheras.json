@@ -1,0 +1,241 @@
+{
+  "name": "U.N.I Dental Cheras",
+  "country": "MY",
+  "design": "uni-dental-cheras",
+  "address": "uni-dental-cheras",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "soft",
+      "font": "",
+      "header": "bar",
+      "corners": "round",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Klinik gigi berpatutan Cheras · Affordable dental clinic",
+      "logo": "",
+      "phones": [
+        {
+          "label": "WhatsApp",
+          "display": "013-323 6171",
+          "e164": "+60133236171",
+          "whatsapp": true
+        }
+      ],
+      "emails": [],
+      "locations": [
+        {
+          "name": "Clinic",
+          "address": "71-1, First Floor, Amber Business Plaza, 1 Jalan Jelawat 1, Taman Ikan Emas, 56000 Cheras, Kuala Lumpur"
+        }
+      ],
+      "hours": [],
+      "facebook": "",
+      "instagram": "",
+      "float_button": "whatsapp",
+      "seo_title": "U.N.I Dental Cheras | Cheras, Kuala Lumpur",
+      "seo_description": "We check your whole mouth first, then suggest treatments. You choose what fits your budget."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Klinik gigi berpatutan Cheras · Affordable dental clinic",
+          "title": "Affordable dental care in Cheras",
+          "text": "We check your whole mouth first, then suggest treatments. You choose what fits your budget.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "users",
+              "text": "Child-friendly team"
+            },
+            {
+              "icon": "award",
+              "text": "20+ years' combined experience"
+            }
+          ],
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Treatments",
+            "to": "#treatments"
+          }
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Dental care that fits your budget",
+          "body": "At U.N.I Dental Cheras the doctor examines your whole mouth before suggesting any treatment, so you can choose the options that fit your budget.\n\nOur staff and clinic are child friendly, and our team has more than 20 years of combined experience.",
+          "list_title": "Why patients choose us",
+          "list": [
+            "Full check before treatment",
+            "Affordable prices",
+            "Child-friendly staff",
+            "WhatsApp appointments"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "treatments",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "Treatments",
+        "props": {
+          "title": "Treatments",
+          "intro": "Rawatan gigi untuk seisi keluarga.",
+          "items": [
+            {
+              "icon": "tooth",
+              "image": "",
+              "name": "Fillings (tampalan)",
+              "text": "Tooth-coloured fillings.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Scaling and polishing",
+              "text": "Clean teeth and healthy gums.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Root canal (rawatan akar gigi)",
+              "text": "To save a damaged tooth.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Dentures (gigi palsu)",
+              "text": "To replace missing teeth.",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Whitening",
+              "text": "For a brighter smile.",
+              "price": ""
+            },
+            {
+              "icon": "tooth",
+              "image": "",
+              "name": "Extractions (cabutan)",
+              "text": "When a tooth can't be saved.",
+              "price": ""
+            }
+          ],
+          "kicker": "Treatments"
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Full mouth check first",
+            "Affordable prices",
+            "Child friendly"
+          ]
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "Will you push me to take a treatment?",
+              "answer": "No. The doctor checks your whole mouth, explains the options, and you choose what fits your budget. Tiada paksaan."
+            },
+            {
+              "question": "Can I bring my children?",
+              "answer": "Yes, our staff and clinic are child-friendly."
+            },
+            {
+              "question": "How do I make an appointment?",
+              "answer": "Send us a WhatsApp message on 013-323 6171."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "boxed",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Time for a check-up?",
+          "text": "Message us on WhatsApp and we'll find a time that suits you.",
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Appointments",
+          "title": "Book an appointment",
+          "intro": "Message us on WhatsApp to book.",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

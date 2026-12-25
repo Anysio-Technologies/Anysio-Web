@@ -1,0 +1,248 @@
+{
+  "name": "Harris Plumbing & Heating",
+  "country": "GB",
+  "design": "harris-plumbing-heating",
+  "address": "harris-plumbing-heating",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "classic",
+      "font": "",
+      "header": "bar",
+      "corners": "round",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Plumbing and heating across South and West Yorkshire",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Mobile",
+          "display": "07940 730545",
+          "e164": "+447940730545",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "chris@harrisplumb.co.uk"
+      ],
+      "locations": [],
+      "hours": [
+        {
+          "days": "Emergency callout",
+          "time": "24 hours"
+        }
+      ],
+      "facebook": "",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "Harris Plumbing & Heating | South Yorkshire",
+      "seo_description": "Chris Harris Plumbing & Heating: a family-run business with over 20 years' experience, for homes and businesses. Free quotes and a 24-hour emergency callout."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split",
+        "bg": "primary",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Plumbing and heating across South and West Yorkshire",
+          "title": "From a leaking tap to a full central heating system",
+          "text": "Chris Harris Plumbing & Heating: a family-run business with over 20 years' experience, for homes and businesses. Free quotes and a 24-hour emergency callout.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "clock",
+              "text": "24-hour emergency callout"
+            },
+            {
+              "icon": "shield",
+              "text": "Fully insured"
+            }
+          ],
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Our services",
+            "to": "#services"
+          }
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Free quotes",
+            "24-hour emergency callout",
+            "Public liability insured"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Family run, with over 20 years' experience",
+          "body": "Chris Harris Plumbing & Heating is a family-run business serving Barnsley, Doncaster, Wakefield, Rotherham, Sheffield and the surrounding areas.\n\nWe do plumbing and heating for residential and commercial clients. We're covered by public liability insurance and quotes are free.",
+          "list_title": "Areas we cover",
+          "list": [
+            "Barnsley",
+            "Doncaster",
+            "Wakefield",
+            "Rotherham",
+            "Sheffield"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "services",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Services",
+        "props": {
+          "title": "Services",
+          "intro": "",
+          "items": [
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "Boilers and servicing",
+              "text": "Installation, repair, replacement and servicing.",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Central heating",
+              "text": "Radiators, full systems, repairs and power flushing.",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "Luxury bathrooms",
+              "text": "Bathrooms and en-suites, from design to the last tile.",
+              "price": ""
+            },
+            {
+              "icon": "clock",
+              "image": "",
+              "name": "Emergency callout",
+              "text": "24 hours a day.",
+              "price": ""
+            },
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "Leaks and repairs",
+              "text": "Leak detection, sinks, showers and kitchen plumbing.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "Smart thermostats",
+              "text": "Installation and set-up.",
+              "price": ""
+            }
+          ],
+          "kicker": "What we do"
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "Are quotes free?",
+              "answer": "Yes."
+            },
+            {
+              "question": "Are you Gas Safe registered?",
+              "answer": "Yes, and fully insured with public liability cover."
+            },
+            {
+              "question": "Do you work for businesses?",
+              "answer": "Yes, for residential and commercial customers."
+            },
+            {
+              "question": "Which areas do you cover?",
+              "answer": "Barnsley, Doncaster, Wakefield, Rotherham, Sheffield and the surrounding areas."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "band",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Need a hand?",
+          "text": "Call us today for friendly advice and a quote.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "split",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Contact",
+          "title": "Get a free quote",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

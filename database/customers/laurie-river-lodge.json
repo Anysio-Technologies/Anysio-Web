@@ -1,0 +1,312 @@
+{
+  "name": "Laurie River Lodge",
+  "country": "CA",
+  "design": "laurie-river-lodge",
+  "address": "laurie-river-lodge",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "minimal",
+      "font": "",
+      "header": "bar",
+      "corners": "soft",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Fly-in fishing lodge in northern Manitoba",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Toll free",
+          "display": "1-800-426-2533",
+          "e164": "+18004262533",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "laurieriverlodge@telus.net"
+      ],
+      "locations": [
+        {
+          "name": "Summer address",
+          "address": "P.O. Box 550, Lynn Lake, MB R0B 0W0, Canada"
+        },
+        {
+          "name": "Winter address",
+          "address": "RR#2, Ponoka, AB T4J 1R2, Canada"
+        }
+      ],
+      "hours": [],
+      "facebook": "https://www.facebook.com/laurieriverlodge",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "Laurie River Lodge | Fly-in fishing lodge in northern Manitoba",
+      "seo_description": "Family run, in the narrows of McGavock Lake, with the first 40 miles of the Laurie River System and trophy pike, walleye and lake trout."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Fly-in fishing lodge in northern Manitoba",
+          "title": "Northern Manitoba's finest fly-in fishing lodge",
+          "text": "Family run, in the narrows of McGavock Lake, with the first 40 miles of the Laurie River System and trophy pike, walleye and lake trout.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "fish",
+              "text": "Trophy pike, walleye and lake trout"
+            },
+            {
+              "icon": "users",
+              "text": "16 professional guides"
+            }
+          ],
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Rooms and services",
+            "to": "#stay"
+          }
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Welcome from Brent and Erin Fleck",
+          "body": "Laurie River Lodge is a family-run fly-in fishing lodge in the narrows of McGavock Lake, about 550 miles northwest of Winnipeg. Brent and Erin Fleck run it with their children, Chase and Madison.\n\nOur guests fish the first 40 miles of the Laurie River System with guides who know where the trophy Northern Pike, Walleye and Lake Trout are. We practise catch and release.",
+          "list_title": "Plans",
+          "list": [
+            "American Plan (fully guided)",
+            "Outpost Plan",
+            "Fly-out trips to other lakes"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "stay",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Your stay",
+        "props": {
+          "title": "Two ways to fish",
+          "intro": "",
+          "items": [
+            {
+              "icon": "home",
+              "image": "",
+              "name": "American Plan",
+              "text": "Six lakeside cabins with private bedrooms, bathrooms and daily maid service.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "16 professional guides",
+              "text": "Fully guided fishing for Pike, Walleye and Lake Trout.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Meals by our chef",
+              "text": "Hearty breakfasts, five-course dinners and a fresh Walleye shore lunch every day.",
+              "price": ""
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Outpost Plan",
+              "text": "Your own cabin on Kamuchawie Lake with three bedrooms, a full kitchen, boats and food.",
+              "price": ""
+            },
+            {
+              "icon": "fish",
+              "image": "",
+              "name": "Fly-out trips",
+              "text": "To other lakes in the area.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Spring bear hunting",
+              "text": "Guided hunts in spring.",
+              "price": ""
+            }
+          ],
+          "kicker": "Stay with us"
+        }
+      },
+      {
+        "id": "rates",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Rates",
+        "props": {
+          "kicker": "Prices",
+          "title": "2027 rates",
+          "intro": "US dollars per person, travelling from Winnipeg. Licences, gratuities, beverages and taxes are extra.",
+          "items": [
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "American Plan, 4 days",
+              "text": "",
+              "price": "$5,675"
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "American Plan, 6 days",
+              "text": "",
+              "price": "$6,500"
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "American Plan, 8 days",
+              "text": "",
+              "price": "$6,900"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Outpost Plan, 4 days",
+              "text": "2 to 4 people. $4,250 for 5 or more",
+              "price": "$4,550"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Outpost Plan, 6 days",
+              "text": "2 to 4 people. $4,650 for 5 or more",
+              "price": "$4,950"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Outpost Plan, 8 days",
+              "text": "2 to 4 people. $4,950 for 5 or more",
+              "price": "$5,250"
+            }
+          ]
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "16 professional guides",
+            "40 miles of the Laurie River System",
+            "Shore lunches"
+          ]
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "When is the season?",
+              "answer": "From late May to late August. In 2027 there are 19 trips, from 30 May to 25 August."
+            },
+            {
+              "question": "When is Walleye best?",
+              "answer": "July and August are the strongest months."
+            },
+            {
+              "question": "Do I need a guide at the outpost?",
+              "answer": "No, but you can add one for $350 a day."
+            },
+            {
+              "question": "Can I drive to Lynn Lake instead?",
+              "answer": "Yes, the Outpost Plan costs $1,200 less per person without transport from Winnipeg."
+            },
+            {
+              "question": "Can I pay by card?",
+              "answer": "Yes, Visa and MasterCard, with a 3% handling fee."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "split",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Ready to book?",
+          "text": "Contact us with your dates to check availability and book.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "centered",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Bookings",
+          "title": "Book your fishing trip",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

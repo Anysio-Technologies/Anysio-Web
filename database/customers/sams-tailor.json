@@ -1,0 +1,206 @@
+{
+  "name": "Sam's Tailor",
+  "country": "HK",
+  "design": "sams-tailor",
+  "address": "sams-tailor",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "minimal",
+      "font": "",
+      "header": "bar",
+      "corners": "soft",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Bespoke tailor in Tsim Sha Tsui since 1957",
+      "logo": "",
+      "phones": [
+        {
+          "label": "WhatsApp",
+          "display": "+852 9883 5727",
+          "e164": "+85298835727",
+          "whatsapp": true
+        }
+      ],
+      "emails": [],
+      "locations": [
+        {
+          "name": "Shop",
+          "address": "Burlington Arcade, Tsim Sha Tsui, Kowloon, Hong Kong"
+        }
+      ],
+      "hours": [],
+      "facebook": "https://www.facebook.com/samstailor",
+      "instagram": "https://www.instagram.com/samstailorhongkong",
+      "float_button": "whatsapp",
+      "seo_title": "Sam's Tailor | Bespoke tailor in Tsim Sha Tsui since 1957",
+      "seo_description": "One of Hong Kong's longest-standing bespoke tailors, in the same place since 1957 and now in its third generation."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split-left",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Bespoke tailor in Tsim Sha Tsui since 1957",
+          "title": "Legendary tailoring",
+          "text": "One of Hong Kong's longest-standing bespoke tailors, in the same place since 1957 and now in its third generation.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "award",
+              "text": "Since 1957"
+            },
+            {
+              "icon": "pin",
+              "text": "Burlington Arcade, TST"
+            }
+          ],
+          "primary": {
+            "label": "Visit the shop",
+            "to": "#contact"
+          },
+          "secondary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          }
+        }
+      },
+      {
+        "id": "garments",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "What we make",
+        "props": {
+          "title": "What we make",
+          "intro": "",
+          "items": [
+            {
+              "icon": "scissors",
+              "image": "",
+              "name": "Custom suits",
+              "text": "Single or double-breasted, in a classic or modern cut.",
+              "price": ""
+            },
+            {
+              "icon": "scissors",
+              "image": "",
+              "name": "Made-to-measure shirts",
+              "text": "In the fabrics you choose.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Evening wear",
+              "text": "For your special occasions.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Wedding attire",
+              "text": "For the big day.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "Performance stretch",
+              "text": "Suits in performance-stretch fabric.",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "Accessories",
+              "text": "Pocket squares, ties and cufflinks.",
+              "price": ""
+            }
+          ],
+          "kicker": "Tailoring"
+        }
+      },
+      {
+        "id": "how-it-works",
+        "type": "text",
+        "variant": "wide",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "How it works",
+        "props": {
+          "kicker": "Bespoke, step by step",
+          "title": "How your suit is made",
+          "body": "1. Consultation\nIn private, to talk about the cut, the occasion and the fabric.\n\n2. Measurements\nWe take a full set of measurements.\n\n3. Fittings\nSeveral fittings, until it sits exactly right."
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Since 1957",
+            "Third-generation family business",
+            "Fabrics from Italy, Japan and the UK"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Three generations of tailoring",
+          "body": "Sam's Tailor has worked from the same place in Burlington Arcade since opening in 1957, passed down through three generations.\n\nWe're known for fine service, fine fabrics and discretion. Naomi Campbell, Alan Shearer, Sigourney Weaver and Imagine Dragons are among the people who have visited us.",
+          "list_title": "Our fabrics",
+          "list": [
+            "Italy",
+            "Japan",
+            "United Kingdom"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "centered",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Visit the shop",
+          "title": "Book a fitting",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

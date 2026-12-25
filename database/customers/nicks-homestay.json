@@ -1,0 +1,253 @@
+{
+  "name": "Nick's Homestay",
+  "country": "ID",
+  "design": "nicks-homestay",
+  "address": "nicks-homestay",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "soft",
+      "font": "",
+      "header": "center",
+      "corners": "round",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Homestay in central Ubud, Bali",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Phone",
+          "display": "+62 361 975526",
+          "e164": "+62361975526",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "info@nickshomestayubud.com"
+      ],
+      "locations": [
+        {
+          "name": "Address",
+          "address": "Jalan Hanoman No. 57, Padang Tegal Kelod, Ubud 80571, Bali"
+        }
+      ],
+      "hours": [],
+      "facebook": "",
+      "instagram": "https://www.instagram.com/nickshomestayubud",
+      "float_button": "call",
+      "seo_title": "Nick's Homestay | Homestay in central Ubud, Bali",
+      "seo_description": "In central Ubud, a short walk from the Monkey Forest and the Yoga Barn."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Homestay in central Ubud, Bali",
+          "title": "A quiet homestay in a Balinese family compound",
+          "text": "In central Ubud, a short walk from the Monkey Forest and the Yoga Barn.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "pin",
+              "text": "Jalan Hanoman, Ubud"
+            },
+            {
+              "icon": "droplet",
+              "text": "Pool access included"
+            }
+          ],
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Rooms and services",
+            "to": "#stay"
+          }
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "image-left",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Welcome to Nick's Homestay",
+          "body": "Nick's Homestay is a quiet place to stay in central Ubud, inside a Balinese family compound.\n\nThe Monkey Forest and the Yoga Barn are a short walk away. Guests can also use the pool at Nick's Pension or Nick's Hidden Cottages at no extra cost.",
+          "list_title": "Rooms",
+          "list": [
+            "Deluxe Double",
+            "Deluxe Triple",
+            "Deluxe Twin",
+            "Smoking and non-smoking rooms"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "stay",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "Your stay",
+        "props": {
+          "title": "Rooms",
+          "intro": "Private bathroom, fan and garden view, on the ground floor.",
+          "items": [
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Deluxe Double",
+              "text": "One double bed.",
+              "price": ""
+            },
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Deluxe Twin",
+              "text": "Two single beds.",
+              "price": ""
+            },
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Deluxe Triple",
+              "text": "For three guests.",
+              "price": ""
+            }
+          ],
+          "kicker": "Stay with us"
+        }
+      },
+      {
+        "id": "packages",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "Packages",
+        "props": {
+          "kicker": "Stay longer",
+          "title": "Special packages",
+          "intro": "Ask us for the price for your dates.",
+          "items": [
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Jineng Package",
+              "text": "4 days, 3 nights",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Bale Delod Package",
+              "text": "5 days, 4 nights",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Bale Dauh Package",
+              "text": "4 days, 3 nights",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Bale Dangin Package",
+              "text": "5 days, 4 nights",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "facilities",
+        "type": "text",
+        "variant": "narrow",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Facilities",
+        "props": {
+          "kicker": "During your stay",
+          "title": "Facilities and services",
+          "body": "• Free swimming at Nick's Pension or Nick's Hidden Cottages\n• Daily morning tea\n• Tour desk, airport transfer and shuttle bus\n• Bicycle and motorbike rental\n• Laundry and massage\n• Doctor on call 24 hours\n\nMonkey Forest and the Yoga Barn are about 5 minutes away on foot. The centre of Ubud and the market are about 15 minutes."
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Private bathroom and fan in every room",
+            "Free pool access",
+            "Walk to Monkey Forest"
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "boxed",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Ready to book?",
+          "text": "Contact us with your dates to check availability and book.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Bookings",
+          "title": "Book your room",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

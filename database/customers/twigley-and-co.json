@@ -1,0 +1,207 @@
+{
+  "name": "Twigley & Co",
+  "country": "NZ",
+  "design": "twigley-and-co",
+  "address": "twigley-and-co",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "bold",
+      "font": "",
+      "header": "dark",
+      "corners": "square",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Chartered accountants for small business in Auckland",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Office",
+          "display": "09 950 3647",
+          "e164": "+6499503647",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "info@twigley.co.nz"
+      ],
+      "locations": [
+        {
+          "name": "Office",
+          "address": "Level 1, The Tram Stop Building, 809A Mt Eden Road, Mt Eden, Auckland"
+        }
+      ],
+      "hours": [],
+      "facebook": "",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "Twigley & Co | Chartered accountants for small business in Auckland",
+      "seo_description": "Personal, tailored accounting and business advice for small and medium businesses, explained in plain language and delivered on time."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split",
+        "bg": "accent",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Chartered accountants for small business in Auckland",
+          "title": "A small business accountant in Auckland",
+          "text": "Personal, tailored accounting and business advice for small and medium businesses, explained in plain language and delivered on time.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "calendar",
+              "text": "Deadlines met"
+            },
+            {
+              "icon": "users",
+              "text": "Personal service"
+            }
+          ],
+          "primary": {
+            "label": "Book a consultation",
+            "to": "#contact"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "big",
+        "bg": "accent",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Plain-language advice",
+            "Agreed timetables",
+            "Expert accountants"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "text",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "About Twigley & Co",
+          "body": "Twigley & Co Chartered Accountants is a small suburban Auckland firm working with small and medium businesses.\n\nWe give personal, tailored service with timely accounting and business advice. We agree a timetable for your work with you, and we meet our deadlines.",
+          "list_title": "How we work",
+          "list": [
+            "Plain-language business and tax advice",
+            "Agreed work timetables",
+            "Deadlines met"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "practice",
+        "type": "cards",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Services",
+        "props": {
+          "title": "Services",
+          "intro": "",
+          "items": [
+            {
+              "icon": "chart",
+              "image": "",
+              "name": "Accounting",
+              "text": "Annual accounts for small and medium businesses.",
+              "price": ""
+            },
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Tax services",
+              "text": "Tax advice explained in plain language.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Business planning and advice",
+              "text": "Practical, timely advice for your business.",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Agreed timetables",
+              "text": "We agree a timetable for each job and meet the deadline.",
+              "price": ""
+            }
+          ],
+          "kicker": "How we help"
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "Who do you work with?",
+              "answer": "Small and medium businesses in Auckland."
+            },
+            {
+              "question": "Will I understand your advice?",
+              "answer": "Yes. We explain tax and financial matters without jargon."
+            },
+            {
+              "question": "When will my work be done?",
+              "answer": "We agree a timetable with you before we start, and we keep to it."
+            }
+          ]
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Contact",
+          "title": "Talk to us",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

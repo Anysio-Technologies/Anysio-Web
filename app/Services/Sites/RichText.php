@@ -29,7 +29,7 @@ class RichText
     /** Plain text the editor shows (paragraphs as blank-line separated text). */
     public static function toPlain(string $html): string
     {
-        $text = preg_replace(['#</p>\s*<p[^>]*>#i', '#<br\s*/?>#i'], ["\n\n", "\n"], $html);
+        $text = preg_replace(['#</p>\s*<p[^>]*>#i', '#<br\s*/?>\R?#i'], ["\n\n", "\n"], $html);
 
         return trim(html_entity_decode(strip_tags((string) $text), ENT_QUOTES | ENT_HTML5, 'UTF-8'));
     }

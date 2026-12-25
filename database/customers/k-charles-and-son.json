@@ -1,0 +1,249 @@
+{
+  "name": "K Charles & Son",
+  "country": "GB",
+  "design": "k-charles-and-son",
+  "address": "k-charles-and-son",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "soft",
+      "font": "",
+      "header": "bar",
+      "corners": "round",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Heating engineers in West Yorkshire since 1963",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Office",
+          "display": "01924 272425",
+          "e164": "+441924272425",
+          "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "07775 686177",
+          "e164": "+447775686177",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "office@kcharlesandson.co.uk"
+      ],
+      "locations": [
+        {
+          "name": "Office",
+          "address": "131 Dewsbury Road, Ossett, West Yorkshire WF5 9PA"
+        }
+      ],
+      "hours": [
+        {
+          "days": "Monday to Friday",
+          "time": "8:00 am to 5:00 pm"
+        }
+      ],
+      "facebook": "",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "K Charles & Son | Heating engineers in West Yorkshire since 1963",
+      "seo_description": "Family-run heating engineers in Ossett, serving commercial, industrial and domestic customers across Yorkshire."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "stacked",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Heating engineers in West Yorkshire since 1963",
+          "title": "Plumbing and heating you can rely on, since 1963",
+          "text": "Family-run heating engineers in Ossett, serving commercial, industrial and domestic customers across Yorkshire.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "shield",
+              "text": "Gas Safe No. 11602"
+            },
+            {
+              "icon": "award",
+              "text": "APHC member"
+            }
+          ],
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Our services",
+            "to": "#services"
+          }
+        }
+      },
+      {
+        "id": "services",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "Services",
+        "props": {
+          "title": "Services",
+          "intro": "",
+          "items": [
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "Plumbing and heating",
+              "text": "For commercial, industrial and domestic customers.",
+              "price": ""
+            },
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "Underfloor heating",
+              "text": "Our specialist area, from design to installation.",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "Bathroom installation",
+              "text": "Complete bathrooms, fitted.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Renewable heating",
+              "text": "Lower-carbon heating technologies.",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Solar heating",
+              "text": "Solar thermal systems.",
+              "price": ""
+            }
+          ],
+          "kicker": "What we do"
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Established 1963",
+            "Commercial, industrial and domestic",
+            "Renewable heating"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "A family business built on repeat customers",
+          "body": "K Charles & Son is a family-run plumbing and heating business, established in 1963 and based in Yorkshire. We work for commercial, industrial and domestic customers.\n\nMost of our work comes from customers who come back to us, thanks to good service, reliable workmanship and services that keep up with new technology.",
+          "list_title": "Accreditations",
+          "list": [
+            "Gas Safe registered (No. 11602)",
+            "Member of the Association of Plumbing and Heating Contractors (APHC)"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "Which customers do you work for?",
+              "answer": "Commercial, industrial and domestic customers."
+            },
+            {
+              "question": "Are you Gas Safe registered?",
+              "answer": "Yes, our registration number is 11602."
+            },
+            {
+              "question": "Which trade body are you in?",
+              "answer": "The Association of Plumbing and Heating Contractors (APHC)."
+            },
+            {
+              "question": "When is the office open?",
+              "answer": "Monday to Friday, 8:00 am to 5:00 pm."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "boxed",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Need a hand?",
+          "text": "Call us today for friendly advice and a quote.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Contact",
+          "title": "Talk to us about your project",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "name": "Diamonds Family Restaurant",
+  "country": "US",
+  "design": "diamonds-family-restaurant",
+  "address": "diamonds-family-restaurant",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "classic",
+      "font": "",
+      "header": "center",
+      "corners": "round",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Family restaurant in Decatur, Illinois",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Phone",
+          "display": "(217) 875-6051",
+          "e164": "+12178756051",
+          "whatsapp": false
+        }
+      ],
+      "emails": [],
+      "locations": [
+        {
+          "name": "Address",
+          "address": "2959 N Oakland Ave, Decatur, IL 62526"
+        }
+      ],
+      "hours": [
+        {
+          "days": "Sunday to Thursday",
+          "time": "6:00 am to 9:00 pm"
+        },
+        {
+          "days": "Friday and Saturday",
+          "time": "6:00 am to 10:00 pm"
+        }
+      ],
+      "facebook": "https://www.facebook.com/DiamondsFamilyRestaurant",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "Diamonds Family Restaurant | Family restaurant in Decatur, Illinois",
+      "seo_description": "A family-owned, owner-operated restaurant serving breakfast, lunch and dinner, with daily lunch and dinner specials."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "banner",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Family restaurant in Decatur, Illinois",
+          "title": "Home-cooked meals. We work to make you happy!",
+          "text": "A family-owned, owner-operated restaurant serving breakfast, lunch and dinner, with daily lunch and dinner specials.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "clock",
+              "text": "Open from 6 am every day"
+            },
+            {
+              "icon": "truck",
+              "text": "Order on DoorDash"
+            }
+          ],
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Opening hours",
+            "to": "#contact"
+          }
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Family owned, community minded",
+          "body": "Diamonds Family Restaurant is family owned and owner operated. We took over in May 2012 and specialise in home-cooked meals.\n\nOur staff work hard to take care of every customer, and we're proud to support our community.",
+          "list_title": "",
+          "list": [],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "menu",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Menu",
+        "props": {
+          "title": "On the menu",
+          "intro": "",
+          "items": [
+            {
+              "icon": "coffee",
+              "image": "",
+              "name": "Breakfast",
+              "text": "Omelettes, eggs, pancakes, French toast and waffles.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Lunch",
+              "text": "With lunch specials.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Dinner",
+              "text": "Home-cooked, with dinner specials.",
+              "price": ""
+            },
+            {
+              "icon": "truck",
+              "image": "",
+              "name": "Delivery",
+              "text": "Order through DoorDash.",
+              "price": ""
+            }
+          ],
+          "kicker": "Food"
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Breakfast, lunch and dinner",
+            "Daily specials",
+            "Delivery through DoorDash"
+          ]
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "When do you serve breakfast?",
+              "answer": "All day. We serve breakfast, lunch and dinner from opening to closing."
+            },
+            {
+              "question": "What time do you open?",
+              "answer": "6:00 am every day. We close at 9:00 pm Sunday to Thursday, and 10:00 pm on Friday and Saturday."
+            },
+            {
+              "question": "Do you deliver?",
+              "answer": "Yes, through DoorDash."
+            }
+          ]
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "split",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Visit us",
+          "title": "Come and eat with us",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

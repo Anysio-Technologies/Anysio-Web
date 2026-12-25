@@ -1,0 +1,239 @@
+{
+  "name": "Sarah Guest House",
+  "country": "TH",
+  "design": "sarah-guest-house",
+  "address": "sarah-guest-house",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "classic",
+      "font": "",
+      "header": "bar",
+      "corners": "round",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Guesthouse in Chiang Mai, Thailand",
+      "logo": "",
+      "phones": [],
+      "emails": [
+        "sarah@sarahguesthousechiangmai.com",
+        "sarahguesthouse@hotmail.com"
+      ],
+      "locations": [
+        {
+          "name": "Address",
+          "address": "20 Thapae Road, Soi 4, Chiang Mai 50100, Thailand"
+        }
+      ],
+      "hours": [
+        {
+          "days": "Check-in",
+          "time": "11:00 am to 9:00 pm"
+        },
+        {
+          "days": "Check-out",
+          "time": "Before 11:00 am"
+        }
+      ],
+      "facebook": "",
+      "instagram": "",
+      "float_button": "none",
+      "seo_title": "Sarah Guest House | Guesthouse in Chiang Mai, Thailand",
+      "seo_description": "Simple, comfortable rooms with a garden and terrace on Soi 4, close to the old town of Chiang Mai. Write to us directly to book."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split",
+        "bg": "primary",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Guesthouse in Chiang Mai, Thailand",
+          "title": "A quiet guesthouse just off Thapae Road",
+          "text": "Simple, comfortable rooms with a garden and terrace on Soi 4, close to the old town of Chiang Mai. Write to us directly to book.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "bed",
+              "text": "12 rooms"
+            },
+            {
+              "icon": "leaf",
+              "text": "Garden and terrace"
+            },
+            {
+              "icon": "wifi",
+              "text": "Free Wi-Fi"
+            }
+          ],
+          "primary": {
+            "label": "Email us",
+            "to": "email"
+          },
+          "secondary": {
+            "label": "Rooms and services",
+            "to": "#stay"
+          }
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Garden and terrace",
+            "Free Wi-Fi",
+            "Tour and ticket help"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Welcome to Sarah Guest House",
+          "body": "Sarah Guest House is a small guesthouse with 12 rooms on Soi 4, off Thapae Road in Chiang Mai. Guests share a garden and a terrace.\n\nEmail us with your dates and the number of guests to ask what is available.",
+          "list_title": "Booking with us",
+          "list": [
+            "Email us directly to book",
+            "Tell us your dates and number of guests",
+            "Ask us anything about Chiang Mai before you arrive"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "stay",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Your stay",
+        "props": {
+          "title": "Rooms",
+          "intro": "Two room types, each with a private bathroom and shower. Email us for current rates.",
+          "items": [
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Economy twin room",
+              "text": "Two single beds, cooled by a fan. For two guests.",
+              "price": ""
+            },
+            {
+              "icon": "bed",
+              "image": "",
+              "name": "Standard double room",
+              "text": "One large bed and air conditioning. For two guests.",
+              "price": ""
+            },
+            {
+              "icon": "coffee",
+              "image": "",
+              "name": "Breakfast",
+              "text": "Continental breakfast from 7:30 to 11:00 am, for a small extra charge.",
+              "price": ""
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Tours and tickets",
+              "text": "We can help you arrange tours and tickets, and keep your luggage.",
+              "price": ""
+            }
+          ],
+          "kicker": "Stay with us"
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "When can I check in?",
+              "answer": "Between 11:00 am and 9:00 pm. We can't check guests in after hours, so tell us if you arrive late."
+            },
+            {
+              "question": "When is check-out?",
+              "answer": "Before 11:00 am. You can leave your luggage with us."
+            },
+            {
+              "question": "Is there parking?",
+              "answer": "There is no parking at the guesthouse."
+            },
+            {
+              "question": "Can I smoke in the room?",
+              "answer": "No, the guesthouse is non-smoking."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "band",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Ready to book?",
+          "text": "Contact us with your dates to check availability and book.",
+          "primary": {
+            "label": "Email us",
+            "to": "email"
+          },
+          "secondary": {
+            "label": "",
+            "to": ""
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "split",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Bookings",
+          "title": "Book your stay",
+          "intro": "Email us with your dates and number of guests.",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

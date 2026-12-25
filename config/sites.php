@@ -38,6 +38,8 @@ return [
 
     // Shared section partials, base stylesheet and the website designs (one folder each, with site.json).
     'templates_path' => resource_path('sites/templates'),
+    // Websites Anysio prepared for businesses, one JSON file each (sites:prepare-customers).
+    'customers_path' => database_path('customers'),
     'partials_path' => resource_path('sites/partials'),
     'sites_path' => resource_path('sites'),
     'base_css_path' => resource_path('sites/css/base.css'),

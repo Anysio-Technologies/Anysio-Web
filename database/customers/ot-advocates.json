@@ -1,0 +1,305 @@
+{
+  "name": "OT Advocates",
+  "country": "KE",
+  "design": "ot-advocates",
+  "address": "ot-advocates",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "classic",
+      "font": "",
+      "header": "center",
+      "corners": "round",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Law firm in Nairobi, Kenya",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Office",
+          "display": "020 202 0210",
+          "e164": "+254202020210",
+          "whatsapp": false
+        }
+      ],
+      "emails": [
+        "info@otadvocates.co.ke"
+      ],
+      "locations": [
+        {
+          "name": "Office",
+          "address": "Suite 4.1, 4th Floor, Block E, KMA Centre, junction of Mara and Chyulu Roads, Upper Hill, Nairobi"
+        }
+      ],
+      "hours": [],
+      "facebook": "https://www.facebook.com/OT-Law-173162079926027",
+      "instagram": "",
+      "float_button": "call",
+      "seo_title": "OT Advocates | Law firm in Nairobi, Kenya",
+      "seo_description": "We solve complex legal challenges for startups, established businesses, not-for-profits, government bodies and international clients, through teamwork,..."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "banner",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Law firm in Nairobi, Kenya",
+          "title": "Effective and dependable legal advice",
+          "text": "We solve complex legal challenges for startups, established businesses, not-for-profits, government bodies and international clients, through teamwork, agility and innovation.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "pin",
+              "text": "KMA Centre, Upper Hill"
+            },
+            {
+              "icon": "briefcase",
+              "text": "Local and international clients"
+            }
+          ],
+          "primary": {
+            "label": "Book a consultation",
+            "to": "#contact"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "About OT Advocates",
+          "body": "OT Advocates is a Nairobi law firm. Our clients include startups, established businesses, not-for-profits, government bodies, and Kenyan and international organisations.\n\nWe take on complex legal challenges and solve them through teamwork, agility and innovation.",
+          "list_title": "Who we advise",
+          "list": [
+            "Startups",
+            "Established businesses",
+            "Not-for-profits",
+            "Government bodies",
+            "International clients"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "practice",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Practice areas",
+        "props": {
+          "title": "Practice areas",
+          "intro": "",
+          "items": [
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Conveyancing, real estate and construction",
+              "text": "Buying and selling property, due diligence and closings.",
+              "price": ""
+            },
+            {
+              "icon": "scale",
+              "image": "",
+              "name": "Islamic finance",
+              "text": "Shari'ah-compliant structuring and documentation.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Intellectual property",
+              "text": "Protecting inventions, designs and creative works.",
+              "price": ""
+            },
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Commercial and corporate",
+              "text": "Advice and support on transactions.",
+              "price": ""
+            },
+            {
+              "icon": "music",
+              "image": "",
+              "name": "Media, arts and entertainment",
+              "text": "Helping creators make, protect and distribute their work.",
+              "price": ""
+            },
+            {
+              "icon": "chart",
+              "image": "",
+              "name": "Banking and securities",
+              "text": "Banking and finance matters.",
+              "price": ""
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Immigration",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Family and succession",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Employment and labour relations",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "Energy, mining and extractive industries",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Corporate governance audits and company secretarial",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Not-for-profits and public private partnerships",
+              "text": "",
+              "price": ""
+            }
+          ],
+          "kicker": "How we help"
+        }
+      },
+      {
+        "id": "people",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "People",
+        "props": {
+          "kicker": "People",
+          "intro": "",
+          "title": "Our partners",
+          "items": [
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Rutto Tarus",
+              "text": "Partner. LLB, Moi University.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Victor Onyango",
+              "text": "Partner. LLB, University of Nairobi.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "how-we-work",
+        "type": "text",
+        "variant": "wide",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "How we work",
+        "props": {
+          "kicker": "Three steps",
+          "title": "What happens when you instruct us",
+          "body": "1. First meeting\nWe listen, define the problem together and talk about fees.\n\n2. Engagement\nYou get an engagement letter or proposal. We start once you accept it. A deposit may apply.\n\n3. Progress\nWe keep you updated, ask for your feedback and deal with new issues as they come up."
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Teamwork",
+            "Agility",
+            "Innovation"
+          ]
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "How can I meet you?",
+              "answer": "Usually at our office in Upper Hill. We also meet by phone or video."
+            },
+            {
+              "question": "How can I pay?",
+              "answer": "By cheque, bank transfer, cash or mobile money (M-Pesa and Airtel Money). Fee notes are due within 14 days."
+            }
+          ]
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "split",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Contact",
+          "title": "Speak to an advocate",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}

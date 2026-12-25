@@ -1,0 +1,294 @@
+{
+  "name": "Cheng Heng Paper",
+  "country": "SG",
+  "design": "cheng-heng-paper",
+  "address": "cheng-heng-paper",
+  "page": {
+    "v": 2,
+    "theme": {
+      "style": "bold",
+      "font": "",
+      "header": "dark",
+      "corners": "square",
+      "primary": null,
+      "accent": null
+    },
+    "settings": {
+      "tagline": "Carton box manufacturer in Singapore since 1980",
+      "logo": "",
+      "phones": [
+        {
+          "label": "Office",
+          "display": "+65 6542 3388",
+          "e164": "+6565423388",
+          "whatsapp": false
+        },
+        {
+          "label": "WhatsApp",
+          "display": "+65 9487 1043",
+          "e164": "+6594871043",
+          "whatsapp": true
+        }
+      ],
+      "emails": [
+        "mail@chpaper.com.sg"
+      ],
+      "locations": [
+        {
+          "name": "Headquarters",
+          "address": "85 Loyang Way, Singapore 508768"
+        }
+      ],
+      "hours": [],
+      "facebook": "",
+      "instagram": "",
+      "float_button": "none",
+      "seo_title": "Cheng Heng Paper | Carton box manufacturer in Singapore since 1980",
+      "seo_description": "Custom-made and ready-made carton boxes with low minimum order quantities, from our Singapore headquarters and plants in Malaysia, Indonesia and China."
+    },
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split",
+        "bg": "accent",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Carton box manufacturer in Singapore since 1980",
+          "title": "Custom packaging for your business",
+          "text": "Custom-made and ready-made carton boxes with low minimum order quantities, from our Singapore headquarters and plants in Malaysia, Indonesia and China.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "facts": [
+            {
+              "icon": "award",
+              "text": "Founded 1980"
+            },
+            {
+              "icon": "box",
+              "text": "Low minimum orders"
+            }
+          ],
+          "primary": {
+            "label": "Request a quote",
+            "to": "#contact"
+          },
+          "secondary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          }
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "big",
+        "bg": "accent",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "check",
+          "items": [
+            "Since 1980",
+            "7 manufacturing facilities",
+            "2,000 clients"
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "text",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "About us",
+          "title": "Packaging since 1980",
+          "body": "Cheng Heng Paper is a carton box manufacturer and supplier headquartered in Singapore, with production facilities in Malaysia, Indonesia and China.\n\nFounded in 1980, we make custom and ready-made boxes and packaging, with low minimum order quantities.",
+          "list_title": "Production",
+          "list": [
+            "Headquarters in Singapore",
+            "Plants in Malaysia, Indonesia and China",
+            "Low minimum order quantities"
+          ],
+          "image": "",
+          "image_alt": ""
+        }
+      },
+      {
+        "id": "products",
+        "type": "cards",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Products",
+        "props": {
+          "title": "Products",
+          "intro": "Custom-made and ready-made, with low minimum orders.",
+          "items": [
+            {
+              "icon": "box",
+              "image": "",
+              "name": "Regular slotted cartons",
+              "text": "Multi-purpose packing.",
+              "price": ""
+            },
+            {
+              "icon": "truck",
+              "image": "",
+              "name": "Mailer boxes",
+              "text": "For couriers and online shops.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Pizza and cake boxes",
+              "text": "For takeaways and bakeries.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Offset printed boxes",
+              "text": "Retail packaging with your design.",
+              "price": ""
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "Lock bottom boxes",
+              "text": "Retail and product packing.",
+              "price": ""
+            },
+            {
+              "icon": "flask",
+              "image": "",
+              "name": "Wine boxes",
+              "text": "For wines and spirits.",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Document boxes",
+              "text": "For files and documents.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Fruit trays",
+              "text": "For fruit and vegetable delivery.",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Partitions and inserts",
+              "text": "Protection inside the box, and an alternative to foam.",
+              "price": ""
+            },
+            {
+              "icon": "anchor",
+              "image": "",
+              "name": "Pallet boxes",
+              "text": "For loading straight into containers.",
+              "price": ""
+            },
+            {
+              "icon": "mail",
+              "image": "",
+              "name": "Padded envelopes",
+              "text": "For small items.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Paper sculptures",
+              "text": "Toys, furniture and other paper creations.",
+              "price": ""
+            }
+          ],
+          "kicker": "Products"
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "Is there a minimum order?",
+              "answer": "Our minimum quantities are low. Tell us the size and quantity you need."
+            },
+            {
+              "question": "Can you print our design?",
+              "answer": "Yes, on offset printed and die-cut boxes."
+            },
+            {
+              "question": "Where do you manufacture?",
+              "answer": "We are headquartered in Singapore, with production in Malaysia, Indonesia and China."
+            },
+            {
+              "question": "How do I get a quote?",
+              "answer": "Send us the size, quantity and a photo by WhatsApp or email."
+            }
+          ]
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "band",
+        "bg": "dark",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Have a project in mind?",
+          "text": "Send us your drawings or requirements and we'll prepare a quote.",
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Contact",
+        "props": {
+          "kicker": "Enquiries",
+          "title": "Request a quote",
+          "intro": "",
+          "note": "",
+          "show_hours": true
+        }
+      }
+    ]
+  }
+}
