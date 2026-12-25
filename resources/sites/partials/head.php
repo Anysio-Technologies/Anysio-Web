@@ -1,29 +1,41 @@
 <?php
 /**
- * <head> for every client site: SEO title/description, robots (demos are noindex),
- * self-hosted stylesheet and schema.org JSON-LD built from content fields.
+ * <head> for every website: SEO title/description, canonical or noindex (previews and demos),
+ * self-hosted stylesheets and schema.org JSON-LD built from the business details.
  *
  * @var \App\Services\Sites\SiteViewModel $site
- * @var array<string, mixed> $content
+ * @var array<string, mixed> $settings
+ * @var array{sections: list<array<string, mixed>>} $page
+ * @var \App\Services\Sites\Builder\PageLinks $links
  * @var callable(string): string $asset
+ * @var callable(mixed): ?string $picture
  * @var string $nonce
  * @var bool $isDemo
  */
-$tagline = (string) ($content['tagline'] ?? $site->businessType);
-$pageTitle = (string) ($content['seo_title'] ?? ($site->name . ' | ' . $tagline));
-$description = (string) ($content['seo_description'] ?? ($content['hero_text'] ?? $tagline));
+$tagline = (string) (($settings['tagline'] ?? '') !== '' ? $settings['tagline'] : $site->businessType);
+$hero = null;
+foreach ($page['sections'] as $s) {
+    if ($s['type'] === 'hero') {
+        $hero = (array) ($s['props'] ?? []);
+        break;
+    }
+}
+$pageTitle = (string) (($settings['seo_title'] ?? '') !== '' ? $settings['seo_title'] : $site->name.' | '.$tagline);
+$description = (string) (($settings['seo_description'] ?? '') !== '' ? $settings['seo_description'] : (($hero['text'] ?? '') !== '' ? $hero['text'] : $tagline));
+$shareImage = $picture($hero['image'] ?? null) ?? $asset('img/favicon.svg');
+$logo = $picture($settings['logo'] ?? null);
 
-$phones = array_values(array_filter((array) ($content['phones'] ?? []), 'is_array'));
-$emails = array_values(array_filter((array) ($content['emails'] ?? []), 'is_string'));
+$locations = array_values(array_filter((array) ($settings['locations'] ?? []), 'is_array'));
+$sameAs = array_values(array_filter([$settings['facebook'] ?? null, $settings['instagram'] ?? null], static fn ($u) => is_string($u) && str_starts_with($u, 'https://')));
 $schema = array_filter([
     '@context' => 'https://schema.org',
     '@type' => $site->schemaType,
     'name' => $site->name,
     'description' => $description,
-    'telephone' => $phones[0]['e164'] ?? null,
-    'email' => $emails[0] ?? null,
-    'address' => $content['locations'][0]['address'] ?? null,
-    'sameAs' => isset($content['facebook']) && str_starts_with((string) $content['facebook'], 'https://') ? [$content['facebook']] : null,
+    'telephone' => $links->phones[0]['e164'] ?? null,
+    'email' => $links->emails[0] ?? null,
+    'address' => $locations[0]['address'] ?? null,
+    'sameAs' => $sameAs ?: null,
 ]);
 ?>
 <head>
@@ -44,8 +56,12 @@ $schema = array_filter([
   <meta property="og:type" content="website">
   <meta property="og:title" content="<?= e($pageTitle) ?>">
   <meta property="og:description" content="<?= e($description) ?>">
-  <meta property="og:image" content="<?= e($site->absolute($asset('img/hero.svg'))) ?>">
+  <meta property="og:image" content="<?= e($site->absolute($shareImage)) ?>">
+<?php if ($logo !== null): ?>
+  <link rel="icon" href="<?= e($logo) ?>" type="image/webp">
+<?php else: ?>
   <link rel="icon" href="<?= e($asset('img/favicon.svg')) ?>" type="image/svg+xml">
+<?php endif; ?>
   <link rel="stylesheet" href="<?= e($asset('css/site.css')) ?>">
 <?php if ($site->themeCssUrl !== null): ?>
   <link rel="stylesheet" href="<?= e($site->themeCssUrl) ?>">

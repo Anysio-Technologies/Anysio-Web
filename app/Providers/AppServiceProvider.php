@@ -3,6 +3,8 @@
 namespace App\Providers;
 
 use App\Models\Site;
+use App\Services\Sites\Builder\DesignPreset;
+use App\Services\Sites\Builder\SitePages;
 use App\Services\Sites\IconSet;
 use App\Services\Sites\SiteRenderer;
 use App\Services\Sites\TemplateCatalog;
@@ -16,7 +18,10 @@ class AppServiceProvider extends ServiceProvider
     {
         $this->app->singleton(TemplateCatalog::class, fn () => new TemplateCatalog(config('sites.templates_path')));
         $this->app->singleton(IconSet::class, fn () => new IconSet(config('sites.partials_path').'/icons.php'));
-        $this->app->singleton(SiteRenderer::class, fn ($app) => new SiteRenderer($app->make(TemplateCatalog::class), config('sites.partials_path')));
+        $this->app->singleton(SiteRenderer::class, fn ($app) => new SiteRenderer(
+            $app->make(TemplateCatalog::class), config('sites.partials_path'), config('sites.sites_path'),
+            $app->make(SitePages::class), $app->make(DesignPreset::class),
+        ));
     }
 
     public function boot(): void

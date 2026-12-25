@@ -226,5 +226,71 @@
       "default": "A dynamic team of experienced, dedicated advocates who are passionate about the law and committed to making a difference for clients."
     }
   },
-  "allow_scripts": []
+  "allow_scripts": [],
+  "design": {
+    "style": "elegant",
+    "header": "center",
+    "corners": "square",
+    "font": "",
+    "float_button": "none",
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "banner",
+        "bg": "dark",
+        "align": "left",
+        "props": {
+          "primary": {
+            "label": "Book a consultation",
+            "to": "#contact"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "practice",
+        "type": "cards",
+        "variant": "list",
+        "bg": "plain",
+        "menu": "Practice areas",
+        "align": "center",
+        "props": {
+          "kicker": "How we help"
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center"
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "text",
+        "bg": "soft",
+        "menu": "About",
+        "align": "left",
+        "props": {
+          "kicker": "About us"
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "centered",
+        "bg": "plain",
+        "menu": "Contact",
+        "align": "center",
+        "props": {
+          "kicker": "Contact"
+        }
+      }
+    ]
+  }
 }

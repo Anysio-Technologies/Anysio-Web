@@ -217,5 +217,71 @@
       "default": "One of Hong Kong's longest-standing bespoke tailors, in the same place since 1957 and now in its third generation."
     }
   },
-  "allow_scripts": []
+  "allow_scripts": [],
+  "design": {
+    "style": "minimal",
+    "header": "bar",
+    "corners": "soft",
+    "font": "",
+    "float_button": "whatsapp",
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split-left",
+        "bg": "plain",
+        "align": "left",
+        "props": {
+          "primary": {
+            "label": "Visit the shop",
+            "to": "#visit"
+          },
+          "secondary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          }
+        }
+      },
+      {
+        "id": "garments",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "menu": "What we make",
+        "align": "left",
+        "props": {
+          "kicker": "Tailoring"
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center"
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "soft",
+        "menu": "About",
+        "align": "left",
+        "props": {
+          "kicker": "About us"
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "centered",
+        "bg": "plain",
+        "menu": "Contact",
+        "align": "center",
+        "props": {
+          "kicker": "Visit the shop"
+        }
+      }
+    ]
+  }
 }

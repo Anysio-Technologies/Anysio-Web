@@ -204,5 +204,71 @@
       "default": "Personal, tailored accounting and business advice for small and medium businesses, explained in plain language and delivered on time."
     }
   },
-  "allow_scripts": []
+  "allow_scripts": [],
+  "design": {
+    "style": "bold",
+    "header": "dark",
+    "corners": "square",
+    "font": "",
+    "float_button": "none",
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split",
+        "bg": "accent",
+        "align": "left",
+        "props": {
+          "primary": {
+            "label": "Book a consultation",
+            "to": "#contact"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "big",
+        "bg": "accent",
+        "align": "center"
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "text",
+        "bg": "plain",
+        "menu": "About",
+        "align": "left",
+        "props": {
+          "kicker": "About us"
+        }
+      },
+      {
+        "id": "practice",
+        "type": "cards",
+        "variant": "list",
+        "bg": "soft",
+        "menu": "Services",
+        "align": "left",
+        "props": {
+          "kicker": "How we help"
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "menu": "Contact",
+        "align": "left",
+        "props": {
+          "kicker": "Contact"
+        }
+      }
+    ]
+  }
 }

@@ -230,5 +230,71 @@
       "default": "Versatile, elegant jackets and suits, made to measure in Tsim Sha Tsui. Exceptional quality clothing at an affordable price."
     }
   },
-  "allow_scripts": []
+  "allow_scripts": [],
+  "design": {
+    "style": "minimal",
+    "header": "bar",
+    "corners": "soft",
+    "font": "",
+    "float_button": "whatsapp",
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "center",
+        "bg": "plain",
+        "align": "center",
+        "props": {
+          "primary": {
+            "label": "Visit the shop",
+            "to": "#visit"
+          },
+          "secondary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          }
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center"
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "menu": "About",
+        "align": "left",
+        "props": {
+          "kicker": "About us"
+        }
+      },
+      {
+        "id": "garments",
+        "type": "cards",
+        "variant": "list",
+        "bg": "soft",
+        "menu": "What we make",
+        "align": "left",
+        "props": {
+          "kicker": "Tailoring"
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "centered",
+        "bg": "plain",
+        "menu": "Contact",
+        "align": "center",
+        "props": {
+          "kicker": "Visit the shop"
+        }
+      }
+    ]
+  }
 }

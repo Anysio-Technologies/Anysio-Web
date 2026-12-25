@@ -13,7 +13,7 @@ Stack: Laravel 12, MySQL/MariaDB, Blade + Alpine + Tailwind, shared components f
 | Sign up / "Add Anysio Web" on Hub | Hub creates the account and a **trialing** subscription (WEB-MONTHLY, 30 days free), then opens `APP_URL/auth/hub/redirect`. |
 | Sign in | "Sign in with Anysio" (OAuth 2 + PKCE). Web stores no passwords; `users.hub_user_id` links to Hub. |
 | First visit | Each subscription without a website gets one (`SiteProvisioner`; Hub learns the site id as the subscription `reference`). One website: straight to **Choose a design**, then the designer. |
-| Designing | 50 designs in `resources/sites/templates/<slug>` (layout `index.php` + fields `site.json`). The editor builds its form from the fields; `ContentSchema` checks and cleans every value. Colours via `/site-theme/<primary>-<accent>.css`. |
+| Designing | A page builder: customers add, move, hide and delete sections (top banner, about, services, highlights, gallery, big picture, reviews, questions, text, call to action, contact), pick each one's layout, background and text position, upload their own pictures and choose the look (6 styles, header, corners, fonts, colours). The 50 designs in `resources/sites/templates/<slug>/site.json` are starting points (own look and sections). `PageSchema` + `ContentSchema` check every value; colours via `/site-theme/<primary>-<accent>.css`. |
 | Address | The customer picks `<name>` (3–40 chars, reserved names blocked, unique) in **Address & publish**. |
 | Publish | Copies the draft to `sites.published`. Visitors only ever see that copy. |
 | Free month ends | Hub's daily renewal issues the invoice (7 days before) and marks the subscription `pending` after the end date. Web hears it by webhook. The designer shows the **payment pop-up** (invoice, bank account, receipt upload) and cannot be closed; the public website shows "temporarily unavailable" (503). |
@@ -101,6 +101,6 @@ Database: `anysio_web`, from your computer at `127.0.0.1:3308` (inside Docker `m
 ## Where to look
 
 - Hub: `app/Services/Hub` (`HubClient`, `HubSync`), `HubLoginController`, `HubWebhookController`.
-- Designer: `SiteController`, `resources/views/sites`, `app/Services/Sites` (`TemplateCatalog`, `ContentSchema`, `SiteRenderer`, `EditorFields`).
+- Designer: `SiteController`, `resources/views/sites`, `app/Services/Sites` (`TemplateCatalog`, `ContentSchema`, `SiteRenderer`, `Builder/*` for sections, presets and the document, `MediaUploader`); editor `resources/js/builder.js`.
 - Payment: `BillingController`, `resources/views/components/billing`, `resources/views/sites/_billing.blade.php`.
 - Published websites: `routes/sites.php`, `PublicSiteController`.

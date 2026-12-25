@@ -61,7 +61,7 @@
 
 <x-ui.card title="Google search" subtitle="Published websites can be found on Google. Each one has a sitemap and tells Google its main address.">
     <ul class="mb-4 list-disc space-y-1 pl-5 text-sm text-gray-600">
-        <li>Fill in <strong>How you show on Google</strong> (title and description) in the Text tab.</li>
+        <li>Fill in <strong>Title on Google</strong> and <strong>Description on Google</strong> under Business.</li>
         <li>Optional, to see your searches and ask Google to visit sooner: add your address in
             <a href="https://search.google.com/search-console" target="_blank" rel="noopener" class="font-semibold text-indigo-600">Google Search Console</a>,
             choose <em>HTML tag</em>, and paste it here.@if ($site->publicUrl()) Then submit {{ $site->publicUrl() }}/sitemap.xml.@endif</li>

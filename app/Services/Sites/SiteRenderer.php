@@ -3,48 +3,64 @@
 namespace App\Services\Sites;
 
 use App\Models\Site;
+use App\Services\Sites\Builder\DesignPreset;
+use App\Services\Sites\Builder\PageLinks;
+use App\Services\Sites\Builder\PageSchema;
+use App\Services\Sites\Builder\SectionLibrary;
+use App\Services\Sites\Builder\SitePages;
 use InvalidArgumentException;
 use Throwable;
 
 /**
- * Renders a design's index.php with the site template contract: layouts get only $site, $content, $asset,
- * $partial, $nonce and $isDemo. No database, request or network access from inside a layout.
+ * Draws a website from its document (Builder\PageSchema): resources/sites/layout.php with the header,
+ * each visible section through resources/sites/sections/<type>.php (only types in SectionLibrary), and the
+ * footer. Layout files get only $site, $page, $settings, $links, $asset, $picture, $partial, $section,
+ * $nonce, $isDemo and $isEditing; no database, request or network access from inside them, and every value goes through e().
  */
 class SiteRenderer
 {
     public function __construct(
         private readonly TemplateCatalog $templates,
         private readonly string $partialsRoot,
+        private readonly string $sitesRoot,
+        private readonly SitePages $pages,
+        private readonly DesignPreset $presets,
     ) {}
 
     /** What visitors see: the copy taken when the customer last published. */
     public function published(Site $site, string $nonce): string
     {
-        $published = (array) $site->published;
+        $published = $this->pages->published($site);
 
-        return $this->render($published['template'], $published['name'], (array) $published['content'], (array) $published['theme'], $nonce,
+        return $this->render($published['template'], $published['name'], $published['page'], $nonce,
             canonicalUrl: $site->publicUrl(), googleVerification: $site->google_verification);
     }
 
-    /** The editor's preview of unpublished changes. */
-    public function draft(Site $site, string $nonce): string
+    /** The editor's preview: the saved draft, or (live preview) what is in the editor right now. */
+    public function draft(Site $site, string $nonce, ?array $page = null, ?string $name = null): string
     {
-        return $this->render((string) $site->template, $site->name, (array) $site->content, (array) $site->theme, $nonce);
+        return $this->render((string) $site->template, $name ?? $site->name, $page ?? $this->pages->draft($site), $nonce, isEditing: true);
     }
 
     /** A design as Anysio prepared it for a business (sales demo, with the "Demo" bar and noindex). */
     public function demo(string $slug, string $nonce, ?string $claimUrl): string
     {
-        return $this->render($slug, null, [], [], $nonce, isDemo: true, claimUrl: $claimUrl);
+        return $this->render($slug, null, $this->presets->build($this->templates->find($slug)), $nonce, isDemo: true, claimUrl: $claimUrl);
     }
 
     public function render(
-        string $slug, ?string $name, array $content, array $theme, string $nonce, bool $isDemo = false, ?string $claimUrl = null,
-        ?string $canonicalUrl = null, ?string $googleVerification = null,
+        string $slug, ?string $name, array $page, string $nonce, bool $isDemo = false, ?string $claimUrl = null,
+        ?string $canonicalUrl = null, ?string $googleVerification = null, bool $isEditing = false,
     ): string {
         $template = $this->templates->find($slug);
         $data = $template->data;
         $name = $name ?? $data['name'];
+        $theme = (array) ($page['theme'] ?? []);
+        $settings = (array) ($page['settings'] ?? []);
+        $colours = array_filter(['primary' => $theme['primary'] ?? null, 'accent' => $theme['accent'] ?? null]);
+        $sections = array_values(array_filter((array) ($page['sections'] ?? []),
+            static fn ($s) => is_array($s) && empty($s['hidden']) && SectionLibrary::has($s['type'] ?? null)));
+        $asset = $this->assetResolver($slug);
 
         $vars = [
             'site' => new SiteViewModel(
@@ -58,21 +74,87 @@ class SiteRenderer
                 locale: $data['locale'] ?? 'en',
                 city: $data['city'] ?? '',
                 initials: $name === $data['name'] ? ($data['initials'] ?? self::initials($name)) : self::initials($name),
-                themeColor: $theme['primary'] ?? $template->color(),
+                themeColor: $colours['primary'] ?? $template->color(),
                 lead: $isDemo ? ($data['lead'] ?? []) : [],
                 claimUrl: $claimUrl,
-                themeCssUrl: ThemeCss::url($theme, $template->themeTokens()),
+                themeCssUrl: ThemeCss::url($colours, $template->themeTokens()),
                 canonicalUrl: $isDemo ? null : $canonicalUrl,
                 googleVerification: $isDemo ? null : $googleVerification,
+                bodyClass: self::bodyClass($template->category(), $theme),
             ),
-            'content' => array_replace($template->defaults(), $content),
-            'asset' => $this->assetResolver($slug),
+            'page' => ['sections' => $sections],
+            'settings' => $settings,
+            'links' => new PageLinks($settings, array_column($sections, 'id')),
+            'asset' => $asset,
+            'picture' => self::pictureResolver($asset),
             'nonce' => $nonce,
             'isDemo' => $isDemo,
+            // The editor's preview: empty sections show a hint instead of disappearing.
+            'isEditing' => $isEditing,
         ];
         $vars['partial'] = $this->partialRenderer($vars);
+        $vars['section'] = $this->sectionRenderer($vars);
 
-        return $this->capture($template->directory.'/index.php', $vars);
+        return $this->capture($this->sitesRoot.'/layout.php', $vars);
+    }
+
+    /** Look classes for <body>; only known values, whatever the document says. */
+    private static function bodyClass(string $category, array $theme): string
+    {
+        $pick = static fn (string $key, array $options, string $default): string => is_string($theme[$key] ?? null) && array_key_exists($theme[$key], $options) ? $theme[$key] : $default;
+        $font = $pick('font', PageSchema::FONTS, '');
+
+        return implode(' ', array_filter([
+            'site', 'site--'.$category,
+            'style-'.$pick('style', PageSchema::STYLES, 'classic'),
+            'header-'.$pick('header', PageSchema::HEADERS, 'bar'),
+            'corners-'.$pick('corners', PageSchema::CORNERS, 'round'),
+            $font !== '' ? 'font-'.$font : null,
+        ]));
+    }
+
+    /** "media:<id>" (an upload) or "asset:img/x.svg" (the design's own) to a URL; anything else gives null. */
+    private static function pictureResolver(callable $asset): callable
+    {
+        return static function (mixed $ref) use ($asset): ?string {
+            if (! is_string($ref)) {
+                return null;
+            }
+            if (preg_match(ContentSchema::MEDIA_PATTERN, $ref) === 1) {
+                return '/site-media/'.substr($ref, 6);
+            }
+            if (preg_match(ContentSchema::ASSET_PATTERN, $ref) === 1) {
+                return $asset(substr($ref, 6));
+            }
+
+            return null;
+        };
+    }
+
+    /** @return callable(array): void */
+    private function sectionRenderer(array &$shared): callable
+    {
+        $root = $this->sitesRoot.'/sections';
+        $self = $this;
+
+        return static function (array $section) use ($root, &$shared, $self): void {
+            $type = (string) ($section['type'] ?? '');
+            if (! SectionLibrary::has($type)) {
+                return; // never include a file named by content
+            }
+            $def = SectionLibrary::get($type);
+            $props = (array) ($section['props'] ?? []);
+            $variant = array_key_exists($section['variant'] ?? '', $def['variants']) ? $section['variant'] : array_key_first($def['variants']);
+            $bg = array_key_exists($section['bg'] ?? '', SectionLibrary::BACKGROUNDS) ? $section['bg'] : $def['bg'];
+            $align = array_key_exists($section['align'] ?? '', SectionLibrary::ALIGNS) ? $section['align'] : $def['align'];
+            $id = PageSchema::validId($section['id'] ?? null) ? $section['id'] : 'section';
+
+            echo $self->capture("{$root}/{$type}.php", array_replace($shared, [
+                'block' => ['id' => $id, 'type' => $type, 'variant' => $variant, 'bg' => $bg, 'align' => $align,
+                    'class' => "block block--{$type} block--{$type}-{$variant} bg-{$bg} align-{$align}"],
+                'props' => $props,
+            ]));
+        };
     }
 
     public static function initials(string $name): string

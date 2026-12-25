@@ -231,5 +231,88 @@
       "default": "Four rooms in our family compound, on a quiet lane off Jalan Hanoman, a short walk from Ubud's restaurants, shops and sights."
     }
   },
-  "allow_scripts": []
+  "allow_scripts": [],
+  "design": {
+    "style": "elegant",
+    "header": "center",
+    "corners": "square",
+    "font": "",
+    "float_button": "whatsapp",
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "banner",
+        "bg": "dark",
+        "align": "left",
+        "props": {
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Rooms and services",
+            "to": "#stay"
+          }
+        }
+      },
+      {
+        "id": "stay",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "menu": "Your stay",
+        "align": "center",
+        "props": {
+          "kicker": "Stay with us"
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center"
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "soft",
+        "menu": "About",
+        "align": "left",
+        "props": {
+          "kicker": "About us"
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "boxed",
+        "bg": "soft",
+        "align": "center",
+        "props": {
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "centered",
+        "bg": "plain",
+        "menu": "Contact",
+        "align": "center",
+        "props": {
+          "kicker": "Bookings"
+        }
+      }
+    ]
+  }
 }

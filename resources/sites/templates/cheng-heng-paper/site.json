@@ -240,5 +240,88 @@
       "default": "Custom-made and ready-made carton boxes with low minimum order quantities, from our Singapore headquarters and plants in Malaysia, Indonesia and China."
     }
   },
-  "allow_scripts": []
+  "allow_scripts": [],
+  "design": {
+    "style": "bold",
+    "header": "dark",
+    "corners": "square",
+    "font": "",
+    "float_button": "none",
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "split",
+        "bg": "accent",
+        "align": "left",
+        "props": {
+          "primary": {
+            "label": "Request a quote",
+            "to": "#contact"
+          },
+          "secondary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          }
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "big",
+        "bg": "accent",
+        "align": "center"
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "text",
+        "bg": "plain",
+        "menu": "About",
+        "align": "left",
+        "props": {
+          "kicker": "About us"
+        }
+      },
+      {
+        "id": "products",
+        "type": "cards",
+        "variant": "list",
+        "bg": "soft",
+        "menu": "Products",
+        "align": "left",
+        "props": {
+          "kicker": "Products"
+        }
+      },
+      {
+        "id": "call-to-action",
+        "type": "cta",
+        "variant": "band",
+        "bg": "dark",
+        "align": "center",
+        "props": {
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "cards",
+        "bg": "plain",
+        "menu": "Contact",
+        "align": "left",
+        "props": {
+          "kicker": "Enquiries"
+        }
+      }
+    ]
+  }
 }

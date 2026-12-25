@@ -47,6 +47,7 @@ export function initLivePreview(form) {
         const { scrollX, scrollY } = frame.contentWindow;
         doc.documentElement.replaceWith(doc.importNode(next, true));
         frame.contentWindow.scrollTo(scrollX, scrollY);
+        window.dispatchEvent(new CustomEvent('live-preview-updated'));
     }
 
     const schedule = () => {

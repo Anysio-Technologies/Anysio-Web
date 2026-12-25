@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\Hub\HubWebhookController;
 use App\Http\Controllers\PublicSiteController;
+use App\Http\Controllers\SiteMediaController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -17,6 +18,9 @@ Route::get('site-assets/{template}/{path}', [PublicSiteController::class, 'asset
     ->where(['template' => '[a-z0-9-]+', 'path' => '[a-z0-9/_.-]+'])->name('site-assets');
 Route::get('site-theme/{primary}-{accent}.css', [PublicSiteController::class, 'theme'])
     ->where(['primary' => '[0-9a-fA-F]{6}', 'accent' => '[0-9a-fA-F]{6}'])->name('site-theme');
+
+// Pictures customers uploaded (ids are unguessable; served only while the website is paid for or on trial).
+Route::get('site-media/{media}', [SiteMediaController::class, 'show'])->where('media', '[0-9a-hjkmnp-tv-z]{26}')->name('site-media');
 
 // The web server asks here before issuing an HTTPS certificate for a customer's own domain.
 Route::get('_tls/ask', [PublicSiteController::class, 'tlsAsk'])->middleware('throttle:120,1')->name('tls-ask');

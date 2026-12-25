@@ -230,5 +230,71 @@
       "default": "Quality meat for Brisbane's western suburbs, with friendly advice on cuts and cooking from people who know their product."
     }
   },
-  "allow_scripts": []
+  "allow_scripts": [],
+  "design": {
+    "style": "elegant",
+    "header": "center",
+    "corners": "square",
+    "font": "",
+    "float_button": "call",
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "center",
+        "bg": "dark",
+        "align": "center",
+        "props": {
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Opening hours",
+            "to": "#visit"
+          }
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "center"
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "text",
+        "bg": "plain",
+        "menu": "About",
+        "align": "left",
+        "props": {
+          "kicker": "About us"
+        }
+      },
+      {
+        "id": "menu",
+        "type": "cards",
+        "variant": "list",
+        "bg": "soft",
+        "menu": "In the shop",
+        "align": "center",
+        "props": {
+          "kicker": "Food"
+        }
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "centered",
+        "bg": "plain",
+        "menu": "Contact",
+        "align": "center",
+        "props": {
+          "kicker": "Visit us"
+        }
+      }
+    ]
+  }
 }

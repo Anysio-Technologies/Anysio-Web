@@ -217,5 +217,71 @@
       "default": "A family-owned, owner-operated restaurant serving breakfast, lunch and dinner, with daily lunch and dinner specials."
     }
   },
-  "allow_scripts": []
+  "allow_scripts": [],
+  "design": {
+    "style": "classic",
+    "header": "center",
+    "corners": "round",
+    "font": "",
+    "float_button": "call",
+    "sections": [
+      {
+        "id": "top-banner",
+        "type": "hero",
+        "variant": "banner",
+        "bg": "dark",
+        "align": "left",
+        "props": {
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Opening hours",
+            "to": "#visit"
+          }
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "menu": "About",
+        "align": "left",
+        "props": {
+          "kicker": "About us"
+        }
+      },
+      {
+        "id": "menu",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "menu": "Menu",
+        "align": "left",
+        "props": {
+          "kicker": "Food"
+        }
+      },
+      {
+        "id": "highlights",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left"
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "variant": "split",
+        "bg": "plain",
+        "menu": "Contact",
+        "align": "left",
+        "props": {
+          "kicker": "Visit us"
+        }
+      }
+    ]
+  }
 }

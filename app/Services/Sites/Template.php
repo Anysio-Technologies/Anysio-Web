@@ -3,8 +3,9 @@
 namespace App\Services\Sites;
 
 /**
- * One website design: resources/sites/templates/<slug>/ with index.php (layout), site.json (fields with
- * defaults, theme) and assets/. The 50 demo sites are the first templates.
+ * One website design: resources/sites/templates/<slug>/ with site.json (sample content as fields with
+ * defaults, and "design": look and starting sections) and assets/ (colours in css/theme.css, pictures in img/).
+ * The 50 demo sites are the first designs. Pages are drawn by the shared renderer, never by design code.
  */
 final class Template
 {
@@ -66,5 +67,17 @@ final class Template
         }
 
         return $tokens;
+    }
+
+    /** The design's look and starting sections (site.json "design"). */
+    public function design(): array
+    {
+        return (array) ($this->data['design'] ?? []);
+    }
+
+    /** Whether the design ships a picture at assets/<path> (e.g. img/hero.svg). */
+    public function hasAsset(string $path): bool
+    {
+        return preg_match('#^img/[a-z0-9][a-z0-9_-]*\.(svg|png|jpe?g|webp)$#', $path) === 1 && is_file($this->directory.'/assets/'.$path);
     }
 }
