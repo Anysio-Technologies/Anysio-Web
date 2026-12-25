@@ -11,7 +11,7 @@
 
     {{-- What the live preview posts (kept in step by the editor; nothing is saved from here) --}}
     <form id="builder-form" class="hidden" aria-hidden="true"
-          @if ($site->isUsable()) data-live-preview="site-preview" data-live-preview-url="{{ route('sites.preview.live', $site) }}" @endif>
+          @if (Gate::allows('update', $site)) data-live-preview="site-preview" data-live-preview-url="{{ route('sites.preview.live', $site) }}" @endif>
         @csrf
         @method('PUT')
         <input type="hidden" name="name">

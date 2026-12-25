@@ -10,7 +10,7 @@
                         <p id="subdomain-help" class="text-xs text-gray-500">3 to 40 lower-case letters or numbers; hyphens between words.</p>
                         <x-form.input-error :messages="$errors->address->get('subdomain')" />
                         <div class="flex justify-end">
-                            <x-form.primary-button loading="loading" :disabled="! $site->isUsable()">{{ $site->subdomain ? 'Change address' : 'Use this address' }}</x-form.primary-button>
+                            <x-form.primary-button loading="loading" :disabled="! Gate::allows('update', $site)">{{ $site->subdomain ? 'Change address' : 'Use this address' }}</x-form.primary-button>
                         </div>
                     </x-form.form>
                 </x-ui.card>
@@ -24,12 +24,12 @@
                             </label>
                         @endif
                         <x-form.input-error :messages="$errors->publish->all()" />
-                        <x-form.primary-button loading="loading" class="w-full" :disabled="! $site->isUsable() || ! $site->subdomain">
+                        <x-form.primary-button loading="loading" class="w-full" :disabled="! Gate::allows('publish', $site) || ! $site->subdomain">
                             {{ $site->isPublished() ? 'Publish changes' : 'Publish my website' }}
                         </x-form.primary-button>
                         @unless ($site->subdomain)<p class="text-xs text-gray-500">Choose the address above first.</p>@endunless
                     </x-form.form>
-                    @if ($errors->publish->has('free_month'))
+                    @if ($errors->publish->has('free_month') && Gate::allows('pay', $site))
                         <x-form.form method="POST" action="{{ route('sites.pay-early', $site) }}" :autofocus="false" class="mt-3">
                             <x-form.secondary-button type="submit" class="w-full">Pay now</x-form.secondary-button>
                         </x-form.form>

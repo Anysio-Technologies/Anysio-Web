@@ -51,7 +51,7 @@ class BillingController extends Controller
     /** "Pay now" during the free month: gets the first invoice from Hub and opens the payment pop-up. */
     public function payEarly(Site $site, HubClient $hub, HubSync $sync): RedirectResponse
     {
-        $this->authorize('update', $site);
+        $this->authorize('pay', $site);
         try {
             $sync->syncInvoice($hub->earlyInvoice($site->user->hub_user_id, $site->subscription->id), $site->user);
         } catch (HubException $e) {

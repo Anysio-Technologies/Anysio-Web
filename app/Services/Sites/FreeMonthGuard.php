@@ -27,6 +27,9 @@ class FreeMonthGuard
     public function check(Site $site, array $settings, array $hosts): void
     {
         $subscription = $site->subscription;
+        if (! $subscription) {
+            throw ValidationException::withMessages(['hub' => 'This website has no plan yet, so it cannot go live.'])->errorBag('publish');
+        }
         try {
             $matched = $this->hub->claimTrial($site->user->hub_user_id, $subscription->id, $this->identifiers($settings, $hosts));
         } catch (HubException $e) {

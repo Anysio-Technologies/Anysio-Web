@@ -26,7 +26,7 @@
                             <x-form.secondary-button size="sm" href="{{ route('demo', $template->slug()) }}" target="_blank" rel="noopener">Preview</x-form.secondary-button>
                             <x-form.form method="PUT" action="{{ route('sites.design.update', $site) }}" :autofocus="false">
                                 <input type="hidden" name="template" value="{{ $template->slug() }}">
-                                <x-form.primary-button size="sm" :disabled="! $site->isUsable() || $site->template === $template->slug()">
+                                <x-form.primary-button size="sm" :disabled="! Gate::allows('update', $site) || $site->template === $template->slug()">
                                     {{ $site->template === $template->slug() ? 'In use' : ($site->template ? 'Use this look' : 'Use this design') }}
                                 </x-form.primary-button>
                             </x-form.form>

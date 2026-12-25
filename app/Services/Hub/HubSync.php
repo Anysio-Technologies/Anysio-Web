@@ -27,7 +27,12 @@ class HubSync
     public function syncUser(array $hubUser): User
     {
         $user = User::firstOrNew(['hub_user_id' => $hubUser['id']]);
+        $updatedAt = isset($hubUser['updated_at']) ? self::time($hubUser['updated_at']) : null;
+        if ($user->hub_updated_at && $updatedAt && $user->hub_updated_at->gt($updatedAt)) {
+            return $user; // an older event arrived late: it must not bring back removed admin access or a paused account
+        }
         $user->fill([
+            'hub_updated_at' => $updatedAt ?? $user->hub_updated_at,
             'name' => $hubUser['name'],
             'email' => $hubUser['email'],
             'country' => $hubUser['country'] ?? null,
