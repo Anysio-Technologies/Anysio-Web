@@ -32,7 +32,7 @@ class HubSync
             'email' => $hubUser['email'],
             'country' => $hubUser['country'] ?? null,
             'status' => $hubUser['status'] ?? User::STATUS_ACTIVE,
-            'email_verified_at' => isset($hubUser['email_verified_at']) ? Carbon::parse($hubUser['email_verified_at']) : null,
+            'email_verified_at' => isset($hubUser['email_verified_at']) ? self::time($hubUser['email_verified_at']) : null,
             'is_platform_admin' => (bool) ($hubUser['is_platform_admin'] ?? false),
         ])->save();
 
@@ -67,7 +67,7 @@ class HubSync
             if ($subscription->exists && $subscription->user_id !== $user->id) {
                 return $subscription; // never move a subscription to another account
             }
-            $updatedAt = isset($data['updated_at']) ? Carbon::parse($data['updated_at']) : now();
+            $updatedAt = isset($data['updated_at']) ? self::time($data['updated_at']) : now();
             if ($subscription->hub_updated_at && $subscription->hub_updated_at->gt($updatedAt)) {
                 return $subscription; // an older event arrived late
             }
@@ -110,7 +110,7 @@ class HubSync
             if ($invoice->exists && $invoice->user_id !== $user->id) {
                 return $invoice;
             }
-            $updatedAt = isset($data['updated_at']) ? Carbon::parse($data['updated_at']) : now();
+            $updatedAt = isset($data['updated_at']) ? self::time($data['updated_at']) : now();
             if ($invoice->hub_updated_at && $invoice->hub_updated_at->gt($updatedAt)) {
                 return $invoice;
             }
@@ -126,8 +126,8 @@ class HubSync
                 'amount_balance' => (int) $data['amount_balance'],
                 'status' => $data['status'],
                 'due_date' => $data['due_date'] ?? null,
-                'paid_at' => isset($data['paid_at']) ? Carbon::parse($data['paid_at']) : null,
-                'issued_at' => isset($data['created_at']) ? Carbon::parse($data['created_at']) : ($invoice->issued_at ?? now()),
+                'paid_at' => isset($data['paid_at']) ? self::time($data['paid_at']) : null,
+                'issued_at' => isset($data['created_at']) ? self::time($data['created_at']) : ($invoice->issued_at ?? now()),
                 'hub_updated_at' => $updatedAt,
             ])->save();
 
@@ -137,7 +137,7 @@ class HubSync
                     InvoicePayment::whereKey($hubPayment['id'])->where('invoice_id', $invoice->id)->update([
                         'status' => $hubPayment['status'],
                         'remarks' => $hubPayment['remarks'] ?? null,
-                        'reviewed_at' => isset($hubPayment['reviewed_at']) ? Carbon::parse($hubPayment['reviewed_at']) : now(),
+                        'reviewed_at' => isset($hubPayment['reviewed_at']) ? self::time($hubPayment['reviewed_at']) : now(),
                     ]);
                 }
             }
@@ -172,5 +172,11 @@ class HubSync
     public function payTo(): array
     {
         return (array) Cache::get(self::PAY_TO_CACHE_KEY, []);
+    }
+
+    /** Hub sends times with its own offset; the database stores them without one, so bring them to this app's timezone. */
+    private static function time(string $value): Carbon
+    {
+        return Carbon::parse($value)->setTimezone(config('app.timezone'));
     }
 }
