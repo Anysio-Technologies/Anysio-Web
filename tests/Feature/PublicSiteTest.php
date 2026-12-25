@@ -31,12 +31,13 @@ class PublicSiteTest extends TestCase
         $link = 'href="https://anysio.com/products/web"';
 
         $html = $this->get('http://with-ad.anysio.test/')->assertOk()
-            ->assertSee('Website by Anysio Web')->assertSee('Ad by Anysio')->getContent();
-        $this->assertSame(2, substr_count($html, $link));
+            ->assertSee('Website by Anysio Web')->assertSee('Ad by Anysio')->assertSee('class="anysio-tab"', false)->getContent();
+        $this->assertFileExists(public_path('js/anysio-tab.js'));
+        $this->assertSame(3, substr_count($html, $link));
 
         config(['sites.show_ad' => false]);
         $this->app->forgetInstance(SiteRenderer::class);
-        $html = $this->get('http://with-ad.anysio.test/')->assertDontSee('Ad by Anysio')->getContent();
+        $html = $this->get('http://with-ad.anysio.test/')->assertDontSee('Ad by Anysio')->assertDontSee('anysio-tab', false)->getContent();
         $this->assertSame(1, substr_count($html, $link));
     }
 

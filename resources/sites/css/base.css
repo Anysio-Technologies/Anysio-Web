@@ -476,6 +476,21 @@ a { text-underline-offset: .18em; }
 .anysio-ad__button:hover { background: #4338ca; }
 @media (min-width: 48rem) { .anysio-ad__inner { grid-template-columns: auto 1fr auto; align-items: center; justify-items: start; gap: 1.5rem; text-align: left; } }
 
+/* Anysio's logo tab: closed, only the arrow handle (--handle) shows at the left edge. */
+.anysio-tab { --handle: 1.5rem; position: fixed; left: 0; top: 50%; z-index: 45; font-family: var(--font-sans); color: #312e81; transform: translate(calc(var(--handle) - 100%), -50%); transition: transform .3s ease; }
+.anysio-tab.is-out, .anysio-tab[open], .anysio-tab:has(:focus-visible) { transform: translate(0, -50%); }
+.anysio-tab__handle { position: relative; display: flex; align-items: stretch; list-style: none; cursor: pointer; background: #fff; border: 1px solid #c7d2fe; border-left: 0; border-radius: 0 12px 12px 0; overflow: hidden; box-shadow: 0 6px 20px rgb(15 23 42 / .18); }
+.anysio-tab__handle::-webkit-details-marker { display: none; }
+.anysio-tab__handle:focus-visible { outline: 3px solid #4f46e5; outline-offset: 2px; }
+.anysio-tab__handle img { width: 4rem; height: 4rem; padding: .3rem; object-fit: contain; }
+.anysio-tab__arrow { display: grid; place-items: center; width: var(--handle); background: #4f46e5; }
+.anysio-tab__arrow::before { content: ""; width: .5rem; height: .5rem; border: solid #fff; border-width: 2px 2px 0 0; transform: translateX(-15%) rotate(45deg); }
+.anysio-tab[open] .anysio-tab__arrow::before { transform: translateX(15%) rotate(225deg); }
+.anysio-tab__card { position: absolute; left: calc(100% + .5rem); top: 50%; transform: translateY(-50%); width: min(16rem, calc(100vw - 7.5rem)); padding: 1rem; background: #eef2ff; border: 1px solid #c7d2fe; border-radius: 12px; box-shadow: 0 12px 32px rgb(15 23 42 / .22); }
+.anysio-tab__card p { margin: 0; }
+.anysio-tab__card .anysio-tab__title { margin-block: .25rem .75rem; font-weight: 700; line-height: 1.35; }
+@media (max-width: 48rem) { .anysio-tab { --handle: 1rem; } }
+
 /* Footer */
 .site-footer { background: #0f1419; color: #cfd6de; padding-block: 3rem 6rem; font-size: .95rem; }
 .site-footer__inner { display: grid; gap: 1.5rem; }
@@ -496,6 +511,6 @@ a { text-underline-offset: .18em; }
 @media (max-width: 30rem) { .float-btn span { display: none; } .float-btn { padding: .9rem; } }
 
 @media print {
-  .demo-bar, .float-btn, .site-nav { display: none !important; }
+  .demo-bar, .float-btn, .anysio-tab, .site-nav { display: none !important; }
   .block { background: none !important; color: #000 !important; }
 }
