@@ -9,83 +9,148 @@
       "style": "classic",
       "font": "",
       "header": "bar",
+      "logo_at": "left",
+      "menu_at": "beside",
+      "logo_size": "m",
+      "brand_text": "name",
+      "header_button": "show",
       "corners": "round",
       "primary": null,
       "accent": null
     },
     "settings": {
-      "tagline": "Guesthouse in Chiang Mai, Thailand",
+      "tagline": "Guest house in Chiang Mai since 1988",
       "logo": "",
-      "phones": [],
+      "phones": [
+        {
+          "label": "Phone",
+          "display": "+66 53 279 423",
+          "e164": "+6653279423",
+          "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "+66 81 594 0859",
+          "e164": "+66815940859",
+          "whatsapp": false
+        }
+      ],
       "emails": [
-        "sarah@sarahguesthousechiangmai.com",
         "sarahguesthouse@hotmail.com"
       ],
       "locations": [
         {
           "name": "Address",
-          "address": "20 Thapae Road, Soi 4, Chiang Mai 50100, Thailand"
+          "address": "20 Tapae Road, Soi 4, Chiang Mai 50100, Thailand"
         }
       ],
       "hours": [
         {
           "days": "Check-in",
-          "time": "11:00 am to 9:00 pm"
-        },
-        {
-          "days": "Check-out",
-          "time": "Before 11:00 am"
+          "time": "Until 9:00 pm, later by arrangement"
         }
       ],
       "facebook": "",
       "instagram": "",
-      "float_button": "none",
-      "seo_title": "Sarah Guest House | Guesthouse in Chiang Mai, Thailand",
-      "seo_description": "Simple, comfortable rooms with a garden and terrace on Soi 4, close to the old town of Chiang Mai. Write to us directly to book."
+      "float_button": "call",
+      "seo_title": "Sarah Guest House, Chiang Mai | Quiet rooms near Tapae Gate",
+      "seo_description": "Quiet guest house in central Chiang Mai since 1988. 12 rooms with private bathroom, 5 minutes from the Night Bazaar. Tours, treks and cooking classes."
     },
     "sections": [
       {
         "id": "top-banner",
         "type": "hero",
-        "variant": "split",
-        "bg": "primary",
+        "variant": "banner",
+        "bg": "dark",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Guesthouse in Chiang Mai, Thailand",
-          "title": "A quiet guesthouse just off Thapae Road",
-          "text": "Simple, comfortable rooms with a garden and terrace on Soi 4, close to the old town of Chiang Mai. Write to us directly to book.",
+          "eyebrow": "Guest house in Chiang Mai since 1988",
+          "title": "Your quiet Thai house in the heart of Chiang Mai",
+          "text": "Twelve simple rooms around a garden, on a peaceful lane between the Night Bazaar and Tapae Gate. The same place, with the same owner, since 1988.",
           "image": "asset:img/hero.svg",
-          "image_alt": "",
+          "image_alt": "A traditional northern Thai wooden house on stilts, with a garden, at sunset",
+          "primary": {
+            "label": "Email to book",
+            "to": "email"
+          },
+          "secondary": {
+            "label": "See the rooms",
+            "to": "#rooms"
+          },
           "facts": [
             {
               "icon": "bed",
-              "text": "12 rooms"
+              "text": "12 rooms with private bathroom"
             },
             {
-              "icon": "leaf",
-              "text": "Garden and terrace"
+              "icon": "pin",
+              "text": "5 minutes' walk to the Night Bazaar"
             },
             {
               "icon": "wifi",
               "text": "Free Wi-Fi"
             }
-          ],
-          "primary": {
-            "label": "Email us",
-            "to": "email"
-          },
-          "secondary": {
-            "label": "Rooms and services",
-            "to": "#stay"
-          }
+          ]
         }
       },
       {
-        "id": "highlights",
+        "id": "about",
+        "type": "about",
+        "variant": "image-right",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "Welcome",
+          "title": "A small guest house that people come back to",
+          "body": "Sarah Guest House opened in 1988. It is still in the same place, with the same owner and manager. At least half of our guests are returning visitors, or friends they sent to us.\n\nWe are part guest house, part Thai house and garden: quiet, central, and comfortable for people travelling alone. We are registered under the Tourism Authority of Thailand, and over the years we have been recommended by Rough Guide, Footprint, Lonely Planet, Frommer's and Let's Go.\n\nThere is only one Sarah Guest House. We have no branches or partners.",
+          "image": "asset:img/terrace.svg",
+          "image_alt": "The open-air sitting area with brick pillars and a wooden bench",
+          "list_title": "",
+          "list": [
+            "Quiet lane in the city centre",
+            "Garden and open-air sitting area",
+            "Tours, treks and cooking classes booked at the house"
+          ]
+        }
+      },
+      {
+        "id": "rooms",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Rooms",
+        "props": {
+          "kicker": "Stay with us",
+          "title": "Rooms",
+          "intro": "Every room has a private bathroom and a hot shower. Prices are per room, per night, in Thai baht, as last published. Please confirm today's price when you book.",
+          "items": [
+            {
+              "icon": "",
+              "image": "asset:img/room-fan.svg",
+              "name": "Fan room",
+              "text": "Twin or single. Towels are given, but not changed daily. Extra linen and room cleaning are not included on short stays.",
+              "price": "Twin ฿350 · Single ฿300"
+            },
+            {
+              "icon": "",
+              "image": "asset:img/room-aircon.svg",
+              "name": "Air-con room",
+              "text": "Twin, double or single. Top sheets and towels are included.",
+              "price": "Twin or double ฿520 · Single ฿490"
+            }
+          ]
+        }
+      },
+      {
+        "id": "good-to-know",
         "type": "highlights",
-        "variant": "boxes",
+        "variant": "inline",
         "bg": "soft",
         "align": "left",
         "hidden": false,
@@ -94,76 +159,404 @@
           "title": "",
           "icon": "check",
           "items": [
-            "Garden and terrace",
-            "Free Wi-Fi",
-            "Tour and ticket help"
+            "Best rate when you book direct",
+            "Children under 12 stay free, one per room",
+            "Same price in holiday periods",
+            "Weekly and monthly rates: ask us"
           ]
         }
       },
       {
-        "id": "about",
-        "type": "about",
-        "variant": "aside",
+        "id": "day-tours",
+        "type": "cards",
+        "variant": "grid-4",
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "About",
+        "menu": "Day tours",
         "props": {
-          "kicker": "About us",
-          "title": "Welcome to Sarah Guest House",
-          "body": "Sarah Guest House is a small guesthouse with 12 rooms on Soi 4, off Thapae Road in Chiang Mai. Guests share a garden and a terrace.\n\nEmail us with your dates and the number of guests to ask what is available.",
-          "list_title": "Booking with us",
-          "list": [
-            "Email us directly to book",
-            "Tell us your dates and number of guests",
-            "Ask us anything about Chiang Mai before you arrive"
-          ],
-          "image": "",
-          "image_alt": ""
+          "kicker": "Out for the day",
+          "title": "One day tours",
+          "intro": "Prices are per person in Thai baht, as last published. Please confirm today's price when you book. Staying somewhere else? You can still join: pay and collect your voucher here by 6 pm the day before.",
+          "items": [
+            {
+              "icon": "",
+              "image": "asset:img/trek.svg",
+              "name": "One day trek",
+              "text": "Elephant ride, bamboo rafting, Hmong and Karen villages and a waterfall in Sanpathong. 8:30 am to 5 pm.",
+              "price": "฿800"
+            },
+            {
+              "icon": "",
+              "image": "asset:img/cooking.svg",
+              "name": "Thai cookery course",
+              "text": "Visit the market, then cook and eat your own Thai dishes. 8:30 am to about 4 pm.",
+              "price": "฿1,000"
+            },
+            {
+              "icon": "",
+              "image": "asset:img/rafting.svg",
+              "name": "Whitewater rafting",
+              "text": "About three hours on the river, grade 2 to 5, with a lunch stop. Best from June to February. 9 am to about 6 pm.",
+              "price": "฿1,800"
+            },
+            {
+              "icon": "",
+              "image": "asset:img/raft.svg",
+              "name": "Rafting, elephants and bikes",
+              "text": "Whitewater rafting, an elephant ride and mountain biking in one day. 8 am to 5:30 pm.",
+              "price": "฿2,000"
+            },
+            {
+              "icon": "",
+              "image": "asset:img/inthanon.svg",
+              "name": "Doi Inthanon National Park",
+              "text": "Waterfalls, the summit and the pagodas. The ฿400 park fee is included. 8 am to 4 pm.",
+              "price": "฿1,100"
+            },
+            {
+              "icon": "",
+              "image": "asset:img/elephant.svg",
+              "name": "Elephant camp",
+              "text": "Elephant ride, oxcart, rafting and a Hmong village. 8 am to 4 pm.",
+              "price": "฿1,000"
+            },
+            {
+              "icon": "",
+              "image": "asset:img/mekong.svg",
+              "name": "Chiang Rai and the Golden Triangle",
+              "text": "Hot springs, Chiang Saen, Mae Sai, Yao and Akha villages, and Thaton. 7 am to 8 pm.",
+              "price": "฿1,000"
+            },
+            {
+              "icon": "",
+              "image": "asset:img/cave.svg",
+              "name": "Chiang Dao caves and Thaton",
+              "text": "The caves, a \"long neck\" village and a Hmong village. Private tour, at least 2 people. 8 am to 6 pm.",
+              "price": "Ask us for the price"
+            }
+          ]
         }
       },
       {
-        "id": "stay",
+        "id": "treks",
         "type": "cards",
-        "variant": "grid-2",
+        "variant": "list",
         "bg": "soft",
         "align": "left",
         "hidden": false,
-        "menu": "Your stay",
+        "menu": "Treks",
         "props": {
-          "title": "Rooms",
-          "intro": "Two room types, each with a private bathroom and shower. Email us for current rates.",
+          "kicker": "Into the hills",
+          "title": "Trekking",
+          "intro": "Groups of 6 to 12 leave about every other day, with a licensed English-speaking guide and one or two porters. Prices are per person in Thai baht, as last published. Please confirm today's price when you book.",
           "items": [
             {
-              "icon": "bed",
+              "icon": "sun",
               "image": "",
-              "name": "Economy twin room",
-              "text": "Two single beds, cooled by a fan. For two guests.",
-              "price": ""
+              "name": "1 day, Sanpathong",
+              "text": "Elephant ride, bamboo raft, villages and a waterfall.",
+              "price": "฿800"
             },
             {
-              "icon": "bed",
+              "icon": "wave",
               "image": "",
-              "name": "Standard double room",
-              "text": "One large bed and air conditioning. For two guests.",
-              "price": ""
+              "name": "2 days, Sanpathong",
+              "text": "A night in a Karen village, 1½ hours by elephant and 1½ hours by raft.",
+              "price": "฿1,200"
             },
             {
-              "icon": "coffee",
+              "icon": "heart",
               "image": "",
-              "name": "Breakfast",
-              "text": "Continental breakfast from 7:30 to 11:00 am, for a small extra charge.",
-              "price": ""
+              "name": "2 days, Mae Taeng (popular)",
+              "text": "A hot spring, a night in a Karen village, an elephant ride and 2 hours by raft.",
+              "price": "฿1,300"
             },
             {
               "icon": "map",
               "image": "",
-              "name": "Tours and tickets",
-              "text": "We can help you arrange tours and tickets, and keep your luggage.",
+              "name": "3 days, Mae Taeng",
+              "text": "Nights in Karen and Lahu villages, 2 hours by elephant and 2 hours by raft.",
+              "price": "฿1,500"
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "3 days, Phrao (recommended)",
+              "text": "Nights in Akha and Palong villages, an elephant ride and rafting on the Ping River. Private, at least 4 people.",
+              "price": "Ask us for the price"
+            }
+          ]
+        }
+      },
+      {
+        "id": "packages",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Packages",
+        "props": {
+          "kicker": "Room and tours together",
+          "title": "Budget packages",
+          "intro": "Your room at Sarah Guest House with tours included. Book by email before you arrive. Prices are per person in Thai baht, as last published. Please confirm today's price when you book.",
+          "items": [
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Easy Trek",
+              "text": "One day trek. 2 nights.\nFan room: ฿1,050 sharing a twin, ฿1,250 single\nAir-con room: ฿1,200 sharing a twin, ฿1,550 single",
+              "price": "from ฿1,050"
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Elephant Camp",
+              "text": "A day at the elephant camp. 2 nights.\nFan room: ฿1,150 sharing a twin, ฿1,350 single\nAir-con room: ฿1,350 sharing a twin, ฿1,650 single",
+              "price": "from ฿1,150"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "2 Day Trek",
+              "text": "Two days in the hills. 2 nights.\nFan room: ฿1,700 sharing a twin, ฿1,900 single\nAir-con room: ฿1,850 sharing a twin, ฿2,200 single",
+              "price": "from ฿1,700"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "3 Day Trek",
+              "text": "Three days in the hills. 2 nights.\nFan room: ฿1,900 sharing a twin, ฿2,100 single\nAir-con room: ฿2,200 sharing a twin, ฿2,400 single",
+              "price": "from ฿1,900"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "2 Day Trek and Cookery",
+              "text": "Two day trek and a Thai cookery course. 3 nights.\nFan room: ฿2,750 sharing a twin, ฿3,050 single\nAir-con room: ฿2,975 sharing a twin, ฿3,500 single",
+              "price": "from ฿2,750"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "3 Day Trek and Cookery",
+              "text": "Three day trek and a Thai cookery course. 3 nights.\nFan room: ฿2,950 sharing a twin, ฿3,250 single\nAir-con room: ฿3,175 sharing a twin, ฿3,700 single",
+              "price": "from ฿2,950"
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Chiang Mai and Chiang Rai",
+              "text": "One day trek and the Golden Triangle. 3 nights.\nFan room: ฿2,350 sharing a twin, ฿2,500 single\nAir-con room: ฿2,450 sharing a twin, ฿2,900 single",
+              "price": "from ฿2,350"
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Scenic Places",
+              "text": "The elephant camp and Doi Inthanon. 3 nights.\nFan room: ฿2,400 sharing a twin, ฿2,500 single\nAir-con room: ฿2,500 sharing a twin, ฿2,950 single",
+              "price": "from ฿2,400"
+            }
+          ]
+        }
+      },
+      {
+        "id": "special-deals",
+        "type": "cards",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Better together",
+          "title": "Special deals",
+          "intro": "More rooms with activities. Prices are per person in Thai baht, as last published. Please confirm today's price when you book.",
+          "items": [
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Thai Cookery Pack",
+              "text": "A Thai cookery course. 2 nights.\nFan room: ฿1,200 sharing a twin, ฿1,400 single\nAir-con room: ฿1,350 sharing a twin, ฿1,600 single",
+              "price": "from ฿1,200 (usually ฿1,300)"
+            },
+            {
+              "icon": "wave",
+              "image": "",
+              "name": "Adventure",
+              "text": "Elephants, a waterfall hike and rafting. 2 nights.\nFan room: ฿1,200 sharing a twin, ฿1,400 single\nAir-con room: ฿1,350 sharing a twin, ฿1,700 single",
+              "price": "from ฿1,200 (usually ฿1,300)"
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Jungle",
+              "text": "The Flight of the Gibbon zipline with 39 stations, lunch and a waterfall. 2 nights.\nFan room: ฿4,150 sharing a twin, ฿4,300 single\nAir-con room: ฿4,300 sharing a twin, ฿4,500 single",
+              "price": "from ฿4,150 (usually ฿4,300)"
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Mahout",
+              "text": "A one day elephant care course with lunch. 2 nights.\nFan room: ฿2,700 sharing a twin, ฿2,900 single\nAir-con room: ฿2,800 sharing a twin, ฿3,250 single",
+              "price": "from ฿2,700 (usually ฿2,800)"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Trekking Only",
+              "text": "A two day trek. 2 nights.\nFan room: ฿1,550 sharing a twin, ฿1,700 single\nAir-con room: ฿1,700 sharing a twin, ฿2,000 single",
+              "price": "from ฿1,550 (usually ฿1,700)"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Mini Trek and In the Kitchen",
+              "text": "A short trek and a cookery course. 3 nights.\nFan room: ฿1,950 sharing a twin, ฿2,100 single\nAir-con room: ฿2,100 sharing a twin, ฿2,550 single",
+              "price": "from ฿1,950"
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Chiang Mai, Chiang Rai, Cook Thai",
+              "text": "Sights in both cities and a cookery course. 3 nights.\nFan room: ฿1,975 sharing a twin, ฿2,200 single\nAir-con room: ฿2,200 sharing a twin, ฿2,650 single",
+              "price": "from ฿1,975"
+            }
+          ]
+        }
+      },
+      {
+        "id": "cooking",
+        "type": "about",
+        "variant": "image-left",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "Cooking",
+        "props": {
+          "kicker": "Learn to cook Thai",
+          "title": "A day in a Thai kitchen",
+          "body": "Start with a walk through the market to choose your ingredients. Then cook at your own workstation, with your own cooker, and eat what you made.\n\nThe class is at Green Mango Cookery School on the edge of town, from 8:30 am to about 4 pm. There are three courses to choose from, and vegetarian versions of the dishes. We book it for you and transport is included.",
+          "image": "asset:img/cooking.svg",
+          "image_alt": "A wok, a stone mortar, chillies and limes on a kitchen table",
+          "list_title": "",
+          "list": [
+            "Market visit",
+            "Lunch with fruit, and tea or coffee",
+            "Welcome drink",
+            "Recipe book to take home",
+            "Transport there and back"
+          ]
+        }
+      },
+      {
+        "id": "chiang-mai",
+        "type": "cards",
+        "variant": "photos",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Chiang Mai",
+        "props": {
+          "kicker": "On your doorstep",
+          "title": "What to see in Chiang Mai",
+          "intro": "Ask us at the house and we will help you plan your day.",
+          "items": [
+            {
+              "icon": "",
+              "image": "asset:img/temple.svg",
+              "name": "Temples",
+              "text": "Doi Suthep on the mountain, and Wat Phra Singh, Wat Chedi Luang, Wat Chiang Man, Wat Suan Dokh and Wat Jed Yod in the city.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "asset:img/bazaar.svg",
+              "name": "Markets and crafts",
+              "text": "The Night Bazaar is a five minute walk away. Ban Tawai is the village for handicrafts.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "asset:img/elephant.svg",
+              "name": "Elephants",
+              "text": "The elephant camps near the city, and the Lampang Elephant Conservation Centre.",
               "price": ""
             }
-          ],
-          "kicker": "Stay with us"
+          ]
+        }
+      },
+      {
+        "id": "getting-here",
+        "type": "cards",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Find us",
+        "props": {
+          "kicker": "Getting here",
+          "title": "How to reach us",
+          "intro": "Travel times and fares are a guide only. High season is October to March, so book early.",
+          "items": [
+            {
+              "icon": "arrow",
+              "image": "",
+              "name": "From Bangkok by plane",
+              "text": "About 1 hour. A taxi from Chiang Mai airport takes 5 to 10 minutes.",
+              "price": "Taxi about ฿150"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "From Bangkok by train",
+              "text": "10 to 12 hours. Take a tuk tuk or a red truck from the station.",
+              "price": "฿60 to ฿100"
+            },
+            {
+              "icon": "truck",
+              "image": "",
+              "name": "From Bangkok by bus",
+              "text": "About 10 hours, from the Northern Bus Terminal. Buses arrive at Arcade or Chang Puak.",
+              "price": "฿80 to ฿100"
+            }
+          ]
+        }
+      },
+      {
+        "id": "location",
+        "type": "image",
+        "variant": "contained",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "image": "asset:img/map.svg",
+          "image_alt": "Map: Sarah Guest House is on Tapae Road Soi 4, between Tapae Road and Loi Kroh Road, near Tapae Gate and the Night Bazaar",
+          "caption": "We are on Soi 4, between Tapae Road and Loi Kroh Road. Banks, money changers, restaurants, shops and temples are a short walk away. By car it is 5 minutes from the bus and railway stations and 10 minutes from the airport."
+        }
+      },
+      {
+        "id": "taxi-card",
+        "type": "cta",
+        "variant": "boxed",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "ซาร่าห์ เกสท์เฮ้าส์ 20 ท่าแพ ซอย 4 (ซอยวัดมหาวัน)",
+          "text": "Show this to your driver. Some taxi and tuk tuk drivers may say that we are full or far away, because we pay them no commission. Please call us to check.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "",
+            "to": ""
+          }
         }
       },
       {
@@ -173,64 +566,59 @@
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "Questions",
-        "props": {
-          "kicker": "Good to know",
-          "title": "Questions and answers",
-          "items": [
-            {
-              "question": "When can I check in?",
-              "answer": "Between 11:00 am and 9:00 pm. We can't check guests in after hours, so tell us if you arrive late."
-            },
-            {
-              "question": "When is check-out?",
-              "answer": "Before 11:00 am. You can leave your luggage with us."
-            },
-            {
-              "question": "Is there parking?",
-              "answer": "There is no parking at the guesthouse."
-            },
-            {
-              "question": "Can I smoke in the room?",
-              "answer": "No, the guesthouse is non-smoking."
-            }
-          ]
-        }
-      },
-      {
-        "id": "call-to-action",
-        "type": "cta",
-        "variant": "band",
-        "bg": "primary",
-        "align": "center",
-        "hidden": false,
         "menu": "",
         "props": {
-          "title": "Ready to book?",
-          "text": "Contact us with your dates to check availability and book.",
-          "primary": {
-            "label": "Email us",
-            "to": "email"
-          },
-          "secondary": {
-            "label": "",
-            "to": ""
-          }
+          "kicker": "Before you book",
+          "title": "Good to know",
+          "items": [
+            {
+              "question": "How do I book?",
+              "answer": "Email us your name, country, dates, room type, number of adults and children, and arrival time. Tell us too if you need strong Wi-Fi in your room. We reply within 48 hours."
+            },
+            {
+              "question": "How early can I book?",
+              "answer": "Up to 2 months ahead. We have few rooms in November, December and January, so write early."
+            },
+            {
+              "question": "What if I arrive late?",
+              "answer": "The latest check-in is 9 pm. If you arrive later, tell us before and we will arrange self check-in."
+            },
+            {
+              "question": "Will you hold my room?",
+              "answer": "We may not be able to hold a room for a late afternoon or evening arrival, so please tell us your arrival time."
+            },
+            {
+              "question": "Can I bring children?",
+              "answer": "Yes. Children under 12 stay free, at most one per room."
+            },
+            {
+              "question": "Do you have weekly or monthly rates?",
+              "answer": "Yes. Write to us if you want to stay more than 7 days."
+            },
+            {
+              "question": "Can I join a tour if I stay somewhere else?",
+              "answer": "Yes. Pay and collect your voucher at the guest house by 6 pm the day before. You need to be in Chiang Mai the day before your tour."
+            },
+            {
+              "question": "Can I have a private trek?",
+              "answer": "Yes, at a higher price. We confirm trek bookings within 48 hours."
+            }
+          ]
         }
       },
       {
         "id": "contact",
         "type": "contact",
         "variant": "split",
-        "bg": "plain",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
           "kicker": "Bookings",
-          "title": "Book your stay",
-          "intro": "Email us with your dates and number of guests.",
-          "note": "",
+          "title": "Write to us and book direct",
+          "intro": "You get our best rate and priority when you book with us directly.",
+          "note": "We reply to emails within 48 hours.",
           "show_hours": true
         }
       }
