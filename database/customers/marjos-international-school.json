@@ -14,53 +14,55 @@
       "accent": null
     },
     "settings": {
-      "tagline": "Private co-educational school in Lagos",
+      "tagline": "Creche to senior secondary, in Lagos",
       "logo": "",
       "phones": [
         {
-          "label": "Admissions",
-          "display": "080 3306 0649",
+          "label": "Phone",
+          "display": "+234 803 306 0649",
           "e164": "+2348033060649",
           "whatsapp": false
         },
         {
-          "label": "Admissions",
-          "display": "070 8180 0483",
+          "label": "Phone",
+          "display": "+234 708 180 0483",
           "e164": "+2347081800483",
           "whatsapp": false
         }
       ],
       "emails": [
-        "info@marjosintlschool.org"
+        "info@marjosintlschool.org",
+        "admission@marjosintlschool.org",
+        "careers@marjosintlschool.org"
       ],
       "locations": [
         {
-          "name": "Lawanson campus",
-          "address": "6B Daniyan Street, Idi-Araba, Lawanson, Lagos"
+          "name": "Idi-Araba",
+          "address": "6B Daniyan Street, Idi-Araba, off Aborisade Street, Lawanson, Lagos, Nigeria"
         },
         {
-          "name": "Surulere campus",
-          "address": "11 Oke-Ona Street, Ikate, Surulere, Lagos"
+          "name": "Ikate",
+          "address": "11 Oke-Ona Street, Ikate, Surulere, Lagos, Nigeria"
         },
         {
-          "name": "Mushin campus",
-          "address": "35 Araromi Street, Mushin, Lagos"
+          "name": "Mushin",
+          "address": "35 Araromi Street, off Layi Oyekanmi Street, Mushin, Lagos, Nigeria"
         },
         {
-          "name": "Onipede campus",
-          "address": "18 Onipede Street, Lawanson, Lagos"
+          "name": "Onipede",
+          "address": "18 Onipede Street, off Eleja bus stop, Lawanson, Lagos, Nigeria"
         },
         {
-          "name": "Itire campus",
-          "address": "12 Igbojuwo, Itire, Lagos"
+          "name": "Itire",
+          "address": "12 Igbojuwo, Itire, Lagos, Nigeria"
         }
       ],
       "hours": [],
       "facebook": "https://www.facebook.com/Marjos",
       "instagram": "",
       "float_button": "call",
-      "seo_title": "Marjos International School | Private co-educational school in Lagos",
-      "seo_description": "A broad curriculum, ICT-supported teaching and strong values, preparing well-rounded, disciplined students for adult life."
+      "seo_title": "Marjos International School | Creche to secondary in Lagos",
+      "seo_description": "Private co-educational school in Lagos, from creche to senior secondary. Nigerian and international curriculum, ICT, laboratory, music and sport."
     },
     "sections": [
       {
@@ -72,195 +74,660 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Private co-educational school in Lagos",
-          "title": "A world-class school you can bank on",
-          "text": "A broad curriculum, ICT-supported teaching and strong values, preparing well-rounded, disciplined students for adult life.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
+          "eyebrow": "Creche to senior secondary, in Lagos",
+          "title": "A calm school that brings out the best in every child",
+          "text": "Marjos International School is a private, co-educational school with five addresses in Lagos. We teach skills, values and confidence.",
+          "image": "picture:002.jpg|asset:img/hero.svg",
+          "image_alt": "The Marjos school building in Mushin",
+          "primary": {
+            "label": "Ask about admission",
+            "to": "email"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          },
           "facts": [
             {
+              "icon": "book",
+              "text": "Creche to SSS"
+            },
+            {
               "icon": "pin",
-              "text": "Five campuses in Lagos"
+              "text": "5 addresses in Lagos"
+            },
+            {
+              "icon": "award",
+              "text": "Award-winning school"
             },
             {
               "icon": "users",
-              "text": "Co-educational"
+              "text": "Small groups"
             }
-          ],
-          "primary": {
-            "label": "Admissions enquiry",
-            "to": "#contact"
-          },
-          "secondary": {
-            "label": "Our programmes",
-            "to": "#programmes"
-          }
+          ]
         }
       },
       {
         "id": "about",
         "type": "about",
-        "variant": "image-right",
+        "variant": "image-left",
         "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "About Marjos International School",
-          "body": "Marjos International School is a private co-educational school in Lagos. We offer a broad curriculum with ICT-supported teaching.\n\nOur core values include child safety, creativity, honesty and teamwork. We aim to develop well-rounded, disciplined students ready for adult life.",
-          "list_title": "Our values",
-          "list": [
-            "Child safety",
-            "Creativity",
-            "Honesty",
+          "kicker": "Welcome from the Proprietress",
+          "title": "Every child has their own needs",
+          "body": "Our curriculum is dynamic and our facilities are modern. We join practice with theory in literature, maths, science, engineering and technology, and give attention to each learner. For us, failure is not an option. We look for parents who want to invest in education.\n\nOur vision is well-educated, well-adjusted and disciplined young people, who meet adult life with confidence and serve their country and the world.\n\nOur mission is a stimulating environment that develops the potential of each learner. Christian faith, skills and innovation are the strength of the school. Management, teachers, parents, students, the community and the ministry work together.",
+          "image": "picture:031.jpg",
+          "image_alt": "The Proprietress of Marjos",
+          "list_title": "",
+          "list": []
+        }
+      },
+      {
+        "id": "values",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Our core values",
+          "icon": "heart",
+          "items": [
+            "Knowledge sharing and creativity",
+            "Child safety and care",
+            "Professional excellence",
+            "Quality teaching and learning",
+            "Respect, honesty and integrity",
             "Teamwork"
-          ],
-          "image": "",
-          "image_alt": ""
+          ]
+        }
+      },
+      {
+        "id": "campuses",
+        "type": "cards",
+        "variant": "photos",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Schools",
+        "props": {
+          "kicker": "Where we are",
+          "title": "Our schools in Lagos",
+          "intro": "",
+          "items": [
+            {
+              "icon": "",
+              "image": "picture:027.jpg",
+              "name": "Marjos College, Idi-Araba",
+              "text": "6B Daniyan Street, Idi-Araba, off Aborisade Street, Lawanson.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:028.jpg",
+              "name": "Marjos College, Ikate",
+              "text": "11 Oke-Ona Street, Ikate, Surulere.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:029.jpg",
+              "name": "Marjos College, Mushin",
+              "text": "35 Araromi Street, off Layi Oyekanmi Street, Mushin.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:030.jpg",
+              "name": "Marjos School, Onipede",
+              "text": "18 Onipede Street, off Eleja bus stop, Lawanson.",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Itire",
+              "text": "12 Igbojuwo, Itire.",
+              "price": ""
+            }
+          ]
         }
       },
       {
         "id": "programmes",
         "type": "cards",
-        "variant": "grid-4",
+        "variant": "grid-2",
         "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "Programmes",
         "props": {
-          "title": "Learning at Marjos",
-          "intro": "",
+          "kicker": "What we teach",
+          "title": "From creche to senior secondary",
+          "intro": "A project-based Nigerian and international curriculum. Routes: FSLC, JSSCE, SSSCE O'Level and IGCSE. A term is 12 to 13 weeks.",
           "items": [
             {
-              "icon": "users",
+              "icon": "heart",
               "image": "",
-              "name": "Nursery and primary",
-              "text": "Pre-school from age 2, with Montessori teaching.",
+              "name": "Creche, pre-school and nursery",
+              "text": "Ages 2 to 5, with after-school care.",
               "price": ""
             },
             {
               "icon": "book",
               "image": "",
-              "name": "College",
-              "text": "Secondary education with ICT-supported teaching.",
-              "price": ""
-            },
-            {
-              "icon": "clock",
-              "image": "",
-              "name": "Regular and remedial classes",
-              "text": "Support for every learner over a term of 12 to 13 weeks.",
-              "price": ""
-            },
-            {
-              "icon": "chart",
-              "image": "",
-              "name": "CBT exam preparation",
-              "text": "Practice for computer-based tests such as JAMB.",
+              "name": "Primary, Basic 1 to 6",
+              "text": "Ages 5 to 11. A mix of the Nigerian, British and Montessori ways, with personal attention. We teach the fear of God, integrity, care of property and respect.",
               "price": ""
             },
             {
               "icon": "flask",
               "image": "",
-              "name": "Science and practical rooms",
-              "text": "A science laboratory and a catering practical room.",
+              "name": "Junior and senior secondary",
+              "text": "The subjects of the Ministry of Education, in humanities, science, technology and business.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Remedial and pre-university",
+              "text": "Extra lessons, computer-based (JAMB CBT) exam training and help towards the university you choose.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "subjects",
+        "type": "cards",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Subjects",
+        "props": {
+          "kicker": "In detail",
+          "title": "Subjects",
+          "intro": "",
+          "items": [
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Nursery and primary",
+              "text": "English, Mathematics, Nigerian Languages, Basic Science and Technology, Physical and Health Education, IT, Religious and National Values, Christian or Islamic Studies, Social Studies, Civic and Security Education, Cultural and Creative Arts. Electives: Agricultural Science, Home Economics and Arabic.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "College: humanities",
+              "text": "Literature, Christian or Islamic Studies, Geography, Government, History, Visual Arts, Music, French and Economics.",
+              "price": ""
+            },
+            {
+              "icon": "flask",
+              "image": "",
+              "name": "College: science and maths",
+              "text": "General and Further Mathematics, Biology, Chemistry, Physics, Physical and Health Education, and Computer/ICT.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "College: technology",
+              "text": "Technical Drawing, Metal Work, Wood Work, Basic Electricity, Electronics, Auto Mechanics, Home Management, Food and Nutrition, Clothing and Textiles.",
+              "price": ""
+            },
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "College: business",
+              "text": "Entrepreneurship, Accounting, Store Management, Office Practice, Insurance, Commerce and Data Processing.",
+              "price": ""
+            },
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "College: one trade",
+              "text": "Welding and Fabrication, Furniture Making, Radio, TV and Electrical, Data Processing, or Mining.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "facilities",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Facilities",
+        "props": {
+          "kicker": "A place to learn",
+          "title": "Facilities and services",
+          "intro": "",
+          "items": [
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Classrooms",
+              "text": "Spacious and tiled.",
+              "price": ""
+            },
+            {
+              "icon": "flask",
+              "image": "",
+              "name": "Laboratory",
+              "text": "For practical science.",
               "price": ""
             },
             {
               "icon": "book",
               "image": "",
               "name": "Library",
-              "text": "A computerised and manual library.",
+              "text": "Computerised and printed.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "ICT",
+              "text": "Computers, and online results and gradebook.",
+              "price": ""
+            },
+            {
+              "icon": "music",
+              "image": "",
+              "name": "Music studio",
+              "text": "Lessons on musical instruments.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Home economics room",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Sports field",
+              "text": "Space for sport and exercise.",
+              "price": ""
+            },
+            {
+              "icon": "truck",
+              "image": "",
+              "name": "School transport",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "Standby generator",
+              "text": "",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "clubs",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Clubs",
+        "props": {
+          "kicker": "After class",
+          "title": "Clubs and societies",
+          "intro": "",
+          "items": [
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Home Makers",
+              "text": "Running a pleasant home.",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Press",
+              "text": "Writing, editing, reporting and broadcasting.",
               "price": ""
             },
             {
               "icon": "music",
               "image": "",
               "name": "Music",
-              "text": "Musical instrument training.",
+              "text": "Singing, and local and foreign instruments.",
               "price": ""
             },
             {
               "icon": "heart",
               "image": "",
-              "name": "Counselling",
-              "text": "A counselling unit for students.",
+              "name": "Peace Club",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "flask",
+              "image": "",
+              "name": "JETS",
+              "text": "Science and inventions.",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Sports",
+              "text": "Football, volleyball, basketball and badminton.",
+              "price": ""
+            },
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Business Students",
+              "text": "Entrepreneurship.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Literary and Debating",
+              "text": "Debates, talk shows, quizzes and spelling.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Drama and Art",
+              "text": "Acting, drawing, painting and design.",
+              "price": ""
+            },
+            {
+              "icon": "chart",
+              "image": "",
+              "name": "Shapes and Figures",
+              "text": "Fun with maths.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Young Farmers",
+              "text": "The school farm.",
               "price": ""
             }
-          ],
-          "kicker": "Learning"
+          ]
         }
       },
       {
-        "id": "clubs",
-        "type": "text",
-        "variant": "wide",
+        "id": "team",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Team",
+        "props": {
+          "kicker": "Who leads the school",
+          "title": "Our team",
+          "intro": "",
+          "items": [
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Dr (Mrs) Maria Ugiomoh",
+              "text": "Proprietress. PhD Guidance and Counselling.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Mr Wilfred Ugiomoh",
+              "text": "Director of Studies. BMLS, FD (SLT), PGDE.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Mr Alfred Irene",
+              "text": "Administrator. BSc Economics.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Mrs Wenegiemhe Tina",
+              "text": "Administrator. BL, LLB, PGDE.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Mr Akozi Emmanuel",
+              "text": "Bursar. HND Marketing.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Mr Abayomi Salami",
+              "text": "Principal. MSc Analytical/Environmental Chemistry, PGD, HND Chemistry.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Mr Salaudeen Lanre",
+              "text": "Principal. PGD Education, BSc Mathematical Science (Computer Science).",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Mr Bolarinwa Kehinde",
+              "text": "Head Teacher. BSc Business Administration.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Origbo Oghenekevwe",
+              "text": "HOD Upper Primary. BEng Petroleum Engineering.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Mrs Adediran Olufunmilayo",
+              "text": "HOD Lower Primary. BSc Accounting.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "counselling",
+        "type": "about",
+        "variant": "aside",
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "",
+        "menu": "Counselling",
         "props": {
-          "kicker": "Outside class",
-          "title": "Clubs and activities",
-          "body": "Students can join the JETS club, drama and art, literary and debating, music, young farmers and the press club, as well as sports and fitness training.\n\nWe have been recognised by Lagos State as Best Private School in the Mushin Zone (2009), and our students have won the KB Klub annual secondary school essay competition."
+          "kicker": "Someone to talk to",
+          "title": "Guidance and counselling",
+          "body": "We help students decide for themselves, remove what stands in the way of learning, and grow emotionally, socially and in their career plans. We respect the rights of every child, including the right to education.\n\nStudents can talk to us about emotional health, identity, relationships, sexual harassment, alcohol and drugs, conflict, stress and psychological disorders.",
+          "image": "",
+          "image_alt": "",
+          "list_title": "What we do",
+          "list": [
+            "Orientation for new students",
+            "Assessment",
+            "Personal counselling",
+            "Follow-up"
+          ]
         }
       },
       {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "inline",
-        "bg": "soft",
-        "align": "center",
+        "id": "awards",
+        "type": "about",
+        "variant": "image-right",
+        "bg": "primary",
+        "align": "left",
         "hidden": false,
-        "menu": "",
+        "menu": "Awards",
         "props": {
-          "title": "",
-          "icon": "check",
+          "kicker": "Recognition",
+          "title": "Awards",
+          "body": "Lagos State Government recognition as Best Private School 2009, Mushin Zone.\n\nWinner of the KB Klub Annual Secondary School Essay Competition.\n\nBest Organized of the Year, African Entrepreneur Magazine.\n\nEagle Educational Merit Award of Excellence.",
+          "image": "picture:026.jpg",
+          "image_alt": "Four award plaques",
+          "list_title": "",
+          "list": []
+        }
+      },
+      {
+        "id": "admission",
+        "type": "cards",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Admission",
+        "props": {
+          "kicker": "How to join",
+          "title": "Admission in five steps",
+          "intro": "",
           "items": [
-            "ICT-aided learning",
-            "CBT exam preparation",
-            "Music and sport"
+            {
+              "icon": "book",
+              "image": "",
+              "name": "1. Test and interview",
+              "text": "Nursery children come for an interview. Other classes write a test (English, Mathematics and Aptitude, about 3 hours) and then have an interview.",
+              "price": ""
+            },
+            {
+              "icon": "mail",
+              "image": "",
+              "name": "2. Your letter",
+              "text": "Within one week, successful children receive a provisional admission letter, the parents' undertaking and an illness indemnity form.",
+              "price": ""
+            },
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "3. Accept",
+              "text": "Pay the fees at one of our banks, and bring the teller to the business office.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "4. Bring your documents",
+              "text": "Proof of payment, birth certificate, a parent's ID and passport photos (2 up to primary, 3 for secondary). Two reference letters are optional.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "5. Welcome",
+              "text": "Parents sign the forms and receive a welcome pack.",
+              "price": ""
+            }
           ]
         }
       },
       {
         "id": "questions",
         "type": "faq",
-        "variant": "list",
+        "variant": "two-column",
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "Admissions",
+        "menu": "FAQ",
         "props": {
-          "kicker": "Good to know",
-          "title": "Admissions",
+          "kicker": "Parents ask",
+          "title": "Questions and answers",
           "items": [
             {
-              "question": "How does my child join the nursery?",
-              "answer": "We arrange an interview with your child."
+              "question": "Is the school expensive?",
+              "answer": "No. Our fees are moderate and affordable. Please ask us for the current fees."
             },
             {
-              "question": "How does my child join another class?",
-              "answer": "Your child takes a written test, then has an oral interview."
+              "question": "Is there financial help?",
+              "answer": "We offer partial and full support, based on academic ability and financial need. We also welcome sponsors for less privileged children. Ask us how it works."
             },
             {
-              "question": "When will we hear?",
-              "answer": "We send a provisional letter of admission within one week of the interview."
+              "question": "When is the entrance exam?",
+              "answer": "We announce the dates on our notice board and flyers. You can also call us."
             },
             {
-              "question": "How do we accept the place?",
-              "answer": "Pay the fees at one of our banks and bring proof of payment to the business office. You then get a welcome pack."
+              "question": "Can my child move between Marjos schools?",
+              "answer": "Yes, at any time of the year, if there is space."
             },
             {
-              "question": "Is boarding available?",
-              "answer": "We offer day and boarding places. Call us for details."
+              "question": "Is the uniform compulsory?",
+              "answer": "Yes. Children must arrive at school in uniform."
+            },
+            {
+              "question": "When do students sit SSCE, WAEC and NECO?",
+              "answer": "They choose subjects in SSS 1 and sit the exams in the third term of the sixth year."
+            },
+            {
+              "question": "How can I help the school?",
+              "answer": "You can sponsor a child, match gifts, volunteer, or donate books and teaching aids."
+            },
+            {
+              "question": "Do you have jobs?",
+              "answer": "We advertise vacancies in the school's own channels. Send your CV to careers@marjosintlschool.org. We never charge a fee for a job or a contract."
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
+        "id": "parents",
+        "type": "testimonials",
+        "variant": "quote",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "In short",
+          "title": "What people say, in short",
+          "items": [
+            {
+              "quote": "A unique place that every child would like.",
+              "name": "",
+              "detail": ""
+            },
+            {
+              "quote": "A calm school that brings out the best.",
+              "name": "",
+              "detail": ""
+            },
+            {
+              "quote": "A well-equipped lab, ICT, and qualified teachers who involve the class.",
+              "name": "",
+              "detail": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "portal",
         "type": "cta",
         "variant": "split",
         "bg": "accent",
@@ -268,15 +735,15 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Come and visit us",
-          "text": "See our classrooms and meet our teachers. Call or email to arrange a visit.",
+          "title": "Already at Marjos?",
+          "text": "Results and learning are in the student portal.",
           "primary": {
-            "label": "Call us",
-            "to": "call"
+            "label": "Open the student portal",
+            "to": "https://student.marjosintlschool.org/"
           },
           "secondary": {
-            "label": "Email us",
-            "to": "email"
+            "label": "",
+            "to": ""
           }
         }
       },
@@ -289,11 +756,11 @@
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Admissions",
-          "title": "Admissions enquiries",
-          "intro": "Call or email us to arrange a visit to any of our campuses.",
-          "note": "",
-          "show_hours": true
+          "kicker": "Contact",
+          "title": "Visit or call us",
+          "intro": "",
+          "note": "Admission: admission@marjosintlschool.org. Jobs: careers@marjosintlschool.org.",
+          "show_hours": false
         }
       }
     ]

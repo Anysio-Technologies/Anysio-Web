@@ -14,8 +14,8 @@
       "accent": null
     },
     "settings": {
-      "tagline": "Homestay in Alleppey, the Venice of the East",
-      "logo": "",
+      "tagline": "Family homestay in Alleppey, Kerala",
+      "logo": "picture:001.png",
       "phones": [
         {
           "label": "Phone",
@@ -36,15 +36,15 @@
       "locations": [
         {
           "name": "Address",
-          "address": "Edayadil House, No. 19/743 B, AVT Colony, Bazar P.O., near Cullen Bridge, Alleppey 688012"
+          "address": "House No. 19/743 B, Edayadil House, AVT Colony, Bazar P.O., near Cullen Bridge, Alappuzha 688012, Kerala, India"
         }
       ],
       "hours": [],
       "facebook": "",
       "instagram": "",
       "float_button": "call",
-      "seo_title": "Elsa's Homestay | Homestay in Alleppey, the Venice of the East",
-      "seo_description": "A cozy stay in the Kerala backwaters, with home-style Kerala cooking and a warm, personal welcome."
+      "seo_title": "Elsa's Homestay | Family homestay in Alleppey, Kerala",
+      "seo_description": "Stay with Elsa and Tommy near Alleppey beach. Large, clean rooms, home-cooked Kerala food, houseboat cruises and tour packages."
     },
     "sections": [
       {
@@ -56,46 +56,32 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Homestay in Alleppey, the Venice of the East",
-          "title": "The perfect choice for visitors to Alleppey",
-          "text": "A cozy stay in the Kerala backwaters, with home-style Kerala cooking and a warm, personal welcome.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
-            {
-              "icon": "leaf",
-              "text": "Kerala backwaters"
-            },
-            {
-              "icon": "utensils",
-              "text": "Home-style Kerala food"
-            }
-          ],
+          "eyebrow": "Homestay in Alleppey, Kerala",
+          "title": "Stay with Elsa and Tommy in the \"Venice of the East\"",
+          "text": "A friendly family home near the beach and the backwaters, with the comfort and privacy of a hotel.",
+          "image": "picture:006.jpg|asset:img/hero.svg",
+          "image_alt": "The covered veranda with a bench and cushions",
           "primary": {
             "label": "Call us",
             "to": "call"
           },
           "secondary": {
-            "label": "Rooms and services",
-            "to": "#stay"
-          }
-        }
-      },
-      {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "inline",
-        "bg": "soft",
-        "align": "center",
-        "hidden": false,
-        "menu": "",
-        "props": {
-          "title": "",
-          "icon": "check",
-          "items": [
-            "15+ years of service",
-            "300+ tour packages",
-            "1,100+ guests"
+            "label": "Email us",
+            "to": "email"
+          },
+          "facts": [
+            {
+              "icon": "users",
+              "text": "1,100+ happy guests"
+            },
+            {
+              "icon": "award",
+              "text": "15+ years"
+            },
+            {
+              "icon": "map",
+              "text": "300+ tour packages"
+            }
           ]
         }
       },
@@ -108,115 +94,207 @@
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "Welcome to Elsa's Homestay",
-          "body": "Elsa and her team have welcomed guests to Alappuzha for more than 15 years. Our rooms look out over the nature around us, and we cook home-style Kerala food with local ingredients.\n\nStaying longer? Ask about our 2 to 7 night packages with Ayurveda treatments and a houseboat cruise.",
-          "list_title": "Packages",
+          "kicker": "Your hosts",
+          "title": "At home in Alleppey",
+          "body": "Elsa and her husband Tommy welcome you to their house near Cullen Bridge. It is close to Alleppey beach and to the backwater cruises, with a garden around it.\n\nThey help you plan each day, from boat tours to train tickets.",
+          "image": "picture:003.jpg",
+          "image_alt": "The sitting room with cane chairs",
+          "list_title": "",
           "list": [
-            "2 to 7 nights",
-            "Ayurveda treatments",
-            "Houseboat cruise"
-          ],
-          "image": "",
-          "image_alt": ""
+            "Near the beach and the centre, but quiet",
+            "Spacious, comfortable rooms",
+            "Home-cooked Kerala food",
+            "Hosts who help you plan"
+          ]
         }
       },
       {
-        "id": "stay",
+        "id": "rooms",
+        "type": "about",
+        "variant": "image-left",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Rooms",
+        "props": {
+          "kicker": "Sleep well",
+          "title": "Large, clean rooms",
+          "body": "Our rooms are spacious and comfortable, with a view of nature. Tell us your dates and how many you are, and we tell you what is free and the price.",
+          "image": "picture:002.jpg",
+          "image_alt": "A bedroom with a double bed and air-con",
+          "list_title": "",
+          "list": []
+        }
+      },
+      {
+        "id": "food",
+        "type": "about",
+        "variant": "image-right",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Food",
+        "props": {
+          "kicker": "From Elsa's kitchen",
+          "title": "Kerala food, cooked at home",
+          "body": "Elsa cooks with fresh local ingredients. Guests also tell us how much they like the breakfasts. Would you like to learn? Ask Elsa about cooking together.",
+          "image": "picture:008.jpg",
+          "image_alt": "The dining room",
+          "list_title": "",
+          "list": []
+        }
+      },
+      {
+        "id": "experiences",
         "type": "cards",
         "variant": "grid-3",
         "bg": "soft",
         "align": "left",
         "hidden": false,
-        "menu": "Your stay",
+        "menu": "Things to do",
         "props": {
-          "title": "Why guests choose us",
+          "kicker": "Plan your days",
+          "title": "What we can arrange",
           "intro": "",
           "items": [
             {
               "icon": "map",
               "image": "",
-              "name": "Beach and backwaters",
-              "text": "Near Cullen Bridge, close to Alleppey Beach and the backwater cruises.",
-              "price": ""
-            },
-            {
-              "icon": "bed",
-              "image": "",
-              "name": "Comfortable rooms",
-              "text": "Spacious rooms with views of nature.",
-              "price": ""
-            },
-            {
-              "icon": "utensils",
-              "image": "",
-              "name": "Kerala home cooking",
-              "text": "Made with local ingredients.",
-              "price": ""
-            },
-            {
-              "icon": "heart",
-              "image": "",
-              "name": "Ayurveda packages",
-              "text": "Treatments with 2 to 7 night stays.",
+              "name": "Tour packages",
+              "text": "2 to 7 nights in Kerala, with Ayurveda treatments and a houseboat cruise.",
               "price": ""
             },
             {
               "icon": "wave",
               "image": "",
               "name": "Houseboat cruise",
-              "text": "A night or a day on a traditional kettuvallam.",
+              "text": "Sail in a kettuvallam past palm-lined canals, paddy fields and small villages.",
               "price": ""
             },
             {
               "icon": "leaf",
               "image": "",
-              "name": "Garden and birds",
-              "text": "Relax in the garden, or go bird watching.",
+              "name": "Nature",
+              "text": "Backwater walks, bird watching and gardens.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Ayurvedic massage",
+              "text": "Ask us before you arrive.",
+              "price": ""
+            },
+            {
+              "icon": "music",
+              "image": "",
+              "name": "Culture",
+              "text": "We help you find cultural activities during your stay.",
+              "price": ""
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Getting around",
+              "text": "Tommy can drive you, and help you with train tickets.",
               "price": ""
             }
-          ],
-          "kicker": "Stay with us"
+          ]
+        }
+      },
+      {
+        "id": "reviews",
+        "type": "testimonials",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Reviews",
+        "props": {
+          "kicker": "In short",
+          "title": "What guests told Google, in short",
+          "items": [
+            {
+              "quote": "Kind, helpful hosts with good advice. Very clean.",
+              "name": "Fernando",
+              "detail": "Translated from Spanish"
+            },
+            {
+              "quote": "A charming, clean house where we felt at home.",
+              "name": "Pili",
+              "detail": "Translated from Spanish"
+            },
+            {
+              "quote": "Good hosts, quiet, clean and pleasant.",
+              "name": "Raul",
+              "detail": "Translated from Spanish"
+            },
+            {
+              "quote": "A beautiful garden, central but quiet, and the best breakfasts of our Kerala trip. We also spent a night on their houseboat.",
+              "name": "Ana",
+              "detail": "Translated from Spanish"
+            },
+            {
+              "quote": "The best homestay of our trip in India.",
+              "name": "Diego",
+              "detail": ""
+            },
+            {
+              "quote": "The best South Indian meal, and help to plan our stay.",
+              "name": "Gaby",
+              "detail": ""
+            },
+            {
+              "quote": "The best homestay in Alleppey. Elsa teaches you to cook.",
+              "name": "Pablo",
+              "detail": "Translated from Spanish"
+            },
+            {
+              "quote": "Our Christmas stay. Help before we arrived, near the beach and the centre, great meals.",
+              "name": "Iris",
+              "detail": ""
+            }
+          ]
         }
       },
       {
         "id": "questions",
         "type": "faq",
         "variant": "list",
-        "bg": "plain",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
-        "menu": "Questions",
+        "menu": "",
         "props": {
           "kicker": "Good to know",
-          "title": "Questions and answers",
+          "title": "Questions",
           "items": [
             {
-              "question": "How long are the tour packages?",
-              "answer": "From 2 to 7 nights, with Ayurveda treatments and a houseboat cruise."
+              "question": "Is it near the beach?",
+              "answer": "Yes, near Alleppey beach and the backwater cruises."
             },
             {
-              "question": "Can you help us plan day trips?",
-              "answer": "Yes, tell us what you like and we'll help you plan."
+              "question": "Can you book a houseboat for me?",
+              "answer": "Yes. Tell us your dates and how many you are."
             },
             {
-              "question": "Where are you?",
-              "answer": "Edayadil House in AVT Colony, near Cullen Bridge in Alleppey."
+              "question": "Can I get a full tour?",
+              "answer": "Yes. Our packages are from 2 to 7 nights."
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
+        "id": "book",
         "type": "cta",
         "variant": "split",
-        "bg": "accent",
+        "bg": "primary",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Ready to book?",
-          "text": "Contact us with your dates to check availability and book.",
+          "title": "When would you like to come?",
+          "text": "Call Elsa and Tommy, or send your dates by email.",
           "primary": {
             "label": "Call us",
             "to": "call"
@@ -236,11 +314,11 @@
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Bookings",
-          "title": "Book your stay",
+          "kicker": "Contact",
+          "title": "Get in touch",
           "intro": "",
-          "note": "",
-          "show_hours": true
+          "note": "We are in AVT Colony, near Cullen Bridge.",
+          "show_hours": false
         }
       }
     ]
