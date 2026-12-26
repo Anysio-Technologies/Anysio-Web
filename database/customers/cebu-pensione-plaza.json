@@ -15,11 +15,11 @@
     },
     "settings": {
       "tagline": "Budget hotel on Escario, Cebu City",
-      "logo": "",
+      "logo": "picture:019.jpg",
       "phones": [
         {
           "label": "Front desk",
-          "display": "(032) 253 7378",
+          "display": "+63 32 253 7378",
           "e164": "+63322537378",
           "whatsapp": false
         },
@@ -36,7 +36,7 @@
       "locations": [
         {
           "name": "Address",
-          "address": "N. Escario Extension, Barangay Camputhaw, Cebu City"
+          "address": "N. Escario Extension, Barangay Camputhaw, Cebu City, Philippines"
         }
       ],
       "hours": [
@@ -65,11 +65,19 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Budget hotel on Escario, Cebu City",
-          "title": "Comfortable, affordable rooms in the heart of Cebu",
-          "text": "A budget hotel on Escario for business and leisure travellers, near Fuente Osmeña, Cebu Doctors' Hospital, restaurants and shopping.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
+          "eyebrow": "Budget hotel in Cebu City since 1994",
+          "title": "A good bed, close to everything",
+          "text": "On Escario, near Capitol Site, Fuente Osmeña, Ayala Center and the IT Park.",
+          "image": "picture:083.jpg|asset:img/hero.svg",
+          "image_alt": "The hotel, seen from the street",
+          "primary": {
+            "label": "Email us to book",
+            "to": "email"
+          },
+          "secondary": {
+            "label": "See the rooms",
+            "to": "#rooms"
+          },
           "facts": [
             {
               "icon": "wifi",
@@ -77,255 +85,512 @@
             },
             {
               "icon": "clock",
-              "text": "Open 24/7"
+              "text": "24-hour front desk"
+            },
+            {
+              "icon": "coffee",
+              "text": "Cafe downstairs"
+            },
+            {
+              "icon": "car",
+              "text": "Guest parking"
             }
-          ],
-          "primary": {
-            "label": "Call us",
-            "to": "call"
-          },
-          "secondary": {
-            "label": "Rooms and services",
-            "to": "#stay"
-          }
+          ]
         }
       },
       {
         "id": "about",
         "type": "about",
-        "variant": "text",
-        "bg": "plain",
+        "variant": "image-left",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "Welcome to Cebu Pensione Plaza",
-          "body": "Cebu Pensione Plaza is a budget hotel on Escario in Cebu City. We offer affordable comfort and a convenient location for business and leisure travellers.\n\nTourist attractions, business districts, hospitals, restaurants and shopping centres are all nearby.",
-          "list_title": "Nearby",
-          "list": [
-            "Fuente Osmeña Circle",
-            "Cebu Doctors' University Hospital",
-            "Restaurants and shopping"
-          ],
-          "image": "",
-          "image_alt": ""
+          "kicker": "For work or a holiday",
+          "title": "Your base in Cebu since 1994",
+          "body": "Cebu Pensione Plaza is an affordable hotel for business and leisure, with rooms for a night, residences for a long stay, and a place for your event.\n\nCebu Doctors Hospital, malls and restaurants are close. The drive from Mactan-Cebu airport takes about 20 minutes by taxi or ride app. On some occasions we have special rates: ask us.",
+          "image": "picture:005.jpg",
+          "image_alt": "The lobby",
+          "list_title": "",
+          "list": []
         }
       },
       {
-        "id": "stay",
+        "id": "rooms",
         "type": "cards",
-        "variant": "grid-3",
-        "bg": "soft",
-        "align": "left",
-        "hidden": false,
-        "menu": "Your stay",
-        "props": {
-          "title": "Rooms",
-          "intro": "Air conditioning, private hot and cold shower, flat-screen TV, safe, desk and drinking water in every room.",
-          "items": [
-            {
-              "icon": "bed",
-              "image": "",
-              "name": "Standard Single",
-              "text": "19 sqm, one queen bed.",
-              "price": ""
-            },
-            {
-              "icon": "bed",
-              "image": "",
-              "name": "Standard Double",
-              "text": "30 sqm, two queen beds, for 2 to 4 guests.",
-              "price": ""
-            },
-            {
-              "icon": "bed",
-              "image": "",
-              "name": "Superior Single",
-              "text": "17 sqm, one queen bed, for 1 or 2 guests.",
-              "price": ""
-            },
-            {
-              "icon": "bed",
-              "image": "",
-              "name": "Superior Double",
-              "text": "18 sqm, two queen beds, for 2 to 4 guests.",
-              "price": ""
-            },
-            {
-              "icon": "star",
-              "image": "",
-              "name": "Deluxe Double",
-              "text": "28 sqm, two queen beds, good for longer stays.",
-              "price": ""
-            },
-            {
-              "icon": "star",
-              "image": "",
-              "name": "Premier Double",
-              "text": "29 sqm, two queen beds and a private balcony.",
-              "price": ""
-            }
-          ],
-          "kicker": "Stay with us"
-        }
-      },
-      {
-        "id": "facilities",
-        "type": "cards",
-        "variant": "grid-2",
+        "variant": "photos",
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "Facilities",
+        "menu": "Rooms",
         "props": {
-          "kicker": "In the hotel",
-          "title": "Facilities",
+          "kicker": "Six kinds of rooms",
+          "title": "Find your room",
+          "intro": "Ask us for the rate on your dates.",
+          "items": [
+            {
+              "icon": "",
+              "image": "picture:008.jpg",
+              "name": "Standard Single",
+              "text": "19 sqm, 1 queen bed, for 1 (up to 2). TV with local channels. On the mezzanine, without lift. Air-con, safe, desk, free Wi-Fi, toiletries, hot and cold shower.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:010.jpg",
+              "name": "Standard Double",
+              "text": "30 sqm, 2 queen beds, for 2 (up to 4). On the mezzanine, without lift. Air-con, safe, desk, free Wi-Fi, toiletries, hot and cold shower.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:023.jpg",
+              "name": "Superior Single",
+              "text": "17 sqm, 1 queen bed, for 1 (up to 2). 40-inch smart TV. 2nd or 3rd floor, with lift. Air-con, safe, desk, free Wi-Fi, toiletries, hot and cold shower.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:024.jpg",
+              "name": "Superior Double",
+              "text": "18 sqm, 2 queen beds, for 2 (up to 4). 40-inch smart TV. 2nd or 3rd floor, with lift. Air-con, safe, desk, free Wi-Fi, toiletries, hot and cold shower.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:016.jpg",
+              "name": "Deluxe Double",
+              "text": "28 sqm, 2 queen beds, for 4. Smart TV, mini fridge, microwave, dining utensils and cleaning supplies. 5th floor, with lift. Also by the month. Air-con, safe, desk, free Wi-Fi, toiletries, hot and cold shower.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:018.jpg",
+              "name": "Premier Double",
+              "text": "29 sqm, for 4. Everything in the Deluxe, and your own balcony. 5th floor, with lift. Also by the month. Air-con, safe, desk, free Wi-Fi, toiletries, hot and cold shower.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "standard-photos",
+        "type": "gallery",
+        "variant": "grid-4",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Standard rooms",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:026.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:027.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:028.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:029.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:035.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:036.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:037.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:033.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "superior-photos",
+        "type": "gallery",
+        "variant": "grid-4",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Superior rooms",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:012.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:039.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:041.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:045.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:048.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:104.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:014.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:050.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:052.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:054.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:056.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:058.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "deluxe-photos",
+        "type": "gallery",
+        "variant": "grid-4",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Deluxe and Premier rooms",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:022.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:060.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:062.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:065.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:069.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:107.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:072.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:074.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:076.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:078.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:079.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:070.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "amenities",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Amenities",
+        "props": {
+          "kicker": "What you get",
+          "title": "In your room and in the hotel",
           "intro": "",
           "items": [
             {
-              "icon": "utensils",
+              "icon": "bed",
               "image": "",
-              "name": "Restaurant",
-              "text": "On site.",
-              "price": ""
-            },
-            {
-              "icon": "wifi",
-              "image": "",
-              "name": "Free Wi-Fi",
-              "text": "In all rooms and common areas.",
-              "price": ""
-            },
-            {
-              "icon": "car",
-              "image": "",
-              "name": "Guest parking",
-              "text": "For checked-in guests.",
-              "price": ""
-            },
-            {
-              "icon": "shield",
-              "image": "",
-              "name": "Security",
-              "text": "Security staff and CCTV in shared areas.",
-              "price": ""
-            },
-            {
-              "icon": "flame",
-              "image": "",
-              "name": "Backup power",
-              "text": "Our own generators.",
+              "name": "In your room",
+              "text": "Fresh linen and towels, private bathroom, soap, shampoo and dental kit\nTV, drinking water, clothes rack and safe\nHousekeeping and keycard",
               "price": ""
             },
             {
               "icon": "home",
               "image": "",
-              "name": "Elevator",
-              "text": "And luggage storage.",
+              "name": "In the hotel",
+              "text": "Restaurant, lobby and lift\nFree Wi-Fi, parking and luggage storage\nCCTV, security staff, generator, fire equipment and emergency exits",
               "price": ""
             }
           ]
         }
       },
       {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "inline",
+        "id": "cafe",
+        "type": "gallery",
+        "variant": "grid-3",
         "bg": "soft",
-        "align": "center",
+        "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "",
-          "icon": "check",
-          "items": [
-            "Free Wi-Fi",
-            "Parking",
-            "24/7 service"
-          ]
-        }
-      },
-      {
-        "id": "questions",
-        "type": "faq",
-        "variant": "list",
-        "bg": "plain",
-        "align": "left",
-        "hidden": false,
-        "menu": "Questions",
-        "props": {
-          "kicker": "Good to know",
-          "title": "Questions and answers",
-          "items": [
+          "kicker": "",
+          "title": "Cafe and lobby",
+          "intro": "",
+          "images": [
             {
-              "question": "What time is check-in and check-out?",
-              "answer": "Check-in is from 2:00 pm and check-out is by 12:00 noon. Early check-in or late check-out is ₱200 an hour, if the room is free."
+              "image": "picture:004.jpg",
+              "caption": "The cafe"
             },
             {
-              "question": "Can I walk in without a booking?",
-              "answer": "Yes, from 5:00 am to 1:00 am the next day, if we have a room."
+              "image": "picture:003.jpg",
+              "caption": "Espresso Bay"
             },
             {
-              "question": "Is there a security deposit?",
-              "answer": "A refundable ₱1,000 a night may be asked at check-in."
-            },
-            {
-              "question": "How can I pay?",
-              "answer": "Cash, GCash, bank transfer and major credit or debit cards."
-            },
-            {
-              "question": "Is breakfast included?",
-              "answer": "Only with some room packages."
-            },
-            {
-              "question": "Can I have visitors?",
-              "answer": "Yes, from 9:00 am to 10:00 pm. Visitors register at the front desk."
-            },
-            {
-              "question": "Do you allow pets or smoking?",
-              "answer": "No pets, and no smoking inside. There are smoking areas outdoors."
-            },
-            {
-              "question": "How far is the airport?",
-              "answer": "About 20 minutes by car, depending on traffic. We don't offer transfers, but taxis and jeepneys are easy to find."
+              "image": "picture:006.jpg",
+              "caption": "The lobby"
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
+        "id": "events",
         "type": "cta",
         "variant": "split",
-        "bg": "plain",
-        "align": "left",
+        "bg": "dark",
+        "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Ready to book?",
-          "text": "Contact us with your dates to check availability and book.",
+          "title": "Planning an event?",
+          "text": "We have a place for it. Tell us the date and the number of guests.",
           "primary": {
-            "label": "Call us",
-            "to": "call"
-          },
-          "secondary": {
             "label": "Email us",
             "to": "email"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
           }
+        }
+      },
+      {
+        "id": "booking",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Booking",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Booking and paying",
+          "items": [
+            {
+              "question": "How do I book?",
+              "answer": "On Facebook, by phone, by email, or walk in."
+            },
+            {
+              "question": "How much do I pay first?",
+              "answer": "A down payment of 50%, which is not refundable. The rest is due before check-in. We accept cash, GCash, bank transfer, and credit or debit cards."
+            },
+            {
+              "question": "Can I change my date?",
+              "answer": "Once, but not on holidays or in peak season."
+            },
+            {
+              "question": "What if I cancel or arrive late?",
+              "answer": "If you have not arrived by 10 pm, it counts as a no-show and the full amount is charged. In peak season a cancellation is also charged in full. Booking websites and promos can have other terms."
+            },
+            {
+              "question": "Can I check in early or leave late?",
+              "answer": "If the room is free, for 200 pesos an hour."
+            },
+            {
+              "question": "Do I need to bring something?",
+              "answer": "A government ID. We may ask for a refundable deposit of 1,000 pesos a night."
+            },
+            {
+              "question": "Is breakfast included?",
+              "answer": "In some packages."
+            },
+            {
+              "question": "Can I have an extra bed?",
+              "answer": "Yes, at a charge. We also have family rooms."
+            }
+          ]
+        }
+      },
+      {
+        "id": "house-rules",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "House rules",
+        "props": {
+          "kicker": "During your stay",
+          "title": "House rules",
+          "items": [
+            {
+              "question": "When is the front desk open?",
+              "answer": "24 hours for our guests. Walk-ins from 5 am to 1 am."
+            },
+            {
+              "question": "May I have visitors?",
+              "answer": "Yes, from 9 am to 10 pm. They register at the desk. Visitors who stay the night pay 550 pesos each."
+            },
+            {
+              "question": "Do children stay free?",
+              "answer": "Children of 11 and under stay free."
+            },
+            {
+              "question": "May I smoke?",
+              "answer": "Only in the areas outside."
+            },
+            {
+              "question": "Are pets or parties allowed?",
+              "answer": "No pets, no parties and no loud noise, please."
+            },
+            {
+              "question": "Do you pick me up at the airport?",
+              "answer": "No. Jeepneys, taxis and ride apps are close by."
+            },
+            {
+              "question": "What about damage and valuables?",
+              "answer": "Damage is charged. We are not liable for lost valuables, so use the safe in your room. We may refuse guests who disturb others."
+            }
+          ]
+        }
+      },
+      {
+        "id": "reviews",
+        "type": "testimonials",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Guests",
+        "props": {
+          "kicker": "In short",
+          "title": "From the notes our guests left",
+          "items": [
+            {
+              "quote": "Helpful staff, and near everything. Recommended.",
+              "name": "A team from Jolo, Sulu",
+              "detail": ""
+            },
+            {
+              "quote": "An excellent and affordable room, good for families and couples.",
+              "name": "A guest",
+              "detail": ""
+            },
+            {
+              "quote": "Clean and comfortable. A last-minute booking, a quick answer and friendly staff.",
+              "name": "A guest",
+              "detail": "Booked on Airbnb"
+            },
+            {
+              "quote": "Neat and clean, with a nice front desk and manager.",
+              "name": "A guest",
+              "detail": ""
+            },
+            {
+              "quote": "Good service, and clean.",
+              "name": "A guest",
+              "detail": "2025"
+            },
+            {
+              "quote": "Helpful staff, and nothing bad to say.",
+              "name": "A guest",
+              "detail": ""
+            },
+            {
+              "quote": "Clean, with a nice design. We enjoyed it.",
+              "name": "A guest",
+              "detail": ""
+            },
+            {
+              "quote": "Good staff. We will come back.",
+              "name": "A guest",
+              "detail": ""
+            },
+            {
+              "quote": "A cool and nice room.",
+              "name": "A guest",
+              "detail": ""
+            }
+          ]
         }
       },
       {
         "id": "contact",
         "type": "contact",
         "variant": "split",
-        "bg": "plain",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Bookings",
-          "title": "Book your room",
-          "intro": "",
+          "kicker": "Contact",
+          "title": "Send us your dates",
+          "intro": "Tell us when you come, how many adults and children, and which room you like.",
           "note": "",
           "show_hours": true
         }
