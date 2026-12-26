@@ -79,12 +79,12 @@ class Site extends Model
         return $this->hasOne(SiteDomain::class);
     }
 
-    /** Where visitors and Google should find it: the customer's own domain once verified, else <name>.anysio.com. */
+    /** Where visitors and Google should find it: the customer's own domain once it works, else <name>.anysio.com. */
     public function publicUrl(): ?string
     {
         $domain = $this->domain;
 
-        return $domain?->isVerified() ? $domain->url() : $this->subdomainUrl();
+        return $domain?->isReady() ? $domain->url() : $this->subdomainUrl();
     }
 
     /** Host names visitors can open: <name>.anysio.com and the own domain once verified. @return list<string> */

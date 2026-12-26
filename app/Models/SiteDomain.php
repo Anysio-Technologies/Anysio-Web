@@ -22,7 +22,7 @@ class SiteDomain extends Model
 
     protected function casts(): array
     {
-        return ['verified_at' => 'datetime', 'last_checked_at' => 'datetime'];
+        return ['verified_at' => 'datetime', 'ready_at' => 'datetime', 'last_checked_at' => 'datetime'];
     }
 
     public function site(): BelongsTo
@@ -33,6 +33,12 @@ class SiteDomain extends Model
     public function isVerified(): bool
     {
         return $this->verified_at !== null;
+    }
+
+    /** It opens over HTTPS, so it can be the website's address. */
+    public function isReady(): bool
+    {
+        return $this->isVerified() && $this->ready_at !== null;
     }
 
     /** The domain without "www.", where the TXT record lives. */

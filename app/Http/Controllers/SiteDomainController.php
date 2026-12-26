@@ -38,12 +38,22 @@ class SiteDomainController extends Controller
             // The domain is live at once.
             $freeMonth->check($site, (array) ($pages->published($site)['page']['settings'] ?? []), [...$site->publicHosts(), $domain->host]);
         }
-        $domain->forceFill(['last_checked_at' => now(), 'verified_at' => $found ? ($domain->verified_at ?? now()) : null])->save();
+        // On cPanel the domain still has to be added and get its certificate (sites:connect-domains).
+        $readyAt = config('sites.cpanel.document_root') === '' ? now() : null;
+        $domain->forceFill([
+            'last_checked_at' => now(),
+            'verified_at' => $found ? ($domain->verified_at ?? now()) : null,
+            'ready_at' => $found ? ($domain->ready_at ?? $readyAt) : null,
+        ])->save();
 
         if (! $found) {
             throw ValidationException::withMessages([
                 'host' => 'The TXT record was not found yet. DNS changes can take up to a few hours; check again later.',
             ])->errorBag('domain');
+        }
+
+        if (! $domain->isReady()) {
+            return back()->with('tab', 'publish')->with('status', $domain->host.' is yours. We are setting up its HTTPS certificate; your website keeps its current address until it is ready.');
         }
 
         return back()->with('tab', 'publish')->with('status', $domain->host.' is connected. Visitors to '.preg_replace('#^https?://#', '', (string) $site->subdomainUrl()).' are now sent there.');

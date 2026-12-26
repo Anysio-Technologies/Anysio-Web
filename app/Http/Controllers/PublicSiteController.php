@@ -21,7 +21,7 @@ class PublicSiteController extends Controller
     public function show(string $subdomain, SiteRenderer $renderer): Response|RedirectResponse
     {
         $site = Site::with(['subscription', 'domain'])->where('subdomain', strtolower($subdomain))->first();
-        if ($site?->domain?->isVerified() && $site->isPublished() && $site->canBeLive()) {
+        if ($site?->domain?->isReady() && $site->isPublished() && $site->canBeLive()) {
             return redirect()->away($site->domain->url().'/', 301);
         }
 
@@ -32,7 +32,7 @@ class PublicSiteController extends Controller
     public function showOwnDomain(Request $request, SiteRenderer $renderer): Response|RedirectResponse
     {
         $domain = SiteDomain::serving($request->getHost())->with(['site.subscription', 'site.domain'])->first();
-        if ($domain && $domain->host !== strtolower($request->getHost())) {
+        if ($domain?->isReady() && $domain->host !== strtolower($request->getHost())) {
             return redirect()->away($domain->url().'/', 301); // www. and bare domain: one address for Google
         }
 
@@ -68,6 +68,14 @@ class PublicSiteController extends Controller
         $host = CustomDomain::normalize((string) $request->query('domain'));
 
         return response('', $host !== '' && SiteDomain::serving($host)->exists() ? 200 : 404);
+    }
+
+    /** Our own question (sites:connect-domains) whether a domain already reaches this app over HTTPS. */
+    public function domainCheck(Request $request): Response
+    {
+        $domain = SiteDomain::serving($request->getHost())->firstOrFail();
+
+        return response($domain->id, 200, ['Content-Type' => 'text/plain; charset=utf-8', 'Cache-Control' => 'no-store']);
     }
 
     private function siteFor(Request $request, ?string $subdomain): ?Site
