@@ -173,7 +173,8 @@ class HubClient
 
     private function http(): PendingRequest
     {
-        return Http::acceptJson()->timeout(config('hub.timeout'));
+        // The live server's firewall answers 403 to PHP's default "GuzzleHttp" user agent (Hub and PMS do the same).
+        return Http::withUserAgent('AnysioWeb/1.0')->acceptJson()->timeout(config('hub.timeout'));
     }
 
     private function send(callable $request): Response
