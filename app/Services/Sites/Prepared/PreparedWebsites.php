@@ -32,12 +32,17 @@ class PreparedWebsites
         private readonly HubSync $sync,
         private readonly TemplateCatalog $templates,
         private readonly PageSchema $schema,
+        private readonly PreparedPictures $pictures,
     ) {}
 
-    /** The website as it would be saved. @throws ValidationException when something in the file is not allowed */
-    public function page(PreparedCustomer $customer): array
+    /**
+     * The website as it would be saved; without $site, the business's own pictures show their fallback.
+     *
+     * @throws ValidationException when something in the file is not allowed
+     */
+    public function page(PreparedCustomer $customer, ?Site $site = null): array
     {
-        return $this->schema->clean($customer->page, $this->templates->find($customer->design), new Site);
+        return $this->schema->clean($this->pictures->resolve($customer, $site), $this->templates->find($customer->design), $site ?? new Site);
     }
 
     /**
@@ -75,6 +80,7 @@ class PreparedWebsites
             }
             if (in_array($result, [self::CREATED, self::REFRESHED], true)) {
                 $site->fill(['template' => $customer->design, 'page' => $page])->save();
+                $site->update(['page' => $this->page($customer, $site)]); // uploads need a saved website
             }
             $this->sync->syncSubscription($subscription, $user);
 

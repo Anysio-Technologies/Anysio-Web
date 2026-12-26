@@ -18,8 +18,8 @@
       "logo": "",
       "phones": [
         {
-          "label": "Phone",
-          "display": "(217) 875-6051",
+          "label": "Restaurant",
+          "display": "+1 217-875-6051",
           "e164": "+12178756051",
           "whatsapp": false
         }
@@ -27,8 +27,8 @@
       "emails": [],
       "locations": [
         {
-          "name": "Address",
-          "address": "2959 N Oakland Ave, Decatur, IL 62526"
+          "name": "Restaurant",
+          "address": "2959 N Oakland Ave, Decatur, IL 62526, USA"
         }
       ],
       "hours": [
@@ -44,8 +44,8 @@
       "facebook": "https://www.facebook.com/DiamondsFamilyRestaurant",
       "instagram": "",
       "float_button": "call",
-      "seo_title": "Diamonds Family Restaurant | Family restaurant in Decatur, Illinois",
-      "seo_description": "A family-owned, owner-operated restaurant serving breakfast, lunch and dinner, with daily lunch and dinner specials."
+      "seo_title": "Diamonds Family Restaurant | Home cooking in Decatur, IL",
+      "seo_description": "Family owned restaurant in Decatur, Illinois. Breakfast all day, burgers, horseshoes, pasta, steaks and homemade pie. Open 7 days from 6 am."
     },
     "sections": [
       {
@@ -58,147 +58,516 @@
         "menu": "",
         "props": {
           "eyebrow": "Family restaurant in Decatur, Illinois",
-          "title": "Home-cooked meals. We work to make you happy!",
-          "text": "A family-owned, owner-operated restaurant serving breakfast, lunch and dinner, with daily lunch and dinner specials.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
-            {
-              "icon": "clock",
-              "text": "Open from 6 am every day"
-            },
-            {
-              "icon": "truck",
-              "text": "Order on DoorDash"
-            }
-          ],
+          "title": "Home cooking, all day, every day",
+          "text": "Breakfast, lunch and dinner from 6 in the morning. Family owned, and run by the owners since May 2012.",
+          "image": "picture:004.jpg|asset:img/hero.svg",
+          "image_alt": "Steak and eggs on a plate",
           "primary": {
+            "label": "See the menu",
+            "to": "#breakfast"
+          },
+          "secondary": {
             "label": "Call us",
             "to": "call"
           },
-          "secondary": {
-            "label": "Opening hours",
-            "to": "#contact"
-          }
+          "facts": [
+            {
+              "icon": "clock",
+              "text": "Open 7 days"
+            },
+            {
+              "icon": "utensils",
+              "text": "Breakfast all day"
+            },
+            {
+              "icon": "truck",
+              "text": "Delivery with DoorDash"
+            }
+          ]
         }
       },
       {
         "id": "about",
         "type": "about",
-        "variant": "aside",
+        "variant": "image-right",
         "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "Family owned, community minded",
-          "body": "Diamonds Family Restaurant is family owned and owner operated. We took over in May 2012 and specialise in home-cooked meals.\n\nOur staff work hard to take care of every customer, and we're proud to support our community.",
+          "kicker": "We serve passion",
+          "title": "Big plates, friendly faces",
+          "body": "Diamonds is a family owned restaurant with a love of home cooking. We serve breakfast, lunch and dinner all day, seven days a week, with specials for lunch and dinner.\n\nWe have been part of Decatur since 2012, and like to support our community.",
+          "image": "picture:002.jpg",
+          "image_alt": "The restaurant at night",
           "list_title": "",
-          "list": [],
-          "image": "",
-          "image_alt": ""
+          "list": []
         }
       },
       {
-        "id": "menu",
-        "type": "cards",
-        "variant": "grid-2",
+        "id": "food-photos",
+        "type": "gallery",
+        "variant": "grid-4",
         "bg": "soft",
         "align": "left",
         "hidden": false,
-        "menu": "Menu",
+        "menu": "Photos",
         "props": {
-          "title": "On the menu",
+          "kicker": "",
+          "title": "From our kitchen",
           "intro": "",
+          "images": [
+            {
+              "image": "picture:011.jpg",
+              "caption": "Strawberry waffle"
+            },
+            {
+              "image": "picture:003.jpg",
+              "caption": "Skillet with eggs"
+            },
+            {
+              "image": "picture:006.jpg",
+              "caption": "Spinach omelette"
+            },
+            {
+              "image": "picture:013.jpg",
+              "caption": "Ribs"
+            },
+            {
+              "image": "picture:012.jpg",
+              "caption": "Taco salad"
+            },
+            {
+              "image": "picture:005.jpg",
+              "caption": "Chicken wrap"
+            },
+            {
+              "image": "picture:009.jpg",
+              "caption": "Roast with mash and gravy"
+            },
+            {
+              "image": "picture:023.jpg",
+              "caption": "Crepes"
+            },
+            {
+              "image": "picture:007.jpg",
+              "caption": "Gyro salad"
+            },
+            {
+              "image": "picture:014.jpg",
+              "caption": "Scrambled eggs and hash browns"
+            }
+          ]
+        }
+      },
+      {
+        "id": "breakfast",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Breakfast",
+        "props": {
+          "kicker": "Served all day",
+          "title": "Breakfast",
+          "intro": "Prices in US$ from our February 2026 menu. Please ask us for today's price.",
           "items": [
             {
               "icon": "coffee",
               "image": "",
-              "name": "Breakfast",
-              "text": "Omelettes, eggs, pancakes, French toast and waffles.",
+              "name": "Eggs",
+              "text": "With hash browns, toast and jelly.\nThree eggs 9.49, with meat 11.29\nTwo eggs 8.89, with meat 9.69\nOne egg 7.49, with meat 9.19\nSpecial toasts +0.49, Egg Beaters +0.99",
               "price": ""
             },
             {
               "icon": "utensils",
               "image": "",
-              "name": "Lunch",
-              "text": "With lunch specials.",
+              "name": "Steak and three eggs",
+              "text": "New York strip or ribeye 16.99\nPork ribeye (8 oz) 15.49\nChopped steak, pork chops, country fried pork chop or country fried steak (8 oz) 14.49",
               "price": ""
             },
             {
-              "icon": "utensils",
+              "icon": "star",
               "image": "",
-              "name": "Dinner",
-              "text": "Home-cooked, with dinner specials.",
+              "name": "Omelettes",
+              "text": "Three eggs, with hash browns and toast.\nChef's Choice 12.49\nMeat Lovers or Chicken Breast 11.99\nCheese 9.99\nAll others 11.49: Popeye (spinach, bacon, Swiss), Mexican, Spinach and Feta, Ham and Cheese, Bacon or Sausage and Cheese, Gyro and Feta, Mushroom and Cheese, Denver, Greek, Veggie, Broccoli and Cheese",
               "price": ""
             },
             {
-              "icon": "truck",
+              "icon": "flame",
               "image": "",
-              "name": "Delivery",
-              "text": "Order through DoorDash.",
+              "name": "Skillets",
+              "text": "Chef's Steak 13.99\nHercules 12.99\nChicken Fajita or Meat Lover's 12.69\nHobo, Tex-Mex, Greek, Farmer's Ham, Boston (corned beef hash) or Chicken Fried Steak 12.49\nVeggie 11.49",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Favorites",
+              "text": "Early Bird Triple Play or Breakfast Horseshoe 12.49\nBig Corned Beef or Hercules Ham 11.99\nSunrise Special, Burrito, Breakfast Croissant, or Waffle and Egg Combo with meat 11.49\nHungry Man's or Work Quickie 10.99\nOne biscuit and gravy instead of toast or pancakes +1.29",
+              "price": ""
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "Breakfast sandwiches",
+              "text": "Ham and two eggs 8.89\nBacon or sausage and two eggs 8.29\nTwo-egg sandwich 8.29\nOn a croissant +0.99",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Eggs Benedict",
+              "text": "Salmon 13.99\nTraditional 11.99\nHarvest, with vegetables 11.99",
+              "price": ""
+            },
+            {
+              "icon": "coffee",
+              "image": "",
+              "name": "Biscuits and gravy",
+              "text": "Three 8.29, two 7.29, one 5.29\nWith meat 11.29, 10.29 or 8.29",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Extras",
+              "text": "Ham off the bone, bacon, sausage or hash browns 3.99\nCorned beef hash 5.79\nOatmeal, plain or raisin 7.29, banana nut 8.29\nCinnamon roll or muffin 5.29\nToast, raisin toast, English muffin or cup of gravy 1.99\nOne egg 2.69, two 4.49",
               "price": ""
             }
-          ],
-          "kicker": "Food"
+          ]
         }
       },
       {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "boxes",
+        "id": "sweet-breakfast",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "From the griddle",
+          "title": "Waffles, pancakes, French toast and crepes",
+          "intro": "A meat side with waffles or pancakes is +3.99.",
+          "items": [
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Belgian waffles",
+              "text": "Chicken and Waffle 11.99\nStrawberry-banana or banana crunch 11.99\nBlueberry, strawberry, pecan, peach, apple or bacon 10.99\nWith two eggs 10.99\nÀ la mode 10.29\nPlain 8.99",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Pancakes, made from scratch",
+              "text": "Stuffed: caramel apple, strawberry or cherry cheesecake 13.49\nStrawberry-banana 11.99\nPigs in a Blanket, blueberry, strawberry, peach, apple, cherry, chocolate chip or pecan 10.99\nThree 8.99, two 8.29, one 6.29",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "French toast",
+              "text": "Strawberry Cinnamon Swirl combo 12.99, alone 10.99\nLumberjack or Homestyle Cinnamon combo 11.99\nStrawberry-banana 11.49\nBonanza (eggs and meat), blueberry, strawberry, raisin cinnamon apple, pecan, peach or apple 10.99\nHomestyle cinnamon, 4 slices 9.49, with meat 11.49\n3 pieces 8.99, 2 pieces 7.99",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Crepes",
+              "text": "Triple berry or strawberry-banana 11.99\nApple cinnamon, cherry, peach, strawberry or blueberry 10.99\nPlain 9.99",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "lunch",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Lunch",
+        "props": {
+          "kicker": "Lunch",
+          "title": "Starters, salads and sandwiches",
+          "intro": "Two prices: plain with soup, then deluxe with soup and fries. A garden salad instead of soup is +0.99.",
+          "items": [
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "Starters",
+              "text": "Muncher Platter 12.49\nFlaming Saganaki 10.29\nJalapeño poppers (6) 10.29\nBreaded mushrooms, onion rings or mozzarella sticks (6) 9.99\nBowl of soup 4.99\nWings: 7 for 10.29, 12 for 17.99 (Buffalo, lemon pepper, Asian zing, BBQ)",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Salads, with soup",
+              "text": "Grilled salmon 14.29\nFried chicken strip 13.49\nGreek with gyro or chicken 12.99\nJulienne 12.79, half 10.99\nGrilled chicken 12.49\nTaco, beef or chicken 12.29\nAthenian 11.99",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Lighter plates",
+              "text": "With soup, peaches and pineapple.\nSlim Jim Ribeye 16.49\nChicken or tuna salad plate, chicken breast, or low-carb beef 11.99",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Burgers",
+              "text": "Fresh Black Angus.\nBeef 7.99 / 10.49\nCheese 8.99 / 11.49\nMushroom and Swiss 9.69 / 12.19\nBacon cheese, Diamonds (mozzarella, onions, peppers, mushrooms) or Texas 9.99 / 12.49\nDouble cheese 10.79 / 13.29",
+              "price": ""
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "Sandwiches",
+              "text": "Reuben, chicken breast, pork tenderloin, barbecue beef, Italian beef or walleye 10.29 / 12.79\nGyro 10.29 / 12.75\nCorned beef on rye, chicken or tuna salad, BLT, or grilled cheese with ham, bacon or tomato 9.29 / 11.79\nGrilled cheese 8.99 / 10.79",
+              "price": ""
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "Clubs and wraps",
+              "text": "Combo, Turkey, BLT, or Ham and Cheese club 10.29 / 12.79\nJunior club 9.99 / 12.49\nWraps 10.29 / 12.79: chicken chipotle, chicken ranch, gyro, beef taco salad, Buffalo crispy chicken",
+              "price": ""
+            },
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "Melts",
+              "text": "Triple Melt 10.99 / 13.49\nChicken breast, patty, roast beef, turkey, tuna or chicken salad, Monte Cristo, or chicken ranch 9.99 / 12.49",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Horseshoes",
+              "text": "Meat, fries and melted cheese, with soup. Small and large.\nHamburger, pork tenderloin, chicken breast, turkey or ham 10.99 / 12.99\nHam and turkey 10.99 / 13.99\nGyros 13.99",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Hearty sandwiches",
+              "text": "Steak or Chicken Philly, half-pound ribeye, or half-pound New York strip 16.49",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Hot Manhattans",
+              "text": "With mash, gravy and soup, 11.99: roast beef, turkey, ham, pork tenderloin, veal or meatloaf",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "dinner",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Dinner",
+        "props": {
+          "kicker": "Dinner",
+          "title": "Steaks, pasta, seafood and country cooking",
+          "intro": "With two sides, unless we say otherwise.",
+          "items": [
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "Steaks",
+              "text": "Steak and shrimp 22.49\nNew York strip or ribeye 19.99\n16 oz pork ribeye 18.29 (new)\n12 oz ham steak 13.99\n10 oz chopped sirloin 13.49",
+              "price": ""
+            },
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "BBQ ribs",
+              "text": "Full slab 29.49\nHalf slab 15.99",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Pasta",
+              "text": "With one side and garlic bread.\nSeafood Alfredo 19.99\nDiamonds Pasta or Cajun Pasta 17.99 (new)\nShrimp or sea crab Alfredo 17.49\nChicken Alfredo, lasagna, or veal or chicken parmesan 15.49\nFettuccine Alfredo 13.29\nSpaghetti or mostaccioli 12.99",
+              "price": ""
+            },
+            {
+              "icon": "fish",
+              "image": "",
+              "name": "Seafood",
+              "text": "Seafood platter 25.49\n9 jumbo shrimp 16.99\nSalmon, cod, catfish fillets or whole catfish 15.99\nShrimp basket or walleye 14.99",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Country cooking",
+              "text": "Chicken fried chicken 15.99\nPork chops: 2 for 13.49, 3 for 15.29\nRoast turkey and dressing 14.99\nChopped steak or chicken supreme 14.49\nHalf fried chicken 13.99 (25 minutes, all white +2.49), quarter 11.29 (white +1.29)\nLiver and onions, chicken fingers or chicken-fried steak 13.49\nGrilled chicken breast or breaded pork tenderloin 13.29\nMeatloaf 12.99",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "International",
+              "text": "Sizzling fajitas: steak 16.99, chicken 15.49\nStir-fry: steak or shrimp 15.49, chicken 14.49, vegetable 12.49\nGyro platter 13.99\nMixed Grill 13.29\nSteak, chicken or gyro fajita roll 12.29",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Seniors, 60 and over",
+              "text": "Jumbo shrimp or fried quarter chicken 11.49\nHamburger steak, grilled chicken, breaded tenderloin, liver and onions, spaghetti or mostaccioli, Manhattan, pork chop, or perch 10.99",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Kids, 10 and under",
+              "text": "8.99 with a small drink: grilled cheese, cheeseburger, chicken strips or hot dog with fries, spaghetti, mostaccioli, mac and cheese, egg with bacon and hash browns, silver dollar or mouse-shaped pancakes, Kid's Grand Slam, or Pigs in a Blanket (bacon or sausage +1.99)",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "sides-desserts",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Desserts",
+        "props": {
+          "kicker": "To finish",
+          "title": "Sides, desserts and drinks",
+          "intro": "",
+          "items": [
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Sides",
+              "text": "3.99: fries, baked potato, mash, hash browns, cottage cheese, coleslaw, tomato slices, vegetable or applesauce\nTossed salad or rice pilaf 4.59\nSoup 4.99\nLoaf of cinnamon swirl bread 13.99",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Desserts",
+              "text": "Cheesecake with strawberry 6.49\nCake or homemade pie 5.99\nIce cream 2.49\nWe have sugar-free choices, and whole cakes to take home.",
+              "price": ""
+            },
+            {
+              "icon": "coffee",
+              "image": "",
+              "name": "Drinks",
+              "text": "Pepsi products (one refill), iced tea or lemonade 3.29\nCoffee or hot tea 3.10\nHot chocolate 3.09, in season\nJuice, milk or chocolate milk 2.99 / 4.19",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "food-note",
+        "type": "text",
+        "variant": "narrow",
         "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "",
-          "icon": "check",
+          "kicker": "",
+          "title": "A note on food safety",
+          "body": "Raw or undercooked meat, eggs or seafood can raise your risk of illness."
+        }
+      },
+      {
+        "id": "reviews",
+        "type": "testimonials",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Reviews",
+        "props": {
+          "kicker": "In short",
+          "title": "What guests told Google, in short",
           "items": [
-            "Breakfast, lunch and dinner",
-            "Daily specials",
-            "Delivery through DoorDash"
+            {
+              "quote": "Liked the biscuits and gravy.",
+              "name": "Aaron",
+              "detail": "May 2024"
+            },
+            {
+              "quote": "Our first visit, from Rockford. Very good food and a great server.",
+              "name": "Denise",
+              "detail": "May 2024"
+            },
+            {
+              "quote": "The best in Decatur.",
+              "name": "Penny",
+              "detail": "May 2024"
+            },
+            {
+              "quote": "Large portions and an excellent server.",
+              "name": "Cammy",
+              "detail": "May 2024"
+            },
+            {
+              "quote": "Chicken parmesan, Reuben and desserts.",
+              "name": "Craigasaurus Wrecks",
+              "detail": "May 2024"
+            },
+            {
+              "quote": "Excellent service.",
+              "name": "Brenda",
+              "detail": "April 2024"
+            }
           ]
         }
       },
       {
-        "id": "questions",
-        "type": "faq",
-        "variant": "list",
-        "bg": "plain",
-        "align": "left",
+        "id": "delivery",
+        "type": "cta",
+        "variant": "band",
+        "bg": "primary",
+        "align": "center",
         "hidden": false,
-        "menu": "Questions",
+        "menu": "",
         "props": {
-          "kicker": "Good to know",
-          "title": "Questions and answers",
-          "items": [
-            {
-              "question": "When do you serve breakfast?",
-              "answer": "All day. We serve breakfast, lunch and dinner from opening to closing."
-            },
-            {
-              "question": "What time do you open?",
-              "answer": "6:00 am every day. We close at 9:00 pm Sunday to Thursday, and 10:00 pm on Friday and Saturday."
-            },
-            {
-              "question": "Do you deliver?",
-              "answer": "Yes, through DoorDash."
-            }
-          ]
+          "title": "Hungry at home?",
+          "text": "Order from Diamonds and get it delivered.",
+          "primary": {
+            "label": "Order on DoorDash",
+            "to": "https://www.doordash.com/en-CA/store/diamonds-family-restaurant-decatur-923294/"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
         }
       },
       {
         "id": "contact",
         "type": "contact",
         "variant": "split",
-        "bg": "plain",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Visit us",
+          "kicker": "Contact",
           "title": "Come and eat with us",
           "intro": "",
           "note": "",

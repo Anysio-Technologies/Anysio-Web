@@ -8,28 +8,39 @@
     "theme": {
       "style": "modern",
       "font": "",
-      "header": "bar",
+      "header": "dark",
       "corners": "soft",
       "primary": null,
       "accent": null
     },
     "settings": {
       "tagline": "Boutique dive resort on Fiji's Rainbow Reef",
-      "logo": "",
+      "logo": "picture:002.jpg",
       "phones": [
         {
-          "label": "Reservations and WhatsApp",
-          "display": "+1 949 532 0224",
+          "label": "Phone and WhatsApp",
+          "display": "+1 949-532-0224",
           "e164": "+19495320224",
           "whatsapp": true
+        },
+        {
+          "label": "Second number",
+          "display": "+1 562-761-9191",
+          "e164": "+15627619191",
+          "whatsapp": false
         }
       ],
       "emails": [
-        "info@divesaubay.com"
+        "info@divesaubay.com",
+        "admin@divesaubay.com"
       ],
       "locations": [
         {
-          "name": "Postal address",
+          "name": "Resort",
+          "address": "Sau Bay, Vanua Levu, Fiji, near Taveuni"
+        },
+        {
+          "name": "Post",
           "address": "PO Box 52, Waiyevo, Taveuni, Fiji"
         }
       ],
@@ -44,155 +55,802 @@
       {
         "id": "top-banner",
         "type": "hero",
-        "variant": "split-left",
+        "variant": "banner",
         "bg": "dark",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Boutique dive resort on Fiji's Rainbow Reef",
-          "title": "Luxury boutique diving on the Rainbow Reef",
-          "text": "A boat-access-only resort on Vanua Levu, five minutes by boat from the Rainbow Reef, with oceanfront bures and small-group diving.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
+          "eyebrow": "Boutique dive resort on Vanua Levu, Fiji",
+          "title": "Only a boat brings you here",
+          "text": "Eight bures between the rainforest and the sea, 5 to 10 minutes from Rainbow Reef.",
+          "image": "picture:001.jpg|asset:img/hero.svg",
+          "image_alt": "Sau Bay from the air",
+          "primary": {
+            "label": "Plan your stay",
+            "to": "email"
+          },
+          "secondary": {
+            "label": "See the packages",
+            "to": "#packages"
+          },
           "facts": [
             {
-              "icon": "award",
+              "icon": "anchor",
               "text": "PADI 5-Star Dive Resort"
             },
             {
-              "icon": "users",
-              "text": "Max 7 divers per boat"
+              "icon": "leaf",
+              "text": "First PADI Eco Center in Fiji"
+            },
+            {
+              "icon": "home",
+              "text": "8 bures"
+            },
+            {
+              "icon": "wave",
+              "text": "At most 7 divers a boat"
             }
-          ],
-          "primary": {
-            "label": "WhatsApp us",
-            "to": "whatsapp"
-          },
-          "secondary": {
-            "label": "Rooms and services",
-            "to": "#stay"
-          }
+          ]
         }
       },
       {
-        "id": "stay",
-        "type": "cards",
-        "variant": "grid-2",
+        "id": "about",
+        "type": "about",
+        "variant": "text",
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "Your stay",
+        "menu": "About",
         "props": {
-          "title": "At Sau Bay",
-          "intro": "",
+          "kicker": "Bula",
+          "title": "A small bay in 100 acres of rainforest",
+          "body": "You stay in a protected bay with a small beach and our own house reef. You can still see an old tidal fish trap in the water. About half of our guests do not dive, and find enough to do.\n\nThe place began as an eco-resort in 2006 and was a pearl farm later. Nigel and Carol Douglas bought it in 2012. After COVID the new owners Leo, an oceanographer and divemaster, and Jeanne, a teacher for 26 years, opened it again in June 2022.",
+          "image": "",
+          "image_alt": "The bay",
+          "list_title": "",
+          "list": []
+        }
+      },
+      {
+        "id": "bures",
+        "type": "cards",
+        "variant": "photos",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Bures",
+        "props": {
+          "kicker": "Where you sleep",
+          "title": "Our bures",
+          "intro": "Prices in US$ per night, before Fiji tax. All have air-con, fan, nets, Wi-Fi, safe, French press coffee, cookies, Pure Fiji products and turndown service, with a minibar on request.",
           "items": [
             {
-              "icon": "home",
-              "image": "",
-              "name": "Eight bures",
-              "text": "Deluxe Oceanfront, two-bedroom Oceanfront, Luxury Oceanview and a tented treehouse, with air conditioning and Wi-Fi.",
-              "price": ""
+              "icon": "",
+              "image": "picture:100.jpg",
+              "name": "Deluxe Oceanfront",
+              "text": "Three bures, for 2 guests. An extra bed is $75.",
+              "price": "$370"
             },
+            {
+              "icon": "",
+              "image": "picture:101.jpg",
+              "name": "Deluxe 2-Bedroom Oceanfront",
+              "text": "For 4 guests, with two bathrooms. Up to 2 extra beds.",
+              "price": "$470"
+            },
+            {
+              "icon": "",
+              "image": "picture:099.jpg",
+              "name": "Luxury Tented Treehouse",
+              "text": "With a sunken bath, deck and outdoor shower.",
+              "price": "$350"
+            },
+            {
+              "icon": "",
+              "image": "picture:102.jpg",
+              "name": "Luxury Oceanview Garden",
+              "text": "For 3 to 4 guests, with a living room and veranda.",
+              "price": "$400"
+            }
+          ]
+        }
+      },
+      {
+        "id": "bure-photos",
+        "type": "gallery",
+        "variant": "grid-4",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Inside our bures",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:104.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:105.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:106.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:109.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:111.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:114.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:117.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:118.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:120.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:123.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:125.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:128.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "food",
+        "type": "about",
+        "variant": "image-right",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Food",
+        "props": {
+          "kicker": "From garden and sea",
+          "title": "Breakfast, lunch and dinner",
+          "body": "The meal plan is US$ 130 per person a day, and half for children under 12. You get a cooked breakfast, a 2-course lunch and a 3-course dinner with vegetables from the garden and local fish. We cook vegan and vegetarian too. Gluten free is $10 more a day.",
+          "image": "picture:133.jpg",
+          "image_alt": "A dish from our kitchen",
+          "list_title": "Also",
+          "list": [
+            "Bula Bar and a wine list",
+            "Private dinner",
+            "Weekly lovo night with fire dancing and kava"
+          ]
+        }
+      },
+      {
+        "id": "food-photos",
+        "type": "gallery",
+        "variant": "grid-4",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "From kitchen and bar",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:032.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:134.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:135.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:140.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:144.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:148.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:033.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:136.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "diving",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "Diving",
+        "props": {
+          "kicker": "Under water",
+          "title": "Rainbow Reef at our door",
+          "intro": "No daily crossing of the strait. Extra dives: $170 for 2 tanks, $220 for 3 tanks.",
+          "items": [
             {
               "icon": "fish",
               "image": "",
-              "name": "Small-group diving",
-              "text": "Up to seven divers a boat, about five minutes from the Rainbow Reef.",
+              "name": "Rainbow Reef",
+              "text": "23 dive sites on our map. The Sau Bay Sanctuary is 4 minutes away.",
               "price": ""
             },
             {
-              "icon": "flask",
+              "icon": "anchor",
               "image": "",
-              "name": "Nitrox and courses",
-              "text": "A Nitrox facility and PADI courses on site.",
+              "name": "Great White Wall",
+              "text": "For advanced divers. It depends on the tides: ask us for the dates of 2027 and 2028.",
               "price": ""
             },
             {
               "icon": "wave",
               "image": "",
               "name": "House reef",
-              "text": "Snorkel steps from the beach. Kayaks and paddleboards are free.",
+              "text": "Turtles and night dives. A tank is $20.",
               "price": ""
-            },
-            {
-              "icon": "heart",
-              "image": "",
-              "name": "Waterfront spa",
-              "text": "Fijian Bobo massage, deep tissue and more.",
-              "price": ""
-            },
-            {
-              "icon": "utensils",
-              "image": "",
-              "name": "The Castaway floating bar",
-              "text": "Plus Lovo nights and private waterfront dining.",
-              "price": ""
-            }
-          ],
-          "kicker": "Stay with us"
-        }
-      },
-      {
-        "id": "rates",
-        "type": "cards",
-        "variant": "grid-3",
-        "bg": "soft",
-        "align": "left",
-        "hidden": false,
-        "menu": "Rates",
-        "props": {
-          "kicker": "Prices",
-          "title": "Packages",
-          "intro": "US dollars per person, sharing a room, before tax. A 10% surcharge applies in peak season.",
-          "items": [
-            {
-              "icon": "fish",
-              "image": "",
-              "name": "5-Night Mega Dive",
-              "text": "8 dives",
-              "price": "from $2,400"
-            },
-            {
-              "icon": "fish",
-              "image": "",
-              "name": "7-Night Mega Dive",
-              "text": "12 dives",
-              "price": "from $3,090"
-            },
-            {
-              "icon": "heart",
-              "image": "",
-              "name": "5-Night Dive and Relax",
-              "text": "Dives and a massage",
-              "price": "from $2,550"
             },
             {
               "icon": "star",
               "image": "",
-              "name": "All You Can Dive",
-              "text": "",
-              "price": "from $3,800"
+              "name": "Blackwater dive",
+              "text": "At night, on a line at about 30 ft over deep water. For at most 4 advanced divers from 15 years with 50 dives or more. Gear is $30.",
+              "price": "1 dive $250, 2 for $450, 3 for $600"
             },
             {
-              "icon": "wave",
+              "icon": "fish",
               "image": "",
-              "name": "5-Night Rainbow Reef Snorkel",
-              "text": "",
-              "price": "from $2,050"
+              "name": "Mantas",
+              "text": "Snorkel trips with a picnic on the beach. We see them on about 9 of 10 trips.",
+              "price": ""
             },
             {
-              "icon": "sun",
+              "icon": "book",
               "image": "",
-              "name": "7-Night Manta Madness",
-              "text": "Book directly with us",
-              "price": "from $2,375"
+              "name": "Courses",
+              "text": "Discover, Open Water (3 half days after eLearning), Advanced and specialities. For children from 8 years. Photo workshops too.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "Boats and gear",
+              "text": "Sau Diver (32 ft), Sau Navigator (30 ft), Sau Adventurer (21 ft) and a tender. Zeagle, Atomic and Suunto gear, nitrox at $15 a tank, and a camera room with 6 stations.",
+              "price": ""
             }
           ]
         }
       },
       {
-        "id": "highlights",
+        "id": "reef",
+        "type": "gallery",
+        "variant": "grid-4",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "On the reef",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:010.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:011.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:019.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:014.jpg",
+              "caption": "Manta"
+            },
+            {
+              "image": "picture:016.jpg",
+              "caption": "Great White Wall"
+            },
+            {
+              "image": "picture:021.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:009.jpg",
+              "caption": "Our boat"
+            }
+          ]
+        }
+      },
+      {
+        "id": "packages",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Packages",
+        "props": {
+          "kicker": "Per person, sharing",
+          "title": "Packages from",
+          "intro": "In US$, before tax, as last published. Please ask us for your dates.",
+          "items": [
+            {
+              "icon": "anchor",
+              "image": "",
+              "name": "5-Night Mega Dive",
+              "text": "With 8 dives.",
+              "price": "$2,400"
+            },
+            {
+              "icon": "anchor",
+              "image": "",
+              "name": "7-Night Mega Dive",
+              "text": "With 12 dives.",
+              "price": "$3,090"
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Dive and Relax",
+              "text": "",
+              "price": "$2,550"
+            },
+            {
+              "icon": "anchor",
+              "image": "",
+              "name": "All You Can Dive",
+              "text": "",
+              "price": "$3,800"
+            },
+            {
+              "icon": "fish",
+              "image": "",
+              "name": "5-Night Reef Snorkel",
+              "text": "",
+              "price": "$2,050"
+            },
+            {
+              "icon": "fish",
+              "image": "",
+              "name": "5-Night Manta",
+              "text": "",
+              "price": "$2,200"
+            },
+            {
+              "icon": "fish",
+              "image": "",
+              "name": "7-Night Manta",
+              "text": "",
+              "price": "$2,780"
+            },
+            {
+              "icon": "anchor",
+              "image": "",
+              "name": "Manta with diving",
+              "text": "5 or 7 nights.",
+              "price": "$2,570 and $3,260"
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Christmas and New Year",
+              "text": "",
+              "price": "$2,550"
+            }
+          ]
+        }
+      },
+      {
+        "id": "packages-for-two",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "For 2 people",
+          "title": "Packages in our shop",
+          "intro": "In US$, as last published.",
+          "items": [
+            {
+              "icon": "anchor",
+              "image": "",
+              "name": "5-Night Mega",
+              "text": "",
+              "price": "$5,198"
+            },
+            {
+              "icon": "anchor",
+              "image": "",
+              "name": "7-Night Mega",
+              "text": "",
+              "price": "$6,638"
+            },
+            {
+              "icon": "anchor",
+              "image": "",
+              "name": "10-Night Mega",
+              "text": "",
+              "price": "$8,303"
+            },
+            {
+              "icon": "anchor",
+              "image": "",
+              "name": "All You Can Dive",
+              "text": "",
+              "price": "$8,550"
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Dive and Relax",
+              "text": "",
+              "price": "$5,283"
+            },
+            {
+              "icon": "fish",
+              "image": "",
+              "name": "Manta",
+              "text": "",
+              "price": "$4,838"
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Relax and Unwind",
+              "text": "",
+              "price": "$4,838"
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Honeymoon",
+              "text": "",
+              "price": "$4,928"
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Blackwater",
+              "text": "",
+              "price": "$5,434"
+            }
+          ]
+        }
+      },
+      {
+        "id": "packages-for-two-2",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "More packages for two",
+          "intro": "",
+          "items": [
+            {
+              "icon": "fish",
+              "image": "",
+              "name": "7-Night Snorkel",
+              "text": "",
+              "price": "$5,704"
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Christmas",
+              "text": "",
+              "price": "$5,738"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Adventure",
+              "text": "",
+              "price": "$5,850"
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Couples Learn to Dive",
+              "text": "",
+              "price": "$6,705"
+            },
+            {
+              "icon": "wave",
+              "image": "",
+              "name": "Twin Island with Matangi",
+              "text": "",
+              "price": "$7,481"
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Photo Workshop",
+              "text": "From 4 divers.",
+              "price": "$7,650"
+            },
+            {
+              "icon": "fish",
+              "image": "",
+              "name": "Shark and Coral",
+              "text": "",
+              "price": "$9,788"
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Family Learn to Dive",
+              "text": "Price for the whole package.",
+              "price": "$12,038"
+            }
+          ]
+        }
+      },
+      {
+        "id": "extras",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Activities",
+        "props": {
+          "kicker": "On land and sea",
+          "title": "More than diving",
+          "intro": "",
+          "items": [
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Somosomo Spa",
+              "text": "Bobo massage, and a free foot massage of 15 minutes when you arrive.",
+              "price": ""
+            },
+            {
+              "icon": "coffee",
+              "image": "",
+              "name": "The Castaway",
+              "text": "Our floating bar.",
+              "price": ""
+            },
+            {
+              "icon": "wave",
+              "image": "",
+              "name": "Free for you",
+              "text": "Kayaks, paddle boards, sailing, a guided hike, weaving, cooking, coconut, a medicinal walk and crab hunt.",
+              "price": ""
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Trips",
+              "text": "Taveuni, Savusavu, Civa Pearls and the villages.",
+              "price": ""
+            },
+            {
+              "icon": "fish",
+              "image": "",
+              "name": "Whales and stars",
+              "text": "Whales from July to September, and a clear sky for stargazing.",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Something special",
+              "text": "Sunset cruise from $120, romantic dinner from $80, Night of Decadence from $250, private dive boat from $350 a party.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "bay-photos",
+        "type": "gallery",
+        "variant": "feature",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Photos",
+        "props": {
+          "kicker": "",
+          "title": "Life in the bay",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:029.jpg",
+              "caption": "Sunset"
+            },
+            {
+              "image": "picture:030.jpg",
+              "caption": "Sunset"
+            },
+            {
+              "image": "picture:159.jpg",
+              "caption": "Lovo"
+            },
+            {
+              "image": "picture:137.jpg",
+              "caption": "Fire dancing"
+            },
+            {
+              "image": "picture:052.jpg",
+              "caption": "From the air"
+            }
+          ]
+        }
+      },
+      {
+        "id": "groups",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Come together",
+          "title": "Weddings, groups and yachts",
+          "intro": "",
+          "items": [
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Weddings",
+              "text": "At the Heart Tree, with the whole resort for up to 20 people.",
+              "price": ""
+            },
+            {
+              "icon": "anchor",
+              "image": "",
+              "name": "Dive groups",
+              "text": "Ask us for an offer for your club or shop.",
+              "price": ""
+            },
+            {
+              "icon": "anchor",
+              "image": "",
+              "name": "Yachts",
+              "text": "Free anchorage, a buoy for $10 a night, 15 to 20% off, and the lovo night for $80.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Locals",
+              "text": "35% off packages from 15 December 2026 to 31 March 2027.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "conservation",
+        "type": "about",
+        "variant": "aside",
+        "bg": "primary",
+        "align": "left",
+        "hidden": false,
+        "menu": "Conservation",
+        "props": {
+          "kicker": "For the reef",
+          "title": "We look after what we love",
+          "body": "The Rainbow Reef Fiji Foundation is a US charity, a 501(c)(3): www.rainbowreeffoundation.org. In August 2023 we became the first PADI Eco Center in Fiji. We also have the PADI Green Star.",
+          "image": "",
+          "image_alt": "",
+          "list_title": "What we do",
+          "list": [
+            "Adopt the Blue",
+            "Green Fins",
+            "Starfish control, with a grant of USD 4,000 in 2025",
+            "Beach cleanups and AWARE Week",
+            "Our own water supply since 2022"
+          ]
+        }
+      },
+      {
+        "id": "team",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Team",
+        "props": {
+          "kicker": "Friendly faces",
+          "title": "Our team",
+          "intro": "",
+          "items": [
+            {
+              "icon": "anchor",
+              "image": "",
+              "name": "On the boats",
+              "text": "Lotu and Carl, divemasters.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Kitchen and bar",
+              "text": "Laisa, chef. Lui, bar.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Spa",
+              "text": "Maria, massage.",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "House",
+              "text": "Sera, site supervisor. Abe, maintenance. Save, joiner.",
+              "price": ""
+            },
+            {
+              "icon": "phone",
+              "image": "",
+              "name": "Social media and bar",
+              "text": "Gorgia.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "And also",
+              "text": "Freddie, Akanah, Longa and Riko.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "press",
         "type": "highlights",
         "variant": "inline",
         "bg": "soft",
@@ -200,103 +858,122 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "",
-          "icon": "check",
+          "title": "They wrote about us",
+          "icon": "star",
           "items": [
-            "5 minutes to the Rainbow Reef",
-            "All-inclusive packages",
-            "Oceanfront bures"
+            "BBC Travel",
+            "Scuba Diving",
+            "AARP",
+            "Travel + Leisure",
+            "Great Day Live",
+            "9.1 on Booking.com (2025)"
           ]
         }
       },
       {
-        "id": "about",
-        "type": "about",
-        "variant": "image-right",
+        "id": "reviews",
+        "type": "testimonials",
+        "variant": "cards",
         "bg": "soft",
         "align": "left",
         "hidden": false,
-        "menu": "About",
+        "menu": "Reviews",
         "props": {
-          "kicker": "About us",
-          "title": "Welcome to Sau Bay",
-          "body": "Sau Bay Resort & Spa is a boat-access-only dive resort on Vanua Levu, about five minutes by boat from Fiji's Rainbow Reef.\n\nWe take no more than seven divers per boat. Stay in an oceanfront bure on an all-inclusive package.",
-          "list_title": "Diving",
-          "list": [
-            "PADI 5-Star Dive Resort",
-            "Fiji's first PADI Eco Center",
-            "Nitrox facility",
-            "Small groups, up to 7 per boat"
-          ],
-          "image": "",
-          "image_alt": ""
-        }
-      },
-      {
-        "id": "questions",
-        "type": "faq",
-        "variant": "list",
-        "bg": "plain",
-        "align": "left",
-        "hidden": false,
-        "menu": "Questions",
-        "props": {
-          "kicker": "Good to know",
-          "title": "Questions and answers",
+          "kicker": "From about 30 reviews",
+          "title": "What guests told us, in short",
           "items": [
             {
-              "question": "How do I get there?",
-              "answer": "By boat only. We are about 20 minutes from Taveuni, on Vanua Levu."
+              "quote": "Guests praise the staff, the food and the diving.",
+              "name": "Mike, River, Frank and Bill",
+              "detail": "2026"
             },
             {
-              "question": "What is included?",
-              "answer": "Packages are all-inclusive."
+              "quote": "Loved by guests for the people, the kitchen and the reef.",
+              "name": "Kay, Amy and Trevor",
+              "detail": "2024 and 2025"
             },
             {
-              "question": "Can I dive the Great White Wall?",
-              "answer": "Yes, on certain dates and when conditions allow."
-            },
-            {
-              "question": "What can I do besides diving?",
-              "answer": "Paddleboarding, kayaking and sailing are free. We also arrange trips to waterfalls, a pearl farm, birding and horseback riding."
+              "quote": "Loved it here, but found the waterfall trip expensive and missed the scrub materials.",
+              "name": "James",
+              "detail": "April 2023"
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
-        "type": "cta",
-        "variant": "split",
-        "bg": "accent",
+        "id": "getting-here",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Getting here",
+        "props": {
+          "kicker": "Plan your trip",
+          "title": "Getting here and booking",
+          "items": [
+            {
+              "question": "How do I get to you?",
+              "answer": "Fly from Nadi to Taveuni in about 70 to 90 minutes, then 20 minutes by car and 20 minutes by boat. Or come from Savusavu: 1 hour by taxi and 15 minutes by boat."
+            },
+            {
+              "question": "What does the transfer cost?",
+              "answer": "One way per person, from 2 people: Matei $75. For Savusavu please ask us."
+            },
+            {
+              "question": "May I bring children?",
+              "answer": "From 10 years. Younger children are welcome in the Kids Weeks. An extra child of 10 to 12 years is $40 a night."
+            },
+            {
+              "question": "Is there a pool?",
+              "answer": "No, but there is the sea and the house reef."
+            },
+            {
+              "question": "Is there a doctor?",
+              "answer": "Two clinics are 15 to 20 minutes away by boat."
+            },
+            {
+              "question": "How do I book?",
+              "answer": "We hold your dates for 24 hours. You pay a deposit of 50%, and the rest 30 days before you arrive."
+            },
+            {
+              "question": "What if I cancel?",
+              "answer": "Write to us by email. Until 60 days before, you get back the 50% less 10% for administration and bank fees. After that there is no refund. You can change your booking for free until 30 days before."
+            },
+            {
+              "question": "When is high season?",
+              "answer": "From May to November. Prices are 10% higher."
+            }
+          ]
+        }
+      },
+      {
+        "id": "news",
+        "type": "text",
+        "variant": "narrow",
+        "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Ready to book?",
-          "text": "Contact us with your dates to check availability and book.",
-          "primary": {
-            "label": "WhatsApp us",
-            "to": "whatsapp"
-          },
-          "secondary": {
-            "label": "Call us",
-            "to": "call"
-          }
+          "kicker": "From our blog",
+          "title": "What happened here",
+          "body": "Since 2022 we wrote about our opening, the water project, sustainability, the yacht club, the White Wall, our divemaster Lotu, Green Fins, the Eco Center, starfish, AWARE Week, cleanups, blackwater diving and the Reef of Fortune. Follow us on Facebook and Instagram for more."
         }
       },
       {
         "id": "contact",
         "type": "contact",
-        "variant": "cards",
-        "bg": "plain",
+        "variant": "split",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Bookings",
-          "title": "Plan your dive trip",
-          "intro": "",
-          "note": "",
+          "kicker": "Contact",
+          "title": "Tell us your dates",
+          "intro": "We help you with flights, boats and dives.",
+          "note": "The resort is run by Sau Bay Resort Pte Limited and Lost In Paradise, LLC.",
           "show_hours": true
         }
       }

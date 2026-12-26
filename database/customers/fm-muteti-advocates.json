@@ -11,17 +11,19 @@
       "header": "center",
       "corners": "square",
       "primary": null,
-      "accent": null
+      "accent": null,
+      "brand_text": "none",
+      "logo_size": "l"
     },
     "settings": {
       "tagline": "Advocates in Nairobi and Mombasa",
-      "logo": "",
+      "logo": "picture:001.jpg",
       "phones": [
         {
-          "label": "Nairobi",
+          "label": "Nairobi (WhatsApp)",
           "display": "+254 769 554 444",
           "e164": "+254769554444",
-          "whatsapp": false
+          "whatsapp": true
         },
         {
           "label": "Nairobi",
@@ -37,24 +39,29 @@
         }
       ],
       "emails": [
-        "admin@fmlawadvocates.co.ke",
         "legal@fmlawadvocates.co.ke",
+        "info@fmlawadvocates.co.ke",
         "mombasa@fmlawadvocates.co.ke"
       ],
       "locations": [
         {
           "name": "Nairobi office",
-          "address": "Embassy House, 3rd Floor, Suite 305, Harambee Avenue, Nairobi"
+          "address": "Embassy House, 3rd Floor, Suite 305, Harambee Avenue, Nairobi. P.O. Box 1357-00200 City Square"
         },
         {
           "name": "Mombasa office",
-          "address": "TSS Tower, 7th Floor, FM Law Chambers, Nkrumah Road, Mombasa CBD"
+          "address": "TSS Tower, 7th Floor, FM Law Chambers, Nkrumah Road, Mombasa"
         }
       ],
-      "hours": [],
-      "facebook": "https://www.facebook.com/FMLawAdvocates",
+      "hours": [
+        {
+          "days": "Monday to Friday",
+          "time": "8:00 am to 5:00 pm"
+        }
+      ],
+      "facebook": "https://www.facebook.com/FMLawAdvocates/",
       "instagram": "",
-      "float_button": "call",
+      "float_button": "whatsapp",
       "seo_title": "F.M. Muteti & Co Advocates | Advocates in Nairobi and Mombasa",
       "seo_description": "High-quality, cost-effective legal services from LSK-registered advocates in Nairobi and Mombasa, with over 30 years of combined experience."
     },
@@ -69,95 +76,128 @@
         "menu": "",
         "props": {
           "eyebrow": "Advocates in Nairobi and Mombasa",
-          "title": "Full legal support, including for Chinese-speaking clients",
-          "text": "High-quality, cost-effective legal services from LSK-registered advocates in Nairobi and Mombasa, with over 30 years of combined experience.",
+          "title": "Firmly representing your interests",
+          "text": "Corporate, property, immigration, employment and family law. Walk in, no appointment needed.",
           "image": "asset:img/hero.svg",
-          "image_alt": "",
+          "image_alt": "The team of FM Law",
+          "primary": {
+            "label": "WhatsApp us",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "Practice areas",
+            "to": "#practice-areas"
+          },
           "facts": [
             {
               "icon": "pin",
               "text": "Nairobi and Mombasa"
             },
             {
-              "icon": "award",
-              "text": "30+ years' combined experience"
+              "icon": "map",
+              "text": "Diaspora desk"
+            },
+            {
+              "icon": "users",
+              "text": "Help for Chinese-speaking clients"
             }
-          ],
-          "primary": {
-            "label": "Book a consultation",
-            "to": "#contact"
-          },
-          "secondary": {
-            "label": "Call us",
-            "to": "call"
-          }
+          ]
         }
       },
       {
         "id": "about",
         "type": "about",
-        "variant": "text",
-        "bg": "plain",
+        "variant": "aside",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "A client-centred law firm",
-          "body": "F.M. Muteti & Company Advocates is a law firm with LSK-registered advocates in Nairobi and Mombasa.\n\nOur team has over 30 years of combined legal experience. We aim to provide high-quality, cost-effective legal services with a client-centred approach, including full support for Chinese-speaking clients.",
-          "list_title": "Offices",
-          "list": [
-            "Nairobi: Embassy House, Harambee Avenue",
-            "Mombasa: TSS Tower, Nkrumah Road"
-          ],
+          "kicker": "Who we are",
+          "title": "African roots, a view of the world",
+          "body": "F.M. Muteti & Company Advocates (FM Law) helps companies, families and investors in Kenya and abroad. Our vision is to be a world-class firm with African roots.\n\nOur main office is in Embassy House in the centre of Nairobi. It was renovated in 2025 and has a new reception, private rooms and a waiting lounge. In August 2025 we opened our office in Mombasa.",
           "image": "",
-          "image_alt": ""
+          "image_alt": "",
+          "list_title": "Named by others",
+          "list": [
+            "The Lawyer Africa: up-and-coming litigation lawyers Kenya, 2023 and 2024",
+            "Lawzana: top law firm"
+          ]
         }
       },
       {
-        "id": "practice",
+        "id": "practice-areas",
         "type": "cards",
-        "variant": "list",
-        "bg": "soft",
-        "align": "center",
+        "variant": "grid-4",
+        "bg": "plain",
+        "align": "left",
         "hidden": false,
-        "menu": "Practice areas",
+        "menu": "Practice",
         "props": {
+          "kicker": "What we do",
           "title": "Practice areas",
           "intro": "",
           "items": [
             {
-              "icon": "briefcase",
-              "image": "",
-              "name": "Corporate law",
-              "text": "Corporate counsel for local and international companies.",
-              "price": ""
-            },
-            {
               "icon": "home",
               "image": "",
-              "name": "Property law",
+              "name": "Real estate and land",
               "text": "",
               "price": ""
             },
             {
               "icon": "map",
               "image": "",
-              "name": "Immigration law",
-              "text": "",
-              "price": ""
-            },
-            {
-              "icon": "users",
-              "image": "",
-              "name": "Employment law",
+              "name": "Immigration and investors",
               "text": "",
               "price": ""
             },
             {
               "icon": "heart",
               "image": "",
-              "name": "Family law",
+              "name": "Family and divorce",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Children and adoption",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Succession",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Company formation",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "chart",
+              "image": "",
+              "name": "Corporate and commercial",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Employment",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Intellectual property",
               "text": "",
               "price": ""
             },
@@ -165,142 +205,800 @@
               "icon": "scale",
               "image": "",
               "name": "Civil litigation",
-              "text": "Civil disputes and court representation.",
+              "text": "",
               "price": ""
             },
             {
-              "icon": "shield",
+              "icon": "scale",
               "image": "",
-              "name": "Criminal cases",
+              "name": "Criminal law",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "Debt collection",
+              "text": "",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "practice-areas-2",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "More practice areas",
+          "intro": "",
+          "items": [
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Accident and injury",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Medical negligence",
               "text": "",
               "price": ""
             },
             {
               "icon": "check",
               "image": "",
-              "name": "Due diligence and compliance",
-              "text": "Advisory and transactional work.",
+              "name": "Compliance and due diligence",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "chart",
+              "image": "",
+              "name": "Tax and insolvency",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Data protection",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Contracts",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "Election and constitutional law",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "Construction",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "scale",
+              "image": "",
+              "name": "Competition and consumer",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Notary and deed polls",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "truck",
+              "image": "",
+              "name": "Aviation",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Legal research",
+              "text": "",
               "price": ""
             }
-          ],
-          "kicker": "How we help"
+          ]
+        }
+      },
+      {
+        "id": "diaspora",
+        "type": "about",
+        "variant": "aside",
+        "bg": "primary",
+        "align": "left",
+        "hidden": false,
+        "menu": "Diaspora",
+        "props": {
+          "kicker": "For Kenyans abroad",
+          "title": "Diaspora desk",
+          "body": "You live abroad, and we act for you in Kenya. We talk by video, phone or WhatsApp, and you have one named contact.\n\n1. A consultation\n2. The scope and fees, in writing\n3. Your documents and authority\n4. We act in Kenya\n5. You get updates",
+          "image": "",
+          "image_alt": "",
+          "list_title": "What we do for you",
+          "list": [
+            "Property and due diligence",
+            "Business",
+            "Immigration",
+            "Succession",
+            "Family matters",
+            "Litigation",
+            "Debts",
+            "Legal opinions"
+          ]
+        }
+      },
+      {
+        "id": "diaspora-questions",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Diaspora desk",
+          "title": "Questions from abroad",
+          "items": [
+            {
+              "question": "Can I buy property from abroad?",
+              "answer": "Yes, and usually you do not need to travel."
+            },
+            {
+              "question": "How do I give you authority?",
+              "answer": "With a power of attorney. You sign it before a notary and have it authenticated, normally at the Kenyan embassy."
+            },
+            {
+              "question": "What about the estate of a relative?",
+              "answer": "It needs a grant from the court first."
+            },
+            {
+              "question": "What does it cost?",
+              "answer": "Consultations are charged. For set work we agree on a fixed fee."
+            }
+          ]
         }
       },
       {
         "id": "people",
         "type": "cards",
-        "variant": "grid-3",
-        "bg": "plain",
-        "align": "center",
+        "variant": "people",
+        "bg": "soft",
+        "align": "left",
         "hidden": false,
         "menu": "People",
         "props": {
-          "kicker": "People",
+          "kicker": "Our team",
+          "title": "Your lawyers",
           "intro": "",
-          "title": "Who leads our work",
           "items": [
             {
-              "icon": "users",
-              "image": "",
-              "name": "Festus Muteti",
-              "text": "Principal Attorney and Head of Legal Services",
+              "icon": "",
+              "image": "picture:057.jpg",
+              "name": "Festus Muteti, Principal Attorney",
+              "text": "University of Nairobi. Criminal, civil, constitutional, election and family law.\nmuteti@fmlawadvocates.co.ke",
               "price": ""
             },
             {
-              "icon": "users",
-              "image": "",
-              "name": "Njuguna Mungai",
-              "text": "Quality Assurance and Client Care",
+              "icon": "",
+              "image": "picture:061.jpg",
+              "name": "Josphat Mutua, Head of Litigation",
+              "text": "Founding partner, earlier at UHY Kenya. Tax disputes, employment and criminal law. Cases include a tax claim of about KSh 60 million cut to nil, a redundancy award of KSh 91.73 million, and 76 land buyers (KSh 636.92 million).",
               "price": ""
             },
             {
-              "icon": "users",
-              "image": "",
-              "name": "Josphat Mutua",
-              "text": "Litigation and Departmental Affairs",
+              "icon": "",
+              "image": "picture:063.jpg",
+              "name": "Collins Mitugo, Head of Advisory and Transactions",
+              "text": "Kisii University, admitted in 2022. Telecoms, energy, fintech and county governments.",
               "price": ""
             },
             {
-              "icon": "users",
-              "image": "",
-              "name": "Collins Mitugo",
-              "text": "Advisory and Transactional Departments",
+              "icon": "",
+              "image": "picture:069.jpg",
+              "name": "Jeff Stephen Orao, Head of Mombasa",
+              "text": "LL.B Nairobi, and a degree in political science. Insurance, employment and constitutional law.",
               "price": ""
             },
             {
-              "icon": "users",
-              "image": "",
-              "name": "Jeff Stephen Orao",
-              "text": "Head of the Mombasa Office",
+              "icon": "",
+              "image": "picture:066.jpg",
+              "name": "Mophine Odiwuor, Acting Head of Diaspora",
+              "text": "Mount Kenya University. Human rights, data privacy, family and IP.",
               "price": ""
             },
             {
-              "icon": "users",
-              "image": "",
-              "name": "Mophine Odiwuor",
-              "text": "Acting Head of Diaspora and Global Client Services",
+              "icon": "",
+              "image": "picture:059.jpg",
+              "name": "Njuguna Mungai, Quality Assurance and Client Care",
+              "text": "LL.B Nairobi. Family, civil and commercial disputes, and conveyancing.",
               "price": ""
             }
           ]
         }
       },
       {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "inline",
+        "id": "people-2",
+        "type": "cards",
+        "variant": "people",
         "bg": "soft",
-        "align": "center",
+        "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "",
-          "icon": "check",
+          "kicker": "",
+          "title": "More of our team",
+          "intro": "",
           "items": [
-            "LSK-registered advocates",
-            "Support for Chinese-speaking clients",
-            "Cost-effective"
+            {
+              "icon": "",
+              "image": "picture:064.jpg",
+              "name": "Peter Makau, consultant",
+              "text": "Admitted in 2020. Immigration, mergers, maritime law, and over 20 registered trademarks.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:021.jpg",
+              "name": "Maxwell Maelo, special counsel",
+              "text": "Certified Secretary. Company secretarial work and compliance audits.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:067.jpg",
+              "name": "Miriam Chepkemoi",
+              "text": "Africa Nazarene University. Conveyancing and succession. Certified mediator.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:068.jpg",
+              "name": "Mutuku Moses",
+              "text": "Africa Nazarene University. Litigation, IP and tax.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:070.jpg",
+              "name": "Karen Mrima",
+              "text": "Kabarak University. Corporate law, children, and IP with a WIPO certificate.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:071.jpg",
+              "name": "Aysha Mahmoud Ferunzy",
+              "text": "Degrees in law and Sharia, Umma University. Technology law.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:072.jpg",
+              "name": "Brian Kiprotich, law graduate",
+              "text": "University of Nairobi.",
+              "price": ""
+            }
           ]
         }
       },
       {
-        "id": "questions",
+        "id": "services-detail",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Services",
+        "props": {
+          "kicker": "More in detail",
+          "title": "What we can do for you",
+          "intro": "",
+          "items": [
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Property",
+              "text": "Conveyancing, land, beach plots, apartments, villas, sectional property, foreign buyers, land transfer and agreements, lost title deeds, property management, in Nairobi, Westlands and Thika.",
+              "price": ""
+            },
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Business",
+              "text": "Company formation, foreign companies, contracts, fintech, mergers, start-ups, acquisitions, restructuring, insolvency, compliance, due diligence, general counsel, international trade, tax, data protection, trademarks, consumer protection, and registration of churches and NGOs.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Family",
+              "text": "Divorce, child custody, adoption, matrimonial property, wills, trusts, succession and probate, and disputes about an estate.",
+              "price": ""
+            },
+            {
+              "icon": "scale",
+              "image": "",
+              "name": "Disputes",
+              "text": "Civil litigation, small claims, debt recovery, constitutional, election and criminal cases, personal injury, road accidents and medical negligence.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Work",
+              "text": "Employment and labour law, for employers and employees.",
+              "price": ""
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Immigration",
+              "text": "Permits, investor permit, residency and Class K.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "And also",
+              "text": "Construction, aviation, notary and deed polls, legal research, and sale agreements for motor vehicles.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "property-guides",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Property",
+          "title": "Property questions",
+          "items": [
+            {
+              "question": "How long does a purchase take?",
+              "answer": "30 to 90 days. A transfer takes 4 to 12 weeks. A search takes 5 to 7 working days, or 24 to 48 hours when urgent."
+            },
+            {
+              "question": "Which taxes do I pay?",
+              "answer": "Stamp duty is 4% in town and 2% in the country. Capital gains tax is 15%. For shares it is 1%."
+            },
+            {
+              "question": "My title deed is lost. What now?",
+              "answer": "A new one takes 2 to 4 months, with a notice of 60 days in the Gazette. Costs: Gazette KES 4,000, registry 1,000, search 3,000, legal fees 30,000 to 50,000."
+            },
+            {
+              "question": "Can a bad title become good?",
+              "answer": "No. In the Dina Management case (2023) the Supreme Court said that an illegal title cannot be cured, also not for an innocent buyer."
+            },
+            {
+              "question": "What does a foreigner pay for an apartment?",
+              "answer": "Legal fees of 1.5 to 2%, and a valuation of KES 30,000 to 80,000."
+            },
+            {
+              "question": "What does a property lawyer cost?",
+              "answer": "Usually KES 50,000 to 200,000."
+            },
+            {
+              "question": "Can I be evicted?",
+              "answer": "Not without the protection of the law. The Mitu-Bell case is about these rights, and Article 40 of the Constitution protects property."
+            },
+            {
+              "question": "What else have we written about?",
+              "answer": "Buying land, villas, apartments and off-plan, sectional titles, private sale or auction, and mistakes to avoid."
+            }
+          ]
+        }
+      },
+      {
+        "id": "family-guides",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Family",
+          "title": "Family questions",
+          "items": [
+            {
+              "question": "How long does a divorce take?",
+              "answer": "3 to 6 months. We also write about grounds, annulment, separation, alimony and foreign marriages."
+            },
+            {
+              "question": "How do we get married?",
+              "answer": "Give notice 21 days before (KES 600). At Sheria House it costs KES 3,300, at another venue or with a special licence 7,200, and at a private venue 14,200."
+            },
+            {
+              "question": "Who can adopt a child?",
+              "answer": "Someone of 25 or older who is at least 21 years older than the child. After 3 months of foster care it takes about 6 to 18 months."
+            },
+            {
+              "question": "How long does succession take?",
+              "answer": "3 to 6 months without a dispute, and 1 to 3 years with one."
+            },
+            {
+              "question": "How do I set up a family trust?",
+              "answer": "In about 2.5 to 3.5 months. Name KES 150, duty 200, registration 10,000 and Gazette 2,000 to 5,000."
+            },
+            {
+              "question": "What else do you explain?",
+              "answer": "Prenuptial and post-nuptial agreements, matrimonial property, come-we-stay marriage, custody, parental agreements, guardianship, and inheritance under Islamic law."
+            }
+          ]
+        }
+      },
+      {
+        "id": "work-guides",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Work and business",
+          "title": "Questions about work and business",
+          "items": [
+            {
+              "question": "How long can probation be?",
+              "answer": "6 months, or up to 12 with written consent. To end it, give 7 days of notice."
+            },
+            {
+              "question": "I was dismissed unfairly. What can I get?",
+              "answer": "Bring your claim within 3 years. It can be up to 12 months of salary."
+            },
+            {
+              "question": "How long does it take to register a company?",
+              "answer": "3 to 10 working days, or 7 to 14 for foreigners. The government fee starts at KES 10,650. There is no minimum capital, and foreigners can own 100%."
+            },
+            {
+              "question": "How long does an acquisition take?",
+              "answer": "4 to 8 weeks. The competition authority takes 60 to 90 days."
+            },
+            {
+              "question": "How long does a trademark take?",
+              "answer": "About 12 to 18 months. It is valid for 10 years. A patent takes 3 to 5 years."
+            },
+            {
+              "question": "How high are data protection fines?",
+              "answer": "Up to KES 5 million, or 1% of turnover."
+            },
+            {
+              "question": "How fast do you write a contract?",
+              "answer": "In 3 to 5 working days, an NDA in 1 to 2 days."
+            },
+            {
+              "question": "How do I register a church?",
+              "answer": "It takes 30 to 90 days."
+            },
+            {
+              "question": "What else have we written about?",
+              "answer": "Discrimination, fixed-term and casual work, transfers, labour law for CEOs, public companies, shares, foreign companies, construction contracts, and closing a company."
+            }
+          ]
+        }
+      },
+      {
+        "id": "dispute-guides",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Disputes",
+          "title": "Questions about disputes",
+          "items": [
+            {
+              "question": "How long do I have after an accident?",
+              "answer": "3 years. A case takes about 1 to 2 years. You can agree to pay only if you win, usually 30%."
+            },
+            {
+              "question": "How long does it take to recover a debt?",
+              "answer": "With letters 2 to 6 weeks, with a summary judgment 2 to 4 months, with a dispute 6 to 18 months. You have 6 years to claim."
+            },
+            {
+              "question": "Which court takes my case?",
+              "answer": "Small claims up to KES 1 million, the magistrate up to 20 million."
+            },
+            {
+              "question": "I was arrested. What are my rights?",
+              "answer": "You must be brought to court within 24 hours."
+            },
+            {
+              "question": "What else have we written about?",
+              "answer": "Defamation, foreign judgments and companies, access to information (Constitution), fair administrative action (Article 47) and joining claims."
+            }
+          ]
+        }
+      },
+      {
+        "id": "immigration-guides",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Immigration",
+          "title": "Questions about permits",
+          "items": [
+            {
+              "question": "What is Class K?",
+              "answer": "A permit for people from 35 years with a yearly income of USD 24,000. The fee is KES 20,000 plus 250,000 a year, with a bond of about USD 5,000. It takes 6 to 8 weeks."
+            },
+            {
+              "question": "What do other permits cost a year?",
+              "answer": "Class A KES 500,000, Class B and C 250,000, Class I 50,000, a student pass 5,000. A special pass is 15,000 a month, up to 6 months."
+            },
+            {
+              "question": "When can I become a permanent resident?",
+              "answer": "After 7 years on permits, or after 3 years of marriage to a citizen."
+            },
+            {
+              "question": "What if I stay too long?",
+              "answer": "The fine is about USD 200."
+            }
+          ]
+        }
+      },
+      {
+        "id": "more-guides",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "And more",
+          "title": "More legal questions",
+          "items": [
+            {
+              "question": "Must my company register for data protection?",
+              "answer": "Above a turnover of KES 5 million, or with more than 10 staff."
+            },
+            {
+              "question": "How do I change my name?",
+              "answer": "By deed poll. A resident who has known you for 10 years or more makes a declaration. Then come the notice in the Gazette and a new ID."
+            },
+            {
+              "question": "Who can become a permanent resident?",
+              "answer": "Former citizens, permit holders, children of citizens, and people married to a citizen for 3 years or more. Citizenship is possible after 7 years of lawful residence."
+            },
+            {
+              "question": "What goes wrong in business contracts?",
+              "answer": "Five things: unclear terms, no clause for disputes, the governing law, how it ends or renews, and the terms of payment."
+            },
+            {
+              "question": "I cannot pay my debts. Is bankruptcy the only way?",
+              "answer": "No. For debts of KES 100,000 to 4 million there is also a no-asset procedure."
+            },
+            {
+              "question": "How do I buy gold safely?",
+              "answer": "Check the licence of the dealer. The export levy is 20% and the import tariff 25%."
+            },
+            {
+              "question": "What if I must resign because of my employer?",
+              "answer": "That can be constructive dismissal. Talk to us before you leave."
+            },
+            {
+              "question": "What else have we written about?",
+              "answer": "Redundancy, joint ventures, share purchases, compliance in mergers, aviation agreements, and lost baggage (Montreal Convention)."
+            }
+          ]
+        }
+      },
+      {
+        "id": "guides",
         "type": "faq",
         "variant": "list",
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "Questions",
+        "menu": "Guides",
         "props": {
-          "kicker": "Good to know",
-          "title": "Questions and answers",
+          "kicker": "From our articles",
+          "title": "Good to know, in short",
           "items": [
             {
-              "question": "Do I need an appointment?",
-              "answer": "No, you can walk in to our offices."
+              "question": "How long can a foreigner hold land?",
+              "answer": "On a lease of up to 99 years."
             },
             {
-              "question": "Do you help clients living abroad?",
-              "answer": "Yes, we have a desk for diaspora and global clients."
+              "question": "What is the limit of the Small Claims Court?",
+              "answer": "KSh 1 million, and a case should take 60 days."
             },
             {
-              "question": "Can you help in Chinese?",
-              "answer": "Yes, we give full legal support to Chinese-speaking clients."
+              "question": "Which work permits do you help with?",
+              "answer": "Among others Class D (employment), Class G (investors, from USD 100,000) and Class N (remote workers, from USD 24,000 income a year)."
+            },
+            {
+              "question": "What do your articles cover?",
+              "answer": "Buying land and title types, work permits, wills and estate disputes, setting up or buying a company, share deals, debts, employment and dismissal, construction and FIDIC, criminal law, tax and investment."
             }
+          ]
+        }
+      },
+      {
+        "id": "guides-note",
+        "type": "text",
+        "variant": "narrow",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Please note",
+          "body": "This is general information, not legal advice. Fees, limits and laws can change, so ask us for the current ones."
+        }
+      },
+      {
+        "id": "reviews",
+        "type": "testimonials",
+        "variant": "cards",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Reviews",
+        "props": {
+          "kicker": "Google reviews",
+          "title": "What clients thanked us for",
+          "items": [
+            {
+              "quote": "Help with commercial agreements.",
+              "name": "Kavata",
+              "detail": "Google"
+            },
+            {
+              "quote": "Help with compliance.",
+              "name": "Caleb",
+              "detail": "Google"
+            },
+            {
+              "quote": "Advice on an investment structure.",
+              "name": "Stanley",
+              "detail": "Google"
+            },
+            {
+              "quote": "Help with probate.",
+              "name": "Susan",
+              "detail": "Google"
+            },
+            {
+              "quote": "Advice on regulation.",
+              "name": "Milly",
+              "detail": "Google"
+            },
+            {
+              "quote": "A due diligence.",
+              "name": "Ronaldo",
+              "detail": "Google"
+            },
+            {
+              "quote": "Work in court.",
+              "name": "Charles",
+              "detail": "Google"
+            },
+            {
+              "quote": "Help after a road accident.",
+              "name": "Kyalo",
+              "detail": "Google"
+            },
+            {
+              "quote": "Restructuring of a debt.",
+              "name": "Mophine",
+              "detail": "Google"
+            }
+          ]
+        }
+      },
+      {
+        "id": "client-care",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Client care",
+        "props": {
+          "kicker": "We listen",
+          "title": "Client care and partners",
+          "intro": "",
+          "items": [
+            {
+              "icon": "mail",
+              "image": "",
+              "name": "Ask for an update",
+              "text": "Write to our client care team, also with feedback or a complaint.\nadmin@fmlawadvocates.co.ke",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Book a consultation",
+              "text": "In person or online. Tell us the area of law, the date and the time. Consultations are paid.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Work with us",
+              "text": "For referrals, cross-border work and partnerships.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "mombasa",
+        "type": "about",
+        "variant": "aside",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "Mombasa",
+        "props": {
+          "kicker": "Since August 2025",
+          "title": "Our office on the coast",
+          "body": "You find us in the TSS Tower on Nkrumah Road, in the centre of Mombasa.",
+          "image": "",
+          "image_alt": "",
+          "list_title": "We also serve",
+          "list": [
+            "Malindi and Watamu",
+            "Kilifi and Mtwapa",
+            "Lamu",
+            "Ukunda",
+            "Voi and Taveta"
           ]
         }
       },
       {
         "id": "contact",
         "type": "contact",
-        "variant": "centered",
-        "bg": "plain",
-        "align": "center",
+        "variant": "split",
+        "bg": "soft",
+        "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
           "kicker": "Contact",
-          "title": "Book a consultation",
-          "intro": "",
+          "title": "Two offices, one firm",
+          "intro": "Walk in, call, or send us a WhatsApp message.",
           "note": "",
           "show_hours": true
         }

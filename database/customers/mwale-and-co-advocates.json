@@ -11,16 +11,30 @@
       "header": "dark",
       "corners": "square",
       "primary": null,
-      "accent": null
+      "accent": null,
+      "brand_text": "none",
+      "logo_size": "l"
     },
     "settings": {
       "tagline": "Advocates in Parklands, Nairobi",
-      "logo": "",
+      "logo": "picture:001.jpg",
       "phones": [
         {
           "label": "Office",
-          "display": "(020) 240 0043",
+          "display": "+254 20 240 0043",
           "e164": "+254202400043",
+          "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "+254 721 378 063",
+          "e164": "+254721378063",
+          "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "+254 727 583 028",
+          "e164": "+254727583028",
           "whatsapp": false
         }
       ],
@@ -30,11 +44,20 @@
       "locations": [
         {
           "name": "Office",
-          "address": "Internet Building Centre, Plums Lane, Parklands, Nairobi"
+          "address": "Ground floor, door 0.26, Internet Business Centre, Plums Lane, off Ojijo Road, Parklands, Nairobi, Kenya"
+        },
+        {
+          "name": "Post",
+          "address": "P.O. Box 36729, 00200 Nairobi, Kenya"
         }
       ],
-      "hours": [],
-      "facebook": "https://www.facebook.com/Mwale-Company-Advocates-1483643198553021",
+      "hours": [
+        {
+          "days": "Monday to Friday",
+          "time": "8:00 am to 5:00 pm"
+        }
+      ],
+      "facebook": "https://www.facebook.com/Mwale-Company-Advocates-1483643198553021/",
       "instagram": "",
       "float_button": "call",
       "seo_title": "Mwale & Co Advocates | Advocates in Parklands, Nairobi",
@@ -45,51 +68,37 @@
         "id": "top-banner",
         "type": "hero",
         "variant": "split",
-        "bg": "accent",
+        "bg": "dark",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
           "eyebrow": "Advocates in Parklands, Nairobi",
           "title": "For expertise. For tenacity. For results.",
-          "text": "An established Kenyan law firm advising multinationals, private equity firms, banks, government, institutional investors and private clients.",
+          "text": "An established Kenyan law firm with small teams, so that you know your lawyer.",
           "image": "asset:img/hero.svg",
           "image_alt": "",
-          "facts": [
-            {
-              "icon": "pin",
-              "text": "Parklands, Nairobi"
-            },
-            {
-              "icon": "briefcase",
-              "text": "Corporate and commercial"
-            }
-          ],
           "primary": {
-            "label": "Book a consultation",
-            "to": "#contact"
-          },
-          "secondary": {
             "label": "Call us",
             "to": "call"
-          }
-        }
-      },
-      {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "big",
-        "bg": "accent",
-        "align": "center",
-        "hidden": false,
-        "menu": "",
-        "props": {
-          "title": "",
-          "icon": "check",
-          "items": [
-            "Corporate and capital markets",
-            "Technology and IP",
-            "Litigation and ADR"
+          },
+          "secondary": {
+            "label": "Practice areas",
+            "to": "#practice-areas"
+          },
+          "facts": [
+            {
+              "icon": "check",
+              "text": "Attention to detail"
+            },
+            {
+              "icon": "clock",
+              "text": "Quick answers"
+            },
+            {
+              "icon": "scale",
+              "text": "Integrity"
+            }
           ]
         }
       },
@@ -102,118 +111,335 @@
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "About Mwale & Company",
-          "body": "Mwale & Company Advocates is a law firm in Parklands, Nairobi, led by two partners who are advocates of the High Court of Kenya, with a support team of eight.\n\nWe work in small teams, so you deal with people who know your matter. We care about detail, prompt answers, integrity and practical advice.",
-          "list_title": "Our clients",
+          "kicker": "Who we are",
+          "title": "A practical view of your business",
+          "body": "Mwale & Co Advocates has 2 partners and a staff of 8 for research, court papers, paralegal and office work. We are concise and efficient, and give you a personal service with integrity and confidentiality.\n\nOur vision is to be a leading firm in our fields, and to help African law and the economy move forward. Our lawyers also publish and speak.",
+          "image": "",
+          "image_alt": "",
+          "list_title": "Who we work for",
           "list": [
             "Multinationals",
-            "Private equity firms",
-            "Banks and institutional investors",
+            "Private equity",
+            "Banks",
             "Government",
-            "High net worth individuals"
-          ],
-          "image": "",
-          "image_alt": ""
+            "Institutional investors",
+            "Private clients"
+          ]
         }
       },
       {
-        "id": "practice",
+        "id": "practice-areas",
         "type": "cards",
-        "variant": "grid-2",
+        "variant": "list",
         "bg": "soft",
         "align": "left",
         "hidden": false,
-        "menu": "Practice areas",
+        "menu": "Practice",
         "props": {
+          "kicker": "What we do",
           "title": "Practice areas",
-          "intro": "",
+          "intro": "We also advise on tax, insurance, regulation, telecoms, internet and technology.",
           "items": [
             {
-              "icon": "star",
+              "icon": "shield",
               "image": "",
               "name": "Intellectual property and ICT",
-              "text": "",
+              "text": "Trademarks, patents, utility models, designs, copyright, renewals and licences. Film, TV and music agreements, IP audits, brand value, court cases and counterfeits.\nYour contact: Stella Murugi",
               "price": ""
             },
             {
               "icon": "home",
               "image": "",
-              "name": "Real estate and conveyancing",
-              "text": "",
+              "name": "Property and project planning",
+              "text": "Charges, mortgages, debentures, transfers, subdivision, change of use, cautions, sale agreements and leases. Project finance for banks, sponsors and developers.\nYour contact: Dominic Mwale",
               "price": ""
             },
             {
               "icon": "scale",
               "image": "",
-              "name": "Litigation and ADR",
-              "text": "",
+              "name": "Litigation and dispute resolution",
+              "text": "Commercial, judicial review, constitutional, IP, procurement, employment, insurance and succession cases. Arbitration, mediation, negotiation and conciliation.\nYour contact: Dominic Mwale",
               "price": ""
             },
             {
               "icon": "chart",
               "image": "",
               "name": "Corporate finance and capital markets",
-              "text": "",
+              "text": "Debt and equity, structured credit, convertible bonds, derivatives, private placements, insolvency, tax and governance.\nYour contact: Stella Murugi",
               "price": ""
             },
             {
               "icon": "briefcase",
               "image": "",
-              "name": "Corporate and commercial law",
-              "text": "",
+              "name": "Corporate and commercial",
+              "text": "Companies, LLPs, business names, compliance, joint ventures, mergers, takeovers, cross-border deals, due diligence, private equity and share agreements.\nYour contact: Stella Murugi",
               "price": ""
             },
             {
-              "icon": "shield",
+              "icon": "check",
               "image": "",
-              "name": "Competition and antitrust",
-              "text": "",
+              "name": "Competition",
+              "text": "Cartels, price fixing, dominance, merger control, distribution and licensing.\nYour contact: Stella Murugi",
               "price": ""
             },
             {
               "icon": "users",
               "image": "",
-              "name": "Employment and labour relations",
-              "text": "",
+              "name": "Employment",
+              "text": "For employers and employees: contracts, pay, share plans, dismissal, secondment, HR manuals and audits. Also seminars and in-house training.\nYour contact: Dominic Mwale",
               "price": ""
             },
             {
               "icon": "heart",
               "image": "",
               "name": "Family and succession",
-              "text": "",
+              "text": "Estate planning, divorce, adoption, child support and custody, trusts and estates.\nYour contact: Dominic Mwale",
               "price": ""
             },
             {
-              "icon": "flame",
+              "icon": "leaf",
               "image": "",
               "name": "Energy and environment",
-              "text": "",
+              "text": "Natural resources, benefit-sharing agreements, concessions, exploration contracts, compliance, and oil and mineral disputes.\nYour contact: Stella Murugi",
               "price": ""
             },
             {
-              "icon": "book",
+              "icon": "map",
               "image": "",
-              "name": "Insurance, regulatory and tax",
-              "text": "",
+              "name": "Immigration",
+              "text": "Work permits, residence and citizenship, for companies and their staff too.",
+              "price": ""
+            },
+            {
+              "icon": "clock",
+              "image": "",
+              "name": "Debt recovery",
+              "text": "A demand letter within 24 hours and court papers within 48 hours. We sue as soon as the notice ends, ask for an early hearing and carry out the judgment at once.",
               "price": ""
             }
-          ],
-          "kicker": "How we help"
+          ]
+        }
+      },
+      {
+        "id": "experience",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Experience",
+        "props": {
+          "kicker": "From our firm profile, 2018",
+          "title": "Some of our work",
+          "intro": "",
+          "items": [
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Companies",
+              "text": "Sale of a local manufacturer to a global group, merger of two consultancies (KSh 166 million), exit of a hotel investor (US$7 million), a staff share scheme, and lead adviser to an oil marketer.",
+              "price": ""
+            },
+            {
+              "icon": "chart",
+              "image": "",
+              "name": "Finance",
+              "text": "Convertible bond for a medical provider (US$4.5 million), bond for a technology company (US$380,000), energy joint venture (US$15 million) and a forex company (US$250,000).",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Property",
+              "text": "Purchase in the Maasai Mara (US$10 million), land for a coast resort (KSh 343 million), housing in Nairobi and Machakos, warehouses, serviced offices and a motorbike factory.",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Intellectual property",
+              "text": "Trademarks, plant breeders' rights in East Africa, ARIPO and OAPI, oppositions and anti-counterfeiting. Agent for foreign firms at KIPI.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "assurance",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "shield",
+          "items": [
+            "Professional indemnity cover of KSh 100 million",
+            "Network across Africa",
+            "Digital files with backup",
+            "Fees by the Advocates Remuneration Order, or as agreed"
+          ]
+        }
+      },
+      {
+        "id": "client-names",
+        "type": "text",
+        "variant": "wide",
+        "bg": "plain",
+        "align": "left",
+        "hidden": true,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Clients in the firm profile, to confirm",
+          "body": "Ask these clients before showing this section.\n\nBeijing Xinwei Telecom, Foshan Suoer, Suzhou Greenleaf, Shen Zhen Xin Sheng, FJ Smart Agriculture, China Mobile International, Shenzhen Mingren Era, Treatt Plc UK, Grassroots Business Fund, TBL Mirror Fund, Giorgio Armani, Enterprise Holdings, Meridian Health Group, Lamu Oil and Gas, Transport and Lifting Services, Alliance Technologies Group, Kibo Africa, Commission on Administrative Justice, Francolin, Desert Rose Kenya, Rubber Products, iSpot Electronics, Amani Institute, Bradford Property Group, Bloom Investments, Vintage Warehouse Agencies, Baringo County Assembly, Embu County, Kenya Film Commission, Nassefu Sacco, Asili Sacco, National Aids Council, National Industrial Training Institute, Institute of Quantity Surveyors, Kenya Forest Service, Athi Water Services Board, Water Services Trust Fund, Agricultural Development Corporation, National Cereals and Produce Board, Retirement Benefits Authority, Kenya Industrial Estates, KIRDI, Spark Fund, Kuramo Capital, Anglican Development Services North Rift, Collindale Security and Sekunde Technologies."
+        }
+      },
+      {
+        "id": "people",
+        "type": "cards",
+        "variant": "people",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "People",
+        "props": {
+          "kicker": "Our partners",
+          "title": "Your lawyers",
+          "intro": "",
+          "items": [
+            {
+              "icon": "",
+              "image": "picture:004.jpg",
+              "name": "Dominic Ogega Mwale, founder and managing partner",
+              "text": "LL.B (CUEA, 2010), Diploma in Law (2011) and diploma in human relations. Started the firm in December 2012 after work at three other firms. Transactions, property, family, tax, banking, procurement and immigration. Registered patent agent. English, Kiswahili and basic French. Associate of the Chartered Institute of Arbitrators, and member of the Pharmaceutical Trademark Group.\ndominic@mwalelegal.co.ke",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:003.jpg",
+              "name": "Stella Murugi, senior partner",
+              "text": "LL.B (CUEA, 2010), Diploma in Law (2011), Certified Public Secretary, LL.M candidate. Here since September 2013. Corporate, commercial and IP. Registered patent agent. English and Kiswahili. Associate of the arbitrators' institute. Member of the Law Society of Kenya, East Africa Law Society, ICPS(K) and International Trademark Association.\nstella@mwalelegal.co.ke",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "articles",
+        "type": "faq",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Articles",
+        "props": {
+          "kicker": "From our newsletter",
+          "title": "Legal articles, in short",
+          "items": [
+            {
+              "question": "May a competitor use my name as a keyword for adverts?",
+              "answer": "In the South African case Cochrane v M-Systems it was allowed to use a rival's unregistered name, because nobody was confused. A registered trademark helps you."
+            }
+          ]
+        }
+      },
+      {
+        "id": "old-articles",
+        "type": "faq",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": true,
+        "menu": "",
+        "props": {
+          "kicker": "From 2014",
+          "title": "Older articles to check",
+          "items": [
+            {
+              "question": "What does the Victim Protection Act 2014 say?",
+              "answer": "The word victim has a wide meaning. Victims may attend, be heard, be protected and compensated, with special care for children and vulnerable victims. Employers may not punish witnesses (fine of KSh 200,000 or 6 months). One criticism: giving defence evidence early may harm a fair trial."
+            },
+            {
+              "question": "What about capital gains tax?",
+              "answer": "It came back on 1 January 2015, then at 5% of the net gain, with exemptions such as inheritance and a home lived in for 3 years. Check today's rate."
+            },
+            {
+              "question": "What was the Natural Resources (Benefit Sharing) Bill 2014?",
+              "answer": "A bill that proposed to share income: 20% wealth fund, 48% national, 19.2% county and 12.8% communities."
+            }
+          ]
+        }
+      },
+      {
+        "id": "article-note",
+        "type": "text",
+        "variant": "narrow",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Please note",
+          "body": "Our articles are general information, not legal advice. The law may have changed since."
+        }
+      },
+      {
+        "id": "careers",
+        "type": "cta",
+        "variant": "split",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Start your career here",
+          "text": "Every associate is on the path to partner from the first day, with training. Send a cover letter of up to 500 words and your CV as PDF.",
+          "primary": {
+            "label": "Send your CV",
+            "to": "email"
+          },
+          "secondary": {
+            "label": "",
+            "to": ""
+          }
+        }
+      },
+      {
+        "id": "profile",
+        "type": "cta",
+        "variant": "boxed",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Our firm profile",
+          "text": "Read more about us in our PDF.",
+          "primary": {
+            "label": "Open the profile",
+            "to": "https://www.mwalelegal.co.ke/wp-content/uploads/2023/05/Mwale-Company-Advocates-Firm-Profile.pdf"
+          },
+          "secondary": {
+            "label": "",
+            "to": ""
+          }
         }
       },
       {
         "id": "contact",
         "type": "contact",
-        "variant": "split",
-        "bg": "plain",
+        "variant": "cards",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
           "kicker": "Contact",
-          "title": "Speak to an advocate",
+          "title": "Talk to us",
           "intro": "",
           "note": "",
           "show_hours": true

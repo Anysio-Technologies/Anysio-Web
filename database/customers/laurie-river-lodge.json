@@ -15,17 +15,18 @@
     },
     "settings": {
       "tagline": "Fly-in fishing lodge in northern Manitoba",
-      "logo": "",
+      "logo": "picture:001.jpg",
       "phones": [
         {
-          "label": "Toll free",
-          "display": "1-800-426-2533",
+          "label": "Toll-free",
+          "display": "+1 800-426-2533",
           "e164": "+18004262533",
           "whatsapp": false
         }
       ],
       "emails": [
-        "laurieriverlodge@telus.net"
+        "laurieriverlodge@telus.net",
+        "Brent@laurieriverlodge.com"
       ],
       "locations": [
         {
@@ -33,7 +34,7 @@
           "address": "P.O. Box 550, Lynn Lake, MB R0B 0W0, Canada"
         },
         {
-          "name": "Winter address",
+          "name": "Winter address, mid September to mid May",
           "address": "RR#2, Ponoka, AB T4J 1R2, Canada"
         }
       ],
@@ -48,239 +49,748 @@
       {
         "id": "top-banner",
         "type": "hero",
-        "variant": "split",
-        "bg": "plain",
+        "variant": "banner",
+        "bg": "dark",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Fly-in fishing lodge in northern Manitoba",
-          "title": "Northern Manitoba's finest fly-in fishing lodge",
-          "text": "Family run, in the narrows of McGavock Lake, with the first 40 miles of the Laurie River System and trophy pike, walleye and lake trout.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
-            {
-              "icon": "fish",
-              "text": "Trophy pike, walleye and lake trout"
-            },
-            {
-              "icon": "users",
-              "text": "16 professional guides"
-            }
-          ],
+          "eyebrow": "Fly-in fishing lodge in northern Manitoba, Canada",
+          "title": "Over 50 lakes, and hardly anyone else",
+          "text": "Northern pike, walleye and lake trout on McGavock Lake, near Lynn Lake. Guests have come since 1964.",
+          "image": "picture:002.jpg|asset:img/hero.svg",
+          "image_alt": "The lodge in the evening",
           "primary": {
             "label": "Call us",
             "to": "call"
           },
           "secondary": {
-            "label": "Rooms and services",
-            "to": "#stay"
-          }
+            "label": "Trips and prices",
+            "to": "#trips-2027"
+          },
+          "facts": [
+            {
+              "icon": "fish",
+              "text": "Trophy pike and lake trout"
+            },
+            {
+              "icon": "users",
+              "text": "16 guides"
+            },
+            {
+              "icon": "home",
+              "text": "At most 32 guests"
+            }
+          ]
         }
       },
       {
         "id": "about",
         "type": "about",
-        "variant": "aside",
+        "variant": "image-right",
         "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "Welcome from Brent and Erin Fleck",
-          "body": "Laurie River Lodge is a family-run fly-in fishing lodge in the narrows of McGavock Lake, about 550 miles northwest of Winnipeg. Brent and Erin Fleck run it with their children, Chase and Madison.\n\nOur guests fish the first 40 miles of the Laurie River System with guides who know where the trophy Northern Pike, Walleye and Lake Trout are. We practise catch and release.",
-          "list_title": "Plans",
-          "list": [
-            "American Plan (fully guided)",
-            "Outpost Plan",
-            "Fly-out trips to other lakes"
-          ],
-          "image": "",
-          "image_alt": ""
+          "kicker": "Your hosts",
+          "title": "Brent and Erin Fleck",
+          "body": "We have owned the lodge since the autumn of 1993, and run it with Chase and Madison. Brent is past president of the Manitoba Lodges and Outfitters Association.\n\nWe have the exclusive use of the first 40 miles of the Laurie River system: the Laurie, Tod, Eager, Pyta and McGavock lakes. That is nearly 1,600 square miles, about 550 miles north-west of Winnipeg. Moose, caribou, bears, lynx, wolves, otters, eagles and loons live here too.",
+          "image": "picture:060.jpg",
+          "image_alt": "The lodge",
+          "list_title": "",
+          "list": []
         }
       },
       {
-        "id": "stay",
+        "id": "fish",
         "type": "cards",
         "variant": "grid-3",
         "bg": "soft",
         "align": "left",
         "hidden": false,
-        "menu": "Your stay",
+        "menu": "Fishing",
         "props": {
-          "title": "Two ways to fish",
-          "intro": "",
+          "kicker": "What you catch",
+          "title": "Three trophy fish",
+          "intro": "We release every pike, and fish with barbless hooks. Whitefish, perch and burbot live here too.",
           "items": [
             {
-              "icon": "home",
+              "icon": "fish",
               "image": "",
-              "name": "American Plan",
-              "text": "Six lakeside cabins with private bedrooms, bathrooms and daily maid service.",
-              "price": ""
-            },
-            {
-              "icon": "users",
-              "image": "",
-              "name": "16 professional guides",
-              "text": "Fully guided fishing for Pike, Walleye and Lake Trout.",
-              "price": ""
-            },
-            {
-              "icon": "utensils",
-              "image": "",
-              "name": "Meals by our chef",
-              "text": "Hearty breakfasts, five-course dinners and a fresh Walleye shore lunch every day.",
-              "price": ""
-            },
-            {
-              "icon": "map",
-              "image": "",
-              "name": "Outpost Plan",
-              "text": "Your own cabin on Kamuchawie Lake with three bedrooms, a full kitchen, boats and food.",
+              "name": "Northern pike",
+              "text": "Hundreds over 40 inches every year, and some over 50. More than 250 trophies in 2024.",
               "price": ""
             },
             {
               "icon": "fish",
               "image": "",
-              "name": "Fly-out trips",
-              "text": "To other lakes in the area.",
+              "name": "Walleye",
+              "text": "A trophy starts at 28 inches, and some are over 30. You may take 4 home, from 18 to 22 inches. Your guide fillets and freezes them.",
               "price": ""
             },
             {
-              "icon": "leaf",
+              "icon": "fish",
               "image": "",
-              "name": "Spring bear hunting",
-              "text": "Guided hunts in spring.",
+              "name": "Lake trout",
+              "text": "Many over 40 inches in 2023, about 35 lb and more.",
               "price": ""
             }
-          ],
-          "kicker": "Stay with us"
+          ]
         }
       },
       {
-        "id": "rates",
-        "type": "cards",
-        "variant": "grid-2",
+        "id": "fishing-photos",
+        "type": "gallery",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "On the water",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:080.jpg",
+              "caption": "The dock at sunset"
+            },
+            {
+              "image": "picture:009.jpg",
+              "caption": "From the air"
+            },
+            {
+              "image": "picture:040.jpg",
+              "caption": "From the air"
+            },
+            {
+              "image": "picture:048.jpg",
+              "caption": "Our boats"
+            },
+            {
+              "image": "picture:079.jpg",
+              "caption": "Shore lunch"
+            }
+          ]
+        }
+      },
+      {
+        "id": "lodge",
+        "type": "about",
+        "variant": "image-left",
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "Rates",
+        "menu": "Lodge",
         "props": {
-          "kicker": "Prices",
-          "title": "2027 rates",
-          "intro": "US dollars per person, travelling from Winnipeg. Licences, gratuities, beverages and taxes are extra.",
+          "kicker": "American plan",
+          "title": "The main lodge",
+          "body": "Six lakeside cabins for at most 32 guests, with private bedrooms, bathroom with hot shower, living room, heater and a deck. We clean every day. In the lodge you find the dining room, a recreation room with poker table, a library and even a player piano. There is Wi-Fi and laundry.\n\nYou fish from 18-foot Alumarine boats with 40 HP Yamaha engines, swivel seats and a casting deck.",
+          "image": "picture:015.jpg",
+          "image_alt": "The lodge",
+          "list_title": "Included",
+          "list": [
+            "A big breakfast",
+            "Walleye shore lunch, cooked by your guide",
+            "Dinner by our chef",
+            "Bar with spirits",
+            "A bottle of Crown Royal for each cabin",
+            "Evening fishing with your guide"
+          ]
+        }
+      },
+      {
+        "id": "lodge-photos",
+        "type": "gallery",
+        "variant": "grid-4",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Cabins and table",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:042.jpg",
+              "caption": "Cabin"
+            },
+            {
+              "image": "picture:043.jpg",
+              "caption": "Cabin"
+            },
+            {
+              "image": "picture:044.jpg",
+              "caption": "Dining room"
+            },
+            {
+              "image": "picture:062.jpg",
+              "caption": "View from the window"
+            },
+            {
+              "image": "picture:039.jpg",
+              "caption": "Lodge"
+            },
+            {
+              "image": "picture:041.jpg",
+              "caption": "Lodge"
+            },
+            {
+              "image": "picture:081.jpg",
+              "caption": "Rainbow over the lodge"
+            }
+          ]
+        }
+      },
+      {
+        "id": "dinner",
+        "type": "text",
+        "variant": "narrow",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "On the menu",
+          "title": "Dinner at the lodge",
+          "body": "Prime rib with twice-baked potatoes, tequila-lime chicken, Thanksgiving dinner, veal chops with wild rice, pork in blackcurrant and gin sauce, Cajun Cornish hens, or a 10 oz New York steak. Tell us if you need a special diet."
+        }
+      },
+      {
+        "id": "outpost",
+        "type": "about",
+        "variant": "image-right",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "Outpost",
+        "props": {
+          "kicker": "Outpost plan",
+          "title": "Your own cabin on Kamuchawie Lake",
+          "body": "Our log cabin stands 56 air miles south-west of Lynn Lake, on more than 20 miles of clear water by the Saskatchewan border. It has 3 bedrooms and room for 10, and is comfortable for 6 or 7. The old camp burned down in July 2005, and this one is new.\n\nYou cook for yourselves and take 16-foot boats with 20 HP engines. Fish for pike and lake trout, and walk over to Secret Lake for walleye. A guide is optional: ask us for the price.",
+          "image": "picture:065.jpg",
+          "image_alt": "The outpost cabin",
+          "list_title": "In the cabin",
+          "list": [
+            "Bathroom, hot water and a deck",
+            "Kitchen with fridge, freezer, stove and barbecue",
+            "Generator and wood stove",
+            "Starlink internet",
+            "Satellite phone, with a daily call to the lodge"
+          ]
+        }
+      },
+      {
+        "id": "outpost-photos",
+        "type": "gallery",
+        "variant": "grid-3",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "At the outpost",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:066.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:067.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:068.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:069.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:070.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "prices",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Prices",
+        "props": {
+          "kicker": "2027, per person, in US$",
+          "title": "Prices",
+          "intro": "From Winnipeg. Licence, tips, drinks and taxes are extra. Guests under 21 pay $1,000 less at the lodge and $500 less at the outpost.",
           "items": [
             {
               "icon": "calendar",
               "image": "",
-              "name": "American Plan, 4 days",
+              "name": "Lodge, 4 days",
               "text": "",
               "price": "$5,675"
             },
             {
               "icon": "calendar",
               "image": "",
-              "name": "American Plan, 6 days",
+              "name": "Lodge, 6 days",
               "text": "",
               "price": "$6,500"
             },
             {
               "icon": "calendar",
               "image": "",
-              "name": "American Plan, 8 days",
+              "name": "Lodge, 8 days",
               "text": "",
               "price": "$6,900"
             },
             {
-              "icon": "map",
+              "icon": "home",
               "image": "",
-              "name": "Outpost Plan, 4 days",
-              "text": "2 to 4 people. $4,250 for 5 or more",
+              "name": "Outpost, 4 days",
+              "text": "For 2 to 4 people. From 5 people $4,250.\nWithout transport from Winnipeg: $3,350, from 5 people $3,050.",
               "price": "$4,550"
             },
             {
-              "icon": "map",
+              "icon": "home",
               "image": "",
-              "name": "Outpost Plan, 6 days",
-              "text": "2 to 4 people. $4,650 for 5 or more",
+              "name": "Outpost, 6 days",
+              "text": "For 2 to 4 people. From 5 people $4,650.\nWithout transport: $3,750, from 5 people $3,450.",
               "price": "$4,950"
             },
             {
-              "icon": "map",
+              "icon": "home",
               "image": "",
-              "name": "Outpost Plan, 8 days",
-              "text": "2 to 4 people. $4,950 for 5 or more",
+              "name": "Outpost, 8 days",
+              "text": "For 2 to 4 people. From 5 people $4,950.\nWithout transport: $4,050, from 5 people $3,750.",
               "price": "$5,250"
             }
           ]
         }
       },
       {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "inline",
-        "bg": "soft",
-        "align": "center",
-        "hidden": false,
-        "menu": "",
-        "props": {
-          "title": "",
-          "icon": "check",
-          "items": [
-            "16 professional guides",
-            "40 miles of the Laurie River System",
-            "Shore lunches"
-          ]
-        }
-      },
-      {
-        "id": "questions",
-        "type": "faq",
-        "variant": "list",
+        "id": "extras",
+        "type": "cards",
+        "variant": "grid-2",
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "Questions",
+        "menu": "",
         "props": {
-          "kicker": "Good to know",
-          "title": "Questions and answers",
+          "kicker": "2026",
+          "title": "What else you pay",
+          "intro": "",
           "items": [
             {
-              "question": "When is the season?",
-              "answer": "From late May to late August. In 2027 there are 19 trips, from 30 May to 25 August."
+              "icon": "fish",
+              "image": "",
+              "name": "Fishing",
+              "text": "Licence $65\nFly-out to another lake $575 per person a day\nRental of 3 rods with tackle $150 a trip",
+              "price": ""
             },
             {
-              "question": "When is Walleye best?",
-              "answer": "July and August are the strongest months."
+              "icon": "scale",
+              "image": "",
+              "name": "Taxes",
+              "text": "Provincial tax 3.5% on the trip and 7% on goods, federal tax 5%",
+              "price": ""
             },
             {
-              "question": "Do I need a guide at the outpost?",
-              "answer": "No, but you can add one for $350 a day."
+              "icon": "coffee",
+              "image": "",
+              "name": "Drinks",
+              "text": "Lodge: beer 5.75, soft drink 2.50, wine 20 to 80\nOutpost: beer 4.50, soft drink 2, spirits 40\nShop items from 2 to 85",
+              "price": ""
             },
             {
-              "question": "Can I drive to Lynn Lake instead?",
-              "answer": "Yes, the Outpost Plan costs $1,200 less per person without transport from Winnipeg."
-            },
-            {
-              "question": "Can I pay by card?",
-              "answer": "Yes, Visa and MasterCard, with a 3% handling fee."
+              "icon": "heart",
+              "image": "",
+              "name": "Tips we suggest",
+              "text": "Per guest a day: kitchen and cabin $60, dock $15, guide $50, and $50 for each trophy fish",
+              "price": ""
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
-        "type": "cta",
-        "variant": "split",
+        "id": "trips-2027",
+        "type": "text",
+        "variant": "columns",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Trips 2027",
+        "props": {
+          "kicker": "Lodge and outpost",
+          "title": "Trips in 2027",
+          "body": "Trip 1: May 31 to June 4\nTrip 2: June 4 to 8\nTrip 3: June 8 to 12\nTrip 4: June 12 to 16\nTrip 5: June 16 to 20\nTrip 6: June 20 to 24\nTrip 7: June 24 to 28\nTrip 8: June 28 to July 2\nTrip 9: July 2 to 6\nTrip 10: July 6 to 10\nTrip 11: July 10 to 16 (6 days)\nTrip 12: July 16 to 20\nTrip 13: July 20 to 24\nTrip 14: July 24 to 30 (6 days)\nTrip 15: July 30 to August 3\nTrip 16: August 3 to 9 (6 days)\nTrip 17: August 9 to 13\nTrip 18: August 13 to 19 (6 days)\nTrip 19: August 19 to 25 (6 days)"
+        }
+      },
+      {
+        "id": "weather",
+        "type": "text",
+        "variant": "columns",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Average high and low, in °F",
+          "title": "How warm is it?",
+          "body": "Trip 1: 57 / 30\nTrip 2: 60 / 35\nTrip 3: 66 / 40\nTrip 4: 68 / 42\nTrip 5: 69 / 44\nTrip 6: 72 / 44\nTrip 7: 74 / 49\nTrip 8: 74 / 48\nTrip 9: 72 / 48\nTrip 10: 73 / 48\nTrip 11: 74 / 49\nTrip 12: 77 / 52\nTrip 13: 78 / 52\nTrip 14: 70 / 48\nTrip 15: 72 / 48\nTrip 16: 70 / 51\nTrip 17: 70 / 52\nTrip 18: 70 / 53\nTrip 19: 78 / 53"
+        }
+      },
+      {
+        "id": "journey",
+        "type": "about",
+        "variant": "image-left",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Getting here",
+        "props": {
+          "kicker": "By float plane",
+          "title": "How you get here",
+          "body": "Arrive in Winnipeg the day before. At 5:15 am we meet in the lobby of the Courtyard Marriott at the airport. A charter plane takes you to Lynn Lake in about 90 minutes, and our DeHavilland Beaver from 1957 flies you to the lodge in 20 minutes.\n\nYou are back in Winnipeg about 2 to 2:30 pm, so book a flight after 4 pm. If you come by car, be at the Lynn Lake water base at 9 am. Private planes land at Lynn Lake airport: 204-356-2900.",
+          "image": "picture:003.jpg",
+          "image_alt": "Our float plane",
+          "list_title": "Where to sleep",
+          "list": [
+            "Winnipeg: Courtyard Marriott, 204-505-8600, ask for the lodge rate (CAD 149 plus tax in 2026)",
+            "Thompson: Days Inn, Quality Inn or Best Western",
+            "Lynn Lake: Northern Nights B&B, Lynn Inn or Bronx Hotel"
+          ]
+        }
+      },
+      {
+        "id": "good-to-know",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Good to know",
+        "props": {
+          "kicker": "Before you come",
+          "title": "Good to know",
+          "items": [
+            {
+              "question": "How do I book?",
+              "answer": "Pay a deposit of $1,000 per person within 7 days. It is not refundable, but you can move it to the next year or to another guest. The rest is due on 1 May. We accept cheques, and Visa or MasterCard with 3% added."
+            },
+            {
+              "question": "What if I cancel?",
+              "answer": "More than 45 days before: a refund or a credit. Later: full credit for later that summer or the next year. We do not pay extra costs caused by weather or transport firms."
+            },
+            {
+              "question": "Which papers do I need?",
+              "answer": "A valid passport. A Nexus card is not enough. A minor needs a notarised letter from the other parent."
+            },
+            {
+              "question": "What may I bring over the border?",
+              "answer": "26 oz of spirits or 24 beers, and 1 carton of cigarettes. Leave firearms at home."
+            },
+            {
+              "question": "Where do I get my licence?",
+              "answer": "Online at manitobaelicensing.ca."
+            },
+            {
+              "question": "How much luggage can I bring?",
+              "answer": "60 lb per person."
+            },
+            {
+              "question": "What if I get ill?",
+              "answer": "There is a hospital in Lynn Lake, within about an hour. A medical flight to Winnipeg takes under 3 hours. We advise travel insurance, for example Travel Guard or Global Rescue."
+            },
+            {
+              "question": "Is there a mobile signal and power?",
+              "answer": "There is no mobile signal. The generator may be off from midnight to 5:30 am, so tell us if you need power for medical reasons."
+            },
+            {
+              "question": "What are the house rules?",
+              "answer": "Do not smoke inside, do not give alcohol to our staff, and stay away from wild animals."
+            }
+          ]
+        }
+      },
+      {
+        "id": "packing",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "What to bring",
+          "title": "Packing list",
+          "intro": "",
+          "items": [
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Clothes",
+              "text": "Two-piece rain suit, waterproof boots, light shoes, hat and gloves. 2 sets of fishing clothes in layers, or 4 sets for 8 days at the outpost. Long underwear for the first and last 6 trips. Also polarised glasses, insect repellent, sunscreen, a torch and your medicine.",
+              "price": ""
+            },
+            {
+              "icon": "fish",
+              "image": "",
+              "name": "Tackle for pike",
+              "text": "Medium-heavy rod, 15 to 17 lb line, 30 lb steel leaders, spoons and topwater lures.",
+              "price": ""
+            },
+            {
+              "icon": "fish",
+              "image": "",
+              "name": "Tackle for walleye",
+              "text": "Light rod, 8 lb line, 1/4 and 3/8 oz jigs with minnows.",
+              "price": ""
+            },
+            {
+              "icon": "fish",
+              "image": "",
+              "name": "Tackle for lake trout",
+              "text": "Heavy rod, 20 lb line, big shiny spoons and 2 oz jigs.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "food-package",
+        "type": "cards",
+        "variant": "grid-2",
         "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Ready to book?",
-          "text": "Contact us with your dates to check availability and book.",
+          "kicker": "For the outpost",
+          "title": "What is in the food package",
+          "intro": "If you drive to Lynn Lake and bring your own food, you pay $40 less per person a day.",
+          "items": [
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Meat, eggs and cheese",
+              "text": "Bacon, pork chops and sausage (1 case each), 20 chicken breasts, 10 New York steaks, 4 lb hamburger, 2 packs of hot dogs, 8 dozen eggs and 1 block of cheese.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Fresh and frozen",
+              "text": "24 apples, 24 oranges, 16 onions, 20 lb potatoes, 6 tomatoes, 2 lettuces, carrots, beans and peas.",
+              "price": ""
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "Cans and dry food",
+              "text": "Corn, creamed corn, evaporated milk, fruit, soups, mushrooms, pork and beans, tomatoes and spaghetti sauce. Spaghetti, macaroni, rice, flour, pancake mix, hot cereal, 8 loaves, buns, crackers, cookies, chips, 40 chocolate bars, brown sugar, coffee, 100 tea bags, hot chocolate and juice powder.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Everything else",
+              "text": "4 L milk, butter, margarine, lard, oil, 24 jams, honey, syrup, sugar, pickles, relish, ketchup, mustard, mayonnaise, barbecue and soy sauce, vinegar, lemon juice, salt, pepper and seasoning. Paper and cleaning goods, foil, matches and mosquito coils.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "guides",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "People",
+        "props": {
+          "kicker": "On the boat with you",
+          "title": "Our guides and fly-outs",
+          "intro": "",
+          "items": [
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Over 20 years with us",
+              "text": "Henry Spence, Dion Spence, Lloyd Moose, Dustin Colomb, Kevin Michelle, Delbert Moose, Howard Colomb and Ernest Merasty.",
+              "price": ""
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Lakes for a fly-out",
+              "text": "Kadeniuk, Craig, Runner, Kolcun, Kamuchawie, Murray, Talon, Rose and No Name.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "A day in Winnipeg",
+              "text": "Dinner at 529 Wellington (204-487-8325), or a day for catfish on the Red River with an outside guide: CAD 750 for up to 4 people (204-461-4511).",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "bear-hunts",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": true,
+        "menu": "",
+        "props": {
+          "kicker": "2018",
+          "title": "Bear hunts",
+          "intro": "These dates and prices are from 2018. Check whether they are still offered before showing this section.",
+          "items": [
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Lodge hunt",
+              "text": "31 May to 8 June 2018. 12-foot ladder stands with padded seats.",
+              "price": "$6,250"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Kamuchawie outpost",
+              "text": "12 to 20 June 2018. Stands 12 to 25 yards from the bait.",
+              "price": "$6,050"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Runner Lake tent camp",
+              "text": "8 to 16 June 2018. 3 lakes, about 60 miles south-west of Lynn Lake. Dome tents, guides and a camp manager.",
+              "price": "$6,050"
+            }
+          ]
+        }
+      },
+      {
+        "id": "reviews",
+        "type": "testimonials",
+        "variant": "cards",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Reviews",
+        "props": {
+          "kicker": "In short",
+          "title": "What guests say, in short",
+          "items": [
+            {
+              "quote": "World-class. The best eight days of my summer.",
+              "name": "Jim",
+              "detail": ""
+            },
+            {
+              "quote": "8 days at the outpost, and better than we hoped.",
+              "name": "John",
+              "detail": ""
+            },
+            {
+              "quote": "Six trips so far, with shore lunches and fly-outs.",
+              "name": "kelburg",
+              "detail": ""
+            },
+            {
+              "quote": "A trip from my bucket list, with hard-working guides.",
+              "name": "pepperwilliams",
+              "detail": ""
+            },
+            {
+              "quote": "Well organised, with great fishing, food and service.",
+              "name": "Robert",
+              "detail": ""
+            },
+            {
+              "quote": "A spring bear hunt with fishing, and professional guides.",
+              "name": "Tom",
+              "detail": ""
+            },
+            {
+              "quote": "My father dreams of going back.",
+              "name": "Skooby",
+              "detail": ""
+            },
+            {
+              "quote": "The only place where I hunt.",
+              "name": "Tony, Gone Huntin Productions",
+              "detail": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "videos",
+        "type": "cta",
+        "variant": "split",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Watch our films",
+          "text": "The lodge, and a warm welcome.",
+          "primary": {
+            "label": "The lodge",
+            "to": "https://www.youtube.com/watch?v=8y7YUElPyfU"
+          },
+          "secondary": {
+            "label": "Welcome",
+            "to": "https://www.youtube.com/watch?v=cfoR0NsHeYU"
+          }
+        }
+      },
+      {
+        "id": "videos-2",
+        "type": "cta",
+        "variant": "split",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Lake trout on film",
+          "text": "With our specialists, or on your own.",
+          "primary": {
+            "label": "With specialists",
+            "to": "https://www.youtube.com/watch?v=r0lYC54Lido"
+          },
+          "secondary": {
+            "label": "On your own",
+            "to": "https://www.youtube.com/watch?v=6jqUq3LRQos"
+          }
+        }
+      },
+      {
+        "id": "book",
+        "type": "cta",
+        "variant": "band",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Which trip is yours?",
+          "text": "Call us, or tell us your dates, the number of people and what you like: fishing, sightseeing or something else.",
           "primary": {
             "label": "Call us",
             "to": "call"
@@ -294,14 +804,14 @@
       {
         "id": "contact",
         "type": "contact",
-        "variant": "centered",
-        "bg": "plain",
-        "align": "center",
+        "variant": "split",
+        "bg": "soft",
+        "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Bookings",
-          "title": "Book your fishing trip",
+          "kicker": "Contact",
+          "title": "Talk to Brent and Erin",
           "intro": "",
           "note": "",
           "show_hours": true

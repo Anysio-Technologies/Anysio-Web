@@ -15,18 +15,24 @@
     },
     "settings": {
       "tagline": "Abdullahi Gitari & Odhiambo Advocates LLP, Nairobi",
-      "logo": "",
+      "logo": "picture:001.jpg",
       "phones": [
         {
           "label": "Office",
-          "display": "020 221 1122",
+          "display": "+254 20 221 1122",
           "e164": "+254202211122",
           "whatsapp": false
         },
         {
-          "label": "Office",
-          "display": "0100 211 122",
+          "label": "Mobile",
+          "display": "+254 100 211 122",
           "e164": "+254100211122",
+          "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "+254 777 211 122",
+          "e164": "+254777211122",
           "whatsapp": false
         }
       ],
@@ -36,7 +42,11 @@
       "locations": [
         {
           "name": "Office",
-          "address": "4th Floor, Fortis Suites, Hospital Road, Upper Hill, Nairobi"
+          "address": "4th Floor, Fortis Suites, Hospital Road, Upper Hill, Nairobi, Kenya"
+        },
+        {
+          "name": "Post",
+          "address": "P.O. Box 29346-00100 Nairobi, Kenya"
         }
       ],
       "hours": [],
@@ -50,52 +60,38 @@
       {
         "id": "top-banner",
         "type": "hero",
-        "variant": "split",
-        "bg": "primary",
+        "variant": "stacked",
+        "bg": "dark",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Abdullahi Gitari & Odhiambo Advocates LLP, Nairobi",
-          "title": "We fight fiercely for our clients",
-          "text": "A youthful, specialised law firm in Upper Hill, Nairobi, giving tailor-made legal solutions to companies, banks, developers, SMEs and individuals.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
-            {
-              "icon": "pin",
-              "text": "Fortis Suites, Upper Hill"
-            },
-            {
-              "icon": "briefcase",
-              "text": "Corporate and commercial"
-            }
-          ],
+          "eyebrow": "Corporate and commercial law firm, Nairobi",
+          "title": "Solutions made for your business",
+          "text": "A team of 20 in Upper Hill, for listed companies, banks, developers, small firms and individuals.",
+          "image": "picture:024.jpg|asset:img/hero.svg",
+          "image_alt": "The team of AGO Advocates",
           "primary": {
-            "label": "Book a consultation",
-            "to": "#contact"
-          },
-          "secondary": {
             "label": "Call us",
             "to": "call"
-          }
-        }
-      },
-      {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "boxes",
-        "bg": "soft",
-        "align": "left",
-        "hidden": false,
-        "menu": "",
-        "props": {
-          "title": "",
-          "icon": "check",
-          "items": [
-            "Tailor-made solutions",
-            "Specialised team",
-            "Regional partnerships"
+          },
+          "secondary": {
+            "label": "Practice areas",
+            "to": "#practice-areas"
+          },
+          "facts": [
+            {
+              "icon": "calendar",
+              "text": "Since 2017"
+            },
+            {
+              "icon": "users",
+              "text": "Team of 20"
+            },
+            {
+              "icon": "pin",
+              "text": "Near the Milimani Law Courts"
+            }
           ]
         }
       },
@@ -108,159 +104,290 @@
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "About AGO Advocates",
-          "body": "Abdullahi Gitari & Odhiambo Advocates LLP is a law firm in Upper Hill, Nairobi. We act for private and public companies, banks, real estate developers, SMEs and individuals.\n\nWe're youthful and specialised, we focus on tailor-made solutions, and we work with other professionals locally and across the region.",
-          "list_title": "Our clients",
-          "list": [
-            "Private and public companies",
-            "Banks",
-            "Real estate developers",
-            "SMEs and individuals"
-          ],
+          "kicker": "Who we are",
+          "title": "Abdullahi, Gitari & Odhiambo Advocates",
+          "body": "Mohamed Abdullahi and Silas Gitari started the firm in 2017. Today we are 2 partners, 2 principal associates, 5 associates, 3 trainees, 4 legal assistants and 4 support staff.\n\nWe work for listed companies, state bodies, banks, developers, small firms, non-profits and individuals. Our mission is to be a leading provider of tailor-made solutions for business. Our vision is to be the corporate law firm of choice.\n\nWe are close to the Milimani Law Courts, the Ministry of Lands and the State Law Office.",
           "image": "",
-          "image_alt": ""
+          "image_alt": "",
+          "list_title": "Our values",
+          "list": [
+            "Agility",
+            "Integrity",
+            "Proficiency",
+            "Consistency"
+          ]
         }
       },
       {
-        "id": "practice",
+        "id": "practice-areas",
         "type": "cards",
         "variant": "grid-3",
         "bg": "soft",
         "align": "left",
         "hidden": false,
-        "menu": "Practice areas",
+        "menu": "Practice",
         "props": {
+          "kicker": "What we do",
           "title": "Practice areas",
           "intro": "",
           "items": [
             {
               "icon": "home",
               "image": "",
-              "name": "Property and real estate development",
-              "text": "",
+              "name": "Property and real estate",
+              "text": "Due diligence, project structure and finance, tax, approvals, sale agreements, subleases, securities, management companies, estate rules and handover.",
               "price": ""
             },
             {
               "icon": "chart",
               "image": "",
-              "name": "Banking law and securitisation",
-              "text": "",
+              "name": "Banking and securitisation",
+              "text": "Asset and mortgage backed securities, loans and receivables.",
               "price": ""
             },
             {
               "icon": "briefcase",
               "image": "",
-              "name": "Commercial law",
-              "text": "",
+              "name": "Commercial",
+              "text": "Mergers, finance, joint ventures, infrastructure, contracts and opinions.",
               "price": ""
             },
             {
-              "icon": "book",
+              "icon": "check",
               "image": "",
               "name": "Corporate secretarial",
-              "text": "",
+              "text": "Company formation, listing support, yearly compliance, changes of directors and shareholders, foreign companies and restructuring.",
               "price": ""
             },
             {
-              "icon": "star",
+              "icon": "shield",
               "image": "",
               "name": "Intellectual property and ICT",
-              "text": "",
+              "text": "Copyright, trademarks, patents, designs, anti-counterfeit, licences and software agreements.",
               "price": ""
             },
             {
               "icon": "map",
               "image": "",
-              "name": "Immigration law",
-              "text": "",
+              "name": "Immigration",
+              "text": "Visas, permits, residence, citizenship, alien registration, and special, dependant, student, research and internship passes.",
               "price": ""
             },
             {
               "icon": "users",
               "image": "",
-              "name": "Employment and employee benefits",
-              "text": "",
+              "name": "Employment",
+              "text": "Contracts, HR manuals, dismissal, redundancy, injury, union agreements, share plans, pensions and audits.",
               "price": ""
             },
             {
               "icon": "scale",
               "image": "",
-              "name": "Dispute resolution and debt recovery",
-              "text": "",
+              "name": "Disputes and debt recovery",
+              "text": "Courts up to the Supreme Court, tribunals, elections and procurement.",
               "price": ""
             },
             {
               "icon": "scale",
               "image": "",
               "name": "Litigation and arbitration",
-              "text": "",
+              "text": "Insurance, family, probate, construction and tax.",
               "price": ""
             },
             {
               "icon": "heart",
               "image": "",
-              "name": "Family law and succession",
+              "name": "Family and succession",
+              "text": "Wills, trusts, probate, guardianship, marriage agreements, divorce, custody and adoption.",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Regulatory compliance",
               "text": "",
               "price": ""
             },
             {
-              "icon": "shield",
+              "icon": "flame",
               "image": "",
-              "name": "Regulatory compliance and insurance",
-              "text": "",
-              "price": ""
-            },
-            {
-              "icon": "leaf",
-              "image": "",
-              "name": "Natural resources and environment",
-              "text": "",
+              "name": "Insurance claims, and energy",
+              "text": "Insurance claims. Oil, gas and geothermal.",
               "price": ""
             }
-          ],
-          "kicker": "How we help"
+          ]
         }
       },
       {
         "id": "people",
         "type": "cards",
-        "variant": "grid-2",
+        "variant": "people",
         "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "People",
         "props": {
-          "kicker": "People",
+          "kicker": "Our team",
+          "title": "The people behind AGO",
           "intro": "",
-          "title": "Our people",
           "items": [
             {
-              "icon": "users",
-              "image": "",
-              "name": "Mohamed Abdullahi",
-              "text": "Senior Partner",
+              "icon": "",
+              "image": "picture:006.jpg",
+              "name": "Mohamed Abdullahi, Senior Partner",
+              "text": "LL.M Nairobi, LL.B Cairo (first class). Member of the arbitrators' institute. Leads finance and real estate. Energy, Islamic finance and tax.\nmabdullahi@agoadvocates.com",
               "price": ""
             },
             {
-              "icon": "users",
-              "image": "",
-              "name": "Silas Gitari",
-              "text": "Managing Partner",
+              "icon": "",
+              "image": "picture:007.jpg",
+              "name": "Silas Gitari, Managing Partner",
+              "text": "LL.M Strathmore, LL.B Moi. Certified Public Secretary. Leads corporate and commercial. Earlier counsel at Chase Bank and in other firms.\nsgitari@agoadvocates.com",
               "price": ""
             },
             {
-              "icon": "users",
-              "image": "",
-              "name": "Benah Nicole Mukobi",
-              "text": "Principal Associate",
+              "icon": "",
+              "image": "picture:008.jpg",
+              "name": "Benah Nicole Mukobi, Principal Associate",
+              "text": "LL.M Nairobi, LL.B CUEA. Notary. Litigation, employment and family. Likes running, mountains, painting and Arsenal.\nmukobi@agoadvocates.com",
               "price": ""
             },
             {
-              "icon": "users",
+              "icon": "",
+              "image": "picture:010.jpg",
+              "name": "Haroba Jamila Hassan, Principal Associate",
+              "text": "LL.B Kenyatta. Banking, real estate, IP, immigration and estate planning.\njamila@agoadvocates.com",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:009.jpg",
+              "name": "Edwin Githinji Muchai, Associate",
+              "text": "Commercial, insurance, employment, data protection and elections. Likes history and Manchester United.\ngithinji@agoadvocates.com",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:011.jpg",
+              "name": "Caroline Kimani, Associate",
+              "text": "LL.B Nairobi. Litigation, tax, data and technology law. Writes articles.\ncaroline@agoadvocates.com",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:014.jpg",
+              "name": "Eugene Lagat, Associate",
+              "text": "LL.B Africa Nazarene. Litigation, judicial review, employment and data. Likes Manchester City and documentaries.\neugene@agoadvocates.com",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:015.jpg",
+              "name": "Sandra Cherotich, Associate",
+              "text": "LL.B Kenyatta. Corporate, finance and conveyancing.\ncherotich@agoadvocates.com",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:038.jpg",
+              "name": "Samuel Kinuthia Macharia, Junior Associate",
+              "text": "LL.B Nairobi. Conveyancing and corporate advice. Earlier at NEMA.\nsamuel@agoadvocates.com",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:048.jpg",
+              "name": "Rhodah Mbithe Kimeu, Financial Accountant",
+              "text": "Over 9 years of experience, also with donor-funded projects.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:012.jpg",
+              "name": "Anne Jagona, Administrator",
+              "text": "B.Com in Human Resources, Nairobi.\nadmin@agoadvocates.com",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:013.jpg",
+              "name": "Sarah Cynthia Achola, Office Assistant",
+              "text": "\nassistant@agoadvocates.com",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "working-together",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Before we start",
+          "title": "Working with us",
+          "items": [
+            {
+              "question": "How do you set your fees?",
+              "answer": "We follow the Advocates (Remuneration) Order and are flexible. The fee depends on time, complexity, urgency and value."
+            },
+            {
+              "question": "What else do I pay?",
+              "answer": "Costs at the actual price, travel, and VAT."
+            },
+            {
+              "question": "How do you keep me informed?",
+              "answer": "By phone and email, with an update on your case every month. We also send newsletters."
+            },
+            {
+              "question": "Is it confidential?",
+              "answer": "Yes, also after our work for you has ended."
+            }
+          ]
+        }
+      },
+      {
+        "id": "clients",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Clients",
+        "props": {
+          "kicker": "Who we work for",
+          "title": "Some of our clients",
+          "intro": "",
+          "items": [
+            {
+              "icon": "chart",
               "image": "",
-              "name": "Haroba Jamila Hassan",
-              "text": "Principal Associate",
+              "name": "Banks and insurers",
+              "text": "Premier Bank, DIB Bank Kenya, Guardian Bank, Takaful Insurance of Africa and AAR Insurance.",
+              "price": ""
+            },
+            {
+              "icon": "scale",
+              "image": "",
+              "name": "Public bodies",
+              "text": "IEBC, KEMSA, KenGen, KICC, NCPB and Nairobi City County.",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Property and industry",
+              "text": "Trident Estates, Rama Homes, Pam Golding, East African Portland Cement and Mandela Group.",
+              "price": ""
+            },
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Services, health and education",
+              "text": "Signature Healthcare, KCA University, Ciel and Tsebo.",
               "price": ""
             }
           ]
@@ -268,6 +395,162 @@
       },
       {
         "id": "insights",
+        "type": "faq",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Insights",
+        "props": {
+          "kicker": "From our publications",
+          "title": "Legal insights, in short",
+          "items": [
+            {
+              "question": "Is a title deed always safe? (Supreme Court, 2025)",
+              "answer": "No. In Sehmi v Tarabana a title that came from an irregular grant of public land was not protected. Check the root of the title before you buy. By Moffat Gachoka."
+            },
+            {
+              "question": "Is the title paper enough as proof? (2024)",
+              "answer": "No. In Dina Management v Mombasa County it was not enough, as its origin was unlawful."
+            },
+            {
+              "question": "Can a developer add a flat after selling? (2025)",
+              "answer": "Only with the consent of the owners, says Rehman v Luhar of 5 May 2025."
+            },
+            {
+              "question": "What does the Sectional Properties Act 2020 bring?",
+              "answer": "A title of its own for each flat, an owners' corporation, and leases from 21 years."
+            },
+            {
+              "question": "Does a letter of offer bind me? (2024)",
+              "answer": "A conditional one usually does not. An unconditional one can."
+            },
+            {
+              "question": "What if other shareholders treat me unfairly? (2024)",
+              "answer": "The court can protect a shareholder against unfair prejudice."
+            },
+            {
+              "question": "Who must be in the beneficial ownership register? (2021)",
+              "answer": "Owners of 10% or more. Fines go up to KES 500,000."
+            },
+            {
+              "question": "What changed with the Business Laws Amendment 2020?",
+              "answer": "Electronic signatures are possible, and a company seal is no longer needed."
+            },
+            {
+              "question": "How long is a trademark valid? (2020)",
+              "answer": "10 years, and you can renew it. By Gakii Kaburu."
+            },
+            {
+              "question": "What does a registered trademark give me? (2024)",
+              "answer": "Exclusive rights. In the High Flyer appeal an award of KES 20 million was overturned."
+            },
+            {
+              "question": "Friend of the court or interested party? (2024)",
+              "answer": "They are two different roles in a case, and we explain which is which."
+            },
+            {
+              "question": "What else have we written about?",
+              "answer": "Smart contracts and online land transactions (2020), land title conversion (2021), and the new immigration fees (October 2024). Ask us for today's fees."
+            }
+          ]
+        }
+      },
+      {
+        "id": "insights-more",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Questions and answers",
+          "title": "Land titles and trademarks",
+          "items": [
+            {
+              "question": "Why are old land titles converted? (2021)",
+              "answer": "There were several old land laws, double titles and fraud. The Land Registration Act 2012 and the Units Order 2017 replace them. Nairobi came first, from 1 April 2021."
+            },
+            {
+              "question": "How does the conversion work? (2021)",
+              "answer": "1. Maps and a conversion list. 2. They go to the registrar. 3. Publication within 30 days. 4. Old registers close, with 90 days for complaints. 5. A notice in 2 newspapers and on radio. 6. You apply with your original title and ID. 7. You get the new title, and the old one is cancelled."
+            },
+            {
+              "question": "Does my land change? (2021)",
+              "answer": "No. Size and registered interests stay the same. If a bank holds your title, talk to the bank."
+            },
+            {
+              "question": "How do I transfer land online? (2018)",
+              "answer": "Since April 2018 the Nairobi and Central registries work through eCitizen. Verify the title, then upload the title, county clearance and the transfer made by an advocate. Farm land also needs the consent of the Land Control Board."
+            },
+            {
+              "question": "What does a sectional plan need? (2022)",
+              "answer": "A licensed surveyor, at least 2 units, a geo-reference, parcel and unit numbers, floor area, the use, the signature of the owner and the seal of the Director of Survey. Then come registration, county approval and rates per unit."
+            },
+            {
+              "question": "What do I get as the owner of a flat? (2022)",
+              "answer": "Your own register and title or lease certificate, with a share of the common property. You can charge your unit without the consent of the developer. The owners' corporation takes care of repairs, a fund, insurance and disputes."
+            },
+            {
+              "question": "What about my old sublease? (2022)",
+              "answer": "It had to be converted by 28 December 2022, without a second stamp duty."
+            },
+            {
+              "question": "Which marks can I register in Kenya? (2019)",
+              "answer": "Marks for goods and services, and collective, certification, defensive, part and series marks. One application can hold several classes. After examination it is advertised, and others can oppose it."
+            },
+            {
+              "question": "Why is it hard to stop fake goods? (2019)",
+              "answer": "The laws are scattered, penalties are light, and no single body is in charge. We propose one joint agency, more training and specialised judges."
+            }
+          ]
+        }
+      },
+      {
+        "id": "downloads",
+        "type": "cta",
+        "variant": "split",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Papers about land",
+          "text": "Digitisation of land transactions (2018), and conversion of titles (2021).",
+          "primary": {
+            "label": "Online transactions",
+            "to": "https://agoadvocates.com/wp-content/uploads/2024/12/DIGITIZATION-OF-LAND-TRANSACTIONS.pdf"
+          },
+          "secondary": {
+            "label": "Conversion of titles",
+            "to": "https://agoadvocates.com/wp-content/uploads/2024/12/Circular-on-conversion-of-titles.pdf"
+          }
+        }
+      },
+      {
+        "id": "downloads-2",
+        "type": "cta",
+        "variant": "split",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Papers about flats and trademarks",
+          "text": "The Sectional Properties Act 2020, and the enforcement of trademark rights in Kenya.",
+          "primary": {
+            "label": "Sectional Properties Act",
+            "to": "https://agoadvocates.com/wp-content/uploads/2024/12/SECTIONAL-PROPERTIES-ACT-2020_compressed-1.pdf"
+          },
+          "secondary": {
+            "label": "Trademark rights",
+            "to": "https://agoadvocates.com/wp-content/uploads/2024/12/Challenges-in-Enforcement-of-Trademark-Rights-in-Kenya-Final-Version-11.12.19.pdf"
+          }
+        }
+      },
+      {
+        "id": "insights-note",
         "type": "text",
         "variant": "narrow",
         "bg": "soft",
@@ -275,9 +558,54 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "kicker": "What we write about",
-          "title": "Recent topics",
-          "body": "• Is the due diligence burden borne by prospective property purchasers becoming heavier?\n• Sectional property rights: can a developer change the deal after you buy?\n• Dina Management Limited v County Government of Mombasa and 5 others"
+          "kicker": "",
+          "title": "Please note",
+          "body": "Our articles are general information, not legal advice, and the law may have changed."
+        }
+      },
+      {
+        "id": "community",
+        "type": "about",
+        "variant": "aside",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "Community",
+        "props": {
+          "kicker": "Giving back",
+          "title": "Golf for a good cause",
+          "body": "We were a sponsor of the Amref fistula charity golf day at the Karen Country Club. It raised KES 2,000,000. The aim is surgery for at least 200 women.",
+          "image": "",
+          "image_alt": "",
+          "list_title": "Our team days",
+          "list": [
+            "Rafting",
+            "Zip line",
+            "Climbing",
+            "Paintball",
+            "Games"
+          ]
+        }
+      },
+      {
+        "id": "talk",
+        "type": "cta",
+        "variant": "band",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Service beyond the call of duty",
+          "text": "Tell us what you need, and we tell you how we can help.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
         }
       },
       {
@@ -290,8 +618,8 @@
         "menu": "Contact",
         "props": {
           "kicker": "Contact",
-          "title": "Speak to an advocate",
-          "intro": "",
+          "title": "Visit our office",
+          "intro": "We are opposite the Nairobi Club.",
           "note": "",
           "show_hours": true
         }

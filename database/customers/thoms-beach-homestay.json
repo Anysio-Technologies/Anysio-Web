@@ -11,11 +11,12 @@
       "header": "bar",
       "corners": "round",
       "primary": null,
-      "accent": null
+      "accent": null,
+      "logo_size": "l"
     },
     "settings": {
-      "tagline": "Homestay near Alleppey Beach, Kerala",
-      "logo": "",
+      "tagline": "Family homestay by Alleppey beach, Kerala",
+      "logo": "picture:001.png",
       "phones": [
         {
           "label": "Phone",
@@ -30,24 +31,24 @@
       "locations": [
         {
           "name": "Address",
-          "address": "Cullen Road, near Vijay Beach Park, Sea View Ward, Alleppey, Kerala 688012"
+          "address": "Cullen Road, near Vijay Beach Park, Sea View Ward, Alappuzha, Kerala 688012, India"
         }
       ],
       "hours": [
         {
           "days": "Check-in",
-          "time": "12:00 noon"
+          "time": "From 12 noon"
         },
         {
           "days": "Check-out",
-          "time": "10:00 am"
+          "time": "Until 10:00 am"
         }
       ],
-      "facebook": "https://www.facebook.com/thomshomestay",
-      "instagram": "https://www.instagram.com/thomshomestay",
+      "facebook": "https://www.facebook.com/thomshomestay/",
+      "instagram": "https://www.instagram.com/thomshomestay/",
       "float_button": "call",
-      "seo_title": "Thoms Beach Homestay | Homestay near Alleppey Beach, Kerala",
-      "seo_description": "Our ancestral home near Alleppey Beach, ten minutes from the backwaters, with the privacy and comfort of a boutique hotel."
+      "seo_title": "Thoms Beach Homestay | Family homestay in Alleppey, Kerala",
+      "seo_description": "Family house by Alleppey beach with rooms from ₹1,500, a budget bamboo hut, houseboats and canoe trips on the Kerala backwaters."
     },
     "sections": [
       {
@@ -59,122 +60,59 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Homestay near Alleppey Beach, Kerala",
-          "title": "Stay with a local family in Alleppey",
-          "text": "Our ancestral home near Alleppey Beach, ten minutes from the backwaters, with the privacy and comfort of a boutique hotel.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
-            {
-              "icon": "wave",
-              "text": "Near Alleppey Beach"
-            },
-            {
-              "icon": "leaf",
-              "text": "10 minutes to the backwaters"
-            }
-          ],
+          "eyebrow": "Family homestay by Alleppey beach",
+          "title": "Between the beach and the backwaters",
+          "text": "Stay in the ancestral house of the Valuvuchirakkal family. The beach is very close, and the backwaters are about 10 minutes away.",
+          "image": "picture:002.jpg|asset:img/hero.svg",
+          "image_alt": "The front of Thoms Beach Homestay",
           "primary": {
             "label": "Call us",
             "to": "call"
           },
           "secondary": {
-            "label": "Rooms and services",
-            "to": "#stay"
-          }
-        }
-      },
-      {
-        "id": "stay",
-        "type": "cards",
-        "variant": "grid-3",
-        "bg": "plain",
-        "align": "left",
-        "hidden": false,
-        "menu": "Your stay",
-        "props": {
-          "title": "Explore the backwaters",
-          "intro": "",
-          "items": [
+            "label": "See the rooms",
+            "to": "#rooms"
+          },
+          "facts": [
             {
-              "name": "Canoe rides",
-              "text": "Paddle through the narrow canals.",
-              "icon": "wave"
-            },
-            {
-              "name": "Shikara boats",
-              "text": "Sightseeing on a traditional covered boat.",
-              "icon": "anchor"
-            },
-            {
-              "name": "Houseboat stays",
-              "text": "Spend a night on the backwaters.",
-              "icon": "home"
-            }
-          ],
-          "kicker": "Stay with us"
-        }
-      },
-      {
-        "id": "rates",
-        "type": "cards",
-        "variant": "grid-2",
-        "bg": "soft",
-        "align": "left",
-        "hidden": false,
-        "menu": "Rates",
-        "props": {
-          "kicker": "Prices",
-          "title": "Rooms and prices",
-          "intro": "Per night. Private rooms have an en-suite shower, TV, Wi-Fi and toiletries.",
-          "items": [
-            {
-              "icon": "bed",
-              "image": "",
-              "name": "Deluxe room",
-              "text": "For up to 3 guests, king bed",
-              "price": "₹1,500 · with A/C ₹1,800"
-            },
-            {
-              "icon": "bed",
-              "image": "",
-              "name": "Super Deluxe room",
-              "text": "For up to 6 guests, private balcony",
-              "price": "₹2,500 · with A/C ₹2,800"
+              "icon": "wave",
+              "text": "Close to the beach"
             },
             {
               "icon": "home",
-              "image": "",
-              "name": "Bamboo hut, single bed",
-              "text": "Shared dormitory",
-              "price": "₹400"
+              "text": "Family house"
             },
             {
-              "icon": "home",
-              "image": "",
-              "name": "Bamboo hut, double bed",
-              "text": "Shared dormitory",
-              "price": "₹750"
+              "icon": "wifi",
+              "text": "Free Wi-Fi"
             },
             {
-              "icon": "home",
-              "image": "",
-              "name": "Bamboo hut, private room",
-              "text": "For 2 guests, private bathroom",
-              "price": "₹1,000"
-            },
-            {
-              "icon": "home",
-              "image": "",
-              "name": "Bamboo hut, budget room",
-              "text": "For 3 guests, private bathroom",
-              "price": "₹1,400"
+              "icon": "car",
+              "text": "Parking"
             }
           ]
         }
       },
       {
-        "id": "highlights",
+        "id": "about",
+        "type": "about",
+        "variant": "text",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "Welcome",
+          "title": "Life with a local family, and room to yourself",
+          "body": "Our family has lived in this house in Alleppey town for generations. As our guest you see how a Kerala family lives, and still have your privacy and comfort.\n\nIt suits people who love the beach and nature, and who want a quiet place to rest.",
+          "image": "",
+          "image_alt": "A balcony with cane chairs",
+          "list_title": "",
+          "list": []
+        }
+      },
+      {
+        "id": "facilities",
         "type": "highlights",
         "variant": "boxes",
         "bg": "soft",
@@ -182,34 +120,273 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "",
+          "title": "In the house",
           "icon": "check",
           "items": [
-            "Family home near the beach",
-            "Backwater trips arranged",
-            "A/C and non-A/C rooms"
+            "Rooms with or without air-con",
+            "Cable TV and free Wi-Fi",
+            "Common kitchen",
+            "Deck with beach view",
+            "Bamboo swing chairs",
+            "Guest toiletries"
           ]
         }
       },
       {
-        "id": "about",
-        "type": "about",
-        "variant": "aside",
+        "id": "rooms",
+        "type": "cards",
+        "variant": "photos",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Rooms",
+        "props": {
+          "kicker": "Stay with us",
+          "title": "Rooms",
+          "intro": "Prices in Indian rupees, per night, as last published. Each room has its own bathroom, TV, Wi-Fi and toiletries. Please confirm today's price when you book.",
+          "items": [
+            {
+              "icon": "",
+              "image": "picture:011.jpg",
+              "name": "Deluxe, no air-con",
+              "text": "1 king bed. For one person or a couple, up to 3 people.",
+              "price": "from ₹1,500"
+            },
+            {
+              "icon": "",
+              "image": "picture:031.jpg",
+              "name": "Deluxe, air-con",
+              "text": "1 king bed. For one person or a couple, up to 3 people.",
+              "price": "from ₹1,800"
+            },
+            {
+              "icon": "",
+              "image": "picture:026.jpg",
+              "name": "Super Deluxe, no air-con",
+              "text": "1 king and 1 queen bed, with a private balcony. Up to 6 people, with an extra bed.",
+              "price": "from ₹2,500"
+            },
+            {
+              "icon": "",
+              "image": "picture:033.jpg",
+              "name": "Super Deluxe, air-con",
+              "text": "1 king and 1 queen bed, with a private balcony. Up to 6 people, with an extra bed.",
+              "price": "from ₹2,800"
+            }
+          ]
+        }
+      },
+      {
+        "id": "bamboo-hut",
+        "type": "cards",
+        "variant": "photos",
         "bg": "soft",
         "align": "left",
         "hidden": false,
-        "menu": "About",
+        "menu": "",
         "props": {
-          "kicker": "About us",
-          "title": "The Valuvuchirakkal family home",
-          "body": "Thoms Beach Homestay is the ancestral home of the Valuvuchirakkal family in Alleppey, close to the beach and about ten minutes from the backwaters.\n\nChoose a private room in the house or a bed in our bamboo huts. Everyone shares the deck with its beach view, the bamboo swing chairs and the common kitchen.",
-          "list_title": "Rooms",
-          "list": [
-            "Standard Room, A/C or non-A/C",
-            "Deluxe Suite, A/C or non-A/C"
-          ],
+          "kicker": "On a budget",
+          "title": "Bamboo Hut",
+          "intro": "No air-con. Please ask us if the price of the shared rooms is per bed or per room.",
+          "items": [
+            {
+              "icon": "",
+              "image": "picture:034.jpg",
+              "name": "Room 1",
+              "text": "Shared room with single beds and 2 washrooms.",
+              "price": "from ₹400"
+            },
+            {
+              "icon": "",
+              "image": "picture:086.jpg",
+              "name": "Room 2",
+              "text": "Shared room with 2 double beds, for 4 people, and 2 washrooms.",
+              "price": "from ₹750"
+            },
+            {
+              "icon": "",
+              "image": "picture:072.jpg",
+              "name": "Room 3",
+              "text": "Private room for 2, with its own bathroom.",
+              "price": "from ₹1,000"
+            },
+            {
+              "icon": "",
+              "image": "picture:037.jpg",
+              "name": "Room 4",
+              "text": "Budget room for 3, with its own bathroom.",
+              "price": "from ₹1,400"
+            }
+          ]
+        }
+      },
+      {
+        "id": "houseboat",
+        "type": "about",
+        "variant": "aside",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "Houseboat",
+        "props": {
+          "kicker": "On the backwaters",
+          "title": "Kettuvallam houseboats",
+          "body": "Kettuvallams once carried rice and cargo between the backwater villages and Alleppey, Kollam, Cochin and Kottayam. Today they are floating houses for visitors.\n\nThey are built from local materials: bamboo poles and mats, coconut fibre rope, coir carpets and Anjili wood. A one-bedroom boat is about 95 by 13 feet, and larger ones are about 107 by 19 feet. Ask us for prices.",
           "image": "",
-          "image_alt": ""
+          "image_alt": "A houseboat beside a lawn",
+          "list_title": "Choose your boat",
+          "list": [
+            "One bedroom",
+            "Two bedrooms",
+            "Three bedrooms"
+          ]
+        }
+      },
+      {
+        "id": "boats",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Things to do",
+        "props": {
+          "kicker": "Smaller boats",
+          "title": "See the canals",
+          "intro": "",
+          "items": [
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Canoe",
+              "text": "A country boat takes you through the narrow canals.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Shikkara",
+              "text": "Smaller than a houseboat, made in the Kerala handicraft style, for sightseeing.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "activities",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "We can help you with",
+          "title": "Trips and activities",
+          "intro": "",
+          "items": [
+            {
+              "icon": "wave",
+              "image": "",
+              "name": "Kayaking",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Ayurveda",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Yoga",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Taxi service",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Varkala Beach",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Kovalam Beach",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Vallikavu Amma Ashram",
+              "text": "",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "gallery",
+        "type": "gallery",
+        "variant": "grid-4",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Photos",
+        "props": {
+          "kicker": "",
+          "title": "Our house and rooms",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:058.jpg",
+              "caption": "Our house"
+            },
+            {
+              "image": "picture:077.jpg",
+              "caption": "View to the beach"
+            },
+            {
+              "image": "picture:029.jpg",
+              "caption": "The deck"
+            },
+            {
+              "image": "picture:010.jpg",
+              "caption": "Balcony"
+            },
+            {
+              "image": "picture:061.jpg",
+              "caption": "Kitchen and dining"
+            },
+            {
+              "image": "picture:065.jpg",
+              "caption": "Super Deluxe room"
+            },
+            {
+              "image": "picture:069.jpg",
+              "caption": "Veranda"
+            },
+            {
+              "image": "picture:062.jpg",
+              "caption": "Bathroom"
+            },
+            {
+              "image": "picture:073.jpg",
+              "caption": "Private room"
+            }
+          ]
         }
       },
       {
@@ -219,41 +396,41 @@
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "Questions",
+        "menu": "",
         "props": {
           "kicker": "Good to know",
-          "title": "Questions and answers",
+          "title": "Questions",
           "items": [
             {
-              "question": "What time is check-in and check-out?",
-              "answer": "For private rooms, check-in is at 12:00 noon and check-out at 10:00 am."
+              "question": "When can I check in?",
+              "answer": "Check-in is from 12 noon, and check-out is at 10 am."
             },
             {
-              "question": "Is there parking?",
-              "answer": "Yes, guests can park here."
+              "question": "How long can I stay?",
+              "answer": "Up to 30 nights."
             },
             {
               "question": "Can I cook?",
-              "answer": "Yes, there is a common kitchen."
+              "answer": "Yes, there is a common kitchen for guests."
             },
             {
-              "question": "How far are the backwaters?",
-              "answer": "About ten minutes away. Ask us about canoe trips, shikara boats and houseboats."
+              "question": "How do I book?",
+              "answer": "Call or email us with your name, country, arrival and departure dates, and the number of adults and children."
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
+        "id": "book",
         "type": "cta",
         "variant": "band",
-        "bg": "primary",
+        "bg": "accent",
         "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Ready to book?",
-          "text": "Contact us with your dates to check availability and book.",
+          "title": "Tell us when you are coming",
+          "text": "We help you choose a room and plan a day on the water.",
           "primary": {
             "label": "Call us",
             "to": "call"
@@ -268,15 +445,15 @@
         "id": "contact",
         "type": "contact",
         "variant": "split",
-        "bg": "plain",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Bookings",
-          "title": "Book your stay",
+          "kicker": "Contact",
+          "title": "Find us by the beach",
           "intro": "",
-          "note": "",
+          "note": "Near Vijay Beach Park.",
           "show_hours": true
         }
       }

@@ -14,18 +14,18 @@
       "accent": null
     },
     "settings": {
-      "tagline": "Heating engineers in West Yorkshire since 1963",
-      "logo": "",
+      "tagline": "Plumbing and heating in Ossett since 1963",
+      "logo": "picture:013.png",
       "phones": [
         {
           "label": "Office",
-          "display": "01924 272425",
+          "display": "+44 1924 272425",
           "e164": "+441924272425",
           "whatsapp": false
         },
         {
           "label": "Mobile",
-          "display": "07775 686177",
+          "display": "+44 7775 686177",
           "e164": "+447775686177",
           "whatsapp": false
         }
@@ -36,7 +36,7 @@
       "locations": [
         {
           "name": "Office",
-          "address": "131 Dewsbury Road, Ossett, West Yorkshire WF5 9PA"
+          "address": "131 Dewsbury Road, Ossett, West Yorkshire WF5 9PA, United Kingdom"
         }
       ],
       "hours": [
@@ -48,34 +48,24 @@
       "facebook": "",
       "instagram": "",
       "float_button": "call",
-      "seo_title": "K Charles & Son | Heating engineers in West Yorkshire since 1963",
-      "seo_description": "Family-run heating engineers in Ossett, serving commercial, industrial and domestic customers across Yorkshire."
+      "seo_title": "K Charles & Son | Plumbing and heating in Ossett since 1963",
+      "seo_description": "Family plumbing and heating firm in West Yorkshire. Boilers, underfloor heating, heat pumps, bathrooms and plant rooms. Gas Safe and MCS."
     },
     "sections": [
       {
         "id": "top-banner",
         "type": "hero",
-        "variant": "stacked",
+        "variant": "split",
         "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Heating engineers in West Yorkshire since 1963",
-          "title": "Plumbing and heating you can rely on, since 1963",
-          "text": "Family-run heating engineers in Ossett, serving commercial, industrial and domestic customers across Yorkshire.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
-            {
-              "icon": "shield",
-              "text": "Gas Safe No. 11602"
-            },
-            {
-              "icon": "award",
-              "text": "APHC member"
-            }
-          ],
+          "eyebrow": "Family plumbing and heating since 1963",
+          "title": "Warm homes, schools and care homes across West Yorkshire",
+          "text": "Heating, plumbing, bathrooms and renewable energy for homes, businesses and industry. Fully qualified, at competitive prices.",
+          "image": "picture:012.jpg|asset:img/hero.svg",
+          "image_alt": "A row of wall-hung boilers in a plant room",
           "primary": {
             "label": "Call us",
             "to": "call"
@@ -83,75 +73,24 @@
           "secondary": {
             "label": "Our services",
             "to": "#services"
-          }
-        }
-      },
-      {
-        "id": "services",
-        "type": "cards",
-        "variant": "grid-3",
-        "bg": "plain",
-        "align": "center",
-        "hidden": false,
-        "menu": "Services",
-        "props": {
-          "title": "Services",
-          "intro": "",
-          "items": [
+          },
+          "facts": [
             {
-              "icon": "wrench",
-              "image": "",
-              "name": "Plumbing and heating",
-              "text": "For commercial, industrial and domestic customers.",
-              "price": ""
+              "icon": "award",
+              "text": "Since 1963"
             },
             {
-              "icon": "flame",
-              "image": "",
-              "name": "Underfloor heating",
-              "text": "Our specialist area, from design to installation.",
-              "price": ""
-            },
-            {
-              "icon": "droplet",
-              "image": "",
-              "name": "Bathroom installation",
-              "text": "Complete bathrooms, fitted.",
-              "price": ""
+              "icon": "shield",
+              "text": "Gas Safe 11602"
             },
             {
               "icon": "leaf",
-              "image": "",
-              "name": "Renewable heating",
-              "text": "Lower-carbon heating technologies.",
-              "price": ""
+              "text": "MCS for heat pumps"
             },
             {
               "icon": "sun",
-              "image": "",
-              "name": "Solar heating",
-              "text": "Solar thermal systems.",
-              "price": ""
+              "text": "Underfloor heating specialists"
             }
-          ],
-          "kicker": "What we do"
-        }
-      },
-      {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "boxes",
-        "bg": "soft",
-        "align": "left",
-        "hidden": false,
-        "menu": "",
-        "props": {
-          "title": "",
-          "icon": "check",
-          "items": [
-            "Established 1963",
-            "Commercial, industrial and domestic",
-            "Renewable heating"
           ]
         }
       },
@@ -159,56 +98,252 @@
         "id": "about",
         "type": "about",
         "variant": "aside",
-        "bg": "soft",
+        "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "A family business built on repeat customers",
-          "body": "K Charles & Son is a family-run plumbing and heating business, established in 1963 and based in Yorkshire. We work for commercial, industrial and domestic customers.\n\nMost of our work comes from customers who come back to us, thanks to good service, reliable workmanship and services that keep up with new technology.",
-          "list_title": "Accreditations",
-          "list": [
-            "Gas Safe registered (No. 11602)",
-            "Member of the Association of Plumbing and Heating Contractors (APHC)"
-          ],
+          "kicker": "Who we are",
+          "title": "A family business that customers come back to",
+          "body": "K Charles & Son was established in 1963 and is still run by the family, from Ossett.\n\nMany customers come back to us, because the service is good and the work is reliable. We review and update what we offer regularly.\n\nOur work runs from a single unit to a 50-bedroom care home.",
           "image": "",
-          "image_alt": ""
+          "image_alt": "",
+          "list_title": "Who we work for",
+          "list": [
+            "Homeowners and landlords",
+            "Nursing homes",
+            "Schools and colleges",
+            "Plant rooms",
+            "New build and refurbishment"
+          ]
         }
       },
       {
-        "id": "questions",
-        "type": "faq",
-        "variant": "two-column",
-        "bg": "plain",
+        "id": "services",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
-        "menu": "Questions",
+        "menu": "Services",
         "props": {
-          "kicker": "Good to know",
-          "title": "Questions and answers",
+          "kicker": "Commercial, industrial and domestic",
+          "title": "What we do",
+          "intro": "",
           "items": [
             {
-              "question": "Which customers do you work for?",
-              "answer": "Commercial, industrial and domestic customers."
+              "icon": "flame",
+              "image": "",
+              "name": "Gas boilers",
+              "text": "Installation, servicing and repair by Gas Safe engineers.",
+              "price": ""
             },
             {
-              "question": "Are you Gas Safe registered?",
-              "answer": "Yes, our registration number is 11602."
+              "icon": "wrench",
+              "image": "",
+              "name": "Central heating",
+              "text": "Installation, maintenance and repair, including pressure faults and breakdowns.",
+              "price": ""
             },
             {
-              "question": "Which trade body are you in?",
-              "answer": "The Association of Plumbing and Heating Contractors (APHC)."
+              "icon": "sun",
+              "image": "",
+              "name": "Underfloor heating",
+              "text": "New systems, service and repair.",
+              "price": ""
             },
             {
-              "question": "When is the office open?",
-              "answer": "Monday to Friday, 8:00 am to 5:00 pm."
+              "icon": "leaf",
+              "image": "",
+              "name": "Heat pumps",
+              "text": "Air source and ground source.",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Renewable heating",
+              "text": "Ask us what suits your building.",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "Power flushing",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "chart",
+              "image": "",
+              "name": "Thermal imaging",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Bathrooms",
+              "text": "Complete installation, including tiling and extractor fans.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Kitchens",
+              "text": "Sinks and appliances connected.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Landlord certificates",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "Plant rooms",
+              "text": "Commercial gas work and new plant rooms.",
+              "price": ""
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
+        "id": "underfloor",
+        "type": "about",
+        "variant": "image-right",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Underfloor heating",
+        "props": {
+          "kicker": "Our speciality",
+          "title": "Heat from the floor up",
+          "body": "Underfloor heating is efficient, clean and economical. You don't see it, and it does not disturb the humidity in the room. It works especially well with a heat pump.\n\nWe install new systems, and service and repair existing ones.",
+          "image": "picture:027.jpg",
+          "image_alt": "Underfloor heating pipes in floor panels",
+          "list_title": "",
+          "list": []
+        }
+      },
+      {
+        "id": "gallery",
+        "type": "gallery",
+        "variant": "feature",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Our work",
+        "props": {
+          "kicker": "",
+          "title": "Recent work",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:010.jpg",
+              "caption": "Boilers in a plant room"
+            },
+            {
+              "image": "picture:021.jpg",
+              "caption": "Boiler in a plant room"
+            },
+            {
+              "image": "picture:020.jpg",
+              "caption": "Installing a boiler"
+            },
+            {
+              "image": "picture:014.jpg",
+              "caption": "Air source heat pump at a house"
+            },
+            {
+              "image": "picture:011.jpg",
+              "caption": "Bathroom"
+            },
+            {
+              "image": "picture:023.jpg",
+              "caption": "Hot water cylinders"
+            },
+            {
+              "image": "picture:025.jpg",
+              "caption": "Pumps and pipework"
+            },
+            {
+              "image": "picture:028.jpg",
+              "caption": "Solar panels"
+            }
+          ]
+        }
+      },
+      {
+        "id": "accreditations",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Accreditations",
+        "props": {
+          "kicker": "Checked and registered",
+          "title": "Our registrations",
+          "intro": "",
+          "items": [
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Gas Safe",
+              "text": "Registration number 11602.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "MCS",
+              "text": "For air and ground source heat pumps.",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "APHC",
+              "text": "Licensed member.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "CHAS",
+              "text": "Accredited contractor.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "F-Gas",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "RECC",
+              "text": "Renewable Energy Consumer Code.",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "WaterSafe",
+              "text": "",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "winter",
         "type": "cta",
         "variant": "boxed",
         "bg": "primary",
@@ -216,8 +351,8 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Need a hand?",
-          "text": "Call us today for friendly advice and a quote.",
+          "title": "Get your gas appliances checked before winter",
+          "text": "A service now can save you a cold day later.",
           "primary": {
             "label": "Call us",
             "to": "call"
@@ -232,15 +367,15 @@
         "id": "contact",
         "type": "contact",
         "variant": "cards",
-        "bg": "plain",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
           "kicker": "Contact",
-          "title": "Talk to us about your project",
-          "intro": "",
-          "note": "",
+          "title": "Talk to the office",
+          "intro": "Tell us what you need and where you are.",
+          "note": "K Charles & Son Ltd. Registered in England and Wales, number 07200834.",
           "show_hours": true
         }
       }

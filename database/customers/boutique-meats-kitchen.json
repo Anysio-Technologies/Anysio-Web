@@ -14,12 +14,12 @@
       "accent": null
     },
     "settings": {
-      "tagline": "Premium butcher in Kenmore, Brisbane",
+      "tagline": "Family butcher in Kenmore, Brisbane since 1994",
       "logo": "",
       "phones": [
         {
           "label": "Shop",
-          "display": "07 3378 3065",
+          "display": "+61 7 3378 3065",
           "e164": "+61733783065",
           "whatsapp": false
         }
@@ -29,62 +29,70 @@
       ],
       "locations": [
         {
-          "name": "Address",
-          "address": "841 Moggill Road, Kenmore QLD 4069"
+          "name": "Shop",
+          "address": "841 Moggill Road, Kenmore, QLD 4069, Australia"
         }
       ],
       "hours": [
         {
-          "days": "Opening hours",
+          "days": "Saturday",
           "time": "7:00 am to 5:00 pm"
+        },
+        {
+          "days": "Other days",
+          "time": "Please call us"
         }
       ],
       "facebook": "https://www.facebook.com/314980995327777",
       "instagram": "https://www.instagram.com/boutiquemeatskitchen",
       "float_button": "call",
-      "seo_title": "Boutique Meats Kitchen | Premium butcher in Kenmore, Brisbane",
-      "seo_description": "Quality meat for Brisbane's western suburbs, with friendly advice on cuts and cooking from people who know their product."
+      "seo_title": "Boutique Meats Kitchen | Family butcher in Kenmore since 1994",
+      "seo_description": "Premium family butcher on Moggill Road, Kenmore. Steaks, sausages, Yagaburne and Cape Grim beef, grass-fed lamb, and handmade pastries."
     },
     "sections": [
       {
         "id": "top-banner",
         "type": "hero",
-        "variant": "center",
+        "variant": "split",
         "bg": "dark",
-        "align": "center",
+        "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Premium butcher in Kenmore, Brisbane",
-          "title": "Premium butcher, family owned since 1994",
-          "text": "Quality meat for Brisbane's western suburbs, with friendly advice on cuts and cooking from people who know their product.",
+          "eyebrow": "Family butcher in Kenmore since 1994",
+          "title": "Better meat, and butchers who know it",
+          "text": "A family owned and run butcher for the western suburbs of Brisbane. Fresh, good value, and with advice you can trust.",
           "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
-            {
-              "icon": "clock",
-              "text": "Open 7 am to 5 pm"
-            },
-            {
-              "icon": "pin",
-              "text": "841 Moggill Road, Kenmore"
-            }
-          ],
+          "image_alt": "The glass cold room with hanging meat",
           "primary": {
+            "label": "Visit the shop",
+            "to": "#contact"
+          },
+          "secondary": {
             "label": "Call us",
             "to": "call"
           },
-          "secondary": {
-            "label": "Opening hours",
-            "to": "#contact"
-          }
+          "facts": [
+            {
+              "icon": "award",
+              "text": "Since 1994"
+            },
+            {
+              "icon": "users",
+              "text": "Family owned"
+            },
+            {
+              "icon": "leaf",
+              "text": "Grass-fed lamb"
+            }
+          ]
         }
       },
       {
-        "id": "highlights",
+        "id": "promises",
         "type": "highlights",
         "variant": "inline",
-        "bg": "soft",
+        "bg": "plain",
         "align": "center",
         "hidden": false,
         "menu": "",
@@ -92,9 +100,10 @@
           "title": "",
           "icon": "check",
           "items": [
-            "Family owned since 1994",
-            "Exclusive Queensland supplier of Yagaburne beef",
-            "Handmade gourmet pies and pastries"
+            "Friendly, knowledgeable butchers",
+            "Quality at a fair price",
+            "Fresh every day",
+            "More than 25 years in Kenmore"
           ]
         }
       },
@@ -103,80 +112,89 @@
         "type": "about",
         "variant": "text",
         "bg": "plain",
-        "align": "left",
+        "align": "center",
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "Your local family butcher",
-          "body": "Boutique Meats Kitchen is a family-owned and operated butcher in Kenmore, established in 1994 and serving Brisbane's western suburbs.\n\nAsk our staff about any cut. We're happy to share what we know about choosing and cooking it.",
-          "list_title": "Our suppliers",
-          "list": [
-            "Yagaburne beef (exclusive Queensland supplier)",
-            "Cape Grim beef",
-            "Free-range, grass-fed lamb",
-            "Chemical and hormone-free chicken"
-          ],
+          "kicker": "Our shop",
+          "title": "We want to be your butcher for years",
+          "body": "Boutique Meats Kitchen is a premium butcher in Kenmore, owned and run by our family since 1994.\n\nTell us what you are cooking. We help you choose the right cut, and tell you how to prepare it and cook it. A barbecue, a family dinner or a special occasion: we have what you need, with quality and value that supermarkets find hard to match.\n\nWe care about trust that lasts, not only today's sale.",
           "image": "",
-          "image_alt": ""
+          "image_alt": "",
+          "list_title": "",
+          "list": []
         }
       },
       {
-        "id": "menu",
+        "id": "range",
         "type": "cards",
-        "variant": "list",
+        "variant": "grid-3",
         "bg": "soft",
-        "align": "center",
+        "align": "left",
         "hidden": false,
-        "menu": "In the shop",
+        "menu": "Our range",
         "props": {
-          "title": "In the shop",
+          "kicker": "In the shop",
+          "title": "What we sell",
           "intro": "",
           "items": [
             {
-              "icon": "star",
+              "icon": "flame",
               "image": "",
-              "name": "Yagaburne beef",
-              "text": "Free of chemicals and hormones. We are the exclusive supplier in Queensland.",
+              "name": "Steaks",
+              "text": "Ask us which cut suits your pan or grill.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Sausages",
+              "text": "For the barbecue and the family table.",
+              "price": ""
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "Pies, quiches and curries",
+              "text": "Gourmet meals, ready for a quick dinner.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Gourmet pastries",
+              "text": "Handmade by our butchers and ready to bake. The choice changes regularly.",
               "price": ""
             },
             {
               "icon": "award",
               "image": "",
-              "name": "Cape Grim beef",
-              "text": "From Tasmania.",
+              "name": "Yagaburne beef",
+              "text": "Free of chemicals and hormones. We are one of the few suppliers in Queensland.",
               "price": ""
             },
             {
               "icon": "leaf",
               "image": "",
-              "name": "Free-range lamb",
-              "text": "Free-range and grass-fed.",
+              "name": "Cape Grim beef",
+              "text": "From the Tasmanian coast.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Lamb",
+              "text": "Premium, free range and grass fed.",
               "price": ""
             },
             {
               "icon": "check",
               "image": "",
               "name": "Chicken",
-              "text": "Chemical and hormone free.",
-              "price": ""
-            },
-            {
-              "icon": "utensils",
-              "image": "",
-              "name": "Pies, quiches and curries",
-              "text": "Gourmet meals, ready to heat and eat.",
-              "price": ""
-            },
-            {
-              "icon": "coffee",
-              "image": "",
-              "name": "Handmade pastries",
-              "text": "Gourmet pastries that change regularly.",
+              "text": "Free of chemicals and hormones.",
               "price": ""
             }
-          ],
-          "kicker": "Food"
+          ]
         }
       },
       {
@@ -186,39 +204,60 @@
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "Questions",
+        "menu": "",
         "props": {
           "kicker": "Good to know",
-          "title": "Questions and answers",
+          "title": "Questions",
           "items": [
             {
-              "question": "Can I order online?",
-              "answer": "Not yet. Call the shop on 07 3378 3065 and we'll help you."
-            },
-            {
-              "question": "Where does your beef come from?",
-              "answer": "We sell Yagaburne beef, which nobody else has in Queensland, and Cape Grim beef from Tasmania."
-            },
-            {
               "question": "Can you help me choose a cut?",
-              "answer": "Yes. Tell us what you're cooking and we'll suggest a cut and how to cook it."
+              "answer": "Yes. Ask any of our butchers. We also tell you how to prepare and cook it."
+            },
+            {
+              "question": "Can I order online?",
+              "answer": "Not yet. Our online shop is coming. Until then, please call or visit us."
+            },
+            {
+              "question": "Do you have ready meals?",
+              "answer": "Yes: pies, quiches, curries and pastries to bake at home."
             }
           ]
+        }
+      },
+      {
+        "id": "visit",
+        "type": "cta",
+        "variant": "band",
+        "bg": "accent",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Planning a barbecue?",
+          "text": "Call us and tell us how many people are coming.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
         }
       },
       {
         "id": "contact",
         "type": "contact",
         "variant": "centered",
-        "bg": "plain",
+        "bg": "dark",
         "align": "center",
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Visit us",
-          "title": "Visit the shop",
+          "kicker": "Contact",
+          "title": "Come and see us in Kenmore",
           "intro": "",
-          "note": "",
+          "note": "Please call for our opening hours on the day you want to visit.",
           "show_hours": true
         }
       }

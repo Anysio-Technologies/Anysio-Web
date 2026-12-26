@@ -14,14 +14,14 @@
       "accent": null
     },
     "settings": {
-      "tagline": "Budget cottages, rooms and hostel in Negril",
-      "logo": "",
+      "tagline": "Cottages, rooms and hostels in Jamaica",
+      "logo": "picture:001.png",
       "phones": [
         {
-          "label": "Phone and WhatsApp",
-          "display": "+1 876 424 5481",
+          "label": "Phone",
+          "display": "+1 876-424-5481",
           "e164": "+18764245481",
-          "whatsapp": true
+          "whatsapp": false
         }
       ],
       "emails": [
@@ -29,11 +29,11 @@
       ],
       "locations": [
         {
-          "name": "Judy House Negril",
+          "name": "Negril",
           "address": "Westland Mountain Road, off West End, Negril, Westmoreland, Jamaica"
         },
         {
-          "name": "Judy House Two",
+          "name": "Brighton",
           "address": "Brighton Sea Front, Brighton District, Westmoreland, Jamaica"
         }
       ],
@@ -41,244 +41,436 @@
       "facebook": "",
       "instagram": "",
       "float_button": "whatsapp",
-      "seo_title": "The Judy House | Budget cottages, rooms and hostel in Negril",
-      "seo_description": "Self-catering cottages, private rooms and backpacker hostel rooms in Negril and Brighton, with tropical gardens and 24-hour security."
+      "seo_title": "The Judy House | Cottages and hostels in Negril, Jamaica",
+      "seo_description": "Budget cottages, private rooms and backpacker hostels in tropical gardens in Negril and Brighton, Jamaica. Free Wi-Fi, parking and 24-hour security."
     },
     "sections": [
       {
         "id": "top-banner",
         "type": "hero",
-        "variant": "split",
+        "variant": "banner",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Cottages, rooms and backpacker hostels in Jamaica",
+          "title": "A tropical garden, a hammock, and the sea close by",
+          "text": "Pretty self-catering stays on a budget, in Negril and Brighton. Guests come to us from more than 50 countries a year.",
+          "image": "picture:003.jpg|asset:img/hero.svg",
+          "image_alt": "A garden cottage at The Judy House",
+          "primary": {
+            "label": "Book Negril",
+            "to": "https://direct-book.com/properties/thejudyhoucottdirect"
+          },
+          "secondary": {
+            "label": "Book Brighton",
+            "to": "https://direct-book.com/properties/thejudyhouse-lewisbackpackerhostel"
+          },
+          "facts": [
+            {
+              "icon": "leaf",
+              "text": "Tropical gardens"
+            },
+            {
+              "icon": "shield",
+              "text": "24-hour security"
+            },
+            {
+              "icon": "wifi",
+              "text": "Free Wi-Fi"
+            },
+            {
+              "icon": "car",
+              "text": "Free parking"
+            }
+          ]
+        }
+      },
+      {
+        "id": "awards",
+        "type": "cards",
+        "variant": "photos",
         "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Budget cottages, rooms and hostel in Negril",
-          "title": "Budget cottages and hostel rooms near the Caribbean Sea",
-          "text": "Self-catering cottages, private rooms and backpacker hostel rooms in Negril and Brighton, with tropical gardens and 24-hour security.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
+          "kicker": "Reviewed by our guests",
+          "title": "Awards",
+          "intro": "",
+          "items": [
             {
-              "icon": "users",
-              "text": "Guests from 50+ countries a year"
+              "icon": "",
+              "image": "picture:040.jpg",
+              "name": "Tripadvisor Travellers' Choice",
+              "text": "2023",
+              "price": ""
             },
             {
-              "icon": "shield",
-              "text": "24-hour security"
+              "icon": "",
+              "image": "picture:041.jpg",
+              "name": "Booking.com Traveller Review Awards",
+              "text": "2023: 8.7 out of 10",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:042.jpg",
+              "name": "Hostelworld",
+              "text": "2023: \"Fabulous\", 8.9",
+              "price": ""
             }
-          ],
-          "primary": {
-            "label": "WhatsApp us",
-            "to": "whatsapp"
-          },
-          "secondary": {
-            "label": "Rooms and services",
-            "to": "#stay"
-          }
+          ]
         }
       },
       {
         "id": "about",
         "type": "about",
-        "variant": "text",
-        "bg": "plain",
+        "variant": "image-right",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "Welcome to the Judy House",
-          "body": "The Judy House offers self-catering budget cottages, private rooms and backpacker hostel rooms in Negril and Brighton, Westmoreland, near the Caribbean Sea.\n\nWe have tropical gardens, 24-hour security and a no-visitors policy, and we welcome guests from more than 50 countries every year.",
-          "list_title": "Two locations",
-          "list": [
-            "Judy House Negril, Westland Mountain Road",
-            "Judy House Two, Brighton Sea Front"
-          ],
-          "image": "",
-          "image_alt": ""
+          "kicker": "Welcome",
+          "title": "For travellers and for Jamaicans",
+          "body": "The Judy House has cottages, private rooms and simple hostel rooms in quiet tropical gardens near the Caribbean Sea. You cook for yourself, or sit down with other travellers under the trees.\n\nThe garden is fenced and gated, with security 24 hours a day. Only guests may come in, so everyone can relax.",
+          "image": "picture:006.jpg",
+          "image_alt": "The garden terrace at sunset",
+          "list_title": "",
+          "list": []
         }
       },
       {
         "id": "stay",
         "type": "cards",
-        "variant": "grid-3",
-        "bg": "soft",
+        "variant": "photos",
+        "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "Your stay",
+        "menu": "Stay",
         "props": {
-          "title": "Places to stay",
-          "intro": "",
+          "kicker": "Choose your style",
+          "title": "Where you sleep",
+          "intro": "Prices depend on the dates. You see them when you book.",
           "items": [
             {
-              "icon": "home",
-              "image": "",
+              "icon": "",
+              "image": "picture:007.jpg",
               "name": "Private cottages",
-              "text": "With air conditioning, en-suite bathroom and full kitchen.",
+              "text": "Air-con, your own bathroom and a full kitchen.",
               "price": ""
             },
             {
-              "icon": "bed",
-              "image": "",
+              "icon": "",
+              "image": "picture:015.jpg",
               "name": "Private rooms",
-              "text": "Double and single rooms with their own gardens.",
+              "text": "Double and single rooms with private gardens.",
               "price": ""
             },
             {
-              "icon": "users",
-              "image": "",
+              "icon": "",
+              "image": "picture:020.jpg",
               "name": "Backpacker rooms",
-              "text": "Basic single and double hostel rooms.",
+              "text": "Simple singles, twins and doubles, where travellers meet.",
               "price": ""
             }
-          ],
-          "kicker": "Stay with us"
+          ]
         }
       },
       {
         "id": "included",
         "type": "cards",
-        "variant": "grid-2",
-        "bg": "plain",
+        "variant": "grid-4",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
-        "menu": "What you get",
+        "menu": "Included",
         "props": {
-          "kicker": "Good value",
-          "title": "Included and on request",
+          "kicker": "For every guest",
+          "title": "What you find here",
           "intro": "",
           "items": [
             {
               "icon": "wifi",
               "image": "",
-              "name": "Free Wi-Fi and Netflix",
-              "text": "With USB charging ports in every room.",
+              "name": "Free Wi-Fi",
+              "text": "And USB ports in every room.",
               "price": ""
             },
             {
               "icon": "coffee",
               "image": "",
-              "name": "Honesty bar, café and shop",
-              "text": "Open 24/7.",
+              "name": "Honesty bar, cafe and shop",
+              "text": "Open 24 hours, 7 days.",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Sun terrace",
+              "text": "With loungers and hammocks.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Free Netflix",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Outdoor dining",
+              "text": "Private and shared tables.",
               "price": ""
             },
             {
               "icon": "leaf",
               "image": "",
-              "name": "Garden and hammocks",
-              "text": "A sun terrace, and fruit to pick in the grounds.",
-              "price": ""
-            },
-            {
-              "icon": "car",
-              "image": "",
-              "name": "Airport transfers",
-              "text": "Low-cost, on request.",
+              "name": "Fruit from the garden",
+              "text": "Pick it and eat it.",
               "price": ""
             },
             {
               "icon": "droplet",
               "image": "",
-              "name": "Laundry",
-              "text": "Available for guests.",
+              "name": "Hot or cold showers",
+              "text": "And laundry.",
+              "price": ""
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Tours and advice",
+              "text": "We organise trips and help you plan.",
+              "price": ""
+            },
+            {
+              "icon": "truck",
+              "image": "",
+              "name": "Airport transfer",
+              "text": "At a low price.",
               "price": ""
             },
             {
               "icon": "car",
               "image": "",
               "name": "Free parking",
-              "text": "On site.",
+              "text": "",
               "price": ""
             }
           ]
         }
       },
       {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "inline",
-        "bg": "soft",
-        "align": "center",
-        "hidden": false,
-        "menu": "",
-        "props": {
-          "title": "",
-          "icon": "check",
-          "items": [
-            "Free Wi-Fi with USB ports in every room",
-            "24/7 honesty bar, café and shop",
-            "Free parking"
-          ]
-        }
-      },
-      {
-        "id": "questions",
-        "type": "faq",
-        "variant": "list",
+        "id": "negril",
+        "type": "gallery",
+        "variant": "grid-4",
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "Questions",
+        "menu": "Negril",
         "props": {
-          "kicker": "Good to know",
-          "title": "Questions and answers",
-          "items": [
+          "kicker": "Westland Mountain Road, West End",
+          "title": "The Judy House, Negril",
+          "intro": "",
+          "images": [
             {
-              "question": "Is it safe?",
-              "answer": "The garden is fenced and gated, with 24-hour security."
+              "image": "picture:058.jpg",
+              "caption": "Hammock at sunset"
             },
             {
-              "question": "Can I bring visitors?",
-              "answer": "No, we have a no-visitors policy."
+              "image": "picture:011.jpg",
+              "caption": "Veranda"
             },
             {
-              "question": "Can I cook?",
-              "answer": "The cottages have full kitchens, and there are private and shared places to eat outdoors."
+              "image": "picture:009.jpg",
+              "caption": "Cottage kitchen"
             },
             {
-              "question": "Can you arrange tours?",
-              "answer": "Yes, we organise tours and give travel advice."
+              "image": "picture:012.jpg",
+              "caption": "Bedroom with air-con"
+            },
+            {
+              "image": "picture:016.jpg",
+              "caption": "Bathroom"
+            },
+            {
+              "image": "picture:049.jpg",
+              "caption": "Garden path"
+            },
+            {
+              "image": "picture:056.jpg",
+              "caption": "Red terrace"
+            },
+            {
+              "image": "picture:057.jpg",
+              "caption": "Yellow bedroom"
+            },
+            {
+              "image": "picture:017.jpg",
+              "caption": "Single room"
+            },
+            {
+              "image": "picture:068.jpg",
+              "caption": "Outdoor table"
+            },
+            {
+              "image": "picture:018.jpg",
+              "caption": "Garden view"
+            },
+            {
+              "image": "picture:019.jpg",
+              "caption": "Shared shelter"
+            },
+            {
+              "image": "picture:021.jpg",
+              "caption": "Work outside"
+            },
+            {
+              "image": "picture:027.jpg",
+              "caption": "Twin room"
+            },
+            {
+              "image": "picture:028.jpg",
+              "caption": "Outdoor kitchen"
+            },
+            {
+              "image": "picture:070.jpg",
+              "caption": "Fruit from the garden"
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
+        "id": "brighton",
+        "type": "gallery",
+        "variant": "grid-4",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Brighton",
+        "props": {
+          "kicker": "Brighton Sea Front",
+          "title": "Judy House Two: Lewi's Backpacker Hostel",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:096.jpg",
+              "caption": "Palms at Brighton"
+            },
+            {
+              "image": "picture:030.jpg",
+              "caption": "Blue double with air-con"
+            },
+            {
+              "image": "picture:036.jpg",
+              "caption": "Dormitory with 4 beds"
+            },
+            {
+              "image": "picture:039.jpg",
+              "caption": "Round cabin room"
+            },
+            {
+              "image": "picture:029.jpg",
+              "caption": "Lounge"
+            },
+            {
+              "image": "picture:031.jpg",
+              "caption": "Deck"
+            },
+            {
+              "image": "picture:035.jpg",
+              "caption": "Kitchen"
+            },
+            {
+              "image": "picture:033.jpg",
+              "caption": "Ackee tree"
+            },
+            {
+              "image": "picture:034.jpg",
+              "caption": "Small house"
+            },
+            {
+              "image": "picture:038.jpg",
+              "caption": "Stone table"
+            },
+            {
+              "image": "picture:092.jpg",
+              "caption": "The grounds"
+            }
+          ]
+        }
+      },
+      {
+        "id": "video",
         "type": "cta",
-        "variant": "split",
+        "variant": "band",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "See it for yourself",
+          "text": "A short film about The Judy House.",
+          "primary": {
+            "label": "Watch on YouTube",
+            "to": "https://www.youtube.com/watch?v=Hs3xwPpRs08"
+          },
+          "secondary": {
+            "label": "See Brighton",
+            "to": "https://www.youtube.com/watch?v=p6cQz-oNhno"
+          }
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "two-column",
         "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Ready to book?",
-          "text": "Contact us with your dates to check availability and book.",
-          "primary": {
-            "label": "WhatsApp us",
-            "to": "whatsapp"
-          },
-          "secondary": {
-            "label": "Call us",
-            "to": "call"
-          }
+          "kicker": "Good to know",
+          "title": "Questions",
+          "items": [
+            {
+              "question": "How do I book?",
+              "answer": "Choose Negril or Brighton and book on our secure page. You can also call us."
+            },
+            {
+              "question": "Can friends visit me?",
+              "answer": "No. Only guests may enter the garden. It keeps everyone safe."
+            },
+            {
+              "question": "Can I cook?",
+              "answer": "Yes. Cottages have a full kitchen, and hostel guests have an outdoor kitchen."
+            },
+            {
+              "question": "What do you do with my details?",
+              "answer": "We use your name, email, phone and dates only for your booking and stay. We do not sell them or share them for marketing."
+            }
+          ]
         }
       },
       {
         "id": "contact",
         "type": "contact",
         "variant": "split",
-        "bg": "plain",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Bookings",
-          "title": "Book your bed",
+          "kicker": "Contact",
+          "title": "Two places, one family of travellers",
           "intro": "",
-          "note": "",
-          "show_hours": true
+          "note": "Reviews: search for \"Judy House Cottages and Rooms\" on Tripadvisor.",
+          "show_hours": false
         }
       }
     ]

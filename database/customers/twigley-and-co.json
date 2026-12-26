@@ -30,10 +30,23 @@
       "locations": [
         {
           "name": "Office",
-          "address": "Level 1, The Tram Stop Building, 809A Mt Eden Road, Mt Eden, Auckland"
+          "address": "300 Richmond Road, Grey Lynn, Auckland 1021, New Zealand"
+        },
+        {
+          "name": "Post",
+          "address": "PO Box 44268, Pt Chevalier, Auckland 1022"
         }
       ],
-      "hours": [],
+      "hours": [
+        {
+          "days": "Monday to Friday",
+          "time": "9:00 am to 5:00 pm"
+        },
+        {
+          "days": "Saturday and Sunday",
+          "time": "Closed"
+        }
+      ],
       "facebook": "",
       "instagram": "",
       "float_button": "call",
@@ -44,52 +57,96 @@
       {
         "id": "top-banner",
         "type": "hero",
-        "variant": "split",
-        "bg": "accent",
+        "variant": "center",
+        "bg": "primary",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Chartered accountants for small business in Auckland",
-          "title": "A small business accountant in Auckland",
-          "text": "Personal, tailored accounting and business advice for small and medium businesses, explained in plain language and delivered on time.",
+          "eyebrow": "Chartered accountants in Auckland",
+          "title": "Accounts done, weekends free",
+          "text": "Personal service and timely advice for small and medium businesses, in plain language instead of tax jargon.",
           "image": "asset:img/hero.svg",
           "image_alt": "",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "See our prices",
+            "to": "#prices"
+          },
           "facts": [
             {
-              "icon": "calendar",
-              "text": "Deadlines met"
+              "icon": "check",
+              "text": "Free first consultation"
+            },
+            {
+              "icon": "clock",
+              "text": "Accounts in about 30 days"
             },
             {
               "icon": "users",
-              "text": "Personal service"
+              "text": "You talk to the decision maker"
             }
-          ],
-          "primary": {
-            "label": "Book a consultation",
-            "to": "#contact"
-          },
-          "secondary": {
-            "label": "Call us",
-            "to": "call"
-          }
+          ]
         }
       },
       {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "big",
-        "bg": "accent",
-        "align": "center",
+        "id": "why",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
         "hidden": false,
-        "menu": "",
+        "menu": "Why us",
         "props": {
-          "title": "",
-          "icon": "check",
+          "kicker": "A small suburban firm",
+          "title": "Why businesses choose us",
+          "intro": "",
           "items": [
-            "Plain-language advice",
-            "Agreed timetables",
-            "Expert accountants"
+            {
+              "icon": "clock",
+              "image": "",
+              "name": "On time",
+              "text": "Year-end accounts in about 30 days. We agree on a timetable and keep our deadlines.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "The boss, or almost the boss",
+              "text": "We have only two levels of staff, so you always deal with someone who can decide.",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Your weekends back",
+              "text": "We take care of everything, with BankLink, Xero or other software.",
+              "price": ""
+            },
+            {
+              "icon": "scale",
+              "image": "",
+              "name": "Fees without surprises",
+              "text": "You get an estimate for the year. Pay a fixed amount each month, or one lump sum.",
+              "price": ""
+            },
+            {
+              "icon": "coffee",
+              "image": "",
+              "name": "No city stress",
+              "text": "Free parking, and a cafe close by.",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "Experience",
+              "text": "All staff are full members of the accountants' institute, with 50 years of experience together. Professional, but relaxed.",
+              "price": ""
+            }
           ]
         }
       },
@@ -97,93 +154,239 @@
         "id": "about",
         "type": "about",
         "variant": "text",
-        "bg": "plain",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "About Twigley & Co",
-          "body": "Twigley & Co Chartered Accountants is a small suburban Auckland firm working with small and medium businesses.\n\nWe give personal, tailored service with timely accounting and business advice. We agree a timetable for your work with you, and we meet our deadlines.",
-          "list_title": "How we work",
-          "list": [
-            "Plain-language business and tax advice",
-            "Agreed work timetables",
-            "Deadlines met"
-          ],
+          "kicker": "Director",
+          "title": "Paul Twigley",
+          "body": "Paul was born in Taranaki, grew up mostly in Auckland, and followed their father into accounting. After part-time study at Carrington Polytechnic, Paul became a member of the NZ Institute of Chartered Accountants in 1991, and has been in public practice since the Certificate of Public Practice in 1997.\n\nClients range from people with a simple tax return to multi-million dollar companies. The work covers rentals, trusts, company formation, tax planning, management accounts, budgets and forecasts.\n\nFamily comes first. After that comes golf, as a life member of Akarana Golf Club. Paul has also played tennis and competed in athletics.",
           "image": "",
-          "image_alt": ""
+          "image_alt": "",
+          "list_title": "Before going into practice",
+          "list": [
+            "Broadlands Finance",
+            "Inland Revenue, 2 years, mostly audit",
+            "A mid-sized accounting firm, 5 years",
+            "Financial controller of a transport company, 2 years"
+          ]
         }
       },
       {
-        "id": "practice",
+        "id": "services",
         "type": "cards",
-        "variant": "list",
-        "bg": "soft",
+        "variant": "grid-2",
+        "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "Services",
         "props": {
+          "kicker": "What we do",
           "title": "Services",
-          "intro": "",
+          "intro": "A senior person looks after your work, and looks for savings.",
           "items": [
             {
               "icon": "chart",
               "image": "",
               "name": "Accounting",
-              "text": "Annual accounts for small and medium businesses.",
+              "text": "Management and year-end accounts, financial and cash flow statements, periodic accounts (monthly, quarterly, half-yearly or yearly), bookkeeping, payroll, asset registers, and reconciliation of ledgers, debtors and creditors.",
+              "price": ""
+            },
+            {
+              "icon": "scale",
+              "image": "",
+              "name": "Taxation",
+              "text": "Tax returns for individuals, companies and trusts. Tax advice and planning, IRD filing and payments, PAYE, GST, fringe benefits, property tax and international tax. We also answer IRD questions and help with IRD audits and pre-audit checks.",
               "price": ""
             },
             {
               "icon": "briefcase",
               "image": "",
-              "name": "Tax services",
-              "text": "Tax advice explained in plain language.",
+              "name": "Company administration",
+              "text": "Annual returns, the annual general meeting, share transfers and Companies Office filing, on time and without penalties. For one-person companies and larger organisations.",
               "price": ""
             },
             {
-              "icon": "star",
+              "icon": "shield",
               "image": "",
-              "name": "Business planning and advice",
-              "text": "Practical, timely advice for your business.",
+              "name": "Trust accounting",
+              "text": "Records, financial accounts and tax returns for your trust.",
               "price": ""
+            },
+            {
+              "icon": "arrow",
+              "image": "",
+              "name": "Business advice",
+              "text": "Business plans, cash flow forecasts, expansion, structure and transactions, acquisitions and mergers, information for banks, and help to read your financial statements.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "Accounting systems",
+              "text": "A review of your system. We are experts in Xero and BankLink.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "prices",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Prices",
+        "props": {
+          "kicker": "NZ$, plus GST",
+          "title": "Clear prices",
+          "intro": "As last published. You get a free quote before we start, and can pay a fixed yearly fee monthly.",
+          "items": [
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "GST return, two-monthly",
+              "text": "",
+              "price": "from $165"
             },
             {
               "icon": "calendar",
               "image": "",
-              "name": "Agreed timetables",
-              "text": "We agree a timetable for each job and meet the deadline.",
-              "price": ""
+              "name": "GST return, six-monthly",
+              "text": "",
+              "price": "from $260"
+            },
+            {
+              "icon": "chart",
+              "image": "",
+              "name": "Accounts and tax returns",
+              "text": "Per hour.",
+              "price": "from $165"
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Company formation",
+              "text": "With help on shareholding and structure.",
+              "price": "$250"
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Business advice, partner",
+              "text": "Per hour.",
+              "price": "$198"
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Business advice, staff",
+              "text": "Per hour.",
+              "price": "$165"
             }
-          ],
-          "kicker": "How we help"
+          ]
         }
       },
       {
-        "id": "questions",
-        "type": "faq",
-        "variant": "list",
+        "id": "testimonials",
+        "type": "testimonials",
+        "variant": "quote",
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "Questions",
+        "menu": "Clients",
         "props": {
-          "kicker": "Good to know",
-          "title": "Questions and answers",
+          "kicker": "In short",
+          "title": "What clients say, in short",
           "items": [
             {
-              "question": "Who do you work with?",
-              "answer": "Small and medium businesses in Auckland."
+              "quote": "We began as beginners in business 2 years ago. The small monthly package suits us, and Paul is patient and helpful.",
+              "name": "Lisa Eversden",
+              "detail": "Producer, The Rig Limited"
             },
             {
-              "question": "Will I understand your advice?",
-              "answer": "Yes. We explain tax and financial matters without jargon."
-            },
-            {
-              "question": "When will my work be done?",
-              "answer": "We agree a timetable with you before we start, and we keep to it."
+              "quote": "Clients for 18 years, personally and with 2 businesses. Responsive, sound and friendly.",
+              "name": "Deborah Andrews",
+              "detail": "Director, Professional and Paediatric Rehabilitation Services Ltd"
             }
           ]
+        }
+      },
+      {
+        "id": "identity-check",
+        "type": "faq",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "ID check",
+        "props": {
+          "kicker": "Anti-money laundering",
+          "title": "Why we ask for your ID",
+          "items": [
+            {
+              "question": "Why do accountants need this?",
+              "answer": "The Anti-Money Laundering and Countering Financing of Terrorism Act 2009 asks us to check who our clients are. It has applied to accountants since 1 October 2018, after banks (2013) and lawyers (June 2018)."
+            },
+            {
+              "question": "What do I bring?",
+              "answer": "Proof of your full name and date of birth: a passport, driver licence or birth certificate. Proof of your address: a recent bank statement or utility bill."
+            },
+            {
+              "question": "What about trusts and companies?",
+              "answer": "We need the trust deed and the ID of trustees or shareholders. For trusts, and some other clients, we also ask where the funds or wealth come from."
+            },
+            {
+              "question": "I am already a client. Does it apply to me?",
+              "answer": "Yes. It applies to new and existing clients, without exemptions, and we may ask for an update from time to time. Without it we probably cannot act for you."
+            },
+            {
+              "question": "Where can I read more?",
+              "answer": "On the website of the Department of Internal Affairs: www.dia.govt.nz"
+            }
+          ]
+        }
+      },
+      {
+        "id": "partners",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Our partners",
+          "icon": "check",
+          "items": [
+            "Xero",
+            "The Web Guys",
+            "Mike Whittaker Mortgages",
+            "TMNZ premium partner"
+          ]
+        }
+      },
+      {
+        "id": "first-talk",
+        "type": "cta",
+        "variant": "split",
+        "bg": "dark",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "The first consultation is free",
+          "text": "Call us, or tell us by email what you need.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
         }
       },
       {

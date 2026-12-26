@@ -4,6 +4,7 @@ namespace App\Console\Commands;
 
 use App\Services\Hub\HubException;
 use App\Services\Sites\Prepared\PreparedCustomerCatalog;
+use App\Services\Sites\Prepared\PreparedPictures;
 use App\Services\Sites\Prepared\PreparedWebsites;
 use Illuminate\Console\Command;
 use Illuminate\Support\Arr;
@@ -26,7 +27,7 @@ class PrepareCustomers extends Command
 
     protected $description = 'Create the account and draft website of the businesses Anysio prepared';
 
-    public function handle(PreparedCustomerCatalog $catalog, PreparedWebsites $websites): int
+    public function handle(PreparedCustomerCatalog $catalog, PreparedWebsites $websites, PreparedPictures $pictures): int
     {
         $keys = $this->argument('customer') ?: $catalog->keys();
         if ($this->option('refresh') && ! $this->option('check')
@@ -39,6 +40,9 @@ class PrepareCustomers extends Command
         foreach ($keys as $key) {
             try {
                 $customer = $catalog->find($key);
+                if ($missing = $pictures->missing($customer)) {
+                    $this->warn("{$customer->name}: ".count($missing).' picture(s) are not on this computer and are left out.');
+                }
                 if ($this->option('check')) {
                     $websites->page($customer);
                     $results[] = 'checked';

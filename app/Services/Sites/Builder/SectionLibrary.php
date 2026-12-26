@@ -67,7 +67,7 @@ final class SectionLibrary
                 'description' => 'Boxes for your services, rooms, menu or products.',
                 'icon' => 'box',
                 'menu' => 'Services',
-                'variants' => ['grid-3' => '3 per row', 'grid-2' => '2 per row', 'grid-4' => '4 per row', 'list' => 'List', 'photos' => 'Photo cards'],
+                'variants' => ['grid-3' => '3 per row', 'grid-2' => '2 per row', 'grid-4' => '4 per row', 'list' => 'List', 'photos' => 'Photo cards', 'people' => 'People'],
                 'bg' => 'soft',
                 'align' => 'left',
                 'fields' => [

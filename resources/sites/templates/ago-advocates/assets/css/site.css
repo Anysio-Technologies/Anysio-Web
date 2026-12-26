@@ -172,8 +172,8 @@ a { text-underline-offset: .18em; }
 
 @media (max-width: 52rem) {
   /* No JavaScript menu: on small screens the menu is its own swipeable row under the logo. */
-  .site-header__inner, .logo-center .site-header__inner, .menu-below .site-header__inner, .menu-below.logo-center .site-header__inner { grid-template-columns: 1fr auto; grid-template-areas: "brand cta" "nav nav"; }
-  .logo-right .site-header__inner, .menu-below.logo-right .site-header__inner { grid-template-columns: auto 1fr; grid-template-areas: "cta brand" "nav nav"; }
+  .site-header__inner, .logo-center .site-header__inner, .menu-below .site-header__inner, .menu-below.logo-center .site-header__inner { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "brand cta" "nav nav"; }
+  .logo-right .site-header__inner, .menu-below.logo-right .site-header__inner { grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "cta brand" "nav nav"; }
   .logo-right .brand { justify-self: end; }
   .logo-center .brand { flex-direction: row; text-align: left; }
   .site-header .site-nav { justify-self: stretch; margin-inline: -1.25rem; border-top: 1px solid var(--c-line); }
@@ -183,8 +183,10 @@ a { text-underline-offset: .18em; }
   .site-nav a { padding: .4rem .7rem; font-size: .95rem; }
   .brand__sub { display: none; }
   .brand { font-size: 1.02rem; }
-  .site-header__cta { padding-inline: .85rem; }
+  .brand__text { min-width: 0; overflow-wrap: break-word; }
+  .site-header__inner .btn.site-header__cta { padding-inline: .7rem; font-size: .8rem; letter-spacing: .02em; }
   .logo-size-l .brand__logo, .logo-size-xl .brand__logo { height: 3rem; max-width: 10rem; }
+  body:not(.brand-none) .brand__logo { max-width: 6.5rem; } /* leaves room for the name beside it */
 }
 
 /* ---------- Header looks ---------- */
@@ -292,7 +294,7 @@ a { text-underline-offset: .18em; }
 .about__body .checklist { margin-top: 1.5rem; }
 .about__aside { padding: 1.6rem; border-radius: var(--radius); background: var(--c-surface); border: var(--card-border); }
 .about__aside h3 { margin-bottom: .8rem; }
-.about__image img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); }
+.about__image img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 30%; border-radius: var(--radius); }
 .checklist { list-style: none; padding: 0; margin: 0; display: grid; gap: .6rem; }
 .checklist li { display: flex; gap: .6rem; align-items: flex-start; text-align: left; }
 .checklist .icon { color: var(--c-primary); margin-top: .2rem; }
@@ -302,7 +304,7 @@ a { text-underline-offset: .18em; }
 .cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); }
 @media (min-width: 60rem) {
   .cards--grid-2 { grid-template-columns: repeat(2, 1fr); }
-  .cards--grid-3, .cards--photos { grid-template-columns: repeat(3, 1fr); }
+  .cards--grid-3, .cards--photos, .cards--people { grid-template-columns: repeat(3, 1fr); }
   .cards--grid-4 { grid-template-columns: repeat(4, 1fr); }
 }
 .card { display: flex; flex-direction: column; gap: .6rem; padding: 1.6rem; background: var(--c-bg); border: var(--card-border); border-radius: var(--radius); box-shadow: var(--card-shadow); overflow: hidden; }
@@ -319,10 +321,12 @@ a { text-underline-offset: .18em; }
 .cards--list .card__image { width: 7rem; margin: 0; flex: none; border-radius: calc(var(--radius) * .6); aspect-ratio: 1; }
 .cards--list .card__body { display: grid; gap: .3rem; }
 @media (min-width: 48rem) { .cards--list .card__body { grid-template-columns: 1fr 2fr auto; align-items: baseline; gap: 1.5rem; width: 100%; } }
-.cards--photos .card { padding: 0; }
-.cards--photos .card__body { padding: 1.2rem 1.4rem 1.5rem; display: grid; gap: .4rem; }
-.cards--photos .card__image { width: 100%; margin: 0; }
-.cards--photos .card__icon { margin: 1.4rem 1.4rem 0; }
+:is(.cards--photos, .cards--people) .card { padding: 0; }
+:is(.cards--photos, .cards--people) .card__body { padding: 1.2rem 1.4rem 1.5rem; display: grid; gap: .4rem; }
+:is(.cards--photos, .cards--people) .card__image { width: 100%; margin: 0; }
+/* Portraits: a taller frame that keeps the head, which is near the top. */
+.cards--people .card__image { aspect-ratio: 4 / 5; object-position: 50% 15%; }
+:is(.cards--photos, .cards--people) .card__icon { margin: 1.4rem 1.4rem 0; }
 
 /* ---------- Gallery and pictures ---------- */
 .gallery { list-style: none; margin: 0; padding: 0; display: grid; gap: .75rem; grid-template-columns: repeat(2, 1fr); }
@@ -490,7 +494,7 @@ a { text-underline-offset: .18em; }
 .anysio-tab__card { position: absolute; left: calc(100% + .5rem); top: 50%; transform: translateY(-50%); width: min(16rem, calc(100vw - 7.5rem)); padding: 1rem; background: #eef2ff; border: 1px solid #c7d2fe; border-radius: 12px; box-shadow: 0 12px 32px rgb(15 23 42 / .22); }
 .anysio-tab__card p { margin: 0; }
 .anysio-tab__card .anysio-tab__title { margin-block: .25rem .75rem; font-weight: 700; line-height: 1.35; }
-@media (max-width: 48rem) { .anysio-tab { --handle: 1rem; } }
+@media (max-width: 48rem) { .anysio-tab { --handle: 1rem; } .anysio-tab__handle img { width: 2.5rem; height: 2.5rem; padding: .2rem; } } /* small, so it covers little text */
 
 /* Footer */
 .site-footer { background: #0f1419; color: #cfd6de; padding-block: 3rem 6rem; font-size: .95rem; }

@@ -14,20 +14,20 @@
       "accent": null
     },
     "settings": {
-      "tagline": "Family-run homestay in Ubud, Bali",
+      "tagline": "Family homestay in Ubud, Bali",
       "logo": "",
       "phones": [
-        {
-          "label": "Phone",
-          "display": "+62 361 976391",
-          "e164": "+62361976391",
-          "whatsapp": false
-        },
         {
           "label": "WhatsApp",
           "display": "+62 812 3663 9445",
           "e164": "+6281236639445",
           "whatsapp": true
+        },
+        {
+          "label": "Phone",
+          "display": "+62 361 976391",
+          "e164": "+62361976391",
+          "whatsapp": false
         }
       ],
       "emails": [
@@ -37,15 +37,15 @@
       "locations": [
         {
           "name": "Address",
-          "address": "Jalan Hanoman, Anila Lane, Padang Tegal, Ubud 80571, Bali"
+          "address": "Hanoman Street, Anila Lane, Padang Tegal, Ubud 80571, Bali, Indonesia"
         }
       ],
       "hours": [],
       "facebook": "",
       "instagram": "",
       "float_button": "whatsapp",
-      "seo_title": "Ubud Ku Guest House | Family-run homestay in Ubud, Bali",
-      "seo_description": "Four rooms in our family compound, on a quiet lane off Jalan Hanoman, a short walk from Ubud's restaurants, shops and sights."
+      "seo_title": "Ubud Ku Guest House | Family homestay in Ubud, Bali",
+      "seo_description": "Four modern rooms in a Balinese family compound off Jalan Hanoman, Ubud. Terrace, free homemade breakfast, and the Monkey Forest on foot."
     },
     "sections": [
       {
@@ -57,191 +57,194 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Family-run homestay in Ubud, Bali",
-          "title": "A quiet family homestay in the heart of Ubud",
-          "text": "Four rooms in our family compound, on a quiet lane off Jalan Hanoman, a short walk from Ubud's restaurants, shops and sights.",
+          "eyebrow": "Family homestay in Ubud, Bali",
+          "title": "Your own room in a Balinese family home",
+          "text": "Four modern rooms in a family compound, on a quiet lane off Jalan Hanoman. Breakfast on your terrace every morning.",
           "image": "asset:img/hero.svg",
-          "image_alt": "",
+          "image_alt": "A bedroom seen from the terrace",
+          "primary": {
+            "label": "Chat on WhatsApp",
+            "to": "whatsapp"
+          },
+          "secondary": {
+            "label": "See the rooms",
+            "to": "#rooms"
+          },
           "facts": [
             {
+              "icon": "bed",
+              "text": "4 rooms"
+            },
+            {
               "icon": "coffee",
-              "text": "Homemade breakfast"
+              "text": "Free breakfast"
             },
             {
               "icon": "pin",
               "text": "Off Jalan Hanoman"
+            },
+            {
+              "icon": "heart",
+              "text": "Hosted by a family"
             }
-          ],
-          "primary": {
-            "label": "WhatsApp us",
-            "to": "whatsapp"
-          },
-          "secondary": {
-            "label": "Rooms and services",
-            "to": "#stay"
-          }
-        }
-      },
-      {
-        "id": "stay",
-        "type": "cards",
-        "variant": "grid-2",
-        "bg": "plain",
-        "align": "center",
-        "hidden": false,
-        "menu": "Your stay",
-        "props": {
-          "title": "Your room and our services",
-          "intro": "",
-          "items": [
-            {
-              "icon": "bed",
-              "image": "",
-              "name": "Four new rooms",
-              "text": "Two upstairs and two on the main level, each with a queen bed and its own terrace.",
-              "price": ""
-            },
-            {
-              "icon": "droplet",
-              "image": "",
-              "name": "Rain shower",
-              "text": "With an electric water heater.",
-              "price": ""
-            },
-            {
-              "icon": "coffee",
-              "image": "",
-              "name": "Breakfast on your terrace",
-              "text": "Homemade and free: fresh fruit, omelette, jaffle or eggs and toast.",
-              "price": ""
-            },
-            {
-              "icon": "shield",
-              "image": "",
-              "name": "In your room",
-              "text": "Safety box, ceiling fan, coffee and tea.",
-              "price": ""
-            },
-            {
-              "icon": "car",
-              "image": "",
-              "name": "Transport",
-              "text": "Airport and island transport, for an extra charge.",
-              "price": ""
-            },
-            {
-              "icon": "map",
-              "image": "",
-              "name": "Bikes and cars",
-              "text": "Rent one here to explore Ubud and beyond.",
-              "price": ""
-            }
-          ],
-          "kicker": "Stay with us"
-        }
-      },
-      {
-        "id": "rates",
-        "type": "cards",
-        "variant": "list",
-        "bg": "soft",
-        "align": "center",
-        "hidden": false,
-        "menu": "Rates",
-        "props": {
-          "kicker": "Prices",
-          "title": "Rates",
-          "intro": "Per room, per night, with breakfast.",
-          "items": [
-            {
-              "icon": "sun",
-              "image": "",
-              "name": "Normal season",
-              "text": "",
-              "price": "Rp 400.000"
-            },
-            {
-              "icon": "star",
-              "image": "",
-              "name": "High season",
-              "text": "",
-              "price": "Rp 450.000"
-            }
-          ]
-        }
-      },
-      {
-        "id": "nearby",
-        "type": "text",
-        "variant": "narrow",
-        "bg": "plain",
-        "align": "left",
-        "hidden": false,
-        "menu": "Nearby",
-        "props": {
-          "kicker": "On foot",
-          "title": "What's around us",
-          "body": "• KAFE, Yoga Barn, ARMA Museum and Coco market: a few minutes\n• Sacred Monkey Forest Sanctuary: about 10 minutes\n• Ubud Market and Ubud Palace: about 15 minutes"
-        }
-      },
-      {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "inline",
-        "bg": "soft",
-        "align": "center",
-        "hidden": false,
-        "menu": "",
-        "props": {
-          "title": "",
-          "icon": "check",
-          "items": [
-            "Homemade breakfast on the terrace",
-            "Bike and car rental",
-            "Airport transport"
           ]
         }
       },
       {
         "id": "about",
         "type": "about",
-        "variant": "aside",
-        "bg": "soft",
+        "variant": "text",
+        "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "Stay with a Balinese family",
-          "body": "Ubud Ku is a family-run homestay with four new rooms in our family compound. You have your own private room, and you can be as involved in family life as you like.\n\nWe're on a quiet lane off Jalan Hanoman, a short walk from restaurants, shops and Ubud's main sights.",
-          "list_title": "House rules",
-          "list": [
-            "Non-smoking rooms",
-            "Smoking welcome on the terrace",
-            "Refill your bottle with purified water"
-          ],
+          "kicker": "Welcome",
+          "title": "Meet the family, or keep to yourself",
+          "body": "Ubud Ku is a homestay inside our family compound. We like to share Balinese traditions and culture with guests from all over the world. You have your own private room, so you choose how much time you spend with us.\n\nQuestions about Ubud? Someone in the family is happy to help.",
           "image": "",
-          "image_alt": ""
+          "image_alt": "The garden and lawn",
+          "list_title": "",
+          "list": []
         }
       },
       {
-        "id": "call-to-action",
+        "id": "rooms",
+        "type": "about",
+        "variant": "aside",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Rooms",
+        "props": {
+          "kicker": "Stay with us",
+          "title": "Four new rooms",
+          "body": "Two rooms are upstairs and two are on the main level. They are modern and simple, with many windows.\n\nNormal season: Rp 400,000 per room. High season: Rp 450,000 per room. These are the last prices on our website, so please ask us for your dates.\n\nRooms are non-smoking. You can smoke on the terrace or in the outdoor serving area.",
+          "image": "",
+          "image_alt": "A room with a desk",
+          "list_title": "In every room",
+          "list": [
+            "Queen bed with a good mattress",
+            "Adjustable ceiling fan",
+            "Rain shower with hot water",
+            "Safety box",
+            "Table",
+            "Coffee and tea",
+            "Your own terrace with table and chairs",
+            "Purified water to refill your bottle"
+          ]
+        }
+      },
+      {
+        "id": "breakfast",
+        "type": "about",
+        "variant": "text",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Breakfast",
+        "props": {
+          "kicker": "Free every morning",
+          "title": "Homemade breakfast on your terrace",
+          "body": "Fresh fruit with an omelette, a jaffle, or eggs and toast. We make it at home and serve it at your table.",
+          "image": "",
+          "image_alt": "A breakfast tray",
+          "list_title": "",
+          "list": []
+        }
+      },
+      {
+        "id": "around",
+        "type": "cards",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Around us",
+        "props": {
+          "kicker": "On foot",
+          "title": "What is close by",
+          "intro": "Jalan Hanoman is full of restaurants and shops.",
+          "items": [
+            {
+              "icon": "coffee",
+              "image": "",
+              "name": "A few minutes",
+              "text": "KAFE, Yoga Barn, ARMA Museum and Coco market.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "10 minutes",
+              "text": "The Sacred Monkey Forest.",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "15 minutes",
+              "text": "Ubud Market and Ubud Palace.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "transport",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Getting around",
+          "title": "Transport",
+          "intro": "",
+          "items": [
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Airport and Bali transfers",
+              "text": "From the airport or anywhere in Bali, at an extra charge.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "Bike and car rental",
+              "text": "Ask us, at an extra charge.",
+              "price": ""
+            },
+            {
+              "icon": "arrow",
+              "image": "",
+              "name": "Rides in Ubud",
+              "text": "We can take you around Ubud by motorbike.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "book",
         "type": "cta",
         "variant": "boxed",
-        "bg": "soft",
+        "bg": "primary",
         "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Ready to book?",
-          "text": "Contact us with your dates to check availability and book.",
+          "title": "Tell us your dates",
+          "text": "We answer on WhatsApp and by email.",
           "primary": {
-            "label": "WhatsApp us",
+            "label": "Chat on WhatsApp",
             "to": "whatsapp"
           },
           "secondary": {
-            "label": "Call us",
-            "to": "call"
+            "label": "Email us",
+            "to": "email"
           }
         }
       },
@@ -254,11 +257,11 @@
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Bookings",
-          "title": "Book your room",
+          "kicker": "Contact",
+          "title": "Find us on Anila Lane",
           "intro": "",
-          "note": "",
-          "show_hours": true
+          "note": "We are on a quiet back lane, off Jalan Hanoman.",
+          "show_hours": false
         }
       }
     ]

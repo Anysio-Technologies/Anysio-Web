@@ -14,24 +14,25 @@
       "accent": null
     },
     "settings": {
-      "tagline": "Beachfront cottages on Negril's Seven Mile Beach",
+      "tagline": "Family-run beach cottages in Negril, Jamaica",
       "logo": "",
       "phones": [
         {
           "label": "Jamaica",
-          "display": "+1 876 957 3419",
+          "display": "+1 876-957-3419",
           "e164": "+18769573419",
           "whatsapp": false
         },
         {
-          "label": "USA",
-          "display": "+1 718 515 3399",
+          "label": "United States",
+          "display": "+1 718-515-3399",
           "e164": "+17185153399",
           "whatsapp": false
         }
       ],
       "emails": [
-        "ansellsthatchwalk@cs.com"
+        "Ansell4643@cs.com",
+        "Ansellsthatchwalk@cs.com"
       ],
       "locations": [
         {
@@ -43,8 +44,8 @@
       "facebook": "",
       "instagram": "",
       "float_button": "call",
-      "seo_title": "Ansell's Thatchwalk Cottages | Negril, Jamaica",
-      "seo_description": "A quiet, relaxed guest house on Negril's Seven Mile Beach, with a lawn of tropical fruit trees and flowers, and shops, restaurants and water sports within..."
+      "seo_title": "Ansell's Thatchwalk Cottages | Negril beach, Jamaica",
+      "seo_description": "Family-run cottages on the seven-mile beach in Negril. Eleven rooms with private bathroom, sea views and garden, from US$65 a night."
     },
     "sections": [
       {
@@ -56,188 +57,233 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Beachfront cottages on Negril's Seven Mile Beach",
-          "title": "Family-run cottages, steps from the sea",
-          "text": "A quiet, relaxed guest house on Negril's Seven Mile Beach, with a lawn of tropical fruit trees and flowers, and shops, restaurants and water sports within walking distance.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
-            {
-              "icon": "bed",
-              "text": "Eleven rooms"
-            },
-            {
-              "icon": "wave",
-              "text": "On Seven Mile Beach"
-            }
-          ],
+          "eyebrow": "Family-run cottages on Negril beach, Jamaica",
+          "title": "A Jamaican family yard on the beach",
+          "text": "Eleven simple rooms a few steps from the sea, on the seven-mile beach. Quiet, relaxed and unhurried.",
+          "image": "picture:033.jpg|asset:img/hero.svg",
+          "image_alt": "Two loungers on the sand with the cottages behind",
           "primary": {
-            "label": "Call us",
-            "to": "call"
+            "label": "Ask for a room",
+            "to": "email"
           },
           "secondary": {
-            "label": "Rooms and services",
-            "to": "#stay"
-          }
-        }
-      },
-      {
-        "id": "about",
-        "type": "about",
-        "variant": "aside",
-        "bg": "plain",
-        "align": "left",
-        "hidden": false,
-        "menu": "About",
-        "props": {
-          "kicker": "About us",
-          "title": "Welcome to Ansell's Thatchwalk",
-          "body": "Ansell's Thatchwalk Cottages is a family-run guest house on Negril's Seven Mile Beach. Our cottages are a few steps from the clear sea, set on a lawn with tropical fruit trees and flowers.\n\nIt's a short walk to Negril's shopping centre and the Norman Manley Sea Park, with snorkelling and scuba diving nearby.",
-          "list_title": "Rooms",
-          "list": [
-            "Eleven rooms, each with private bathroom and shower",
-            "Some with kitchenettes",
-            "Ceiling fans; some rooms with air conditioning and cable TV"
-          ],
-          "image": "",
-          "image_alt": ""
-        }
-      },
-      {
-        "id": "stay",
-        "type": "cards",
-        "variant": "grid-3",
-        "bg": "soft",
-        "align": "left",
-        "hidden": false,
-        "menu": "Your stay",
-        "props": {
-          "title": "Your stay",
-          "intro": "",
-          "items": [
+            "label": "See the rooms",
+            "to": "#rooms"
+          },
+          "facts": [
             {
-              "icon": "home",
-              "image": "",
-              "name": "Sea view rooms",
-              "text": "Six rooms with a sea view verandah, four of them with a kitchenette.",
-              "price": ""
+              "icon": "wave",
+              "text": "Steps from the sea"
             },
             {
-              "icon": "leaf",
-              "image": "",
-              "name": "Garden rooms",
-              "text": "Two quieter rooms in a secluded part of the grounds.",
-              "price": ""
+              "icon": "bed",
+              "text": "11 rooms"
             },
             {
               "icon": "users",
-              "image": "",
-              "name": "Studios",
-              "text": "Three studios for up to three guests, with kitchenette, cable TV and air conditioning.",
-              "price": ""
-            },
-            {
-              "icon": "leaf",
-              "image": "",
-              "name": "Tropical garden",
-              "text": "A lawn with tropical fruit trees and flowers, steps from the sea.",
-              "price": ""
-            },
-            {
-              "icon": "fish",
-              "image": "",
-              "name": "Snorkelling and diving",
-              "text": "Water sports and restaurants close by.",
-              "price": ""
-            },
-            {
-              "icon": "map",
-              "image": "",
-              "name": "Easy walking",
-              "text": "A short walk to the shopping centre and Norman Manley Sea Park.",
-              "price": ""
-            }
-          ],
-          "kicker": "Stay with us"
-        }
-      },
-      {
-        "id": "rates",
-        "type": "cards",
-        "variant": "list",
-        "bg": "plain",
-        "align": "left",
-        "hidden": false,
-        "menu": "Rates",
-        "props": {
-          "kicker": "Prices",
-          "title": "Rooms and rates",
-          "intro": "US dollars a night. Winter is 15 December to 14 April, summer is 15 April to 14 December. Every room has a private bathroom.",
-          "items": [
-            {
-              "icon": "bed",
-              "image": "",
-              "name": "Room 1, sea view",
-              "text": "Two twin beds, small fridge, fan",
-              "price": "Winter $85 · Summer $80"
-            },
-            {
-              "icon": "bed",
-              "image": "",
-              "name": "Room 2, sea view",
-              "text": "Double bed, kitchenette, air conditioning",
-              "price": "Winter $110 · Summer $95"
-            },
-            {
-              "icon": "bed",
-              "image": "",
-              "name": "Room 3, sea view",
-              "text": "Double bed, small fridge, fan",
-              "price": "Winter $80 · Summer $75"
-            },
-            {
-              "icon": "bed",
-              "image": "",
-              "name": "Room 4, sea view",
-              "text": "Two twin beds, kitchenette, fan",
-              "price": "Winter $90 · Summer $80"
-            },
-            {
-              "icon": "bed",
-              "image": "",
-              "name": "Room 5, sea view",
-              "text": "Two twin beds, kitchenette, cable TV, air conditioning",
-              "price": "Winter $110 · Summer $95"
-            },
-            {
-              "icon": "bed",
-              "image": "",
-              "name": "Room 6, sea view",
-              "text": "Double bed, kitchenette, cable TV, air conditioning",
-              "price": "Winter $110 · Summer $95"
-            },
-            {
-              "icon": "leaf",
-              "image": "",
-              "name": "Rooms 7 and 8, secluded",
-              "text": "Twin or double bed, small fridge, fan",
-              "price": "Winter $70 · Summer $65"
-            },
-            {
-              "icon": "users",
-              "image": "",
-              "name": "Studios 9, 10 and 11",
-              "text": "Kitchenette, cable TV, air conditioning. Third guest $10 a night",
-              "price": "Winter $110 · Summer $100"
+              "text": "Family operated"
             }
           ]
         }
       },
       {
-        "id": "highlights",
+        "id": "about",
+        "type": "about",
+        "variant": "image-right",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "Welcome",
+          "title": "No rush here",
+          "body": "Ansell's Thatchwalk Cottages is a family business on Norman Manley Boulevard. The cottages stand on a lawn with tropical fruit trees and flowers, a few steps from the water.\n\nThe Negril shopping centre and the Norman Manley Sea Park are a short walk away. Restaurants, snorkelling and scuba diving are nearby.\n\nEvery room has a private bathroom with a shower, and a ceiling fan. Some have a kitchenette, air-con, a fridge and cable TV.",
+          "image": "picture:001.jpg",
+          "image_alt": "The beach under the trees",
+          "list_title": "",
+          "list": []
+        }
+      },
+      {
+        "id": "rooms",
+        "type": "cards",
+        "variant": "photos",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Rooms",
+        "props": {
+          "kicker": "Sea view, with a verandah",
+          "title": "Rooms 1 to 6",
+          "intro": "US$ per night for up to 2 people: winter (15 December to 14 April), then summer (15 April to 14 December). Private bathroom, hot and cold water.",
+          "items": [
+            {
+              "icon": "",
+              "image": "picture:006.jpg",
+              "name": "Room 1",
+              "text": "2 twin beds, small fridge and fan.",
+              "price": "$85 winter, $80 summer"
+            },
+            {
+              "icon": "",
+              "image": "picture:007.jpg",
+              "name": "Room 2",
+              "text": "Double bed, kitchenette with stove, small fridge, pots and utensils, fan and air-con.",
+              "price": "$110 winter, $95 summer"
+            },
+            {
+              "icon": "",
+              "image": "picture:010.jpg",
+              "name": "Room 3",
+              "text": "Double bed, small fridge and fan.",
+              "price": "$80 winter, $75 summer"
+            },
+            {
+              "icon": "",
+              "image": "picture:012.jpg",
+              "name": "Room 4",
+              "text": "2 twin beds, kitchenette with stove, small fridge, pots and utensils, and fan.",
+              "price": "$90 winter, $80 summer"
+            },
+            {
+              "icon": "",
+              "image": "picture:015.jpg",
+              "name": "Room 5",
+              "text": "2 twin beds, kitchenette with stove, small fridge, pots and utensils, cable TV and air-con.",
+              "price": "$110 winter, $95 summer"
+            },
+            {
+              "icon": "",
+              "image": "picture:017.jpg",
+              "name": "Room 6",
+              "text": "Double bed, kitchenette with stove, small fridge, pots and utensils, cable TV and air-con.",
+              "price": "$110 winter, $95 summer"
+            }
+          ]
+        }
+      },
+      {
+        "id": "garden-rooms",
+        "type": "cards",
+        "variant": "photos",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "In the garden",
+          "title": "Rooms 7 to 11",
+          "intro": "The same seasons. Rooms 7 and 8 are in a secluded corner, for up to 2 people. The studios take up to 3.",
+          "items": [
+            {
+              "icon": "",
+              "image": "picture:018.jpg",
+              "name": "Room 7",
+              "text": "2 twin beds, small fridge and fan.",
+              "price": "$70 winter, $65 summer"
+            },
+            {
+              "icon": "",
+              "image": "picture:022.jpg",
+              "name": "Room 8",
+              "text": "Double bed, small fridge and fan.",
+              "price": "$70 winter, $65 summer"
+            },
+            {
+              "icon": "",
+              "image": "picture:024.jpg",
+              "name": "Studios 9, 10 and 11",
+              "text": "Kitchenette, private bathroom with shower, cable TV and air-con. A third person pays $10 more per night.",
+              "price": "$110 winter, $100 summer"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gallery",
+        "type": "gallery",
+        "variant": "feature",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Photos",
+        "props": {
+          "kicker": "",
+          "title": "The beach and the cottages",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:002.jpg",
+              "caption": "Beach and sea"
+            },
+            {
+              "image": "picture:003.jpg",
+              "caption": "Loungers on the sand"
+            },
+            {
+              "image": "picture:029.jpg",
+              "caption": "The beach between the trees"
+            },
+            {
+              "image": "picture:031.jpg",
+              "caption": "A shady spot"
+            },
+            {
+              "image": "picture:034.jpg",
+              "caption": "The studios in the garden"
+            },
+            {
+              "image": "picture:005.jpg",
+              "caption": "Sea view from Room 1"
+            },
+            {
+              "image": "picture:004.jpg",
+              "caption": "Cottage with sea view"
+            },
+            {
+              "image": "picture:009.jpg",
+              "caption": "Room 3 outside"
+            },
+            {
+              "image": "picture:014.jpg",
+              "caption": "Rooms 5 and 6"
+            },
+            {
+              "image": "picture:023.jpg",
+              "caption": "The studios"
+            },
+            {
+              "image": "picture:025.jpg",
+              "caption": "Studio kitchenette"
+            },
+            {
+              "image": "picture:028.jpg",
+              "caption": "Studio dining table"
+            },
+            {
+              "image": "picture:008.jpg",
+              "caption": "Room 2 kitchenette"
+            },
+            {
+              "image": "picture:016.jpg",
+              "caption": "Room 5"
+            },
+            {
+              "image": "picture:013.jpg",
+              "caption": "Room 4 kitchenette"
+            },
+            {
+              "image": "picture:020.jpg",
+              "caption": "Room 7 bathroom"
+            }
+          ]
+        }
+      },
+      {
+        "id": "nearby",
         "type": "highlights",
         "variant": "big",
-        "bg": "accent",
+        "bg": "primary",
         "align": "center",
         "hidden": false,
         "menu": "",
@@ -245,30 +291,30 @@
           "title": "",
           "icon": "check",
           "items": [
-            "Steps from the sea",
-            "Family run",
-            "Walk to shops and restaurants"
+            "Seven-mile beach",
+            "Shops on foot",
+            "Snorkelling and scuba"
           ]
         }
       },
       {
-        "id": "call-to-action",
+        "id": "book",
         "type": "cta",
         "variant": "band",
-        "bg": "dark",
+        "bg": "accent",
         "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Ready to book?",
-          "text": "Contact us with your dates to check availability and book.",
+          "title": "Tell us your dates",
+          "text": "We will tell you which rooms are free.",
           "primary": {
-            "label": "Call us",
-            "to": "call"
-          },
-          "secondary": {
             "label": "Email us",
             "to": "email"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
           }
         }
       },
@@ -281,11 +327,11 @@
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Bookings",
-          "title": "Book your cottage",
-          "intro": "",
-          "note": "",
-          "show_hours": true
+          "kicker": "Contact",
+          "title": "Reservations and questions",
+          "intro": "Send us your name, dates, and how many people are coming.",
+          "note": "Prices are as last published on our website. Please confirm them when you book.",
+          "show_hours": false
         }
       }
     ]

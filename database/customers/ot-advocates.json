@@ -11,16 +11,30 @@
       "header": "center",
       "corners": "round",
       "primary": null,
-      "accent": null
+      "accent": null,
+      "brand_text": "none",
+      "logo_size": "l"
     },
     "settings": {
       "tagline": "Law firm in Nairobi, Kenya",
-      "logo": "",
+      "logo": "picture:022.jpg",
       "phones": [
         {
           "label": "Office",
-          "display": "020 202 0210",
+          "display": "+254 20 202 0210",
           "e164": "+254202020210",
+          "whatsapp": false
+        },
+        {
+          "label": "Rutto Tarus",
+          "display": "+254 768 468 731",
+          "e164": "+254768468731",
+          "whatsapp": false
+        },
+        {
+          "label": "Victor Onyango",
+          "display": "+254 735 134 586",
+          "e164": "+254735134586",
           "whatsapp": false
         }
       ],
@@ -30,10 +44,15 @@
       "locations": [
         {
           "name": "Office",
-          "address": "Suite 4.1, 4th Floor, Block E, KMA Centre, junction of Mara and Chyulu Roads, Upper Hill, Nairobi"
+          "address": "Suite 4.1, 4th Floor, Block E, KMA Centre, junction of Mara and Chyulu Roads, Upper Hill, Nairobi, Kenya"
         }
       ],
-      "hours": [],
+      "hours": [
+        {
+          "days": "Monday to Friday",
+          "time": "9:00 am to 5:30 pm"
+        }
+      ],
       "facebook": "https://www.facebook.com/OT-Law-173162079926027",
       "instagram": "",
       "float_button": "call",
@@ -44,35 +63,26 @@
       {
         "id": "top-banner",
         "type": "hero",
-        "variant": "banner",
+        "variant": "split",
         "bg": "dark",
-        "align": "left",
+        "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Law firm in Nairobi, Kenya",
-          "title": "Effective and dependable legal advice",
-          "text": "We solve complex legal challenges for startups, established businesses, not-for-profits, government bodies and international clients, through teamwork, agility and innovation.",
+          "eyebrow": "Law firm in Upper Hill, Nairobi",
+          "title": "Local work, global thinking",
+          "text": "Onyango & Tarus advise start-ups, companies, banks, non-profits and government bodies, in Kenya and abroad.",
           "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
-            {
-              "icon": "pin",
-              "text": "KMA Centre, Upper Hill"
-            },
-            {
-              "icon": "briefcase",
-              "text": "Local and international clients"
-            }
-          ],
+          "image_alt": "Nairobi at night",
           "primary": {
-            "label": "Book a consultation",
-            "to": "#contact"
-          },
-          "secondary": {
             "label": "Call us",
             "to": "call"
-          }
+          },
+          "secondary": {
+            "label": "Practice areas",
+            "to": "#practice-areas"
+          },
+          "facts": []
         }
       },
       {
@@ -84,146 +94,183 @@
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "About OT Advocates",
-          "body": "OT Advocates is a Nairobi law firm. Our clients include startups, established businesses, not-for-profits, government bodies, and Kenyan and international organisations.\n\nWe take on complex legal challenges and solve them through teamwork, agility and innovation.",
-          "list_title": "Who we advise",
-          "list": [
-            "Startups",
-            "Established businesses",
-            "Not-for-profits",
-            "Government bodies",
-            "International clients"
-          ],
+          "kicker": "Who we are",
+          "title": "One firm behind you",
+          "body": "OT Advocates is a law firm for Kenyan and foreign clients. Our clients come from Kenya, Canada, South Africa, France, Russia, the USA, the UAE, the UK, the Netherlands and Zimbabwe.",
           "image": "",
-          "image_alt": ""
+          "image_alt": "",
+          "list_title": "What we believe in",
+          "list": [
+            "Teamwork",
+            "People",
+            "Local work with global thinking",
+            "A one-firm mindset",
+            "The success of our clients"
+          ]
         }
       },
       {
-        "id": "practice",
+        "id": "people",
         "type": "cards",
-        "variant": "grid-2",
+        "variant": "people",
         "bg": "soft",
         "align": "left",
         "hidden": false,
-        "menu": "Practice areas",
+        "menu": "People",
         "props": {
+          "kicker": "Our partners",
+          "title": "Who you will work with",
+          "intro": "",
+          "items": [
+            {
+              "icon": "",
+              "image": "picture:016.jpg",
+              "name": "Victor Onyango, founding partner",
+              "text": "LL.B, University of Nairobi. Diploma, Kenya School of Law. Admitted in 2008. Mergers and acquisitions, securities, investment schemes, trusts, public private partnerships, energy and conveyancing. Prefers arbitration to court, and plays chess.\nvonyango@otadvocates.co.ke\n+254 735 134 586",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:073.jpg",
+              "name": "Rutto Tarus, partner",
+              "text": "LL.B, Moi University. Certified Public Secretary, and member of the Law Society of Kenya and the secretaries' institute. Commercial law, IP, entertainment, aviation, banking, conveyancing and governance audits, with an interest in fintech and blockchain.\netarus@otadvocates.co.ke\n+254 768 468 731",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "practice-areas",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Practice",
+        "props": {
+          "kicker": "What we do",
           "title": "Practice areas",
           "intro": "",
           "items": [
             {
-              "icon": "home",
-              "image": "",
-              "name": "Conveyancing, real estate and construction",
-              "text": "Buying and selling property, due diligence and closings.",
-              "price": ""
-            },
-            {
-              "icon": "scale",
-              "image": "",
-              "name": "Islamic finance",
-              "text": "Shari'ah-compliant structuring and documentation.",
-              "price": ""
-            },
-            {
-              "icon": "star",
-              "image": "",
-              "name": "Intellectual property",
-              "text": "Protecting inventions, designs and creative works.",
-              "price": ""
-            },
-            {
               "icon": "briefcase",
               "image": "",
               "name": "Commercial and corporate",
-              "text": "Advice and support on transactions.",
-              "price": ""
-            },
-            {
-              "icon": "music",
-              "image": "",
-              "name": "Media, arts and entertainment",
-              "text": "Helping creators make, protect and distribute their work.",
+              "text": "Mergers and acquisitions, finance, private equity, funds, joint ventures, licences and due diligence.",
               "price": ""
             },
             {
               "icon": "chart",
               "image": "",
               "name": "Banking and securities",
-              "text": "Banking and finance matters.",
+              "text": "Charges, debentures, guarantees, loans and compliance.",
+              "price": ""
+            },
+            {
+              "icon": "scale",
+              "image": "",
+              "name": "Islamic finance",
+              "text": "Shariah-compliant products such as Ijarah, Murabaha, Tawarruq, Sukuk and Takaful, with links to scholars. We advised on the first Shariah logbook financing and the first Takaful premium financing in Kenya.",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Property and construction",
+              "text": "Sales, leases, gated communities, change of use, building approvals, environment licences and construction contracts.",
               "price": ""
             },
             {
               "icon": "map",
               "image": "",
               "name": "Immigration",
-              "text": "",
+              "text": "Work permits, special, dependant, student and visitor passes, alien ID, residency and citizenship.",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Intellectual property",
+              "text": "Copyright (KECOBO), trademarks, designs, patents (KIPI), counterfeits and .ke domains.",
+              "price": ""
+            },
+            {
+              "icon": "music",
+              "image": "",
+              "name": "Media, arts and entertainment",
+              "text": "Film licences, contracts, defamation, image rights and events.",
               "price": ""
             },
             {
               "icon": "users",
               "image": "",
               "name": "Family and succession",
-              "text": "",
+              "text": "Adoption, divorce, probate, wills, powers of attorney and trusts.",
               "price": ""
             },
             {
-              "icon": "briefcase",
+              "icon": "truck",
               "image": "",
-              "name": "Employment and labour relations",
-              "text": "",
+              "name": "Aviation",
+              "text": "Purchase, lease, finance and registration of aircraft, licensing and service contracts.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "practice-areas-2",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "More practice areas",
+          "intro": "",
+          "items": [
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Governance and company secretarial",
+              "text": "Governance audits, filings and meetings for listed firms, state bodies, insurers and fund managers.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Employment",
+              "text": "Contracts, HR manuals, policies, discipline, redundancy, unions, court, training and share plans.",
               "price": ""
             },
             {
               "icon": "flame",
               "image": "",
-              "name": "Energy, mining and extractive industries",
-              "text": "",
+              "name": "Energy",
+              "text": "Geothermal, coal, solar and wind. Finance, power purchase, EPC and O&M contracts.",
               "price": ""
             },
             {
-              "icon": "book",
+              "icon": "gear",
               "image": "",
-              "name": "Corporate governance audits and company secretarial",
-              "text": "",
+              "name": "Mining",
+              "text": "Licences, leases, environment, community and concession agreements.",
               "price": ""
             },
             {
               "icon": "heart",
               "image": "",
-              "name": "Not-for-profits and public private partnerships",
-              "text": "",
-              "price": ""
-            }
-          ],
-          "kicker": "How we help"
-        }
-      },
-      {
-        "id": "people",
-        "type": "cards",
-        "variant": "grid-2",
-        "bg": "plain",
-        "align": "left",
-        "hidden": false,
-        "menu": "People",
-        "props": {
-          "kicker": "People",
-          "intro": "",
-          "title": "Our partners",
-          "items": [
-            {
-              "icon": "users",
-              "image": "",
-              "name": "Rutto Tarus",
-              "text": "Partner. LLB, Moi University.",
+              "name": "Non-profits",
+              "text": "NGOs, companies limited by guarantee, societies, trusts, cooperatives and SACCOs.",
               "price": ""
             },
             {
-              "icon": "users",
+              "icon": "map",
               "image": "",
-              "name": "Victor Onyango",
-              "text": "Partner. LLB, University of Nairobi.",
+              "name": "Public private partnerships",
+              "text": "Feasibility, due diligence and project agreements.",
               "price": ""
             }
           ]
@@ -231,72 +278,215 @@
       },
       {
         "id": "how-we-work",
-        "type": "text",
-        "variant": "wide",
-        "bg": "soft",
-        "align": "left",
-        "hidden": false,
-        "menu": "How we work",
-        "props": {
-          "kicker": "Three steps",
-          "title": "What happens when you instruct us",
-          "body": "1. First meeting\nWe listen, define the problem together and talk about fees.\n\n2. Engagement\nYou get an engagement letter or proposal. We start once you accept it. A deposit may apply.\n\n3. Progress\nWe keep you updated, ask for your feedback and deal with new issues as they come up."
-        }
-      },
-      {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "boxes",
-        "bg": "soft",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "primary",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "",
-          "icon": "check",
+          "kicker": "Step by step",
+          "title": "How we work",
+          "intro": "",
           "items": [
-            "Teamwork",
-            "Agility",
-            "Innovation"
+            {
+              "icon": "users",
+              "image": "",
+              "name": "1. We meet",
+              "text": "You tell us the problem. We talk about your options and the fees.",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "2. We agree",
+              "text": "You get an engagement letter or proposal with the scope, times and fees. We start after you sign, with a deposit if costs must be paid.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "3. We report",
+              "text": "Follow-up meetings, results and your feedback.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "experience",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Experience",
+        "props": {
+          "kicker": "Without client names",
+          "title": "Some of our work",
+          "intro": "",
+          "items": [
+            {
+              "icon": "chart",
+              "image": "",
+              "name": "Finance and investment",
+              "text": "Lender set-ups for Polish and Latvian groups\nA stake of over KES 1 billion in an asset manager\nA USD 2 million private equity deal in meat packing\nAudit of a financial group\nProperty and equity funds",
+              "price": ""
+            },
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "Energy and mining",
+              "text": "A 1,000 MW coal project (USD 500 million)\nA 140 MW geothermal project\nAn LPG plant\nA soda ash producer",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Property",
+              "text": "A convention centre as public private partnership on 83 acres\nA gated community of 470 units\nPurchase of a school (with loan), an island and a business park",
+              "price": ""
+            },
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Companies, aviation and arts",
+              "text": "A stake in a beverage company\nTake-over of supermarket branches\nCompetition approvals\nFreighter leases: Boeing 737-400 and 747-400, Fokker F27\nFilm law reform, and an arts collective",
+              "price": ""
+            }
           ]
         }
       },
       {
         "id": "questions",
         "type": "faq",
-        "variant": "list",
+        "variant": "two-column",
         "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "Questions",
         "props": {
-          "kicker": "Good to know",
+          "kicker": "Before we start",
           "title": "Questions and answers",
           "items": [
             {
-              "question": "How can I meet you?",
-              "answer": "Usually at our office in Upper Hill. We also meet by phone or video."
+              "question": "Do I need a lawyer?",
+              "answer": "We advise you never to take legal action without a professional."
             },
             {
-              "question": "How can I pay?",
-              "answer": "By cheque, bank transfer, cash or mobile money (M-Pesa and Airtel Money). Fee notes are due within 14 days."
+              "question": "What should I ask at the first meeting?",
+              "answer": "Ask about fees, strategy, the process, the documents we need, possible outcomes and how we stay in touch."
+            },
+            {
+              "question": "Do we meet at your office?",
+              "answer": "Usually. A phone or video call, email or another place is possible too."
+            },
+            {
+              "question": "How do I pay?",
+              "answer": "By cheque, bank transfer (SWIFT, RTGS or EFT), cash, M-Pesa or Airtel Money."
+            },
+            {
+              "question": "When do I pay?",
+              "answer": "You get a deposit note first and the final fee note at the end. It is due within 14 days."
             }
           ]
         }
       },
       {
+        "id": "guides",
+        "type": "faq",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Guides",
+        "props": {
+          "kicker": "From our blog",
+          "title": "Legal guides, in short",
+          "items": [
+            {
+              "question": "What do I check before buying land?",
+              "answer": "Take 11 steps: the use and zoning, a valuation, meet the seller, ask the neighbours, visit, a survey, a title search, check the papers, the rates and rent, a written agreement, and a fence. Never pay a deposit of more than 10%."
+            },
+            {
+              "question": "How do I buy a used car safely?",
+              "answer": "Bring a mechanic. Search NTSA, collateral, KEBS mileage and duty records. Pay by banker's cheque and meet in a public place. Transfer fees are about KES 1,000 to 6,000. Never pay a commitment fee."
+            },
+            {
+              "question": "How do I buy a small business?",
+              "answer": "Decide between the assets and the shares. The purchase has five stages, with due diligence, a closing list and a Gazette notice."
+            },
+            {
+              "question": "Which 12 documents does a start-up need?",
+              "answer": "Term sheet, share subscription, investment, shareholders and founders agreements, IP assignment, NDA, share options, convertible note, employment contracts, supplier or agent contracts, and customer terms with a privacy policy."
+            },
+            {
+              "question": "How do I protect a mobile app?",
+              "answer": "With a patent, copyright, a design, and a trademark (10 years, renewable)."
+            },
+            {
+              "question": "How is redundancy done lawfully?",
+              "answer": "Under section 40 of the Employment Act: consult staff, give 30 days' notice to the union or employee and the labour officer, select fairly, pay out leave, give one month's notice or pay, and severance of at least 15 days for each year."
+            },
+            {
+              "question": "What do I need to film in Kenya?",
+              "answer": "A licence from the Film Classification Board, with synopsis, scenes and script. Foreign crews work through a local agent and add crew and equipment lists, passports, budget, schedule and permits. Drones need KCAA approval."
+            },
+            {
+              "question": "May families of US embassy staff work in Kenya?",
+              "answer": "Yes, under the agreement of 2 August 2021. They may take any job without having an offer first, with up to 50 permits on each side and a review after 5 years. Apply through Foreign Affairs, then Immigration."
+            }
+          ]
+        }
+      },
+      {
+        "id": "guide-note",
+        "type": "text",
+        "variant": "narrow",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Please note",
+          "body": "This is general information from 2018 to 2021, not legal advice, and the law may have changed. Talk to us about your own case."
+        }
+      },
+      {
+        "id": "small-claims",
+        "type": "cta",
+        "variant": "split",
+        "bg": "dark",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Small Claims Court templates",
+          "text": "Free Word files for a statement of claim and a response.",
+          "primary": {
+            "label": "Statement of claim",
+            "to": "https://www.otadvocates.co.ke/wp-content/uploads/2022/02/Small-Claims-Court_Statement_Of_Claim.docx"
+          },
+          "secondary": {
+            "label": "Response",
+            "to": "https://www.otadvocates.co.ke/wp-content/uploads/2022/02/Small-Claims-Court_Response_To_Statement_Of_Claim.docx"
+          }
+        }
+      },
+      {
         "id": "contact",
         "type": "contact",
-        "variant": "split",
+        "variant": "centered",
         "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
           "kicker": "Contact",
-          "title": "Speak to an advocate",
-          "intro": "",
-          "note": "",
+          "title": "Tell us about your case",
+          "intro": "We are at the junction of Mara and Chyulu Roads.",
+          "note": "Closed at weekends and on Kenyan public holidays. Outside office hours, please leave a message or send an email.",
           "show_hours": true
         }
       }

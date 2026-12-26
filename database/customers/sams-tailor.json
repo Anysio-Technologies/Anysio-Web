@@ -15,23 +15,34 @@
     },
     "settings": {
       "tagline": "Bespoke tailor in Tsim Sha Tsui since 1957",
-      "logo": "",
+      "logo": "picture:030.jpg",
       "phones": [
         {
-          "label": "WhatsApp",
+          "label": "Phone, WhatsApp and SMS",
           "display": "+852 9883 5727",
           "e164": "+85298835727",
           "whatsapp": true
         }
       ],
-      "emails": [],
+      "emails": [
+        "web@samstailor.com"
+      ],
       "locations": [
         {
           "name": "Shop",
-          "address": "Burlington Arcade, Tsim Sha Tsui, Kowloon, Hong Kong"
+          "address": "Shop K, G/F, Burlington Arcade, 90-94C Nathan Road, Tsim Sha Tsui, Kowloon, Hong Kong"
         }
       ],
-      "hours": [],
+      "hours": [
+        {
+          "days": "Monday to Saturday",
+          "time": "12:00 noon to 6:00 pm"
+        },
+        {
+          "days": "Sunday",
+          "time": "By appointment"
+        }
+      ],
       "facebook": "https://www.facebook.com/samstailor",
       "instagram": "https://www.instagram.com/samstailorhongkong",
       "float_button": "whatsapp",
@@ -49,154 +60,527 @@
         "menu": "",
         "props": {
           "eyebrow": "Bespoke tailor in Tsim Sha Tsui since 1957",
-          "title": "Legendary tailoring",
-          "text": "One of Hong Kong's longest-standing bespoke tailors, in the same place since 1957 and now in its third generation.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
-            {
-              "icon": "award",
-              "text": "Since 1957"
-            },
-            {
-              "icon": "pin",
-              "text": "Burlington Arcade, TST"
-            }
-          ],
+          "title": "A suit made for you alone",
+          "text": "Three generations of the Melwani family at the same address in Hong Kong.",
+          "image": "picture:077.jpg|asset:img/hero.svg",
+          "image_alt": "The family in the shop",
           "primary": {
-            "label": "Visit the shop",
-            "to": "#contact"
-          },
-          "secondary": {
             "label": "WhatsApp us",
             "to": "whatsapp"
-          }
-        }
-      },
-      {
-        "id": "garments",
-        "type": "cards",
-        "variant": "grid-3",
-        "bg": "plain",
-        "align": "left",
-        "hidden": false,
-        "menu": "What we make",
-        "props": {
-          "title": "What we make",
-          "intro": "",
-          "items": [
+          },
+          "secondary": {
+            "label": "How it works",
+            "to": "#fittings"
+          },
+          "facts": [
             {
               "icon": "scissors",
-              "image": "",
-              "name": "Custom suits",
-              "text": "Single or double-breasted, in a classic or modern cut.",
-              "price": ""
+              "text": "Over 20,000 bolts of cloth"
             },
             {
-              "icon": "scissors",
-              "image": "",
-              "name": "Made-to-measure shirts",
-              "text": "In the fabrics you choose.",
-              "price": ""
+              "icon": "users",
+              "text": "More than 50 workers"
             },
             {
-              "icon": "star",
-              "image": "",
-              "name": "Evening wear",
-              "text": "For your special occasions.",
-              "price": ""
-            },
-            {
-              "icon": "heart",
-              "image": "",
-              "name": "Wedding attire",
-              "text": "For the big day.",
-              "price": ""
-            },
-            {
-              "icon": "gear",
-              "image": "",
-              "name": "Performance stretch",
-              "text": "Suits in performance-stretch fabric.",
-              "price": ""
-            },
-            {
-              "icon": "award",
-              "image": "",
-              "name": "Accessories",
-              "text": "Pocket squares, ties and cufflinks.",
-              "price": ""
+              "icon": "truck",
+              "text": "We ship worldwide"
             }
-          ],
-          "kicker": "Tailoring"
-        }
-      },
-      {
-        "id": "how-it-works",
-        "type": "text",
-        "variant": "wide",
-        "bg": "soft",
-        "align": "left",
-        "hidden": false,
-        "menu": "How it works",
-        "props": {
-          "kicker": "Bespoke, step by step",
-          "title": "How your suit is made",
-          "body": "1. Consultation\nIn private, to talk about the cut, the occasion and the fabric.\n\n2. Measurements\nWe take a full set of measurements.\n\n3. Fittings\nSeveral fittings, until it sits exactly right."
-        }
-      },
-      {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "inline",
-        "bg": "soft",
-        "align": "center",
-        "hidden": false,
-        "menu": "",
-        "props": {
-          "title": "",
-          "icon": "check",
-          "items": [
-            "Since 1957",
-            "Third-generation family business",
-            "Fabrics from Italy, Japan and the UK"
           ]
         }
       },
       {
         "id": "about",
         "type": "about",
-        "variant": "aside",
+        "variant": "image-right",
         "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "Three generations of tailoring",
-          "body": "Sam's Tailor has worked from the same place in Burlington Arcade since opening in 1957, passed down through three generations.\n\nWe're known for fine service, fine fabrics and discretion. Naomi Campbell, Alan Shearer, Sigourney Weaver and Imagine Dragons are among the people who have visited us.",
-          "list_title": "Our fabrics",
-          "list": [
-            "Italy",
-            "Japan",
-            "United Kingdom"
-          ],
+          "kicker": "The house",
+          "title": "One address since October 1957",
+          "body": "Naraindas \"Sam\" Melwani came from India in 1952 and worked for an uncle. In October 1957 Sam opened this shop and made uniforms for the British soldiers of Whitfield Barracks. The nickname of the founder is still our name.\n\nWe make suits, shirts, evening and wedding wear, women's wear, ties, pocket squares and cufflinks. We are private and discreet, and keep your pattern on file for life. We even have our own craft beer, Sam's Ale.",
+          "image": "picture:019.jpg",
+          "image_alt": "The neon sign in the shop",
+          "list_title": "",
+          "list": []
+        }
+      },
+      {
+        "id": "family",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Family",
+        "props": {
+          "kicker": "Who you meet",
+          "title": "Three generations, one team",
+          "intro": "",
+          "items": [
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Manu Melwani",
+              "text": "Front of house. Trained in Savile Row and came back in 1975. Received the MBE at Windsor Castle in 2022, from Prince William.",
+              "price": ""
+            },
+            {
+              "icon": "scissors",
+              "image": "",
+              "name": "Sham Melwani",
+              "text": "Master cutter.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Roshan Melwani",
+              "text": "Third generation. Does the fittings, and shows the shop on social media since the pandemic.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Rian",
+              "text": "Roshan's child, who is learning the trade.",
+              "price": ""
+            },
+            {
+              "icon": "scissors",
+              "image": "",
+              "name": "Simon and Ming",
+              "text": "Simon is a master cutter. Ming has been here for over 50 years.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Sam Melwani",
+              "text": "Our founder, 1957. Died in 2016.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "fittings",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Services",
+        "props": {
+          "kicker": "How it works",
+          "title": "Four ways to your suit",
+          "intro": "",
+          "items": [
+            {
+              "icon": "scissors",
+              "image": "",
+              "name": "In the shop",
+              "text": "Ready in 2 to 3 weeks, with 2 fittings. The first takes 45 to 60 minutes, the second 15 to 20. You can order from one jacket or one pair of trousers. We can also copy a suit you own, within limits.",
+              "price": ""
+            },
+            {
+              "icon": "phone",
+              "image": "",
+              "name": "Virtual fitting",
+              "text": "By WhatsApp. Send us your measurements and a short video, and choose your cloth on camera.",
+              "price": ""
+            },
+            {
+              "icon": "clock",
+              "image": "",
+              "name": "24-hour suit",
+              "text": "For a surcharge. We advise against it for a wedding, a first suit or an unusual build.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Wedding suit",
+              "text": "Start 3 to 4 months before the day. The last fitting is 2 to 3 weeks before.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "one-day",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "A suit in 24 hours",
+          "title": "How the 24 hours go",
+          "intro": "With 32 measurements.",
+          "items": [
+            {
+              "icon": "clock",
+              "image": "",
+              "name": "10:00",
+              "text": "You arrive.",
+              "price": ""
+            },
+            {
+              "icon": "scissors",
+              "image": "",
+              "name": "11:00",
+              "text": "You choose the cloth.",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "12:00",
+              "text": "We cut the pattern.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "15:00",
+              "text": "First fitting.",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "09:00, next day",
+              "text": "Final fitting.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "16:00, next day",
+              "text": "Your suit is ready.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "measure",
+        "type": "cta",
+        "variant": "split",
+        "bg": "dark",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Measure yourself at home",
+          "text": "Our online tool takes you there in 17 steps, on any phone and without a login. 18 measurements for men, 12 for women.",
+          "primary": {
+            "label": "Start measuring",
+            "to": "https://samstailor.com/fitting/"
+          },
+          "secondary": {
+            "label": "",
+            "to": ""
+          }
+        }
+      },
+      {
+        "id": "cloth",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Cloth",
+        "props": {
+          "kicker": "What it is made of",
+          "title": "Canvassed, not glued",
+          "body": "Bespoke means that you get a pattern of your own. We line our suits with cupro and finish them with buttons of horn or pearl.\n\nFor hot weather, choose high-twist wool or linen with half a lining.\n\nFor 2026 we see dark navy, brown, patterns, three-piece suits and a less slim cut.",
           "image": "",
-          "image_alt": ""
+          "image_alt": "",
+          "list_title": "Our cloth makers",
+          "list": [
+            "Vitale Barberis Canonico",
+            "Loro Piana",
+            "Holland & Sherry",
+            "Zegna",
+            "Piacenza",
+            "Drago and Reda",
+            "Scabal"
+          ]
+        }
+      },
+      {
+        "id": "shop-photos",
+        "type": "gallery",
+        "variant": "feature",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Photos",
+        "props": {
+          "kicker": "",
+          "title": "In the shop",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:054.jpg",
+              "caption": "Our measurement books"
+            },
+            {
+              "image": "picture:018.jpg",
+              "caption": "Our sign in the street"
+            },
+            {
+              "image": "picture:022.jpg",
+              "caption": "Suits, ready to go"
+            },
+            {
+              "image": "picture:075.jpg",
+              "caption": "Our label"
+            }
+          ]
+        }
+      },
+      {
+        "id": "films",
+        "type": "cards",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Films",
+        "props": {
+          "kicker": "On screen",
+          "title": "Films about us",
+          "intro": "Media enquiries: web@samstailor.com. We answer within 48 hours and do not pay for coverage.",
+          "items": [
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Travel Man",
+              "text": "Channel 4, 4:41 minutes",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "24 Hour Suit",
+              "text": "Highsnobiety, 6:00 minutes",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Tailored for Success",
+              "text": "TVB Pearl, 6 January 2023, 25:00 minutes",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Legendary Tailor Shop",
+              "text": "CNA, 3:53 minutes",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "HK04",
+              "text": "22:46 minutes",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Profoundly Pointless",
+              "text": "29:09 minutes",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "All About Money",
+              "text": "24:50 minutes",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Third Generation",
+              "text": "5:51 minutes",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "A Fitting, Observed",
+              "text": "8:01 minutes",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "The famous suit maker",
+              "text": "2:15 minutes",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "hall-of-fame",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": true,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Hall of fame",
+          "intro": "Please ask these people, or their agents, before showing this section.",
+          "items": [
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Film and TV",
+              "text": "Olivia Newton-John, Jon Hamm, Stephen Fry, Richard E. Grant, Roger Moore, Sigourney Weaver, Daniel Wu, Barry Humphries, Bertram van Munster, Erik Kaiser, Maria Ivakova, Shristi Shrestha, Ami James, the children of Slumdog Millionaire, Tom Segura and Russell Crowe.",
+              "price": ""
+            },
+            {
+              "icon": "music",
+              "image": "",
+              "name": "Music",
+              "text": "Coldplay, Red Hot Chili Peppers, Beach Boys, Tears for Fears, Rod Stewart, Craig David, Bruno Mars, Joe Bonamassa, Imagine Dragons and David Bowie.",
+              "price": ""
+            },
+            {
+              "icon": "scale",
+              "image": "",
+              "name": "Politics and royalty",
+              "text": "George H.W. Bush, George W. Bush, Jeb Bush, Bill Clinton, Boris Johnson, Cherie Blair, John Howard and King Charles.",
+              "price": ""
+            },
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "Sport",
+              "text": "Lawrence Dallaglio, Martina Navratilova, Stephen Hendry, Alan Shearer, Rio Ferdinand, Shola Ameobi, Jonah Lomu and David Beckham.",
+              "price": ""
+            },
+            {
+              "icon": "scissors",
+              "image": "",
+              "name": "Fashion and press",
+              "text": "Naomi Campbell, Kate Moss, A.A. Gill and Jemima Sissons.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "prices",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": true,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Prices to check",
+          "intro": "The old website gives different prices. Confirm before showing this section.",
+          "items": [
+            {
+              "icon": "scissors",
+              "image": "",
+              "name": "Two-piece suit",
+              "text": "Also given as HK$3,500 and HK$4,200.",
+              "price": "from US$540"
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Italian cloth",
+              "text": "HK$4,000 to 6,000 on some pages, HK$10,000 to 20,000 on others. Also given as £1,000 to 2,000.",
+              "price": ""
+            },
+            {
+              "icon": "scissors",
+              "image": "",
+              "name": "Waistcoat",
+              "text": "",
+              "price": "HK$1,500 to 3,000 extra"
+            },
+            {
+              "icon": "phone",
+              "image": "",
+              "name": "Virtual fitting",
+              "text": "With cloth, lining and delivery.",
+              "price": "about £1,000"
+            }
+          ]
+        }
+      },
+      {
+        "id": "questions",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Questions",
+        "props": {
+          "kicker": "Before you come",
+          "title": "Questions and answers",
+          "items": [
+            {
+              "question": "Do I need an appointment?",
+              "answer": "Please book ahead. On Sunday we open by appointment only."
+            },
+            {
+              "question": "How do I get there from the airport?",
+              "answer": "Take the Airport Express to Kowloon (24 minutes), then a taxi for about 10 minutes. That is about HK$120 in all. A taxi all the way is HK$300 to 400 and takes 35 to 50 minutes."
+            },
+            {
+              "question": "How do I find the shop?",
+              "answer": "In Burlington Arcade on Nathan Road. Look for two yellow signs outside and our neon sign inside."
+            },
+            {
+              "question": "Do you speak English?",
+              "answer": "Yes."
+            },
+            {
+              "question": "Do I tip?",
+              "answer": "No, we do not expect it."
+            },
+            {
+              "question": "Will you film me?",
+              "answer": "Only if you agree."
+            },
+            {
+              "question": "Do you know famous people?",
+              "answer": "Guests from film, music, sport and politics come here. We are private and discreet with everyone."
+            }
+          ]
         }
       },
       {
         "id": "contact",
         "type": "contact",
-        "variant": "centered",
-        "bg": "plain",
-        "align": "center",
+        "variant": "split",
+        "bg": "soft",
+        "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Visit the shop",
-          "title": "Book a fitting",
-          "intro": "",
+          "kicker": "Contact",
+          "title": "Book your fitting",
+          "intro": "Send us a WhatsApp message or an SMS.",
           "note": "",
           "show_hours": true
         }

@@ -14,37 +14,56 @@
       "accent": null
     },
     "settings": {
-      "tagline": "Small hotel in Cebu City, Philippines",
+      "tagline": "Homey hotel in central Cebu City",
       "logo": "",
-      "phones": [],
+      "phones": [
+        {
+          "label": "Phone",
+          "display": "+63 32 236 3806",
+          "e164": "+63322363806",
+          "whatsapp": false
+        },
+        {
+          "label": "Phone",
+          "display": "+63 32 412 3503",
+          "e164": "+63324123503",
+          "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "+63 925 577 7222",
+          "e164": "+639255777222",
+          "whatsapp": false
+        }
+      ],
       "emails": [
         "palazzo_pensionne@hotmail.com"
       ],
       "locations": [
         {
           "name": "Address",
-          "address": "49 Sepulveda Street, Cebu City, Philippines"
+          "address": "48 General Echavez Street, Brgy. Zapatera, Cebu City 6000, Philippines"
         }
       ],
       "hours": [
+        {
+          "days": "Front desk",
+          "time": "24 hours"
+        },
         {
           "days": "Check-in",
           "time": "From 2:00 pm"
         },
         {
           "days": "Check-out",
-          "time": "By 12:00 noon"
-        },
-        {
-          "days": "Reception",
-          "time": "24 hours"
+          "time": "Until 12 noon"
         }
       ],
-      "facebook": "https://www.facebook.com/pages/Palazzo-Pensionne/168685010970",
+      "facebook": "https://www.facebook.com/palazzopensionnecebu",
       "instagram": "",
       "float_button": "none",
-      "seo_title": "Palazzo Pensionne | Small hotel in Cebu City, Philippines",
-      "seo_description": "A small pension in a safe, quiet residential area, close to Downtown, Uptown and Midtown Cebu, and away from the worst of the traffic."
+      "seo_title": "Palazzo Pensionne | Homey hotel in Cebu City",
+      "seo_description": "Affordable hotel on General Echavez Street, Cebu City. Breakfast, fibre Wi-Fi, parking and a 24-hour front desk. Best rate when you book direct."
     },
     "sections": [
       {
@@ -56,46 +75,54 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Small hotel in Cebu City, Philippines",
-          "title": "Your homey residence in Cebu",
-          "text": "A small pension in a safe, quiet residential area, close to Downtown, Uptown and Midtown Cebu, and away from the worst of the traffic.",
+          "eyebrow": "Homey hotel in central Cebu City",
+          "title": "Personal service, at a rate you can afford",
+          "text": "Simple, warm rooms in a safe and quiet residential area, close to downtown, midtown and uptown Cebu.",
           "image": "asset:img/hero.svg",
           "image_alt": "",
-          "facts": [
-            {
-              "icon": "wifi",
-              "text": "Fiber Wi-Fi throughout"
-            },
-            {
-              "icon": "star",
-              "text": "Best rate when you book direct"
-            }
-          ],
           "primary": {
-            "label": "Email us",
-            "to": "email"
+            "label": "Book direct",
+            "to": "#contact"
           },
           "secondary": {
-            "label": "Rooms and services",
-            "to": "#stay"
-          }
+            "label": "See the rooms",
+            "to": "#rooms"
+          },
+          "facts": [
+            {
+              "icon": "bed",
+              "text": "5 room types"
+            },
+            {
+              "icon": "coffee",
+              "text": "Breakfast included"
+            },
+            {
+              "icon": "wifi",
+              "text": "Free fibre Wi-Fi"
+            },
+            {
+              "icon": "clock",
+              "text": "24-hour front desk"
+            }
+          ]
         }
       },
       {
-        "id": "highlights",
+        "id": "why-us",
         "type": "highlights",
         "variant": "inline",
         "bg": "soft",
-        "align": "center",
+        "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
           "title": "",
           "icon": "check",
           "items": [
-            "Fiber Wi-Fi in the whole hotel",
-            "Best Rate Guarantee",
-            "Central, quiet location"
+            "Best rate guarantee when you book direct",
+            "VAT and service charge included",
+            "Cash, GCash, PayPal and credit cards"
           ]
         }
       },
@@ -108,138 +135,265 @@
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "Quiet, central and comfortable",
-          "body": "Palazzo Pensionne is a small pension with 24 rooms on Sepulveda Street, in a residential part of Cebu City. You're close to Downtown, Uptown and Midtown, with less traffic than the commercial districts.\n\nOur rooms are simple and warm, with earthy tones and soft lighting. Book with us directly for our Best Rate Guarantee.",
-          "list_title": "Why book direct",
-          "list": [
-            "Best Rate Guarantee on direct bookings",
-            "Fiber Wi-Fi in every room",
-            "Central but quiet location"
-          ],
+          "kicker": "Your home in Cebu",
+          "title": "Central, but away from the crowds",
+          "body": "Palazzo Pensionne is on General Echavez Street, between downtown and uptown, in an upmarket residential area away from the crowded commercial streets. Jeepneys and taxis stop outside.\n\nOur rooms are simple with urban touches, in earthy colours and warm light.\n\nThe hotel is owned and managed by J. A. Atillo Realty & Development Corporation.",
           "image": "",
-          "image_alt": ""
+          "image_alt": "",
+          "list_title": "How far is it?",
+          "list": [
+            "Downtown historic sites: 15 minutes on foot",
+            "Mango Avenue nightlife: 15 minutes on foot",
+            "Ayala business centre: 15 minutes on foot",
+            "South Bus Terminal and seaport: 10 minutes by car"
+          ]
         }
       },
       {
-        "id": "stay",
+        "id": "rooms",
         "type": "cards",
         "variant": "grid-3",
         "bg": "soft",
         "align": "left",
         "hidden": false,
-        "menu": "Your stay",
+        "menu": "Rooms",
         "props": {
-          "title": "Rooms and comforts",
-          "intro": "",
+          "kicker": "Stay with us",
+          "title": "Rooms and rates",
+          "intro": "Philippine pesos per night, with a plated breakfast of your choice. As last published on our website. Please confirm today's price when you book. Ask us about discounts when you reserve.",
           "items": [
             {
               "icon": "bed",
               "image": "",
-              "name": "Suites",
-              "text": "Spacious suites with simple urban touches.",
-              "price": ""
+              "name": "Standard / Studio",
+              "text": "2 single beds or 1 double. Air-con, hot and cold shower, cable TV, Wi-Fi, telephone and desk.",
+              "price": "₱1,400 for 1 or 2"
             },
             {
               "icon": "bed",
               "image": "",
-              "name": "Cozy rooms",
-              "text": "Earthy tones and warm lighting, with air conditioning and a private bathroom.",
-              "price": ""
+              "name": "Superior",
+              "text": "2 single beds. Air-con, hot and cold shower, 32-inch TV, Wi-Fi and telephone.",
+              "price": "₱1,600 for 1 or 2"
             },
             {
-              "icon": "wifi",
+              "icon": "bed",
               "image": "",
-              "name": "Fiber Wi-Fi",
-              "text": "Free, in every room and all over the hotel.",
-              "price": ""
+              "name": "Deluxe",
+              "text": "1 single and 1 double bed. The same comforts, plus a coffee table.",
+              "price": "₱1,700 for 1 or 2, ₱2,000 for 3"
             },
             {
-              "icon": "droplet",
+              "icon": "star",
               "image": "",
-              "name": "Hot and cold showers",
-              "text": "In every room.",
-              "price": ""
+              "name": "Executive",
+              "text": "1 single and 1 queen bed. Air-con, hot and cold shower, TV with Netflix, Wi-Fi and telephone.",
+              "price": "₱1,900 for 1 or 2, ₱2,200 for 3"
             },
             {
-              "icon": "car",
+              "icon": "users",
               "image": "",
-              "name": "Free parking",
-              "text": "For guests who drive.",
-              "price": ""
-            },
-            {
-              "icon": "clock",
-              "image": "",
-              "name": "24-hour reception",
-              "text": "Someone is here whenever you arrive.",
-              "price": ""
-            }
-          ],
-          "kicker": "Stay with us"
-        }
-      },
-      {
-        "id": "questions",
-        "type": "faq",
-        "variant": "list",
-        "bg": "plain",
-        "align": "left",
-        "hidden": false,
-        "menu": "Questions",
-        "props": {
-          "kicker": "Good to know",
-          "title": "Questions and answers",
-          "items": [
-            {
-              "question": "What time is check-in and check-out?",
-              "answer": "Check-in is from 2:00 pm and check-out is by 12:00 noon."
-            },
-            {
-              "question": "I arrive very early. What can I do?",
-              "answer": "Reserve from the night before to go straight to your room, or leave your bags with us until check-in."
-            },
-            {
-              "question": "How do I get the best rate?",
-              "answer": "Email us or message us on Facebook. We guarantee our best rate when you book directly."
+              "name": "Family",
+              "text": "2 double beds, coffee table, 32-inch TV, Wi-Fi and telephone.",
+              "price": "₱2,500 for 4"
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
-        "type": "cta",
-        "variant": "split",
-        "bg": "accent",
+        "id": "amenities",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "",
+        "menu": "Amenities",
         "props": {
-          "title": "Ready to book?",
-          "text": "Book directly with us for the best rate and a personal reply.",
-          "primary": {
-            "label": "Email us",
-            "to": "email"
-          },
-          "secondary": {
-            "label": "",
-            "to": ""
-          }
+          "kicker": "For every guest",
+          "title": "In the hotel",
+          "intro": "",
+          "items": [
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Air-con throughout",
+              "text": "And hot and cold showers.",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Safe stay",
+              "text": "24-hour security and a safety deposit box.",
+              "price": ""
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Ample parking",
+              "text": "And we can call a taxi for you.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Room service",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "Laundry",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "clock",
+              "image": "",
+              "name": "Wake-up call",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "phone",
+              "image": "",
+              "name": "Telephone",
+              "text": "In each room.",
+              "price": ""
+            },
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "Standby generator",
+              "text": "",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "cafe",
+        "type": "about",
+        "variant": "text",
+        "bg": "accent",
+        "align": "center",
+        "hidden": false,
+        "menu": "Cafe",
+        "props": {
+          "kicker": "Cafe Juliana",
+          "title": "Breakfast, lunch and dinner downstairs",
+          "body": "Our own cafe serves breakfast, lunch, dinner and drinks, with internet and cable TV.",
+          "image": "",
+          "image_alt": "",
+          "list_title": "",
+          "list": []
+        }
+      },
+      {
+        "id": "nearby",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Nearby",
+        "props": {
+          "kicker": "Explore",
+          "title": "What is around us",
+          "intro": "",
+          "items": [
+            {
+              "icon": "award",
+              "image": "",
+              "name": "Churches and history",
+              "text": "Cebu Cathedral, Sto. Niño Church, Magellan's Cross, Fort San Pedro and Colon Street.",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Old Cebu",
+              "text": "Parian Fire Station, the Cebu Heritage Monument, the Yap-San Diego Ancestral House, Casa Gorordo and Sugbo Museum.",
+              "price": ""
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "Markets and malls",
+              "text": "Taboan Market and Ayala Center.",
+              "price": ""
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Around the city",
+              "text": "Fuente Osmeña, the Provincial Capitol and Cebu Business Park.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "policies",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Policies",
+        "props": {
+          "kicker": "Before you book",
+          "title": "Good to know",
+          "items": [
+            {
+              "question": "How do I book?",
+              "answer": "Call, email or message us on Facebook. Tell us your name, dates, number of nights, room type, arrival time and flight number. We reply within 48 hours."
+            },
+            {
+              "question": "Do I pay a deposit?",
+              "answer": "Yes, 1 night secures your booking."
+            },
+            {
+              "question": "When is check-in and check-out?",
+              "answer": "Check-in is at 2 pm and check-out at 12 noon."
+            },
+            {
+              "question": "Can I check in early?",
+              "answer": "Yes, from 7 am to noon, if a room is free."
+            },
+            {
+              "question": "I arrive between midnight and 6 am. What do I do?",
+              "answer": "Please reserve the day before."
+            },
+            {
+              "question": "Can I check out late?",
+              "answer": "Yes, for 50% of the published rate."
+            },
+            {
+              "question": "Can I cancel?",
+              "answer": "Please cancel at least 72 hours before you arrive."
+            },
+            {
+              "question": "How can I pay?",
+              "answer": "Cash, GCash, PayPal and all major credit cards. Rates include VAT and service charge."
+            }
+          ]
         }
       },
       {
         "id": "contact",
         "type": "contact",
         "variant": "cards",
-        "bg": "plain",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Bookings",
-          "title": "Book direct",
-          "intro": "Email us for rates and availability.",
-          "note": "",
+          "kicker": "Contact",
+          "title": "Book direct for the best rate",
+          "intro": "Call, email or chat with us on Facebook.",
+          "note": "Between downtown and uptown. Jeepneys and taxis stop outside.",
           "show_hours": true
         }
       }

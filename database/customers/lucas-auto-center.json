@@ -15,17 +15,17 @@
     },
     "settings": {
       "tagline": "Auto repair, car wash and gas in Lakewood, Ohio",
-      "logo": "",
+      "logo": "picture:015.jpg",
       "phones": [
         {
-          "label": "Service",
-          "display": "(216) 521-3017",
+          "label": "Phone",
+          "display": "+1 216-521-3017",
           "e164": "+12165213017",
           "whatsapp": false
         },
         {
-          "label": "Store",
-          "display": "(216) 521-3019",
+          "label": "Second line",
+          "display": "+1 216-521-3019",
           "e164": "+12165213019",
           "whatsapp": false
         }
@@ -40,11 +40,11 @@
       "hours": [
         {
           "days": "Monday to Saturday",
-          "time": "6:30 to 8:00"
+          "time": "6:30 am to 8:00 pm"
         },
         {
           "days": "Sunday",
-          "time": "8:00 to 7:00"
+          "time": "8:00 am to 7:00 pm"
         }
       ],
       "facebook": "https://www.facebook.com/lucasautocenter",
@@ -57,190 +57,447 @@
       {
         "id": "top-banner",
         "type": "hero",
-        "variant": "split-left",
-        "bg": "primary",
+        "variant": "banner",
+        "bg": "dark",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Auto repair, car wash and gas in Lakewood, Ohio",
-          "title": "Family owned since 1975",
-          "text": "Auto repair and tires, a soft-touch drive-through car wash, and a convenience store with gas, all on Madison Avenue.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
-            {
-              "icon": "pin",
-              "text": "14005 Madison Avenue"
-            },
-            {
-              "icon": "clock",
-              "text": "Open 7 days"
-            }
-          ],
+          "eyebrow": "Lakewood, Ohio, since 1975",
+          "title": "Repairs, car wash and gas in one stop",
+          "text": "Run by the Lucas family. We are open late and on weekends, for all makes and models.",
+          "image": "picture:001.jpg|asset:img/hero.svg",
+          "image_alt": "Lucas Auto Center at night",
           "primary": {
-            "label": "Call us",
+            "label": "Call for service",
             "to": "call"
           },
           "secondary": {
             "label": "Our services",
             "to": "#services"
-          }
-        }
-      },
-      {
-        "id": "services",
-        "type": "cards",
-        "variant": "grid-4",
-        "bg": "plain",
-        "align": "left",
-        "hidden": false,
-        "menu": "Services",
-        "props": {
-          "title": "Services",
-          "intro": "",
-          "items": [
+          },
+          "facts": [
             {
-              "icon": "car",
-              "image": "",
-              "name": "Tires",
-              "text": "Firestone and other major brands, with a road hazard warranty and a 90-day Firestone \"buy and try\" guarantee.",
-              "price": ""
+              "icon": "award",
+              "text": "Family owned since 1975"
             },
             {
-              "icon": "gear",
-              "image": "",
-              "name": "Tire care",
-              "text": "Rotation, balancing, repairs, alignment and TPMS service.",
-              "price": ""
+              "icon": "shield",
+              "text": "24-month / 24,000-mile warranty"
             },
             {
-              "icon": "wrench",
-              "image": "",
-              "name": "Maintenance",
-              "text": "Oil changes, brakes, belts, hoses, filters, fluids, timing belts and A/C checks.",
-              "price": ""
-            },
-            {
-              "icon": "wrench",
-              "image": "",
-              "name": "Engine repair",
-              "text": "Preventive care and repairs.",
-              "price": ""
-            },
-            {
-              "icon": "droplet",
-              "image": "",
-              "name": "Car wash",
-              "text": "Soft-touch automated drive-through.",
-              "price": ""
-            },
-            {
-              "icon": "flame",
-              "image": "",
-              "name": "Sunoco gas station",
-              "text": "Fill up while you're here.",
-              "price": ""
-            },
-            {
-              "icon": "coffee",
-              "image": "",
-              "name": "Convenience store",
-              "text": "Groceries, snacks, fresh coffee, lottery and beer.",
-              "price": ""
-            },
-            {
-              "icon": "truck",
-              "image": "",
-              "name": "Towing",
-              "text": "For vehicles we are repairing, during business hours.",
-              "price": ""
+              "icon": "clock",
+              "text": "Open 7 days"
             }
-          ],
-          "kicker": "What we do"
-        }
-      },
-      {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "boxes",
-        "bg": "soft",
-        "align": "left",
-        "hidden": false,
-        "menu": "",
-        "props": {
-          "title": "",
-          "icon": "check",
-          "items": [
-            "Family owned since 1975",
-            "Repairs and tires",
-            "Drive-through car wash"
           ]
         }
       },
       {
         "id": "about",
         "type": "about",
-        "variant": "aside",
-        "bg": "soft",
+        "variant": "image-right",
+        "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "Everything for your car in one stop",
-          "body": "Lucas Auto Center in Lakewood, Ohio has been family owned since 1975.\n\nBring your car in for repairs or tires, run it through the car wash, and fill up with gas and coffee while you're here. Limited service is available evenings, Sundays and most holidays, so call us for details.",
+          "kicker": "Our story",
+          "title": "From corner station to full service",
+          "body": "The Lucas family has owned this place since 1975. It began as a small service station on the corner. Today it is a full-service center with three parts: auto service, a soft-touch car wash, and a convenience store with Sunoco gas.\n\nWe look after all makes and models, from general maintenance to the most complex repairs, at affordable prices. We also help you find the option that saves you money.",
+          "image": "picture:014.jpg",
+          "image_alt": "The station in the early days",
           "list_title": "",
-          "list": [],
-          "image": "",
-          "image_alt": ""
+          "list": []
         }
       },
       {
-        "id": "questions",
-        "type": "faq",
-        "variant": "list",
-        "bg": "plain",
+        "id": "services",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
-        "menu": "Questions",
+        "menu": "Services",
         "props": {
-          "kicker": "Good to know",
-          "title": "Questions and answers",
+          "kicker": "Auto service",
+          "title": "From an oil change to a full engine overhaul",
+          "intro": "Our technicians are certified.",
           "items": [
             {
-              "question": "Can you tow my car?",
-              "answer": "Yes, if you are bringing it in for repair, during business hours."
+              "icon": "wrench",
+              "image": "",
+              "name": "General maintenance",
+              "text": "Oil changes, tune-ups and brake inspections. Good records also help the resale value of your car.",
+              "price": ""
             },
             {
-              "question": "Can you fix a flat?",
-              "answer": "Often, yes: valve stems, punctures and slow leaks, when a repair is possible."
+              "icon": "gear",
+              "image": "",
+              "name": "Engine repair",
+              "text": "Repairs and preventive maintenance.",
+              "price": ""
             },
             {
-              "question": "Are you open in the evening and on Sunday?",
-              "answer": "Yes, with limited service in the evenings, on Sundays and on most holidays. Call us for details."
+              "icon": "car",
+              "image": "",
+              "name": "Alignment and tires",
+              "text": "Rotation, balancing, alignment, tire pressure monitoring, and repair of valves, punctures and slow leaks.",
+              "price": ""
+            },
+            {
+              "icon": "truck",
+              "image": "",
+              "name": "Towing",
+              "text": "For cars that come to us for repair, during business hours.",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Nationwide warranty",
+              "text": "24 months or 24,000 miles on parts and labor, through Parts Plus.",
+              "price": ""
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
+        "id": "workshop",
+        "type": "gallery",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Our workshop",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:010.jpg",
+              "caption": "Workshop"
+            },
+            {
+              "image": "picture:019.jpg",
+              "caption": "On the lift"
+            },
+            {
+              "image": "picture:021.jpg",
+              "caption": "Tow truck"
+            }
+          ]
+        }
+      },
+      {
+        "id": "tires",
+        "type": "about",
+        "variant": "image-left",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Tires",
+        "props": {
+          "kicker": "Bridgestone affiliated retailer",
+          "title": "Tires, often the same day",
+          "body": "We sell Bridgestone, Firestone and other major brands. Most tires that are not in stock can be here the same day.",
+          "image": "picture:009.jpg",
+          "image_alt": "Tire showroom",
+          "list_title": "With your new tires",
+          "list": [
+            "Road hazard warranty",
+            "Firestone 90-day buy-and-try guarantee"
+          ]
+        }
+      },
+      {
+        "id": "schedule",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Look after your car",
+          "title": "When to check what",
+          "intro": "A general guide based on the AAA schedule. Your owner's manual comes first.",
+          "items": [
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Every month",
+              "text": "Tire pressure and lights.",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "3,000 to 5,000 miles",
+              "text": "Or every 3 to 4 months: oil, filter and lubrication. We check belts and hoses too.",
+              "price": ""
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Every second oil change",
+              "text": "Tire rotation and balance, and a brake check.",
+              "price": ""
+            },
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "12,000 to 24,000 miles",
+              "text": "Air filter and alignment.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "24,000 to 100,000 miles",
+              "text": "Fuel filter and automatic transmission.",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "40,000 to 100,000 miles",
+              "text": "Cooling system.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "60,000 to 100,000 miles",
+              "text": "Or 5 to 8 years: belts, hoses and timing belt.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Every spring",
+              "text": "Air conditioning.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "car-wash",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "Car wash",
+        "props": {
+          "kicker": "Soft-touch drive-through",
+          "title": "Three ways to a clean car",
+          "intro": "10 cents off each gallon when you buy a wash with your fuel. It works with the Sunoco app too.",
+          "items": [
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Ultra",
+              "text": "Underbody wash, pre-wash rinse, triple foam, soft-touch brushes, wheel scrubber, spot-free rinse, weather guard wax, drying agent and dryer.",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "Super",
+              "text": "Underbody wash, triple foam, soft-touch brushes, spot-free rinse, drying agent and dryer.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Basic",
+              "text": "Shampoo, soft-touch brushes, spot-free rinse, drying agent and dryer.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "wash-photo",
+        "type": "image",
+        "variant": "wide",
+        "bg": "dark",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "image": "picture:028.jpg",
+          "image_alt": "The car wash",
+          "caption": ""
+        }
+      },
+      {
+        "id": "store",
+        "type": "cards",
+        "variant": "photos",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Store",
+        "props": {
+          "kicker": "Open 7 days",
+          "title": "Convenience store and Sunoco gas",
+          "intro": "",
+          "items": [
+            {
+              "icon": "",
+              "image": "picture:031.jpg",
+              "name": "Groceries and more",
+              "text": "Snacks, pet food, household goods, newspapers, cigarettes, propane and ice.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:032.jpg",
+              "name": "Ohio Lottery",
+              "text": "Tickets and scratch-offs.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:033.jpg",
+              "name": "Sunoco gas",
+              "text": "Full service at the red signs. We do not sell kerosene.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:034.jpg",
+              "name": "Cold drinks",
+              "text": "Beer, wine and a new choice of alcohol, not sold on Sundays. Soda and juice too.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:035.jpg",
+              "name": "Hot drinks",
+              "text": "Coffee, tea and 3 cappuccino flavors.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:036.jpg",
+              "name": "Slush Puppies",
+              "text": "Add a Shocker if you dare.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:037.jpg",
+              "name": "Candy",
+              "text": "Something sweet for the road.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "sunoco",
+        "type": "text",
+        "variant": "narrow",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Save on fuel",
+          "title": "Sunoco app",
+          "body": "Save 3 cents a gallon every day when you pay with the app and fuel twice a month. Sunoco's terms apply."
+        }
+      },
+      {
+        "id": "warranty",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Warranty",
+        "props": {
+          "kicker": "North American Warranty",
+          "title": "Covered, also far from home",
+          "items": [
+            {
+              "question": "How long am I covered?",
+              "answer": "For 24 months or 24,000 miles, whichever comes first, on covered repairs."
+            },
+            {
+              "question": "What if I have trouble on a trip?",
+              "answer": "Call toll-free 1-877-252-4609. Over 35,000 repair shops take part, and you pay nothing for covered repairs. If you are within 25 miles of us, come back to us."
+            },
+            {
+              "question": "What can be covered?",
+              "answer": "Climate control, cooling, engine performance, fuel system, on-board computers, cruise control, brakes, starting and charging, electrical, exhaust, ignition, steering and suspension, wheel bearings, CV joints, shafts and small repairs. Towing and a rental car can be covered too."
+            },
+            {
+              "question": "What is not covered outside 25 miles?",
+              "answer": "Internal engine, transmission, clutch, differential, body and paint, commercial vehicles, and tires."
+            }
+          ]
+        }
+      },
+      {
+        "id": "holidays",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Plan ahead",
+          "title": "Holiday hours",
+          "intro": "Hours can change, so please call us first.",
+          "items": [
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Closed",
+              "text": "New Year's Day, Easter, 4 July, Labor Day, Thanksgiving and Christmas Day.",
+              "price": ""
+            },
+            {
+              "icon": "clock",
+              "image": "",
+              "name": "Short days",
+              "text": "Christmas Eve and New Year's Eve: 6:30 am to 3 pm\nMemorial Day: 8 am to 3 pm",
+              "price": ""
+            },
+            {
+              "icon": "clock",
+              "image": "",
+              "name": "After the holidays",
+              "text": "26 December and 2 January: 8 am to 8 pm",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "jobs",
         "type": "cta",
-        "variant": "band",
+        "variant": "boxed",
         "bg": "primary",
         "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Need a hand?",
-          "text": "Call us today for friendly advice and a quote.",
+          "title": "Work with us",
+          "text": "We look for automotive technicians, certified or not, full or part time. Ask for a manager, or fill in the form.",
           "primary": {
-            "label": "Call us",
-            "to": "call"
+            "label": "Application form",
+            "to": "https://www.lucasautocenterohio.com/_files/ugd/0f9105_fae52412f7fd4433909e36672e0b8e22.pdf"
           },
           "secondary": {
-            "label": "",
-            "to": ""
+            "label": "Call us",
+            "to": "call"
           }
         }
       },
@@ -248,15 +505,15 @@
         "id": "contact",
         "type": "contact",
         "variant": "split",
-        "bg": "plain",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
           "kicker": "Contact",
-          "title": "Visit or call us",
-          "intro": "",
-          "note": "Limited service evenings, Sundays and most holidays. Call for details.",
+          "title": "Ask for a quote",
+          "intro": "Tell us the year, make and model of your car, and what it needs.",
+          "note": "In the evening, on Sundays and on most holidays service is limited. Please call first.",
           "show_hours": true
         }
       }

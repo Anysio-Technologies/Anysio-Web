@@ -14,12 +14,12 @@
       "accent": null
     },
     "settings": {
-      "tagline": "Klinik gigi berpatutan Cheras · Affordable dental clinic",
+      "tagline": "Dental clinic in Cheras, Kuala Lumpur",
       "logo": "",
       "phones": [
         {
-          "label": "WhatsApp",
-          "display": "013-323 6171",
+          "label": "Clinic and WhatsApp",
+          "display": "+60 13-323 6171",
           "e164": "+60133236171",
           "whatsapp": true
         }
@@ -28,15 +28,15 @@
       "locations": [
         {
           "name": "Clinic",
-          "address": "71-1, First Floor, Amber Business Plaza, 1 Jalan Jelawat 1, Taman Ikan Emas, 56000 Cheras, Kuala Lumpur"
+          "address": "71-1, First Floor, Amber Business Plaza, 1 Jalan Jelawat 1, Taman Ikan Emas, 56000 Cheras, Kuala Lumpur, Malaysia"
         }
       ],
       "hours": [],
       "facebook": "",
       "instagram": "",
       "float_button": "whatsapp",
-      "seo_title": "U.N.I Dental Cheras | Cheras, Kuala Lumpur",
-      "seo_description": "We check your whole mouth first, then suggest treatments. You choose what fits your budget."
+      "seo_title": "U.n.i Dental Cheras | Dental clinic in Kuala Lumpur",
+      "seo_description": "Affordable, child-friendly dental clinic in Cheras. Fillings, scaling, root canal, dentures, whitening, braces and bridges. Message us on WhatsApp."
     },
     "sections": [
       {
@@ -48,127 +48,250 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Klinik gigi berpatutan Cheras · Affordable dental clinic",
-          "title": "Affordable dental care in Cheras",
-          "text": "We check your whole mouth first, then suggest treatments. You choose what fits your budget.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
-            {
-              "icon": "users",
-              "text": "Child-friendly team"
-            },
-            {
-              "icon": "award",
-              "text": "20+ years' combined experience"
-            }
-          ],
+          "eyebrow": "Dental clinic in Cheras, Kuala Lumpur",
+          "title": "Good dental care that fits your budget",
+          "text": "We check all your teeth first and explain the treatments. Then you choose, without pressure.",
+          "image": "picture:010.jpg|asset:img/hero.svg",
+          "image_alt": "The clinic lounge with the U.n.i Dental sign",
           "primary": {
-            "label": "WhatsApp us",
+            "label": "Chat on WhatsApp",
             "to": "whatsapp"
           },
           "secondary": {
-            "label": "Treatments",
-            "to": "#treatments"
-          }
-        }
-      },
-      {
-        "id": "about",
-        "type": "about",
-        "variant": "aside",
-        "bg": "plain",
-        "align": "left",
-        "hidden": false,
-        "menu": "About",
-        "props": {
-          "kicker": "About us",
-          "title": "Dental care that fits your budget",
-          "body": "At U.N.I Dental Cheras the doctor examines your whole mouth before suggesting any treatment, so you can choose the options that fit your budget.\n\nOur staff and clinic are child friendly, and our team has more than 20 years of combined experience.",
-          "list_title": "Why patients choose us",
-          "list": [
-            "Full check before treatment",
-            "Affordable prices",
-            "Child-friendly staff",
-            "WhatsApp appointments"
-          ],
-          "image": "",
-          "image_alt": ""
+            "label": "Call us",
+            "to": "call"
+          },
+          "facts": [
+            {
+              "icon": "heart",
+              "text": "Child-friendly"
+            },
+            {
+              "icon": "users",
+              "text": "20+ years combined experience"
+            },
+            {
+              "icon": "check",
+              "text": "You decide"
+            }
+          ]
         }
       },
       {
         "id": "treatments",
         "type": "cards",
         "variant": "grid-3",
-        "bg": "soft",
-        "align": "center",
+        "bg": "plain",
+        "align": "left",
         "hidden": false,
         "menu": "Treatments",
         "props": {
+          "kicker": "What we do",
           "title": "Treatments",
-          "intro": "Rawatan gigi untuk seisi keluarga.",
+          "intro": "Ask us for the price of each treatment.",
           "items": [
             {
               "icon": "tooth",
               "image": "",
-              "name": "Fillings (tampalan)",
-              "text": "Tooth-coloured fillings.",
+              "name": "Fillings",
+              "text": "Tooth-coloured fillings. We had a Merdeka offer at RM100: please ask if it is still on.",
               "price": ""
             },
             {
               "icon": "star",
               "image": "",
               "name": "Scaling and polishing",
-              "text": "Clean teeth and healthy gums.",
+              "text": "",
               "price": ""
             },
             {
-              "icon": "heart",
+              "icon": "shield",
               "image": "",
-              "name": "Root canal (rawatan akar gigi)",
-              "text": "To save a damaged tooth.",
+              "name": "Root canal treatment",
+              "text": "",
               "price": ""
             },
             {
-              "icon": "check",
+              "icon": "tooth",
               "image": "",
-              "name": "Dentures (gigi palsu)",
-              "text": "To replace missing teeth.",
+              "name": "Dentures",
+              "text": "",
               "price": ""
             },
             {
               "icon": "sun",
               "image": "",
               "name": "Whitening",
-              "text": "For a brighter smile.",
+              "text": "",
               "price": ""
             },
             {
               "icon": "tooth",
               "image": "",
-              "name": "Extractions (cabutan)",
-              "text": "When a tooth can't be saved.",
+              "name": "Extraction",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "Bridges",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "Braces",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "FRC",
+              "text": "A tooth made with fibre-reinforced composite.",
               "price": ""
             }
-          ],
-          "kicker": "Treatments"
+          ]
         }
       },
       {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "boxes",
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "Why U.n.i Dental",
+          "title": "Come early, keep your teeth",
+          "body": "A toothache that is not treated can end with losing the tooth. So come early, and let us have a look.\n\nThe doctor first checks all your teeth, then suggests what can be done. You choose what suits your budget.",
+          "image": "",
+          "image_alt": "",
+          "list_title": "Why patients choose us",
+          "list": [
+            "A place and doctors that children like",
+            "Doctors with more than 20 years of experience together",
+            "Experience with difficult cases",
+            "Prices that are kind to your pocket"
+          ]
+        }
+      },
+      {
+        "id": "clinic",
+        "type": "gallery",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Clinic",
+        "props": {
+          "kicker": "",
+          "title": "Inside the clinic",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:007.jpg",
+              "caption": "Waiting room"
+            },
+            {
+              "image": "picture:009.jpg",
+              "caption": "Seating area"
+            }
+          ]
+        }
+      },
+      {
+        "id": "visit",
+        "type": "cards",
+        "variant": "grid-3",
         "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "",
-          "icon": "check",
+          "kicker": "Your first visit",
+          "title": "How it works",
+          "intro": "",
           "items": [
-            "Full mouth check first",
-            "Affordable prices",
-            "Child friendly"
+            {
+              "icon": "phone",
+              "image": "",
+              "name": "1. Message us",
+              "text": "Send a WhatsApp or call to make an appointment.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "2. Full check",
+              "text": "The doctor looks at all your teeth and explains the result.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "3. You choose",
+              "text": "Pick the treatment that fits your needs and budget.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "reviews",
+        "type": "testimonials",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": true,
+        "menu": "Reviews",
+        "props": {
+          "kicker": "In short",
+          "title": "What patients told Google, in short",
+          "items": [
+            {
+              "quote": "Very good service, with clear information.",
+              "name": "Nurulyana",
+              "detail": ""
+            },
+            {
+              "quote": "The best service.",
+              "name": "Meriz",
+              "detail": ""
+            },
+            {
+              "quote": "A professional doctor, a kind receptionist, a fair price and a very clean clinic.",
+              "name": "Bishal",
+              "detail": ""
+            },
+            {
+              "quote": "A kind doctor and counter staff. The extraction was quick and painless.",
+              "name": "Nurul Nadira",
+              "detail": ""
+            },
+            {
+              "quote": "Friendly doctor and staff in a comfortable place.",
+              "name": "Khairi",
+              "detail": ""
+            },
+            {
+              "quote": "A clean clinic with friendly staff.",
+              "name": "Nurul Aqilah",
+              "detail": ""
+            },
+            {
+              "quote": "Thankful for the advice of a humble doctor.",
+              "name": "Fancy 8 Beauty",
+              "detail": ""
+            },
+            {
+              "quote": "Thank you, the best.",
+              "name": "Hamdan",
+              "detail": ""
+            }
           ]
         }
       },
@@ -179,28 +302,28 @@
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "Questions",
+        "menu": "FAQ",
         "props": {
           "kicker": "Good to know",
-          "title": "Questions and answers",
+          "title": "Questions",
           "items": [
             {
-              "question": "Will you push me to take a treatment?",
-              "answer": "No. The doctor checks your whole mouth, explains the options, and you choose what fits your budget. Tiada paksaan."
+              "question": "Do you treat children?",
+              "answer": "Yes. The clinic and our doctors are child-friendly."
             },
             {
-              "question": "Can I bring my children?",
-              "answer": "Yes, our staff and clinic are child-friendly."
+              "question": "Must I take every treatment you suggest?",
+              "answer": "No. We explain, and you decide."
             },
             {
-              "question": "How do I make an appointment?",
-              "answer": "Send us a WhatsApp message on 013-323 6171."
+              "question": "When are you open?",
+              "answer": "Please send us a WhatsApp for today's opening hours."
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
+        "id": "book",
         "type": "cta",
         "variant": "boxed",
         "bg": "primary",
@@ -208,10 +331,10 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Time for a check-up?",
-          "text": "Message us on WhatsApp and we'll find a time that suits you.",
+          "title": "Does a tooth hurt?",
+          "text": "Do not wait. Send us a message now.",
           "primary": {
-            "label": "WhatsApp us",
+            "label": "Chat on WhatsApp",
             "to": "whatsapp"
           },
           "secondary": {
@@ -224,16 +347,16 @@
         "id": "contact",
         "type": "contact",
         "variant": "cards",
-        "bg": "plain",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Appointments",
-          "title": "Book an appointment",
-          "intro": "Message us on WhatsApp to book.",
-          "note": "",
-          "show_hours": true
+          "kicker": "Contact",
+          "title": "Visit the clinic",
+          "intro": "",
+          "note": "We are on the first floor of Amber Business Plaza.",
+          "show_hours": false
         }
       }
     ]

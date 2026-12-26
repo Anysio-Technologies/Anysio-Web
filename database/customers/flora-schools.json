@@ -18,14 +18,14 @@
       "logo": "",
       "phones": [
         {
-          "label": "Admissions",
-          "display": "0803 347 8426",
+          "label": "Phone and WhatsApp",
+          "display": "+234 803 347 8426",
           "e164": "+2348033478426",
-          "whatsapp": false
+          "whatsapp": true
         },
         {
-          "label": "Admissions",
-          "display": "0802 317 6620",
+          "label": "Phone",
+          "display": "+234 802 317 6620",
           "e164": "+2348023176620",
           "whatsapp": false
         }
@@ -36,7 +36,7 @@
       "locations": [
         {
           "name": "School",
-          "address": "Oke-Ira and Sunmonu Street, Aguda, Ogba, Lagos"
+          "address": "Sunmonu Street, Oke-Ira, Aguda, Ogba, Lagos, Nigeria"
         }
       ],
       "hours": [
@@ -57,179 +57,289 @@
         "type": "hero",
         "variant": "center",
         "bg": "primary",
-        "align": "center",
+        "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Nursery, primary and high school in Ogba, Lagos",
-          "title": "Committed to academic excellence since 1985",
-          "text": "Nursery, primary and high school programmes under the National Curriculum, with extra-curricular activities that develop the whole child.",
+          "eyebrow": "Private school in Ogba, Lagos, since 1985",
+          "title": "We build the total child",
+          "text": "Nursery, primary and high school for children from 2 to 17 years, with the Nigerian national curriculum.",
           "image": "asset:img/hero.svg",
           "image_alt": "",
+          "primary": {
+            "label": "Call the school",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Our school",
+            "to": "#school"
+          },
           "facts": [
             {
               "icon": "award",
-              "text": "Since 1985"
+              "text": "Government approved"
             },
             {
-              "icon": "clock",
-              "text": "Mon to Fri, 8 am to 5 pm"
-            }
-          ],
-          "primary": {
-            "label": "Admissions enquiry",
-            "to": "#contact"
-          },
-          "secondary": {
-            "label": "Our programmes",
-            "to": "#programmes"
-          }
-        }
-      },
-      {
-        "id": "programmes",
-        "type": "cards",
-        "variant": "grid-2",
-        "bg": "plain",
-        "align": "left",
-        "hidden": false,
-        "menu": "Programmes",
-        "props": {
-          "title": "Programmes",
-          "intro": "",
-          "items": [
-            {
-              "icon": "users",
-              "image": "",
-              "name": "Nursery",
-              "text": "A caring start to school life, from age 2.",
-              "price": ""
+              "icon": "calendar",
+              "text": "Admission open for 2026-2027"
             },
             {
               "icon": "book",
-              "image": "",
-              "name": "Primary",
-              "text": "Strong foundations under the National Curriculum.",
-              "price": ""
-            },
-            {
-              "icon": "award",
-              "image": "",
-              "name": "High school",
-              "text": "Preparation for BECE, WAEC and NECO.",
-              "price": ""
-            },
-            {
-              "icon": "music",
-              "image": "",
-              "name": "Beyond class",
-              "text": "Art Day, Culture Day and inter-house sports.",
-              "price": ""
+              "text": "Ages 2 to 17"
             }
-          ],
-          "kicker": "Learning"
-        }
-      },
-      {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "big",
-        "bg": "accent",
-        "align": "center",
-        "hidden": false,
-        "menu": "",
-        "props": {
-          "title": "",
-          "icon": "check",
-          "items": [
-            "Since 1985",
-            "National Curriculum",
-            "WAEC and NECO preparation"
           ]
         }
       },
       {
         "id": "about",
         "type": "about",
-        "variant": "aside",
-        "bg": "soft",
+        "variant": "image-left",
+        "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "About Flora Schools",
-          "body": "Flora School began with a nursery in 1985. The primary section followed in 1987, and Flora High School opened in September 2006. Today we teach children from 2 to 17 on our landscaped campus in Ogba, Lagos.\n\nOur mission is to work together to achieve excellent academic performance, and to build the total child. Our director is Ojomo Oluwatosin.",
-          "list_title": "Exam preparation",
-          "list": [
-            "Common Entrance",
-            "BECE",
-            "WAEC",
-            "NECO"
-          ],
-          "image": "",
-          "image_alt": ""
+          "kicker": "Welcome",
+          "title": "From our director",
+          "body": "Welcome to Flora School. Here your child finds targeted teaching, a full curriculum, clubs and activities, and a safe and caring place.\n\nOur families come from Ogba, Ojodu and Ikeja.\n\nOjomo Oluwatosin, Director",
+          "image": "picture:003.jpg",
+          "image_alt": "The director of the school",
+          "list_title": "",
+          "list": []
         }
       },
       {
-        "id": "questions",
-        "type": "faq",
-        "variant": "list",
-        "bg": "plain",
+        "id": "school",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
-        "menu": "Questions",
+        "menu": "School",
         "props": {
-          "kicker": "Good to know",
-          "title": "Questions and answers",
+          "kicker": "From 2 to 17 years",
+          "title": "One school, three steps",
+          "intro": "",
           "items": [
             {
-              "question": "Which ages do you teach?",
-              "answer": "From 2 to 17."
+              "icon": "heart",
+              "image": "",
+              "name": "Nursery",
+              "text": "Early development through play and curiosity.",
+              "price": "Since 1985"
             },
             {
-              "question": "Which exams do students take?",
-              "answer": "Common Entrance, BECE, WAEC and NECO."
+              "icon": "book",
+              "image": "",
+              "name": "Primary school",
+              "text": "Good study results and personal growth. Together with the nursery it is a nine-year programme.",
+              "price": "Since 1987"
             },
             {
-              "question": "Can we visit the school?",
-              "answer": "Yes. Call us to arrange a tour, Monday to Friday, 8:00 am to 5:00 pm."
+              "icon": "award",
+              "image": "",
+              "name": "High school",
+              "text": "Good study results and personal growth, on the way to the big exams.",
+              "price": "Since September 2006"
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
-        "type": "cta",
-        "variant": "band",
+        "id": "exams",
+        "type": "highlights",
+        "variant": "big",
         "bg": "dark",
         "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Come and visit us",
-          "text": "See our classrooms and meet our teachers. Call or email to arrange a visit.",
+          "title": "Our pupils do excellently in these exams",
+          "icon": "award",
+          "items": [
+            "CAS",
+            "BECE",
+            "WAEC",
+            "NECO"
+          ]
+        }
+      },
+      {
+        "id": "mission",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Mission",
+        "props": {
+          "kicker": "Service to God and humanity",
+          "title": "What we stand for",
+          "intro": "",
+          "items": [
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Mission",
+              "text": "We work together for excellent results.",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Vision",
+              "text": "To be the best school in the state, in study and in social life, with skills for a changing world, and to build the total child.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "values",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "star",
+          "items": [
+            "Confident",
+            "Proactive",
+            "Excellent",
+            "Determined"
+          ]
+        }
+      },
+      {
+        "id": "events",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Events",
+        "props": {
+          "kicker": "School life",
+          "title": "Events of the year",
+          "intro": "",
+          "items": [
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Art Day",
+              "text": "Our pupils show what they made.",
+              "price": ""
+            },
+            {
+              "icon": "music",
+              "image": "",
+              "name": "Culture Day",
+              "text": "Costumes and dances.",
+              "price": ""
+            },
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "Inter-house Sports",
+              "text": "The houses compete, and the parents cheer.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "art",
+        "type": "gallery",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Art by our pupils",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:019.jpg",
+              "caption": "Art Day"
+            },
+            {
+              "image": "picture:020.jpg",
+              "caption": "Art Day"
+            },
+            {
+              "image": "picture:021.jpg",
+              "caption": "Art Day"
+            }
+          ]
+        }
+      },
+      {
+        "id": "parents",
+        "type": "testimonials",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Parents",
+        "props": {
+          "kicker": "In short",
+          "title": "What parents say, in short",
+          "items": [
+            {
+              "quote": "Two sons here since 2016. Friendly and honest teachers, regular feedback, and open to the ideas of parents.",
+              "name": "Mr. Tunde",
+              "detail": "Parent"
+            },
+            {
+              "quote": "After visiting several schools we chose this one. Happy with the teachers and the level. I even learn from my daughter's notes.",
+              "name": "Mrs. Mosunmola",
+              "detail": "Parent, primary school"
+            },
+            {
+              "quote": "The high school builds lifelong learners. You see it in the graduates.",
+              "name": "Rev. Mother Akindele",
+              "detail": "Parent, high school"
+            }
+          ]
+        }
+      },
+      {
+        "id": "admission",
+        "type": "cta",
+        "variant": "split",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Admission is open for 2026-2027",
+          "text": "Call or WhatsApp us, and come to see the school.",
           "primary": {
-            "label": "Call us",
-            "to": "call"
+            "label": "WhatsApp us",
+            "to": "whatsapp"
           },
           "secondary": {
-            "label": "Email us",
-            "to": "email"
+            "label": "Call the school",
+            "to": "call"
           }
         }
       },
       {
         "id": "contact",
         "type": "contact",
-        "variant": "split",
-        "bg": "plain",
+        "variant": "cards",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Admissions",
-          "title": "Admissions enquiries",
+          "kicker": "Contact",
+          "title": "Come and visit us",
           "intro": "",
           "note": "",
           "show_hours": true

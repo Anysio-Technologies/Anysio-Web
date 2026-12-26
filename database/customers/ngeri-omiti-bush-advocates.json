@@ -11,11 +11,13 @@
       "header": "center",
       "corners": "square",
       "primary": null,
-      "accent": null
+      "accent": null,
+      "brand_text": "none",
+      "logo_size": "xl"
     },
     "settings": {
       "tagline": "Full-service law firm in Upper Hill, Nairobi",
-      "logo": "",
+      "logo": "picture:001.jpg",
       "phones": [
         {
           "label": "Office",
@@ -31,12 +33,17 @@
         }
       ],
       "emails": [
-        "info@nobadvocates.co.ke"
+        "info@nobadvocates.co.ke",
+        "partners@nobadvocates.co.ke"
       ],
       "locations": [
         {
           "name": "Office",
-          "address": "Shelter Afrique Centre, Wing A, 2nd Floor, Longonot Road, Upper Hill, Nairobi"
+          "address": "Shelter Afrique Centre, Wing A, 2nd Floor, Longonot Road, Upper Hill, Nairobi, Kenya"
+        },
+        {
+          "name": "Post",
+          "address": "P.O. Box 12263-00100 Nairobi, Kenya"
         }
       ],
       "hours": [],
@@ -50,89 +57,114 @@
       {
         "id": "top-banner",
         "type": "hero",
-        "variant": "banner",
+        "variant": "center",
         "bg": "dark",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Full-service law firm in Upper Hill, Nairobi",
-          "title": "The law firm of choice for quality work",
-          "text": "A dynamic team of experienced, dedicated advocates who are passionate about the law and committed to making a difference for clients.",
+          "eyebrow": "Law firm in Upper Hill, Nairobi",
+          "title": "Your peace of mind",
+          "text": "A full-service firm with quick, practical and precise solutions, in Kenya and across Africa.",
           "image": "asset:img/hero.svg",
           "image_alt": "",
-          "facts": [
-            {
-              "icon": "pin",
-              "text": "Shelter Afrique Centre"
-            },
-            {
-              "icon": "scale",
-              "text": "Full-service firm"
-            }
-          ],
           "primary": {
-            "label": "Book a consultation",
-            "to": "#contact"
-          },
-          "secondary": {
             "label": "Call us",
             "to": "call"
-          }
+          },
+          "secondary": {
+            "label": "Our departments",
+            "to": "#departments"
+          },
+          "facts": [
+            {
+              "icon": "phone",
+              "text": "Free first case evaluation by phone"
+            },
+            {
+              "icon": "map",
+              "text": "Partners in 10 African countries"
+            }
+          ]
         }
       },
       {
-        "id": "practice",
-        "type": "cards",
-        "variant": "list",
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
         "bg": "plain",
-        "align": "center",
+        "align": "left",
         "hidden": false,
-        "menu": "Practice areas",
+        "menu": "About",
         "props": {
-          "title": "Practice areas",
+          "kicker": "Ngeri, Omiti & Bush",
+          "title": "A firm you can call",
+          "body": "We give you personal attention, practical answers, regular updates and good representation, at affordable rates. The first evaluation of your case, by phone, is free.\n\nWe want to be the first choice of clients who look for quality, and of good people who look for shared opportunity.",
+          "image": "",
+          "image_alt": "",
+          "list_title": "Our values",
+          "list": [
+            "Godliness and integrity",
+            "Excellence and quality",
+            "Speed and keenness",
+            "Flexibility and innovation",
+            "Unity and fairness"
+          ]
+        }
+      },
+      {
+        "id": "departments",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Departments",
+        "props": {
+          "kicker": "What we do",
+          "title": "Departments",
           "intro": "",
           "items": [
             {
               "icon": "briefcase",
               "image": "",
               "name": "Corporate and commercial",
-              "text": "",
+              "text": "Contracts, company secretary, mergers, joint ventures, finance, restructuring, franchising, compliance audits, tax, immigration, competition, capital markets, public private projects, mining, oil and gas.",
               "price": ""
             },
             {
               "icon": "scale",
               "image": "",
               "name": "Dispute resolution",
-              "text": "",
+              "text": "Commercial cases and arbitration, aviation, shareholders, family, land, IP, debts, banking, insurance, insolvency, constitutional, elections, procurement, medical negligence and criminal law. Also in East African and international courts.",
               "price": ""
             },
             {
-              "icon": "star",
+              "icon": "shield",
               "image": "",
               "name": "Media, technology and IP",
-              "text": "",
+              "text": "Trademarks, copyright, utility models, designs and patents at KIPI, ARIPO and WIPO. Also in Ghana, Ethiopia, Nigeria and Tanzania.",
               "price": ""
             },
             {
               "icon": "home",
               "image": "",
               "name": "Real estate, banking and finance",
-              "text": "",
+              "text": "Project finance, securities, syndicated loans, Islamic finance, construction, sales, leases, stamp duty and capital gains tax.",
               "price": ""
             },
             {
               "icon": "book",
               "image": "",
               "name": "Policy and legislative drafting",
-              "text": "",
+              "text": "Research, gap studies and drafting for national and county bodies.",
               "price": ""
             },
             {
               "icon": "users",
               "image": "",
-              "name": "Employment and labour relations",
-              "text": "",
+              "name": "Employment and labour",
+              "text": "Hiring, discipline, redundancy, retirement, discrimination, union agreements and HR audits.",
               "price": ""
             },
             {
@@ -156,116 +188,340 @@
               "text": "",
               "price": ""
             }
-          ],
-          "kicker": "How we help"
+          ]
         }
       },
       {
-        "id": "people",
+        "id": "partners",
         "type": "cards",
-        "variant": "grid-3",
-        "bg": "soft",
-        "align": "center",
+        "variant": "people",
+        "bg": "plain",
+        "align": "left",
         "hidden": false,
         "menu": "People",
         "props": {
-          "kicker": "People",
+          "kicker": "Our team",
+          "title": "Partners",
           "intro": "",
-          "title": "Our team",
           "items": [
             {
-              "icon": "users",
-              "image": "",
-              "name": "Tom Ngeri",
-              "text": "Conveyancing",
+              "icon": "",
+              "image": "picture:006.jpg",
+              "name": "Tom Ngeri, Senior Partner",
+              "text": "Head of real estate and banking. LL.B Nairobi, LL.M Dar es Salaam. Patent agent. Senior lecturer and head of private law at the Catholic University of Eastern Africa.\ntngeri@nobadvocates.co.ke\n+254 716 575 571",
               "price": ""
             },
             {
-              "icon": "users",
-              "image": "",
-              "name": "Herman Omiti",
-              "text": "Partner. LL.B., Moi University",
+              "icon": "",
+              "image": "picture:007.jpg",
+              "name": "Collins Bush Wanjala, Managing Partner",
+              "text": "Head of corporate. LL.B Kenyatta, with training in compliance audits. Private equity, mining, energy and tax. Member of the International Bar Association.\nwbush@nobadvocates.co.ke\n+254 720 298 387",
               "price": ""
             },
             {
-              "icon": "users",
-              "image": "",
-              "name": "Collins Bush Wanjala",
-              "text": "Advises companies and other clients",
-              "price": ""
-            },
-            {
-              "icon": "users",
-              "image": "",
-              "name": "Catherine Wanja Kamau",
-              "text": "Senior Associate, Head of Real Estate, Banking and Finance",
-              "price": ""
-            },
-            {
-              "icon": "users",
-              "image": "",
-              "name": "Martha Gichuki",
-              "text": "Associate, Family Law",
-              "price": ""
-            },
-            {
-              "icon": "users",
-              "image": "",
-              "name": "Job Musembi Titus",
-              "text": "Associate, Employment and Labour Relations",
+              "icon": "",
+              "image": "picture:008.jpg",
+              "name": "Herman Omiti, Partner",
+              "text": "Finance and strategy, and head of disputes. LL.B Moi, arbitrator (CIArb). Does free legal work with Kituo Cha Sheria.\nhomiti@nobadvocates.co.ke\n+254 710 662 512",
               "price": ""
             }
           ]
         }
       },
       {
-        "id": "values",
-        "type": "text",
-        "variant": "narrow",
+        "id": "team",
+        "type": "cards",
+        "variant": "grid-3",
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "Values",
-        "props": {
-          "kicker": "What we stand for",
-          "title": "Our mission and values",
-          "body": "Our mission is to provide legal solutions that are innovative, practical, precise and diligent.\n\n• Godliness and integrity\n• Excellence and quality\n• Expeditiousness and keenness\n• Flexibility and innovation\n• Unity and fairness"
-        }
-      },
-      {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "inline",
-        "bg": "soft",
-        "align": "center",
-        "hidden": false,
         "menu": "",
         "props": {
-          "title": "",
-          "icon": "check",
+          "kicker": "",
+          "title": "Associates and staff",
+          "intro": "",
           "items": [
-            "Full-service law firm",
-            "Experienced advocates",
-            "Upper Hill, Nairobi"
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Catherine Wanja Kamau, Senior Associate",
+              "text": "Real estate, banking and finance. LL.B Kenyatta.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Martha Gichuki, Associate",
+              "text": "Family law. LL.B Moi.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Job Musembi Titus, Associate",
+              "text": "Employment. LL.B Nairobi.\njtitus@nobadvocates.co.ke",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Laurettah Nyanchoka, Associate",
+              "text": "Disputes. LL.B Nairobi. Mediator.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Lynnette Mutemwa, Office Administrator",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Margaret Murugi, Administrative Assistant",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Evalyne Wairimu, Legal Clerk",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Margaret Anyango, Office Assistant",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Also in our team",
+              "text": "Moureen Lagat (Senior Associate, disputes), Tim Chetambe (Associate), Hanifa Said, Rhoda Nakanwagi and Beryl Marube",
+              "price": ""
+            }
           ]
         }
       },
       {
-        "id": "about",
-        "type": "about",
-        "variant": "text",
+        "id": "matters",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": true,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Matters we worked on",
+          "intro": "Please ask the clients before showing this section.",
+          "items": [
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Tom Ngeri",
+              "text": "Stanbic loan take-over, KSh 14.379 billion\nKCB securities, KSh 3 billion\nBarclays, USD 100 million\nDrug import rules\nLake Basin Mall dispute",
+              "price": ""
+            },
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Collins Bush Wanjala",
+              "text": "Legal framework for nuclear power\nElection petitions for IEBC, 2017\nUniversity of Eldoret audit\nKobby Technologies procurement case, KSh 243.9 million",
+              "price": ""
+            },
+            {
+              "icon": "scale",
+              "image": "",
+              "name": "Herman Omiti",
+              "text": "Kenya Power mediation with 332 former staff, about KSh 3 billion\nHausraum arbitration, KSh 6 billion",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "sectors",
+        "type": "text",
+        "variant": "wide",
+        "bg": "dark",
+        "align": "center",
+        "hidden": false,
+        "menu": "Sectors",
+        "props": {
+          "kicker": "",
+          "title": "Sectors we know",
+          "body": "Agriculture, aviation, banking, betting, commerce, education, energy, entertainment and sport, environment, government, health, hotels, immigration, infrastructure, insurance, manufacturing, media, mining, NGOs, pensions, private equity, property, security, shipping, technology and transport."
+        }
+      },
+      {
+        "id": "africa",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "With the W-Akili Africa legal network",
+          "icon": "map",
+          "items": [
+            "Tanzania, Uganda and Rwanda",
+            "Burundi, Ethiopia and South Sudan",
+            "Nigeria and Ghana",
+            "Zimbabwe and South Africa"
+          ]
+        }
+      },
+      {
+        "id": "publications",
+        "type": "faq",
+        "variant": "list",
         "bg": "soft",
         "align": "left",
         "hidden": false,
-        "menu": "About",
+        "menu": "Publications",
         "props": {
-          "kicker": "About us",
-          "title": "About Ngeri, Omiti & Bush",
-          "body": "Ngeri, Omiti & Bush Advocates LLP is a full-service law firm based in Nairobi.\n\nOur team of experienced, dedicated advocates and support staff is passionate about the legal profession and committed to making a difference for our clients.",
-          "list_title": "",
-          "list": [],
-          "image": "",
-          "image_alt": ""
+          "kicker": "From our desk",
+          "title": "Legal updates, in short",
+          "items": [
+            {
+              "question": "Which NSSF rate applies? (June 2026)",
+              "answer": "After a ruling of the Court of Appeal on 29 May 2026 the Act of 2013 stays invalid until the appeal is decided. Our view then: employers use the old KSh 200 a month. Ask us for the latest."
+            },
+            {
+              "question": "How strict are procurement appeals? (June 2026)",
+              "answer": "Very strict. The full record must be filed within 7 days. We acted for the winning side in the case we wrote about."
+            },
+            {
+              "question": "Can the environment court hear mining cases? (May 2026)",
+              "answer": "Yes, when they are about the right to a clean environment, says the Base Titanium case."
+            },
+            {
+              "question": "What does the Privatization Act 2025 change? (February 2026)",
+              "answer": "There is a new authority, and Parliament approves the programme. Critics say the oversight is weak."
+            },
+            {
+              "question": "How much is stamp duty in town? (April 2024)",
+              "answer": "4% in the listed towns, instead of 2%."
+            },
+            {
+              "question": "Who is a beneficial owner? (October 2020)",
+              "answer": "Someone with 10% or more. Send the details within 30 days."
+            },
+            {
+              "question": "What happens to the bank account of someone who died? (2019)",
+              "answer": "The bank deals with the executor, the administrator or the Public Trustee. It asks for the confirmed grant, IDs and the death certificate. A nominee needs only the death certificate."
+            },
+            {
+              "question": "Can a bank open an account for a child? (2019)",
+              "answer": "Yes, with the birth certificate, the ID and address of a parent, and the source of the money. The child takes over at 18. For a person with a mental disorder a court order is needed."
+            },
+            {
+              "question": "Who decides when an account is disputed? (2019)",
+              "answer": "For a joint, partnership or company account look at the mandate and the board resolutions. An account is only frozen by court order, and the bank tells the customer."
+            },
+            {
+              "question": "Can family claims bind registered land? (2018)",
+              "answer": "Yes. In Kiebia v M'Lintari the Supreme Court said that a customary trust binds registered land, also without possession. Banks and buyers should ask for the consent of the beneficiaries."
+            },
+            {
+              "question": "What do we say about capital gains tax? (2020)",
+              "answer": "It came back in 2015 at 5% and hurts housing and investors. We propose to make it simpler and faster. In a forced sale the lender does not pay it. The rate may have changed."
+            },
+            {
+              "question": "My title is converted. What do I do? (2021)",
+              "answer": "Size, owner and interests stay the same. Check the Gazette notice and complain within 90 days. We do this for you and apply for the new title."
+            },
+            {
+              "question": "Can court papers come by email or WhatsApp? (2020)",
+              "answer": "Yes, since the Civil Procedure Rules of February 2020, and by registered international courier too. So put the email and phone number of each party in your agreements, and report changes. Also: a case without any step for 2 years is dismissed. Small claims went up to KSh 200,000. A case conference follows within 60 or 90 days, and the court looks at settlement first."
+            },
+            {
+              "question": "What was the Land Control Bill 2022?",
+              "answer": "A bill for farm land, with a committee in each constituency that knows local customs, mediation, and one appeals committee. We asked for fixed times and reasons for a refusal. Ask us what became of it. By Catherine Wanja Kamau."
+            },
+            {
+              "question": "What else have we written about?",
+              "answer": "Islamic finance in Kenya and East African integration (2018). Ask us for a copy."
+            }
+          ]
+        }
+      },
+      {
+        "id": "publication-note",
+        "type": "text",
+        "variant": "narrow",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Please note",
+          "body": "This is general information, not legal advice, and the law may have changed."
+        }
+      },
+      {
+        "id": "network",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Network and community",
+          "intro": "",
+          "items": [
+            {
+              "icon": "map",
+              "image": "",
+              "name": "W-Akili Africa",
+              "text": "Started on 1 February 2019 by three firms in Kenya, Tanzania and Burundi. Tom Ngeri was its Secretary-General.",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "SME Law Firm of the Year 2019",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "For students",
+              "text": "We sponsored the career week of CUEA and the All Kenya Moot Court Competition.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "evaluation",
+        "type": "cta",
+        "variant": "band",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Tell us about your case",
+          "text": "The first evaluation by phone is free.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
         }
       },
       {
@@ -273,13 +529,13 @@
         "type": "contact",
         "variant": "centered",
         "bg": "plain",
-        "align": "center",
+        "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
           "kicker": "Contact",
-          "title": "Speak to an advocate",
-          "intro": "",
+          "title": "Visit us in Upper Hill",
+          "intro": "Please call first to ask for our opening hours.",
           "note": "",
           "show_hours": true
         }

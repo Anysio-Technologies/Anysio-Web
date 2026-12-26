@@ -14,7 +14,7 @@
       "accent": null
     },
     "settings": {
-      "tagline": "Tailor in Tsim Sha Tsui, Hong Kong",
+      "tagline": "Bespoke tailors in Hong Kong since 1976",
       "logo": "",
       "phones": [
         {
@@ -35,8 +35,8 @@
       ],
       "locations": [
         {
-          "name": "Shop",
-          "address": "Shop 31, Far East Mansion, G/F, 5-6 Middle Road, Tsim Sha Tsui, Kowloon, Hong Kong"
+          "name": "Showroom",
+          "address": "Shop 31, Ground Floor, Far East Mansion, 5-6 Middle Road, Tsim Sha Tsui, Kowloon, Hong Kong"
         }
       ],
       "hours": [
@@ -52,8 +52,8 @@
       "facebook": "",
       "instagram": "",
       "float_button": "call",
-      "seo_title": "Danny's Fashion Shoppe | Tailor in Tsim Sha Tsui, Hong Kong",
-      "seo_description": "Versatile, elegant jackets and suits, made to measure in Tsim Sha Tsui. Exceptional quality clothing at an affordable price."
+      "seo_title": "Danny's Fashion Shoppe | Bespoke tailors in Hong Kong since 1976",
+      "seo_description": "Bespoke suits, jackets, shirts and coats in Tsim Sha Tsui since 1976. About 9,000 fabrics, and tailors who tour the US, Canada, UK and Australia."
     },
     "sections": [
       {
@@ -65,46 +65,36 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Tailor in Tsim Sha Tsui, Hong Kong",
+          "eyebrow": "Bespoke tailors in Hong Kong since 1976",
           "title": "God made you a man. We make you look like a gentleman.",
-          "text": "Versatile, elegant jackets and suits, made to measure in Tsim Sha Tsui. Exceptional quality clothing at an affordable price.",
+          "text": "Suits, jackets, shirts and coats made to measure in Tsim Sha Tsui, for men and women. Visit the shop, or meet us when our tailors tour your city.",
           "image": "asset:img/hero.svg",
           "image_alt": "",
-          "facts": [
-            {
-              "icon": "pin",
-              "text": "Far East Mansion, Middle Road"
-            },
-            {
-              "icon": "clock",
-              "text": "Open 7 days"
-            }
-          ],
           "primary": {
             "label": "Visit the shop",
             "to": "#contact"
           },
           "secondary": {
-            "label": "Call us",
-            "to": "call"
-          }
-        }
-      },
-      {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "inline",
-        "bg": "soft",
-        "align": "center",
-        "hidden": false,
-        "menu": "",
-        "props": {
-          "title": "",
-          "icon": "check",
-          "items": [
-            "Made-to-measure suits and jackets",
-            "Hand-finished details",
-            "Wardrobe packages available"
+            "label": "Email us",
+            "to": "email"
+          },
+          "facts": [
+            {
+              "icon": "award",
+              "text": "Since 1976"
+            },
+            {
+              "icon": "scissors",
+              "text": "About 9,000 fabrics in stock"
+            },
+            {
+              "icon": "clock",
+              "text": "Open 7 days"
+            },
+            {
+              "icon": "pin",
+              "text": "Middle Road, Tsim Sha Tsui"
+            }
           ]
         }
       },
@@ -117,91 +107,545 @@
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "Tailoring with the details that matter",
-          "body": "Danny's Fashion Shoppe is a tailoring shop on Middle Road in Tsim Sha Tsui, Kowloon, making versatile, elegant jackets and suits.\n\nOur mission is simple: exceptional quality clothing at an affordable price. Thank you to all our customers for your friendship, loyalty and support.\n\nDanny Chandiramani",
-          "list_title": "Finishing details",
-          "list": [
-            "Functional buttons",
-            "Lapel hole",
-            "Hand stitches",
-            "Notch or peak lapel"
-          ],
+          "kicker": "Company profile",
+          "title": "A family of tailors, from Hong Kong to your city",
+          "body": "Danny Chandiramani founded the shop and still leads it. He came from northern India with a love of clothing from a young age, and opened a small shop opposite the Sheraton Hotel in Tsim Sha Tsui.\n\nAfter the Hong Kong handover in 1997 many of his expatriate customers went home. So Danny began to travel to them, and fitted them in hotel rooms. Today customers can also reach us online, any time and any day.\n\nDanny and his son Alex now travel to the United States six times a year, and to Australia and the United Kingdom twice a year. We count more than 90,000 customers in the US alone, and most of them stay with us for life.\n\nOur mission is exceptional quality at an affordable price, well below the big brand labels. Thank you to all our customers for your friendship, loyalty and support.",
           "image": "",
-          "image_alt": ""
+          "image_alt": "",
+          "list_title": "Where we have fitted customers",
+          "list": [
+            "United States",
+            "Canada",
+            "United Kingdom and Scotland",
+            "Ireland",
+            "Germany",
+            "Australia"
+          ]
         }
       },
       {
         "id": "garments",
         "type": "cards",
-        "variant": "list",
+        "variant": "grid-3",
         "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "What we make",
         "props": {
+          "kicker": "For men and women",
           "title": "What we make",
-          "intro": "Visit the shop to choose your fabric and get measured.",
+          "intro": "Every piece is cut for you, in the cloth and style you choose.",
           "items": [
             {
               "icon": "scissors",
               "image": "",
               "name": "Suits",
-              "text": "Made-to-measure suits with your choice of notch or peak lapel.",
-              "price": ""
-            },
-            {
-              "icon": "scissors",
-              "image": "",
-              "name": "Jackets and blazers",
-              "text": "Sports jackets and blazers cut to fit you, with functional buttons and hand stitching.",
-              "price": ""
-            },
-            {
-              "icon": "scissors",
-              "image": "",
-              "name": "Shirts and slacks",
-              "text": "Shirts and trousers to complete your wardrobe.",
+              "text": "Savile Row quality suits, made to your measurements.",
               "price": ""
             },
             {
               "icon": "star",
               "image": "",
-              "name": "Ties and accessories",
-              "text": "Ties to go with your new suit.",
+              "name": "Jackets and blazers",
+              "text": "Such as our featured grey jacket: versatile and elegant, with functional buttons, a lapel hole, hand stitching, and a notch or peak lapel.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Shirts",
+              "text": "Stripes, checks and plains in Sea Island cotton, Egyptian cotton and pinpoint Oxford.",
+              "price": ""
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "Slacks",
+              "text": "Flat front, single pleat or double pleat.",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Coats and overcoats",
+              "text": "Overcoats and coats in new season fabrics from European mills.",
+              "price": ""
+            },
+            {
+              "icon": "music",
+              "image": "",
+              "name": "Evening and morning wear",
+              "text": "Dinner jackets, tailcoats, morning coats and evening wear.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Country and riding wear",
+              "text": "Shooting jackets, hacking jackets, plus-twos and hunting pink.",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "Formal dress",
+              "text": "Court dress and uniforms.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Dressing gowns and custom pieces",
+              "text": "Dressing gowns, and other items made to your own idea.",
               "price": ""
             }
-          ],
-          "kicker": "Tailoring"
+          ]
         }
       },
       {
-        "id": "package",
-        "type": "text",
-        "variant": "narrow",
+        "id": "wardrobe-package",
+        "type": "cta",
+        "variant": "split",
+        "bg": "primary",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Wardrobe Builder Package: US$2,489.00",
+          "text": "2 suits, 1 blazer, 1 sports jacket, 2 slacks and 6 shirts, plus 4 ties free.",
+          "primary": {
+            "label": "Ask about the package",
+            "to": "email"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
+          }
+        }
+      },
+      {
+        "id": "styles",
+        "type": "cards",
+        "variant": "grid-4",
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "Package",
+        "menu": "Styles",
         "props": {
-          "kicker": "Our best-known offer",
-          "title": "The Wardrobe Builder Package, US$2,489",
-          "body": "Everything for a working wardrobe, made to your measurements:\n\n• 2 suits\n• 1 blazer\n• 1 sports jacket\n• 2 slacks\n• 6 shirts\n• 4 ties, free"
+          "kicker": "Choose your details",
+          "title": "Styles and trends",
+          "intro": "Pick each detail with your tailor.",
+          "items": [
+            {
+              "icon": "scissors",
+              "image": "",
+              "name": "Lapels",
+              "text": "Notch, shawl or peak",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Collars",
+              "text": "Medium spread, button-down or widespread",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Cuffs",
+              "text": "Single button, 2-button, 2-button cutaway or French",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Jacket fit",
+              "text": "Slim, tapered or regular",
+              "price": ""
+            },
+            {
+              "icon": "arrow",
+              "image": "",
+              "name": "Vents",
+              "text": "Centre, side or none",
+              "price": ""
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "Jacket pockets",
+              "text": "Patch, ticket or pipe",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Slacks",
+              "text": "Flat front, single pleat or double pleat",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Extras",
+              "text": "Real buttonholes, pull tabs, hidden pockets, grip guards, hand stitching and contrast lining",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "fabrics",
+        "type": "about",
+        "variant": "aside",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Fabrics",
+        "props": {
+          "kicker": "About 9,000 in stock",
+          "title": "Cloth for every climate and budget",
+          "body": "We keep about 9,000 fabrics, from affordable to exclusive. They run from 6oz cloth for very hot weather up to 20oz English suiting, and include Scottish and Harris tweeds.\n\nOur swatches include Scottish tweeds, English flannels, French gaberdines and Italian mohair.",
+          "image": "",
+          "image_alt": "",
+          "list_title": "Cloth names we work with",
+          "list": [
+            "Ermenegildo Zegna",
+            "E. Thomas",
+            "Loro Piana",
+            "Charles Clayton",
+            "Dormeuil",
+            "Wain Shiell"
+          ]
+        }
+      },
+      {
+        "id": "tours",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Tours",
+        "props": {
+          "kicker": "Trunk shows",
+          "title": "We bring the tailor to you",
+          "body": "We visit major US cities, Canada, the UK, Ireland, Germany and Australia with new season fabrics for suits, shirts, slacks, coats and overcoats. At the hotel, ask for the room of Mr. Danny or Alex Chandiramani.\n\nAppointments fill up about a month ahead, so please book early by email or phone. If we are not coming to your city yet, tell us, and ask us to stop near you.\n\nThe shop in Hong Kong stays open while we travel. During a US tour you can also call +1 818-915-3401.",
+          "image": "",
+          "image_alt": "",
+          "list_title": "How it works",
+          "list": [
+            "Email or call for an appointment",
+            "Choose your fabric and style",
+            "We take your measurements",
+            "You can also ask us for a measurement form and send it in"
+          ]
+        }
+      },
+      {
+        "id": "tour-stops",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Last published tour",
+          "title": "Stops on our May 2026 tour",
+          "intro": "This tour has finished. It shows where we usually meet customers. Email us for the next dates.",
+          "items": [
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "New York",
+              "text": "4 and 5 May. Hilton Midtown, 1335 Avenue of the Americas",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Washington DC",
+              "text": "6 May. Capital Hilton, 1001 16th Street NW",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Aventura and Miami, Florida",
+              "text": "7 May. Residence Inn Aventura Mall, 19900 W. Country Club Drive",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Tampa, Florida",
+              "text": "8 May. Private appointments",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Philadelphia",
+              "text": "9 May. Marriott Downtown, 1200 Filbert Street",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Toronto, Canada",
+              "text": "10 May. Hilton Toronto, 145 Richmond Street",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Salt Lake City",
+              "text": "11 and 12 May. Residence Inn, 285 W. Broadway, Boardroom, lobby level",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "tour-stops-2",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "More stops",
+          "intro": "",
+          "items": [
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Bay Area, California",
+              "text": "13 and 14 May. Private appointments",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Austin, Texas",
+              "text": "15 May. Hilton Austin, 500 East 4th Street",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Metairie and New Orleans",
+              "text": "16 May. Marriott Metairie at Lakeway, 3838 N. Causeway Boulevard",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Dallas, Texas",
+              "text": "18 May. AC Hotel Dallas by Galleria, 5460 James Temple Drive",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Memphis, Tennessee",
+              "text": "19 May. Residence Inn Germantown, 9314 Poplar Pike",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Phoenix, Arizona",
+              "text": "20 May. Marriott Phoenix Airport, 1101 North 44th Street",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Southern California",
+              "text": "21 May. Private appointments",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "weddings",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Weddings",
+        "props": {
+          "kicker": "For the big day",
+          "title": "Weddings and groomsmen",
+          "intro": "Ask us about our special offer for groomsmen.",
+          "items": [
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Groomsmen",
+              "text": "A matching set for the whole party, for example white shirts and grey slacks.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Children",
+              "text": "Small tuxedos, and outfits for the ring bearer.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Indo-Western sherwani",
+              "text": "With gold piping and matching shoes.",
+              "price": ""
+            },
+            {
+              "icon": "scissors",
+              "image": "",
+              "name": "Tuxedos",
+              "text": "Including a tuxedo with gold stitching.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Dresses",
+              "text": "Such as a dress with white frill stitching.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "media",
+        "type": "cards",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Media",
+        "props": {
+          "kicker": "In the media",
+          "title": "People we have dressed and met",
+          "intro": "We have also been on television: watch the shop on NOW TV (in Chinese) with the button below.",
+          "items": [
+            {
+              "icon": "award",
+              "image": "",
+              "name": "Lonnie Bedwell",
+              "text": "Blind climber of Mount Everest, speaker, author and former US Navy. Measured by us.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Eric Adams",
+              "text": "New York politician. Measured by Alex.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Dell Loy Hansen",
+              "text": "Known for the Real Salt Lake football club. Met with Alex.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Orlando Claude Brown Jr.",
+              "text": "American football player.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Dwight Yorke",
+              "text": "Former Manchester United footballer. Visited our Hong Kong shop.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Maud Adams",
+              "text": "Former model and James Bond film actress. Visited our shop.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "video",
+        "type": "cta",
+        "variant": "band",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "See our shop on TV",
+          "text": "A NOW TV feature about the shop, in Chinese.",
+          "primary": {
+            "label": "Watch on YouTube",
+            "to": "https://youtu.be/od4ASOtH96E"
+          },
+          "secondary": {
+            "label": "",
+            "to": ""
+          }
+        }
+      },
+      {
+        "id": "getting-here",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Find us",
+        "props": {
+          "kicker": "Getting here",
+          "title": "How to find the shop",
+          "intro": "",
+          "items": [
+            {
+              "icon": "map",
+              "image": "",
+              "name": "By MTR",
+              "text": "Take Exit L1 and go up the stairs. Turn right to Far East Mansion Arcade. We are on the ground floor, Shop 31.",
+              "price": ""
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "By car",
+              "text": "We are opposite the Sheraton on Middle Road. Wilson Parking Garage is across the road.",
+              "price": ""
+            }
+          ]
         }
       },
       {
         "id": "contact",
         "type": "contact",
-        "variant": "centered",
-        "bg": "plain",
-        "align": "center",
+        "variant": "split",
+        "bg": "soft",
+        "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Visit the shop",
-          "title": "Visit the shop",
-          "intro": "Walk in for a fitting, or call ahead to book a time.",
-          "note": "",
+          "kicker": "Contact",
+          "title": "Book an appointment",
+          "intro": "Tell us your name, phone number, and the date and time you prefer.",
+          "note": "Fax: +852 2367 4491. During US tours only: +1 818-915-3401. The shop stays open while the team is on tour.",
           "show_hours": true
         }
       }

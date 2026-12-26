@@ -30,7 +30,7 @@
       "locations": [
         {
           "name": "Restaurant",
-          "address": "85 Lebuh Armenian, George Town, Penang"
+          "address": "85 Lebuh Armenian (Armenian Street), George Town, Penang, Malaysia"
         }
       ],
       "hours": [
@@ -47,154 +47,107 @@
       "instagram": "https://www.instagram.com/jawihouse",
       "float_button": "call",
       "seo_title": "Jawi House Cafe Gallery | George Town, Penang",
-      "seo_description": "Heritage Jawi Peranakan cooking from the Karim family, six generations in George Town, made modern with local, sustainable ingredients."
+      "seo_description": "Jawi Peranakan heritage food in a George Town shophouse: biryani, rendang, laksa lemak and lemuni rice. Recipes from four generations of women."
     },
     "sections": [
       {
         "id": "top-banner",
         "type": "hero",
-        "variant": "center",
+        "variant": "banner",
         "bg": "dark",
         "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Jawi Peranakan cuisine in George Town, Penang",
-          "title": "Simply unforgettable. Food for feasting.",
-          "text": "Heritage Jawi Peranakan cooking from the Karim family, six generations in George Town, made modern with local, sustainable ingredients.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
-            {
-              "icon": "pin",
-              "text": "85 Lebuh Armenian"
-            },
-            {
-              "icon": "clock",
-              "text": "Closed Tuesdays"
-            }
-          ],
+          "eyebrow": "Armenian Street, George Town",
+          "title": "Food for feasting",
+          "text": "Jawi Peranakan heritage cooking from the Karim family, six generations in George Town.",
+          "image": "picture:001.jpg|asset:img/hero.svg",
+          "image_alt": "The front of our shophouse",
           "primary": {
-            "label": "Call us",
-            "to": "call"
+            "label": "See the menu",
+            "to": "#starters"
           },
           "secondary": {
-            "label": "Opening hours",
-            "to": "#contact"
-          }
-        }
-      },
-      {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "inline",
-        "bg": "soft",
-        "align": "center",
-        "hidden": false,
-        "menu": "",
-        "props": {
-          "title": "",
-          "icon": "check",
-          "items": [
-            "Heritage Jawi Peranakan cuisine",
-            "Chef Nurilkarim",
-            "Local, sustainable ingredients"
+            "label": "Reserve a table",
+            "to": "email"
+          },
+          "facts": [
+            {
+              "icon": "clock",
+              "text": "Closed on Tuesday"
+            },
+            {
+              "icon": "leaf",
+              "text": "Vegetarian and vegan dishes"
+            },
+            {
+              "icon": "home",
+              "text": "Heritage shophouse"
+            }
           ]
         }
       },
       {
         "id": "about",
         "type": "about",
-        "variant": "aside",
+        "variant": "image-right",
         "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "Six generations of Jawi Peranakan cooking",
-          "body": "Jawi House was established by the Karim family, of Punjabi-Jawi Peranakan ancestry going back six generations in George Town. Four generations of women created the cuisine we serve.\n\nThe Malays call Jawi Peranakan cooking 'food for feasting'. Chef Nurilkarim develops it into modern fine dining, using local and sustainable ingredients from Malaysia's equatorial gardens and rainforests.",
-          "list_title": "Our kitchen",
-          "list": [
-            "Jawi Peranakan heritage recipes",
-            "Fresh local ingredients",
-            "Balanced flavours",
-            "Local and sustainable sourcing"
-          ],
-          "image": "",
-          "image_alt": ""
+          "kicker": "Our family",
+          "title": "Recipes from four generations of women",
+          "body": "The Karim family is of Punjabi-Jawi Peranakan descent and has lived in George Town for six generations. Our recipes come from four generations of women in the family.\n\nJawi Peranakan cooking began with Malay wives, who took the spices of their Persian, Arab, Indian and Punjabi husbands and made something new. We cook it with fresh local ingredients and balanced flavours.",
+          "image": "picture:011.jpg",
+          "image_alt": "Our dining room",
+          "list_title": "",
+          "list": []
         }
       },
       {
-        "id": "menu",
-        "type": "cards",
-        "variant": "grid-2",
+        "id": "from-our-kitchen",
+        "type": "gallery",
+        "variant": "feature",
         "bg": "soft",
-        "align": "center",
+        "align": "left",
         "hidden": false,
-        "menu": "Menu",
+        "menu": "",
         "props": {
+          "kicker": "",
           "title": "From our kitchen",
-          "intro": "A few favourites. Ask us for the full menu.",
-          "items": [
+          "intro": "",
+          "images": [
             {
-              "icon": "utensils",
-              "image": "",
-              "name": "Prawn biryani",
-              "text": "Grilled prawns with basmati biryani and sides",
-              "price": "RM 42"
+              "image": "picture:008.jpg",
+              "caption": "Lemuni rice with blue pea flowers"
             },
             {
-              "icon": "utensils",
-              "image": "",
-              "name": "Mutton biryani",
-              "text": "Spiced lamb biryani with sides",
-              "price": "RM 38"
+              "image": "picture:009.jpg",
+              "caption": "Chicken curry"
             },
             {
-              "icon": "utensils",
-              "image": "",
-              "name": "Jawi bamieh",
-              "text": "Lamb, tomato, okra and Peranakan herbs, with Benggali bread",
-              "price": "RM 31"
+              "image": "picture:010.jpg",
+              "caption": "Kerabu mangga"
             },
             {
-              "icon": "utensils",
-              "image": "",
-              "name": "Chicken biryani",
-              "text": "Spiced chicken biryani with sides",
-              "price": "RM 28"
+              "image": "picture:007.jpg",
+              "caption": "Serabai"
             },
             {
-              "icon": "utensils",
-              "image": "",
-              "name": "Jackfruit biryani",
-              "text": "Green jackfruit in yogurt masala, vegetarian",
-              "price": "RM 25"
+              "image": "picture:013.jpg",
+              "caption": ""
             },
             {
-              "icon": "fish",
-              "image": "",
-              "name": "Jawi laksa lemak",
-              "text": "Tuna and mackerel in coconut and spice broth",
-              "price": "RM 24"
+              "image": "picture:014.jpg",
+              "caption": ""
             },
             {
-              "icon": "utensils",
-              "image": "",
-              "name": "Beef rendang",
-              "text": "Coconut, lemongrass and chili",
-              "price": "RM 20"
-            },
-            {
-              "icon": "leaf",
-              "image": "",
-              "name": "Lemuni rice",
-              "text": "With lemuni leaves and blue telang flowers",
-              "price": "RM 10"
+              "image": "picture:015.jpg",
+              "caption": ""
             }
-          ],
-          "kicker": "Food"
+          ]
         }
       },
       {
@@ -202,84 +155,478 @@
         "type": "cards",
         "variant": "list",
         "bg": "plain",
-        "align": "center",
+        "align": "left",
         "hidden": false,
-        "menu": "Starters and sweets",
+        "menu": "Menu",
         "props": {
-          "kicker": "Also on the menu",
-          "title": "Starters, desserts and drinks",
+          "kicker": "To begin",
+          "title": "Starters",
+          "intro": "Prices in RM, as last published. Tell us about any allergy.",
+          "items": [
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Levant platter",
+              "text": "For 2 to 3 people, with pita.",
+              "price": "RM 40"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Armenian salad",
+              "text": "With feta and bread chips.",
+              "price": "RM 22"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Seasonal Malayan salad",
+              "text": "With pomegranate and nutmeg dressing.",
+              "price": "RM 22"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Cucur udang",
+              "text": "Prawn fritters with peanut sauce.",
+              "price": "RM 20"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Kerabu mangga",
+              "text": "Green mango salad.",
+              "price": "RM 20"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Baba ganoush with toast",
+              "text": "Vegetarian and vegan.",
+              "price": "RM 20"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Jawi hummous with toast",
+              "text": "",
+              "price": "RM 18"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Roti surai",
+              "text": "Lacy pancake with chicken and potato curry.",
+              "price": "RM 16"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Serabai",
+              "text": "Rice crumpets with kaya.",
+              "price": "RM 16"
+            }
+          ]
+        }
+      },
+      {
+        "id": "biryani",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "With dalca, raita, papadom and chutney",
+          "title": "Biryani",
           "intro": "",
           "items": [
             {
               "icon": "utensils",
               "image": "",
-              "name": "Roti surai",
-              "text": "Lacy pancake with chicken and potato curry",
+              "name": "Prawn",
+              "text": "",
+              "price": "RM 42"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Mutton",
+              "text": "",
+              "price": "RM 38"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Chicken",
+              "text": "",
+              "price": "RM 28"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Jackfruit",
+              "text": "Vegetarian.",
+              "price": "RM 25"
+            }
+          ]
+        }
+      },
+      {
+        "id": "mains",
+        "type": "cards",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Mains",
+          "intro": "Rice is not included with curries.",
+          "items": [
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Prawn masala",
+              "text": "",
+              "price": "RM 33"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Prawn sambal",
+              "text": "Mild.",
+              "price": "RM 33"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Jawi bamieh",
+              "text": "Lamb and okra, with toast.",
+              "price": "RM 31"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Fish sambal",
+              "text": "Mild.",
+              "price": "RM 28"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Fish curry",
+              "text": "",
+              "price": "RM 28"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Mutton masala or korma",
+              "text": "",
+              "price": "RM 28"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Jawi laksa lemak",
+              "text": "With tuna, mackerel and coconut.",
+              "price": "RM 24"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Harissa",
+              "text": "Wheat and barley porridge with beef.",
+              "price": "RM 24"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Beef rendang (mild) or beef curry",
+              "text": "",
+              "price": "RM 20"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Three vegetarian dishes of the day",
+              "text": "Vegan and gluten free.",
+              "price": "RM 18"
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Chicken curry or Malay fried chicken",
+              "text": "",
               "price": "RM 16"
             },
             {
-              "icon": "fish",
+              "icon": "utensils",
               "image": "",
-              "name": "Cucur udang",
-              "text": "Crispy prawn and vegetable fritters with peanut sauce",
-              "price": "RM 20"
+              "name": "Mixed vegetables",
+              "text": "",
+              "price": "RM 15"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rice-sides",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Rice, sandwiches and sides",
+          "intro": "",
+          "items": [
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Rice",
+              "text": "Lemuni: herb leaves, blue pea flower and coconut. Vegan and gluten free.\nKacang: lentils and turmeric. Vegan and gluten free.\nTomato: milk and spices. Vegetarian and gluten free.",
+              "price": "RM 10 each"
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "Sandwiches",
+              "text": "On baguette, with salad.\nBeef brisket 24\nSmoked salmon 23\nGrilled chicken 19\nCheese 18 (vegetarian)",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Sides",
+              "text": "Raita 10 (vegetarian, gluten free)\nDalca 8 (vegan)\nPapadom 8 (vegan, gluten free)\nSambal telur 8 (mild, gluten free)\nSambal ikan talang 8\nBenggali toast 7\nWholemeal pita 7\nFruit chutney 5",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "desserts-drinks",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Desserts and drinks",
+          "intro": "",
+          "items": [
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Desserts",
+              "text": "All vegetarian.\nRed velvet galette 16\nYogurt cheesecake 15\nLemon tart 15\nAlmond, pineapple and coconut tart 15\nMalay caramel cake with kaya 12\nSweet porridge of the day 12 (vegan)\nSeasonal fruit 12 (vegan)\nSago pudding 8 (vegan)\nSemolina butter cookies 8",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "Cold drinks",
+              "text": "Yogurt smoothie 18: plain, salted, honey, apple, mango or banana\nFentimans 16\nSan Pellegrino 15\nFresh juice 14\nArabian sherbet 12\nPenang nutmeg with honey and lime 12\nSoda lime 12\nSoft drinks 7\nStill water 5",
+              "price": ""
             },
             {
               "icon": "leaf",
               "image": "",
-              "name": "Kerabu mangga",
-              "text": "Green mango salad with dried shrimp and peanuts",
-              "price": "RM 20"
-            },
-            {
-              "icon": "heart",
-              "image": "",
-              "name": "Sago pudding",
-              "text": "Coconut milk and palm sugar",
-              "price": "RM 8"
-            },
-            {
-              "icon": "heart",
-              "image": "",
-              "name": "Colonial lemon tart",
-              "text": "",
-              "price": "RM 15"
+              "name": "Tea",
+              "text": "Vanilla rooibos, raspberry royal, earl grey or chamomile 18\nMasala 14\nGinger 13\nLemongrass, mint, chrysanthemum, or jawi herbal (pandan, blue pea, lemongrass) 12\nTeh tarik 10\nTeh o 8",
+              "price": ""
             },
             {
               "icon": "coffee",
               "image": "",
-              "name": "Penang nutmeg",
-              "text": "Nutmeg drink with honey and lime",
-              "price": "RM 12"
-            },
-            {
-              "icon": "coffee",
-              "image": "",
-              "name": "Arabian sherbet",
-              "text": "Spiced rose drink with milk",
-              "price": "RM 12"
-            },
-            {
-              "icon": "coffee",
-              "image": "",
-              "name": "Teh tarik",
-              "text": "",
-              "price": "RM 10"
+              "name": "Coffee and chocolate",
+              "text": "Mocha 16\nHot chocolate 15\nLatte or cappuccino 14\nMacchiato 13\nAmericano or black 12\nDouble espresso 10\nEspresso 8\nHot milo 8",
+              "price": ""
             }
           ]
+        }
+      },
+      {
+        "id": "chef",
+        "type": "about",
+        "variant": "text",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "Chef",
+        "props": {
+          "kicker": "In the kitchen",
+          "title": "Chef Nurilkarim",
+          "body": "Chef Nuril grew up in Penang and believes in local, sustainable food. Flowers, spices, shoots and herbs from Malaysian gardens and the rainforest find their way onto the plate, on the way to a modern Malaysian fine dining.",
+          "image": "",
+          "image_alt": "",
+          "list_title": "Trained at",
+          "list": [
+            "Gaa, Bangkok (one Michelin star), with chef Garima Arora",
+            "Cilantro, Kuala Lumpur (French-Japanese), under chef Takashi Kimura"
+          ]
+        }
+      },
+      {
+        "id": "history",
+        "type": "text",
+        "variant": "columns",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "History",
+        "props": {
+          "kicker": "Over 200 years",
+          "title": "Who are the Jawi Peranakan?",
+          "body": "For over 200 years, Indian Muslims, Hadramis and others settled in Penang, Malacca and Singapore, and built networks of family and trade.\n\nTheir marriages with Malay women created the Jawi Peranakan, or Jawi Pekan, culture. The children spoke Malay, and the third generation was accepted as Malay.\n\nTamil-speaking families, called mamak, did well in trade and valued the schooling of their sons. Later they merged with the Peranakan of George Town."
+        }
+      },
+      {
+        "id": "history-pictures",
+        "type": "gallery",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Pictures from the past",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:022.jpg",
+              "caption": "Ships, an old engraving"
+            },
+            {
+              "image": "picture:023.jpg",
+              "caption": "Old map of Malaya"
+            },
+            {
+              "image": "picture:024.jpg",
+              "caption": "A ceremony"
+            }
+          ]
+        }
+      },
+      {
+        "id": "women",
+        "type": "cards",
+        "variant": "photos",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Remembered",
+          "title": "Women who led the way",
+          "intro": "",
+          "items": [
+            {
+              "icon": "",
+              "image": "picture:025.jpg",
+              "name": "Dato Wan Johara Bee",
+              "text": "Welfare volunteer.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:026.jpg",
+              "name": "Dato Zubaidah C.M. Hashim",
+              "text": "Pioneer of the Women's Institute in Penang.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:027.jpg",
+              "name": "Cik Fatimah",
+              "text": "Style icon.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:028.jpg",
+              "name": "Madam Begum Bismillah Munawar",
+              "text": "Pioneer of the Women's Institute and co-founder of PPSEAWA Malaysia.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "review",
+        "type": "testimonials",
+        "variant": "quote",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "In short",
+          "title": "What a guest said, in short",
+          "items": [
+            {
+              "quote": "Loved the biryani rice, the chicken curry sauce and the beef rendang, with attentive and discreet service.",
+              "name": "A guest on TripAdvisor",
+              "detail": "May 2019"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gallery",
+        "type": "cta",
+        "variant": "split",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Reserve your table",
+          "text": "Send us your name, phone number, the date and time, how many you are, and any special needs.",
+          "primary": {
+            "label": "Send an email",
+            "to": "email"
+          },
+          "secondary": {
+            "label": "Reviews on TripAdvisor",
+            "to": "https://www.tripadvisor.com.my/Restaurant_Review-g298303-d4702129-Reviews-Jawi_House_Cafe_Gallery-George_Town_Penang_Island_Penang.html"
+          }
+        }
+      },
+      {
+        "id": "upstairs",
+        "type": "image",
+        "variant": "wide",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "image": "picture:006.jpg",
+          "image_alt": "Our gallery upstairs",
+          "caption": "The gallery upstairs"
         }
       },
       {
         "id": "contact",
         "type": "contact",
         "variant": "centered",
-        "bg": "plain",
-        "align": "center",
+        "bg": "soft",
+        "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Visit us",
-          "title": "Reserve a table",
+          "kicker": "Contact",
+          "title": "Find us on Armenian Street",
           "intro": "",
           "note": "",
           "show_hours": true

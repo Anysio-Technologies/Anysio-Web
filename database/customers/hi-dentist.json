@@ -18,7 +18,7 @@
       "logo": "",
       "phones": [
         {
-          "label": "WhatsApp",
+          "label": "Phone and WhatsApp",
           "display": "+60 18-239 6678",
           "e164": "+60182396678",
           "whatsapp": true
@@ -30,29 +30,25 @@
       "locations": [
         {
           "name": "Clinic",
-          "address": "45, Jalan Damai Niaga 1, Alam Damai, 56000 Cheras, Kuala Lumpur"
+          "address": "45 Jalan Damai Niaga 1, Alam Damai, 56000 Cheras, Kuala Lumpur, Malaysia"
         }
       ],
       "hours": [
         {
           "days": "Monday to Friday",
-          "time": "9:30 am to 1:00 pm, 2:00 pm to 6:30 pm"
+          "time": "9:30 am to 6:30 pm"
         },
         {
           "days": "Saturday",
-          "time": "9:00 am to 1:00 pm, 2:00 pm to 6:00 pm"
+          "time": "9:00 am to 6:00 pm"
         },
         {
           "days": "Sunday",
           "time": "Closed"
-        },
-        {
-          "days": "Selected public holidays",
-          "time": "9:00 am to 5:00 pm"
         }
       ],
-      "facebook": "https://www.facebook.com/klinikpergigianhidentist",
-      "instagram": "https://www.instagram.com/klinik_pergigian_hidentist",
+      "facebook": "https://www.facebook.com/klinikpergigianhidentist/",
+      "instagram": "https://www.instagram.com/klinik_pergigian_hidentist/",
       "float_button": "whatsapp",
       "seo_title": "Hi-Dentist | Family dental clinic in Alam Damai, Cheras",
       "seo_description": "General, children's and specialised dental treatment in a comfortable clinic, with flexible instalment payments."
@@ -61,46 +57,74 @@
       {
         "id": "top-banner",
         "type": "hero",
-        "variant": "split-left",
-        "bg": "dark",
+        "variant": "split",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Family dental clinic in Alam Damai, Cheras",
-          "title": "Your smile is our passion",
-          "text": "General, children's and specialised dental treatment in a comfortable clinic, with flexible instalment payments.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
-            {
-              "icon": "calendar",
-              "text": "Open Monday to Saturday"
-            },
-            {
-              "icon": "heart",
-              "text": "Flexible instalments"
-            }
-          ],
+          "eyebrow": "Dental clinic in Alam Damai, Cheras",
+          "title": "A friendly dentist for the whole family",
+          "text": "General, children's and specialised dentistry, in a clinic where you feel at ease.",
+          "image": "picture:002.jpg|asset:img/hero.svg",
+          "image_alt": "The reception of the clinic",
           "primary": {
             "label": "WhatsApp us",
             "to": "whatsapp"
           },
           "secondary": {
-            "label": "Treatments",
+            "label": "Our treatments",
             "to": "#treatments"
-          }
+          },
+          "facts": [
+            {
+              "icon": "users",
+              "text": "For all ages"
+            },
+            {
+              "icon": "calendar",
+              "text": "Instalments available"
+            },
+            {
+              "icon": "heart",
+              "text": "Cosy and caring"
+            }
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "text",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "Hi, and welcome",
+          "title": "Your family dental clinic",
+          "body": "Klinik Pergigian Hi-Dentist is a family clinic with a caring team and a comfortable place to sit back in. You can pay for any treatment in flexible instalments.",
+          "image": "",
+          "image_alt": "",
+          "list_title": "What you can expect",
+          "list": [
+            "Well-trained professionals",
+            "High-quality dentistry",
+            "Affordable prices",
+            "A friendly, cosy place"
+          ]
         }
       },
       {
         "id": "treatments",
         "type": "cards",
-        "variant": "grid-2",
-        "bg": "plain",
+        "variant": "grid-3",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "Treatments",
         "props": {
+          "kicker": "What we do",
           "title": "Treatments",
           "intro": "",
           "items": [
@@ -108,49 +132,49 @@
               "icon": "tooth",
               "image": "",
               "name": "Braces",
-              "text": "Straighten your teeth.",
+              "text": "Straighter teeth, which are easier to clean and to eat with.",
               "price": ""
             },
             {
               "icon": "star",
               "image": "",
-              "name": "Clear aligners",
-              "text": "Discreet teeth straightening.",
+              "name": "Scaling and whitening",
+              "text": "A clean and brighter smile.",
               "price": ""
             },
             {
-              "icon": "sun",
+              "icon": "tooth",
               "image": "",
-              "name": "Teeth whitening",
-              "text": "A brighter smile.",
-              "price": ""
-            },
-            {
-              "icon": "wrench",
-              "image": "",
-              "name": "Wisdom tooth extraction",
-              "text": "Removal of wisdom teeth.",
-              "price": ""
-            },
-            {
-              "icon": "award",
-              "image": "",
-              "name": "Crowns and bridges",
-              "text": "For damaged or missing teeth.",
+              "name": "Wisdom tooth removal",
+              "text": "",
               "price": ""
             },
             {
               "icon": "check",
               "image": "",
+              "name": "Clear aligners",
+              "text": "Clear plastic trays, for simpler movements.",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Crowns and bridges",
+              "text": "A crown protects a damaged tooth. A bridge fills the gap of missing teeth.",
+              "price": ""
+            },
+            {
+              "icon": "tooth",
+              "image": "",
               "name": "Dentures",
-              "text": "Complete and partial.",
+              "text": "Complete or partial.",
               "price": ""
             },
             {
               "icon": "heart",
               "image": "",
               "name": "Root canal treatment",
-              "text": "To save a damaged tooth.",
+              "text": "We remove the pulp, then clean and fill the canals.",
               "price": ""
             },
             {
@@ -164,135 +188,270 @@
               "icon": "anchor",
               "image": "",
               "name": "Dental implants",
-              "text": "To replace missing teeth.",
+              "text": "A metal post in the jaw holds the new tooth.",
               "price": ""
             },
             {
-              "icon": "users",
+              "icon": "check",
               "image": "",
-              "name": "Children's dentistry",
-              "text": "A gentle start for young patients.",
-              "price": ""
-            }
-          ],
-          "kicker": "Treatments"
-        }
-      },
-      {
-        "id": "people",
-        "type": "cards",
-        "variant": "grid-3",
-        "bg": "soft",
-        "align": "left",
-        "hidden": false,
-        "menu": "People",
-        "props": {
-          "kicker": "People",
-          "intro": "",
-          "title": "Our dentists",
-          "items": [
-            {
-              "icon": "users",
-              "image": "",
-              "name": "Dr. Sriyatasini Rada",
-              "text": "Orthodontics and general dentistry",
+              "name": "Cosmetic bonding",
+              "text": "",
               "price": ""
             },
             {
-              "icon": "users",
+              "icon": "box",
               "image": "",
-              "name": "Dr. Chan Sze Seng",
-              "text": "Oral and maxillofacial surgery",
+              "name": "Dental x-ray",
+              "text": "",
               "price": ""
             },
             {
-              "icon": "users",
+              "icon": "phone",
               "image": "",
-              "name": "Dr. Muhesh Rao A/L Balakrishnan",
-              "text": "General dentistry, oral and maxillofacial surgery",
+              "name": "Dental emergencies",
+              "text": "",
               "price": ""
             }
           ]
         }
       },
       {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "inline",
+        "id": "braces",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Braces",
+        "props": {
+          "kicker": "Four kinds",
+          "title": "Which braces suit you?",
+          "intro": "",
+          "items": [
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Metal",
+              "text": "The conventional kind, in many colours.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Ceramic",
+              "text": "The colour of your teeth.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Self-ligating",
+              "text": "With a built-in clip, for less discomfort.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Invisible",
+              "text": "Custom trays that you can take out.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "dentists",
+        "type": "cards",
+        "variant": "grid-2",
         "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Dentists",
+        "props": {
+          "kicker": "Meet the team",
+          "title": "Our dentists",
+          "intro": "",
+          "items": [
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Dr Sriyatasini Rada",
+              "text": "Braces, aligners and general dentistry. BDS (India, 2013), with advanced orthodontic training (ACOTP, DEMC, linked with New York University). Member of the Malaysian Orthodontic Practitioner Association.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Dr Chan Sze Seng",
+              "text": "Implants, bone grafts, sinus lifts, facial trauma and wisdom teeth. DDS (Universiti Kebangsaan Malaysia, 2006), membership exam of the Royal College of Surgeons of England (2009) and Master's in Oral and Maxillofacial Surgery (Manchester, 2012).",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Dr Muhesh Rao A/L Balakrishnan",
+              "text": "Wisdom teeth, biopsies and minor oral surgery. General practitioner, graduated from VMU in Salem, India. Serves at the oral surgery department of Hospital Melaka.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Dr Naviin Krishnasamy",
+              "text": "Restorative dentistry and root canals. Graduated from Meenakshi Ammal Dental College in Chennai, with a year of biomimetic dentistry training with the Alleman Center.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "promotions",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": true,
+        "menu": "Promotions",
+        "props": {
+          "kicker": "",
+          "title": "Promotions",
+          "intro": "From the posters of the clinic. Please confirm dates and terms before showing this section.",
+          "items": [
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Scaling for two",
+              "text": "",
+              "price": "RM 239"
+            },
+            {
+              "icon": "tooth",
+              "image": "",
+              "name": "Conventional braces",
+              "text": "Then RM 150 a month.",
+              "price": "RM 350 booking"
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Porcelain veneer",
+              "text": "Normal price RM 1,800.",
+              "price": "RM 1,300"
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Whitening",
+              "text": "With free scaling and polishing. The 2024 poster: RM 399, 699 or 899 for 1, 2 or 3 cycles.",
+              "price": "RM 399"
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Clear aligners",
+              "text": "From RM 4,500, with 12 to 36 month instalments and free consultation.",
+              "price": "RM 500 booking"
+            },
+            {
+              "icon": "tooth",
+              "image": "",
+              "name": "Braces, older poster",
+              "text": "Then RM 150 a month, with consultation, x-ray, mould and photos.",
+              "price": "RM 250 booking"
+            }
+          ]
+        }
+      },
+      {
+        "id": "panels",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "plain",
         "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "",
-          "icon": "check",
+          "title": "Panels we work with",
+          "icon": "shield",
           "items": [
-            "General and children's dentistry",
-            "Braces and clear aligners",
-            "Flexible instalments"
+            "HealthMetrics",
+            "MiYA",
+            "Medident",
+            "eMAS",
+            "UCSI University"
           ]
         }
       },
       {
-        "id": "about",
-        "type": "about",
-        "variant": "aside",
+        "id": "reviews",
+        "type": "testimonials",
+        "variant": "cards",
         "bg": "soft",
         "align": "left",
-        "hidden": false,
-        "menu": "About",
+        "hidden": true,
+        "menu": "Reviews",
         "props": {
-          "kicker": "About us",
-          "title": "A family dental clinic",
-          "body": "Hi-Dentist is a family dental clinic in Alam Damai, Cheras. Our team of dentists aims to make every visit a positive experience in a comfortable setting.\n\nWe offer general, children's and specialised dental treatments, and you can pay in flexible instalments.",
-          "list_title": "Good to know",
-          "list": [
-            "Children welcome",
-            "Flexible instalment payments",
-            "Open on selected public holidays"
-          ],
-          "image": "",
-          "image_alt": ""
-        }
-      },
-      {
-        "id": "questions",
-        "type": "faq",
-        "variant": "list",
-        "bg": "plain",
-        "align": "left",
-        "hidden": false,
-        "menu": "Questions",
-        "props": {
-          "kicker": "Good to know",
-          "title": "Questions and answers",
+          "kicker": "In short",
+          "title": "What patients say, in short",
           "items": [
             {
-              "question": "Can I pay in instalments?",
-              "answer": "Yes, we offer flexible instalment payments."
+              "quote": "Braces for two daughters with Dr Sriya. Patient, with good advice.",
+              "name": "LSY",
+              "detail": "5 stars"
             },
             {
-              "question": "Are you open on public holidays?",
-              "answer": "On selected public holidays, from 9:00 am to 5:00 pm. Please message us first."
+              "quote": "Comfortable and affordable. The monthly check takes about 30 minutes.",
+              "name": "Nurain",
+              "detail": "5 stars"
             },
             {
-              "question": "How do I make an appointment?",
-              "answer": "WhatsApp or call us on 018-239 6678."
+              "quote": "Explains every step, and the nurses are kind.",
+              "name": "Jr Jin Rou",
+              "detail": "5 stars"
+            },
+            {
+              "quote": "Friendly, with clear information.",
+              "name": "Santini",
+              "detail": "5 stars"
+            },
+            {
+              "quote": "Two years of braces and a great experience.",
+              "name": "Lukman",
+              "detail": "5 stars"
+            },
+            {
+              "quote": "Fast, a sweet doctor and a fair price.",
+              "name": "Kasturi",
+              "detail": "5 stars"
+            },
+            {
+              "quote": "Fair price and easy appointments.",
+              "name": "Nur Rosyahirah",
+              "detail": "5 stars"
+            },
+            {
+              "quote": "No longer afraid of the dentist.",
+              "name": "Tevegi",
+              "detail": "5 stars"
+            },
+            {
+              "quote": "Professional, and they send reminders.",
+              "name": "Ka Yan",
+              "detail": "5 stars"
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
+        "id": "book",
         "type": "cta",
-        "variant": "split",
-        "bg": "accent",
-        "align": "left",
+        "variant": "band",
+        "bg": "primary",
+        "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
           "title": "Time for a check-up?",
-          "text": "Message us on WhatsApp and we'll find a time that suits you.",
+          "text": "Send us a message and we find a time that suits you.",
           "primary": {
             "label": "WhatsApp us",
             "to": "whatsapp"
@@ -306,16 +465,16 @@
       {
         "id": "contact",
         "type": "contact",
-        "variant": "cards",
+        "variant": "split",
         "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Appointments",
-          "title": "Book an appointment",
-          "intro": "",
-          "note": "",
+          "kicker": "Contact",
+          "title": "Visit our clinic",
+          "intro": "We are in Alam Damai, Cheras.",
+          "note": "Lunch break from 1 pm to 2 pm. On selected public holidays we are open from 9 am to 5 pm.",
           "show_hours": true
         }
       }
