@@ -134,7 +134,7 @@ class PrepareCustomersTest extends TestCase
         $root = sys_get_temp_dir().'/prepared-'.bin2hex(random_bytes(4));
         File::ensureDirectoryExists("{$root}/pictures/a-shop");
         $picture = UploadedFile::fake()->image('001.jpg', 400, 300);
-        copy($picture->getRealPath(), "{$root}/pictures/a-shop/001.jpg");
+        copy($picture->getRealPath(), "{$root}/pictures/a-shop/001.jpeg"); // another ending than the file names
         file_put_contents("{$root}/a-shop.json", json_encode(['name' => 'A Shop', 'country' => 'MY', 'design' => 'sarah-guest-house', 'address' => 'a-shop',
             'page' => ['sections' => [
                 ['id' => 'top', 'type' => 'hero', 'props' => ['title' => 'A Shop', 'image' => 'picture:001.jpg|asset:img/hero.svg']],

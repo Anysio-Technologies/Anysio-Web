@@ -13,10 +13,12 @@ use Illuminate\Http\UploadedFile;
  * the computer that runs the import, and become normal uploads of the website.
  *
  * A prepared file names one as "picture:003.jpg", or "picture:003.jpg|asset:img/hero.svg" to say what to show
- * where the picture is not there.
+ * where the picture is not there. The ending may differ: websites often serve 003.webp or 003.png as "a jpg".
  */
 class PreparedPictures
 {
+    private const TYPES = ['jpg', 'jpeg', 'png', 'webp', 'gif'];
+
     private const PATTERN = '/^picture:([a-z0-9][a-z0-9_-]*\.(?:jpe?g|png|webp|gif))(?:\|(.*))?$/';
 
     public function __construct(private readonly MediaUploader $uploader, private readonly string $root) {}
@@ -25,9 +27,9 @@ class PreparedPictures
     public function resolve(PreparedCustomer $customer, ?Site $site = null): array
     {
         return $this->map($customer->page, function (string $name, string $fallback) use ($customer, $site): string {
-            $path = $this->path($customer, $name);
+            $path = $site === null ? null : $this->path($customer, $name);
 
-            return $site !== null && is_file($path) ? $this->upload($site, $path)->ref() : $fallback;
+            return $path !== null ? $this->upload($site, $path)->ref() : $fallback;
         });
     }
 
@@ -36,7 +38,7 @@ class PreparedPictures
     {
         $missing = [];
         $this->map($customer->page, function (string $name) use ($customer, &$missing): string {
-            if (! is_file($this->path($customer, $name))) {
+            if ($this->path($customer, $name) === null) {
                 $missing[$name] = true;
             }
 
@@ -55,9 +57,17 @@ class PreparedPictures
             ?? $this->uploader->store($site, new UploadedFile($path, $name.'.'.pathinfo($path, PATHINFO_EXTENSION), test: true));
     }
 
-    private function path(PreparedCustomer $customer, string $name): string
+    /** The picture on this computer, also when it is saved with another ending; null when it is not there. */
+    private function path(PreparedCustomer $customer, string $name): ?string
     {
-        return "{$this->root}/{$customer->key}/{$name}";
+        $base = "{$this->root}/{$customer->key}/".pathinfo($name, PATHINFO_FILENAME);
+        foreach ([pathinfo($name, PATHINFO_EXTENSION), ...self::TYPES] as $type) {
+            if (is_file("{$base}.{$type}")) {
+                return "{$base}.{$type}";
+            }
+        }
+
+        return null;
     }
 
     /** @param  callable(string, string): string  $replace  given the file name and the fallback */
