@@ -53,6 +53,18 @@ class SignInTest extends TestCase
         $this->get(route('sites.design', $site))->assertOk()->assertSee('Choose a design')->assertDontSee('Your free month has ended');
     }
 
+    /** The live firewall blocks PHP's default user agent, so every call to Hub must name this app. */
+    public function test_calls_to_hub_name_this_app(): void
+    {
+        $this->fakeHub();
+
+        $this->withSession(['hub.oauth' => ['state' => 'abc', 'verifier' => str_repeat('v', 64)]])
+            ->get('http://web.anysio.test/auth/hub/callback?code=xyz&state=abc');
+
+        $this->assertNotEmpty(Http::recorded());
+        Http::recorded()->each(fn (array $call) => $this->assertSame(['AnysioWeb/1.0'], $call[0]->header('User-Agent')));
+    }
+
     public function test_callback_rejects_a_wrong_state(): void
     {
         $this->withSession(['hub.oauth' => ['state' => 'abc', 'verifier' => 'v']])
