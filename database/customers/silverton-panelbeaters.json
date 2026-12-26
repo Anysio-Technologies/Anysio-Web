@@ -14,18 +14,18 @@
       "accent": null
     },
     "settings": {
-      "tagline": "Panel beaters in Pretoria",
-      "logo": "",
+      "tagline": "Spray painters and panel beaters in Pretoria",
+      "logo": "picture:002.jpg",
       "phones": [
         {
           "label": "Office",
-          "display": "012 803 7450",
+          "display": "+27 12 803 7450",
           "e164": "+27128037450",
           "whatsapp": false
         },
         {
           "label": "WhatsApp",
-          "display": "072 703 3448",
+          "display": "+27 72 703 3448",
           "e164": "+27727033448",
           "whatsapp": true
         }
@@ -33,39 +33,34 @@
       "emails": [
         "silverton.pb@mweb.co.za"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "Workshop",
+          "address": "201 Battery Street, Silverton, Pretoria, South Africa"
+        }
+      ],
       "hours": [],
       "facebook": "",
       "instagram": "",
       "float_button": "call",
       "seo_title": "Silverton Panelbeaters | Panel beaters in Pretoria",
-      "seo_description": "Bring your car to Silverton Panelbeaters for panel beating and spray painting. Call or WhatsApp us for a quote."
+      "seo_description": "Woman-owned family business since 1969. Panel beating, spray painting, hail damage, bumpers and windscreens, with a 3-year labour guarantee."
     },
     "sections": [
       {
         "id": "top-banner",
         "type": "hero",
-        "variant": "center",
+        "variant": "split",
         "bg": "dark",
-        "align": "center",
+        "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Panel beaters in Pretoria",
-          "title": "Accident repairs and panel beating in Pretoria",
-          "text": "Bring your car to Silverton Panelbeaters for panel beating and spray painting. Call or WhatsApp us for a quote.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
-            {
-              "icon": "whatsapp",
-              "text": "WhatsApp for a quote"
-            },
-            {
-              "icon": "car",
-              "text": "Panel beating and paint"
-            }
-          ],
+          "eyebrow": "Panel beaters in Pretoria since 1969",
+          "title": "Your car, back to how it was",
+          "text": "A woman-owned family business for panel beating and spray painting, from a small dent to a large accident repair.",
+          "image": "picture:037.jpg|asset:img/hero.svg",
+          "image_alt": "A worker in the spray booth",
           "primary": {
             "label": "WhatsApp us",
             "to": "whatsapp"
@@ -73,11 +68,230 @@
           "secondary": {
             "label": "Our services",
             "to": "#services"
-          }
+          },
+          "facts": [
+            {
+              "icon": "home",
+              "text": "Family-run since 1969"
+            },
+            {
+              "icon": "shield",
+              "text": "3-year labour guarantee"
+            },
+            {
+              "icon": "star",
+              "text": "Lifetime paint guarantee"
+            }
+          ]
         }
       },
       {
-        "id": "highlights",
+        "id": "services",
+        "type": "cards",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Services",
+        "props": {
+          "kicker": "What we repair",
+          "title": "Services",
+          "intro": "Bring your car in and we give you a quotation.",
+          "items": [
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "Panel beating",
+              "text": "Damaged bodywork and dents, back to the original shape.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Spray painting",
+              "text": "Accident areas, touch-ups or a full new look. Good paint protects the body.",
+              "price": ""
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Structural repairs",
+              "text": "A bent or twisted frame or chassis, straightened for your safety.",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "Hail damage repair",
+              "text": "Dents and dimples from hail.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Scratch and dent repair",
+              "text": "Parking knocks and scrapes.",
+              "price": ""
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "Plastic bumper repair",
+              "text": "Cracks, scratches and scuffs.",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Headlight restoration",
+              "text": "For cloudy or yellow lenses.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Paintless dent removal",
+              "text": "For suitable dents. You keep the original paint.",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Windscreen services",
+              "text": "We assess chips and cracks, then repair or replace the glass.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Air conditioning",
+              "text": "Check and regas.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "Diagnostics",
+              "text": "Warning lights and faults.",
+              "price": ""
+            },
+            {
+              "icon": "truck",
+              "image": "",
+              "name": "Towing",
+              "text": "Help after a breakdown or accident.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "extra",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "We also do this",
+          "icon": "check",
+          "items": [
+            "Insurance quotations",
+            "Third-party quotations",
+            "Buffing and polishing",
+            "Auto-electrical repairs",
+            "Car audio, as part of an insurance claim",
+            "Glass repair or replacement"
+          ]
+        }
+      },
+      {
+        "id": "workshop",
+        "type": "gallery",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "In our workshop",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:035.jpg",
+              "caption": "A bumper frame"
+            },
+            {
+              "image": "picture:027.jpg",
+              "caption": "Spraying a panel"
+            }
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "aside",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "Our story",
+          "title": "In the family since 1969",
+          "body": "The father of today's owner started the business in 1969. A brother took over later, and today it is a woman-owned family business.\n\nWe follow the specifications of the car's manufacturer, and are approved by the largest car makers in South Africa. Our technicians are qualified and work with modern equipment. We tell you clearly what is happening with your car, whatever its make or model.",
+          "image": "",
+          "image_alt": "",
+          "list_title": "In our workshop",
+          "list": [
+            "Spray booths with paint baking",
+            "A paint-mixing bench on site for colour matching",
+            "24-hour security",
+            "Electric fence and CCTV"
+          ]
+        }
+      },
+      {
+        "id": "guarantees",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "Guarantee",
+        "props": {
+          "kicker": "We stand behind our work",
+          "title": "Our guarantees",
+          "intro": "",
+          "items": [
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "Labour",
+              "text": "",
+              "price": "3 years"
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Paintwork",
+              "text": "",
+              "price": "Lifetime"
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "Parts",
+              "text": "",
+              "price": "Supplier's warranty"
+            }
+          ]
+        }
+      },
+      {
+        "id": "values",
         "type": "highlights",
         "variant": "inline",
         "bg": "soft",
@@ -86,103 +300,25 @@
         "menu": "",
         "props": {
           "title": "",
-          "icon": "check",
+          "icon": "heart",
           "items": [
-            "Panel beating",
-            "Spray painting",
-            "Quotes on WhatsApp"
+            "Honest and reliable",
+            "Customers come first",
+            "Quality workmanship"
           ]
         }
       },
       {
-        "id": "about",
-        "type": "about",
-        "variant": "text",
-        "bg": "plain",
-        "align": "left",
-        "hidden": false,
-        "menu": "About",
-        "props": {
-          "kicker": "About us",
-          "title": "About Silverton Panelbeaters",
-          "body": "Silverton Panelbeaters repairs accident damage in Pretoria. Send us photos of the damage on WhatsApp and we'll get back to you about a quote.",
-          "list_title": "",
-          "list": [],
-          "image": "",
-          "image_alt": ""
-        }
-      },
-      {
-        "id": "services",
-        "type": "cards",
-        "variant": "list",
-        "bg": "soft",
-        "align": "center",
-        "hidden": false,
-        "menu": "Services",
-        "props": {
-          "title": "Services",
-          "intro": "Call or WhatsApp us about your vehicle.",
-          "items": [
-            {
-              "icon": "car",
-              "image": "",
-              "name": "Panel beating",
-              "text": "Accident and dent repairs.",
-              "price": ""
-            },
-            {
-              "icon": "droplet",
-              "image": "",
-              "name": "Spray painting",
-              "text": "A finish to match your car.",
-              "price": ""
-            },
-            {
-              "icon": "whatsapp",
-              "image": "",
-              "name": "Quotes by WhatsApp",
-              "text": "Send photos of the damage and we'll get back to you.",
-              "price": ""
-            }
-          ],
-          "kicker": "What we do"
-        }
-      },
-      {
-        "id": "questions",
-        "type": "faq",
-        "variant": "list",
-        "bg": "plain",
-        "align": "left",
-        "hidden": false,
-        "menu": "Questions",
-        "props": {
-          "kicker": "Good to know",
-          "title": "Questions and answers",
-          "items": [
-            {
-              "question": "How do I get a quote?",
-              "answer": "Send photos of the damage to +27 72 703 3448 on WhatsApp, or call 012 803 7450."
-            },
-            {
-              "question": "What should I photograph?",
-              "answer": "The whole car, then the damage close up and from the side."
-            }
-          ]
-        }
-      },
-      {
-        "id": "call-to-action",
+        "id": "quote",
         "type": "cta",
         "variant": "boxed",
-        "bg": "soft",
+        "bg": "primary",
         "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Need a hand?",
-          "text": "Call us today for friendly advice and a quote.",
+          "title": "Had an accident?",
+          "text": "Send us photos by WhatsApp, or bring the car in for a quotation.",
           "primary": {
             "label": "WhatsApp us",
             "to": "whatsapp"
@@ -197,14 +333,14 @@
         "id": "contact",
         "type": "contact",
         "variant": "centered",
-        "bg": "plain",
-        "align": "center",
+        "bg": "soft",
+        "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
           "kicker": "Contact",
-          "title": "Get a quote",
-          "intro": "",
+          "title": "Bring your car in",
+          "intro": "Please call first to ask for our opening hours.",
           "note": "",
           "show_hours": true
         }

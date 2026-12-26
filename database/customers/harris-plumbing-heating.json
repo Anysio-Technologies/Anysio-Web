@@ -14,8 +14,8 @@
       "accent": null
     },
     "settings": {
-      "tagline": "Plumbing and heating across South and West Yorkshire",
-      "logo": "",
+      "tagline": "Plumbing, heating and bathrooms in South Yorkshire",
+      "logo": "picture:015.jpg",
       "phones": [
         {
           "label": "Mobile",
@@ -27,7 +27,12 @@
       "emails": [
         "chris@harrisplumb.co.uk"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "Area",
+          "address": "South Yorkshire, UK: Barnsley, Doncaster, Wakefield, Rotherham and Sheffield"
+        }
+      ],
       "hours": [
         {
           "days": "Emergency callout",
@@ -37,177 +42,115 @@
       "facebook": "",
       "instagram": "",
       "float_button": "call",
-      "seo_title": "Harris Plumbing & Heating | South Yorkshire",
-      "seo_description": "Chris Harris Plumbing & Heating: a family-run business with over 20 years' experience, for homes and businesses. Free quotes and a 24-hour emergency callout."
+      "seo_title": "Harris Plumbing & Heating | Boilers and bathrooms, South Yorkshire",
+      "seo_description": "Family-run plumbers with over 20 years of experience. Boilers, heating, bathrooms and power flushing. Free quotes and 24-hour call-out."
     },
     "sections": [
       {
         "id": "top-banner",
         "type": "hero",
-        "variant": "split",
-        "bg": "primary",
-        "align": "left",
-        "hidden": false,
-        "menu": "",
-        "props": {
-          "eyebrow": "Plumbing and heating across South and West Yorkshire",
-          "title": "From a leaking tap to a full central heating system",
-          "text": "Chris Harris Plumbing & Heating: a family-run business with over 20 years' experience, for homes and businesses. Free quotes and a 24-hour emergency callout.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
-            {
-              "icon": "clock",
-              "text": "24-hour emergency callout"
-            },
-            {
-              "icon": "shield",
-              "text": "Fully insured"
-            }
-          ],
-          "primary": {
-            "label": "Call us",
-            "to": "call"
-          },
-          "secondary": {
-            "label": "Our services",
-            "to": "#services"
-          }
-        }
-      },
-      {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "boxes",
-        "bg": "soft",
-        "align": "left",
-        "hidden": false,
-        "menu": "",
-        "props": {
-          "title": "",
-          "icon": "check",
-          "items": [
-            "Free quotes",
-            "24-hour emergency callout",
-            "Public liability insured"
-          ]
-        }
-      },
-      {
-        "id": "about",
-        "type": "about",
-        "variant": "aside",
+        "variant": "split-left",
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "About",
+        "menu": "",
         "props": {
-          "kicker": "About us",
-          "title": "Family run, with over 20 years' experience",
-          "body": "Chris Harris Plumbing & Heating is a family-run business serving Barnsley, Doncaster, Wakefield, Rotherham, Sheffield and the surrounding areas.\n\nWe do plumbing and heating for residential and commercial clients. We're covered by public liability insurance and quotes are free.",
-          "list_title": "Areas we cover",
-          "list": [
-            "Barnsley",
-            "Doncaster",
-            "Wakefield",
-            "Rotherham",
-            "Sheffield"
-          ],
-          "image": "",
-          "image_alt": ""
+          "eyebrow": "Family-run in South Yorkshire",
+          "title": "Plumbing, heating and luxury bathrooms",
+          "text": "From a leaking tap to full central heating. Over 20 years of experience, for homes and businesses.",
+          "image": "picture:114.jpg|asset:img/hero.svg",
+          "image_alt": "An oval bath by the window",
+          "primary": {
+            "label": "Call 07940 730545",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Get a free quote",
+            "to": "#contact"
+          },
+          "facts": [
+            {
+              "icon": "clock",
+              "text": "24-hour call-out"
+            },
+            {
+              "icon": "flame",
+              "text": "Gas Safe registered"
+            },
+            {
+              "icon": "shield",
+              "text": "Public liability insurance"
+            }
+          ]
         }
       },
       {
         "id": "services",
         "type": "cards",
-        "variant": "grid-2",
+        "variant": "grid-3",
         "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "Services",
         "props": {
+          "kicker": "What we do",
           "title": "Services",
           "intro": "",
           "items": [
             {
               "icon": "flame",
               "image": "",
-              "name": "Boilers and servicing",
-              "text": "Installation, repair, replacement and servicing.",
+              "name": "Boilers",
+              "text": "Installation, breakdown repairs, and yearly servicing of all makes and gas appliances. Join our yearly reminder plan, or ask about an energy-efficient replacement.",
               "price": ""
             },
             {
-              "icon": "home",
+              "icon": "sun",
               "image": "",
-              "name": "Central heating",
-              "text": "Radiators, full systems, repairs and power flushing.",
+              "name": "Heating",
+              "text": "Full systems, hot water cylinders, unvented systems, cold water tanks, radiators, underfloor heating, smart thermostats, gas fires and surrounds. We also advise you on saving fuel.",
               "price": ""
             },
             {
               "icon": "droplet",
               "image": "",
-              "name": "Luxury bathrooms",
-              "text": "Bathrooms and en-suites, from design to the last tile.",
+              "name": "Plumbing",
+              "text": "Taps, sinks, washing machines, dishwashers, leak detection and burst pipes, in kitchens and bathrooms.",
               "price": ""
             },
             {
-              "icon": "clock",
+              "icon": "home",
               "image": "",
-              "name": "Emergency callout",
-              "text": "24 hours a day.",
-              "price": ""
-            },
-            {
-              "icon": "wrench",
-              "image": "",
-              "name": "Leaks and repairs",
-              "text": "Leak detection, sinks, showers and kitchen plumbing.",
+              "name": "Bathrooms",
+              "text": "Luxury bathrooms, en suites and shower cubicles, from design to completion. Also adapted bathrooms for people who need assistance.",
               "price": ""
             },
             {
               "icon": "gear",
               "image": "",
-              "name": "Smart thermostats",
-              "text": "Installation and set-up.",
+              "name": "Power flushing",
+              "text": "We flush sludge out of your heating and can fit a magnetic filter. We use Magnaclean products.",
               "price": ""
-            }
-          ],
-          "kicker": "What we do"
-        }
-      },
-      {
-        "id": "questions",
-        "type": "faq",
-        "variant": "two-column",
-        "bg": "plain",
-        "align": "left",
-        "hidden": false,
-        "menu": "Questions",
-        "props": {
-          "kicker": "Good to know",
-          "title": "Questions and answers",
-          "items": [
-            {
-              "question": "Are quotes free?",
-              "answer": "Yes."
             },
             {
-              "question": "Are you Gas Safe registered?",
-              "answer": "Yes, and fully insured with public liability cover."
+              "icon": "briefcase",
+              "image": "",
+              "name": "For businesses",
+              "text": "Urinals, washrooms, drinking fountains and full refurbishment.",
+              "price": ""
             },
             {
-              "question": "Do you work for businesses?",
-              "answer": "Yes, for residential and commercial customers."
-            },
-            {
-              "question": "Which areas do you cover?",
-              "answer": "Barnsley, Doncaster, Wakefield, Rotherham, Sheffield and the surrounding areas."
+              "icon": "wrench",
+              "image": "",
+              "name": "Building work",
+              "text": "Plastering, electrics and tiling with your new bathroom or kitchen. One team from start to finish.",
+              "price": ""
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
+        "id": "emergency",
         "type": "cta",
         "variant": "band",
         "bg": "primary",
@@ -215,30 +158,697 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Need a hand?",
-          "text": "Call us today for friendly advice and a quote.",
+          "title": "Burst pipe? No heating? Call now.",
+          "text": "24 hours a day, 7 days a week, holidays included. We aim to be with you within 45 minutes: burst pipes, blocked drains, boilers, leaks and water heaters.",
           "primary": {
-            "label": "Call us",
+            "label": "Call 07940 730545",
             "to": "call"
           },
           "secondary": {
-            "label": "Email us",
-            "to": "email"
+            "label": "",
+            "to": ""
           }
+        }
+      },
+      {
+        "id": "bathrooms",
+        "type": "gallery",
+        "variant": "feature",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Our work",
+        "props": {
+          "kicker": "Our own work",
+          "title": "Bathrooms we have fitted",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:121.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:095.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:127.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:060.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:082.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:090.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:058.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:039.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:059.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:048.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:049.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:089.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:092.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:084.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:050.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "showers",
+        "type": "gallery",
+        "variant": "grid-4",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Showers",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:005.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:006.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:031.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:029.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:051.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:053.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:054.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:091.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:040.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:041.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:069.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:074.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:075.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:088.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:099.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:104.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:107.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:108.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:119.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:101.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:102.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:105.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:106.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:109.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "details",
+        "type": "gallery",
+        "variant": "grid-4",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Basins, toilets, baths and radiators",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:004.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:007.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:008.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:009.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:030.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:033.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:034.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:036.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:038.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:045.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:046.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:052.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:056.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:061.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:062.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:078.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:087.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:100.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:103.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:110.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:112.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:126.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:042.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:043.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "more-work",
+        "type": "gallery",
+        "variant": "grid-4",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "More of our work",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:044.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:047.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:057.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:066.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:076.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:118.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:111.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:113.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:115.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:117.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:010.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:012.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:013.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:014.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:032.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:037.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:055.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:072.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:085.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "in-progress",
+        "type": "gallery",
+        "variant": "grid-4",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Before and during the work",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:035.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:063.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:064.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:065.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:067.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:068.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:070.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:073.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:077.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:079.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:080.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:081.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:083.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:086.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:093.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:116.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:123.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:125.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:128.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "how-bathroom",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Step by step",
+          "title": "How your new bathroom comes together",
+          "intro": "Fixtures, accessories, tiling, flooring and storage. There are options for small budgets too.",
+          "items": [
+            {
+              "icon": "users",
+              "image": "",
+              "name": "1. We talk",
+              "text": "You tell us what you want.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "2. We design",
+              "text": "A plan that fits your room.",
+              "price": ""
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "3. You choose",
+              "text": "Materials and fittings.",
+              "price": ""
+            },
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "4. We install",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "5. We finish",
+              "text": "The last details.",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "6. It is yours",
+              "text": "We hand over your new bathroom.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "boiler-care",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Boilers",
+        "props": {
+          "kicker": "Boiler servicing",
+          "title": "Look after your boiler",
+          "intro": "",
+          "items": [
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "Repairs",
+              "text": "Leaks, pressure and faulty parts.",
+              "price": ""
+            },
+            {
+              "icon": "arrow",
+              "image": "",
+              "name": "Replacement",
+              "text": "We check your existing system first.",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Preventive care",
+              "text": "We clean, inspect, tune and check the fluid.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "why-us",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Why people choose us",
+          "icon": "check",
+          "items": [
+            "Family-run",
+            "Over 20 years of experience",
+            "On time",
+            "Clean and tidy",
+            "Fully insured",
+            "Free quotes"
+          ]
+        }
+      },
+      {
+        "id": "advice",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Advice",
+        "props": {
+          "kicker": "Good to know",
+          "title": "Tips and questions",
+          "items": [
+            {
+              "question": "Does a dripping tap matter?",
+              "answer": "Yes. It can waste up to 5,500 litres of water a year. A quick repair saves water and money."
+            },
+            {
+              "question": "Which taps do you repair?",
+              "answer": "Single and mixer taps, in bathrooms and kitchens. We fit new taps too, and our vans carry parts."
+            },
+            {
+              "question": "Do you come at night?",
+              "answer": "Yes, we answer calls day and night."
+            },
+            {
+              "question": "What is a power flush?",
+              "answer": "It clears rust, sludge and scale out of your heating system."
+            },
+            {
+              "question": "What do I gain from it?",
+              "answer": "A more efficient boiler, lower bills, even heat in your radiators and a longer life for the system."
+            },
+            {
+              "question": "How does it work?",
+              "answer": "We inspect the system. Light dirt needs a chemical clean, heavy sludge a power flush. Then we protect the system against rust, and can add a filter."
+            },
+            {
+              "question": "Where do you fit bathrooms?",
+              "answer": "In Doncaster, Barnsley, Sheffield and around."
+            },
+            {
+              "question": "Do you have affordable bathrooms?",
+              "answer": "Yes. Ask us for a free quote."
+            }
+          ]
+        }
+      },
+      {
+        "id": "areas",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Where we work",
+          "icon": "pin",
+          "items": [
+            "Barnsley",
+            "Doncaster",
+            "Wakefield",
+            "Rotherham",
+            "Sheffield"
+          ]
         }
       },
       {
         "id": "contact",
         "type": "contact",
         "variant": "split",
-        "bg": "plain",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
           "kicker": "Contact",
           "title": "Get a free quote",
-          "intro": "",
+          "intro": "Tell us what you need, or send us some photos of the job.",
           "note": "",
           "show_hours": true
         }

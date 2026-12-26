@@ -15,17 +15,17 @@
     },
     "settings": {
       "tagline": "Chartered accountants in Auckland and Pukekohe",
-      "logo": "",
+      "logo": "picture:001.jpg",
       "phones": [
         {
           "label": "Auckland",
-          "display": "09 303 2200",
+          "display": "+64 9 303 2200",
           "e164": "+6493032200",
           "whatsapp": false
         },
         {
           "label": "Pukekohe",
-          "display": "09 238 8077",
+          "display": "+64 9 238 8077",
           "e164": "+6492388077",
           "whatsapp": false
         }
@@ -36,11 +36,11 @@
       "locations": [
         {
           "name": "Auckland office",
-          "address": "Level 7, 57 Symonds Street, Auckland"
+          "address": "Level 7, 57 Symonds Street, Auckland, New Zealand"
         },
         {
           "name": "Pukekohe office",
-          "address": "3/233 Manukau Road, Pukekohe"
+          "address": "3/233 Manukau Road, Pukekohe, New Zealand"
         }
       ],
       "hours": [
@@ -63,177 +63,465 @@
       {
         "id": "top-banner",
         "type": "hero",
-        "variant": "split-left",
-        "bg": "primary",
+        "variant": "banner",
+        "bg": "dark",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Chartered accountants in Auckland and Pukekohe",
-          "title": "We know business, and we care",
-          "text": "Accounting, tax, business advisory and audit for small and medium businesses and individuals across New Zealand since 1964.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
-            {
-              "icon": "award",
-              "text": "Since 1964"
-            },
-            {
-              "icon": "pin",
-              "text": "Auckland and Pukekohe"
-            }
-          ],
+          "eyebrow": "Chartered accountants since 1964",
+          "title": "We know business and we care",
+          "text": "For small and medium businesses and individuals across New Zealand, from our offices in Auckland and Pukekohe.",
+          "image": "picture:059.jpg|asset:img/hero.svg",
+          "image_alt": "Our name on the wall",
           "primary": {
-            "label": "Book a consultation",
-            "to": "#contact"
+            "label": "Call Auckland",
+            "to": "call"
           },
           "secondary": {
-            "label": "Call us",
-            "to": "call"
-          }
-        }
-      },
-      {
-        "id": "practice",
-        "type": "cards",
-        "variant": "grid-2",
-        "bg": "plain",
-        "align": "left",
-        "hidden": false,
-        "menu": "Services",
-        "props": {
-          "title": "Services",
-          "intro": "",
-          "items": [
-            {
-              "icon": "chart",
-              "image": "",
-              "name": "Accounting",
-              "text": "Financial statements, bookkeeping, cashflow forecasting and budgeting.",
-              "price": ""
-            },
-            {
-              "icon": "briefcase",
-              "image": "",
-              "name": "Tax",
-              "text": "Personal and company returns, GST, PAYE and FBT, and help with IRD audits and disputes.",
-              "price": ""
-            },
-            {
-              "icon": "star",
-              "image": "",
-              "name": "Business advisory",
-              "text": "Buying and selling, business planning and valuations.",
-              "price": ""
-            },
+            "label": "Our services",
+            "to": "#accounting"
+          },
+          "facts": [
             {
               "icon": "check",
-              "image": "",
-              "name": "Audit",
-              "text": "Including real estate agent audits for the Real Estate Act.",
-              "price": ""
+              "text": "Free first consultation"
             },
             {
-              "icon": "leaf",
-              "image": "",
-              "name": "Farm accounting",
-              "text": "For rural and farming clients.",
-              "price": ""
+              "icon": "award",
+              "text": "Over 60 years"
             },
             {
-              "icon": "shield",
-              "image": "",
-              "name": "Trusts and estates",
-              "text": "Trust management, asset protection, estate and succession planning.",
-              "price": ""
-            },
-            {
-              "icon": "scale",
-              "image": "",
-              "name": "Forensic accounting",
-              "text": "And due diligence.",
-              "price": ""
-            },
-            {
-              "icon": "book",
-              "image": "",
-              "name": "Company secretarial",
-              "text": "Regulatory and administration support.",
-              "price": ""
+              "icon": "users",
+              "text": "Multilingual team"
             }
-          ],
-          "kicker": "How we help"
-        }
-      },
-      {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "boxes",
-        "bg": "soft",
-        "align": "left",
-        "hidden": false,
-        "menu": "",
-        "props": {
-          "title": "",
-          "icon": "check",
-          "items": [
-            "Chartered accountants",
-            "Serving New Zealand since 1964",
-            "Farm accounting specialists"
           ]
         }
       },
       {
         "id": "about",
         "type": "about",
-        "variant": "aside",
-        "bg": "soft",
+        "variant": "image-left",
+        "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "Personal, one-on-one service",
-          "body": "Chatfield & Co is a chartered accountancy firm with offices in Auckland and Pukekohe. We've served small and medium businesses and individuals across New Zealand since 1964.\n\nWhatever the job, you get personal, one-on-one service.",
-          "list_title": "Our offices",
+          "kicker": "Our story",
+          "title": "From Maurice to today",
+          "body": "Maurice L. Chatfield founded the firm in 1964. Today the founder's son Greg leads it with a team that speaks several languages, Korean among them.\n\nWe work with you one on one, explain things in plain language and stay flexible.",
+          "image": "picture:028.jpg",
+          "image_alt": "Our reception",
+          "list_title": "We specialise in",
           "list": [
-            "Auckland: Level 7, 57 Symonds Street",
-            "Pukekohe: 3/233 Manukau Road"
-          ],
-          "image": "",
-          "image_alt": ""
+            "Small business",
+            "Farms",
+            "Trusts",
+            "Real estate audits"
+          ]
         }
       },
       {
-        "id": "questions",
+        "id": "team",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Team",
+        "props": {
+          "kicker": "Your accountants",
+          "title": "The people you will meet",
+          "intro": "",
+          "items": [
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Greg C. Chatfield",
+              "text": "CA (PP), B.Com, LL.B, M.Inst.Dir. Director, both offices. Studied at Otago University, worked in London and joined in 1988. Tax, planning, finance and governance. Leads the audits of real estate offices.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Joon Y. Seo",
+              "text": "CA (PP), B.Bus. Director, both offices. Joined in 1998. Tax, planning, due diligence and forecasts. Leads the Korean-speaking team.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "James Oh",
+              "text": "CA (PP), B.Com. Associate director, Auckland. Joined in 2005.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Ann Guan",
+              "text": "CA (PP), B.Bus, PG Dip. Associate director, both offices. Joined in 2016. Cloud accounting.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "accounting",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Accounting",
+        "props": {
+          "kicker": "Day to day",
+          "title": "Accounting",
+          "intro": "",
+          "items": [
+            {
+              "icon": "chart",
+              "image": "",
+              "name": "Accounts",
+              "text": "Financial statements and bookkeeping.",
+              "price": ""
+            },
+            {
+              "icon": "scale",
+              "image": "",
+              "name": "Budgets and forecasts",
+              "text": "Budgets and cash flow forecasts, for bank finance too.",
+              "price": ""
+            },
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "Start-up advice",
+              "text": "Structure, plan and systems, with registration at the Companies Office and IRD.",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Financial planning",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Business finance",
+              "text": "Loan structure, and funding to buy or grow.",
+              "price": ""
+            },
+            {
+              "icon": "arrow",
+              "image": "",
+              "name": "Management consulting",
+              "text": "KPIs, competitiveness and health checks.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "Accounting software",
+              "text": "We help you choose from over 60 packages.",
+              "price": ""
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Strategic plan",
+              "text": "For the next 3 to 5 years.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "advisory",
+        "type": "cards",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Advisory",
+        "props": {
+          "kicker": "Big decisions",
+          "title": "Business advisory",
+          "intro": "",
+          "items": [
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Acquisitions and mergers",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "Company secretarial",
+              "text": "Formation, annual returns, minutes, share transfers and registered office.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Farm accounting",
+              "text": "Budgets, sales, structure, tax, seasons and succession.",
+              "price": ""
+            },
+            {
+              "icon": "scale",
+              "image": "",
+              "name": "Forensic accounting",
+              "text": "Disputes and expert witness.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Due diligence",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Rental property",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Retirement and estate planning",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "arrow",
+              "image": "",
+              "name": "Selling a business",
+              "text": "Price, negotiation and contracts.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Succession",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Trusts",
+              "text": "Compliance, minutes and accounts.",
+              "price": ""
+            },
+            {
+              "icon": "chart",
+              "image": "",
+              "name": "Valuations",
+              "text": "",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "tax-audit",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Tax and audit",
+        "props": {
+          "kicker": "Tax and audit",
+          "title": "Nothing left to chance",
+          "intro": "",
+          "items": [
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "Tax",
+              "text": "Personal and business returns, planning, fringe benefit tax, PAYE and payday filing.",
+              "price": ""
+            },
+            {
+              "icon": "scale",
+              "image": "",
+              "name": "GST",
+              "text": "Registration, returns, corrections and complex deals.",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "IRD audits",
+              "text": "Help with IRD reviews, audits and disputes.",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Real estate trust account audits",
+              "text": "We are one of the largest providers in New Zealand. Yearly audits, compliance checks, controls and reports.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "offices",
+        "type": "gallery",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "At our offices",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:002.jpg",
+              "caption": "Reception with our Platinum Partner award"
+            },
+            {
+              "image": "picture:039.jpg",
+              "caption": "Corridor"
+            },
+            {
+              "image": "picture:047.jpg",
+              "caption": "Auckland at dusk"
+            }
+          ]
+        }
+      },
+      {
+        "id": "tax-facts",
         "type": "faq",
         "variant": "two-column",
         "bg": "plain",
         "align": "left",
-        "hidden": false,
-        "menu": "Questions",
+        "hidden": true,
+        "menu": "Tax facts",
         "props": {
-          "kicker": "Good to know",
-          "title": "Questions and answers",
+          "kicker": "",
+          "title": "Tax facts to check",
           "items": [
             {
-              "question": "Is the first meeting free?",
-              "answer": "Yes, the initial consultation is free."
+              "question": "What is the GST rate?",
+              "answer": "15%. You register when you sell more than $60,000 a year. You can use the invoice, payments or hybrid basis; the payments basis is for sales up to $2,000,000."
             },
             {
-              "question": "Who do you work with?",
-              "answer": "Small and medium businesses, individuals, trusts, farms and real estate agencies."
+              "question": "And GST on online sales?",
+              "answer": "Exports are zero-rated when you keep proof."
             },
             {
-              "question": "Where can we meet?",
-              "answer": "At our offices in central Auckland and Pukekohe."
+              "question": "When do I pay provisional tax?",
+              "answer": "When your residual tax is $2,500 or more. For a 31 March year the dates are 28 August, 15 January and 7 May. The standard, estimate and ratio methods exist."
             },
             {
-              "question": "Do you speak other languages?",
-              "answer": "Yes, our team is multilingual."
+              "question": "Do I get tax back for donations?",
+              "answer": "A credit of 33.33% for donations of $5 or more."
+            },
+            {
+              "question": "Can I deduct entertainment?",
+              "answer": "Often only 50%."
+            },
+            {
+              "question": "Is there gift duty?",
+              "answer": "No. It ended on 1 October 2011."
+            },
+            {
+              "question": "What else do we explain?",
+              "answer": "PAYE, KiwiSaver, resident withholding tax, penalties, ACC levies, depreciation, FBT groups and Working for Families."
+            },
+            {
+              "question": "Where are useful links?",
+              "answer": "IRD, Companies Office, MBIE, Reserve Bank and ACC, with calculators for family credits, income tax, PAYE and mortgages."
             }
           ]
+        }
+      },
+      {
+        "id": "reviews",
+        "type": "testimonials",
+        "variant": "cards",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Reviews",
+        "props": {
+          "kicker": "In short",
+          "title": "What clients say, in short",
+          "items": [
+            {
+              "quote": "Easy and personal, with a family feeling and trust.",
+              "name": "Jong In",
+              "detail": "5 stars"
+            },
+            {
+              "quote": "Very fast tax returns, and friendly.",
+              "name": "Kate and Blake",
+              "detail": "5 stars"
+            },
+            {
+              "quote": "Professional, a fair price and attention to detail.",
+              "name": "osean",
+              "detail": "5 stars"
+            },
+            {
+              "quote": "Outstanding accounting and audit.",
+              "name": "Bhavi",
+              "detail": "5 stars"
+            },
+            {
+              "quote": "With them for more than 20 years.",
+              "name": "Mike",
+              "detail": "5 stars"
+            }
+          ]
+        }
+      },
+      {
+        "id": "documents",
+        "type": "text",
+        "variant": "narrow",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "Documents",
+        "props": {
+          "kicker": "For clients",
+          "title": "Questionnaires and newsletters",
+          "body": "Our 2026 annual questionnaires for business and personal clients, and our payday filing package, are ready for you: ask us and we send them by email.\n\nOur free newsletter comes out every quarter."
+        }
+      },
+      {
+        "id": "first-talk",
+        "type": "cta",
+        "variant": "split",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Your first consultation is free",
+          "text": "Call Auckland or Pukekohe, or send us an email.",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          }
         }
       },
       {
@@ -246,7 +534,7 @@
         "menu": "Contact",
         "props": {
           "kicker": "Contact",
-          "title": "Talk to an accountant",
+          "title": "Two offices, one team",
           "intro": "",
           "note": "",
           "show_hours": true

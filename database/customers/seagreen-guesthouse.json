@@ -15,7 +15,7 @@
     },
     "settings": {
       "tagline": "Guesthouse, restaurant and rooftop terrace in Galle Fort",
-      "logo": "",
+      "logo": "picture:001.jpg",
       "phones": [
         {
           "label": "Office",
@@ -25,7 +25,7 @@
         },
         {
           "label": "Mobile",
-          "display": "+94 77 762 6571",
+          "display": "+94 777 626 571",
           "e164": "+94777626571",
           "whatsapp": false
         }
@@ -36,177 +36,550 @@
       "locations": [
         {
           "name": "Address",
-          "address": "Galle Fort, Galle, Sri Lanka"
+          "address": "19b Rampart Street, Galle Fort, Galle 80000, Sri Lanka"
         }
       ],
       "hours": [],
       "facebook": "https://www.facebook.com/SeagreenGuesthouse",
       "instagram": "https://www.instagram.com/seagreen_guesthouse",
       "float_button": "call",
-      "seo_title": "Seagreen Guesthouse | Sri Lanka",
-      "seo_description": "Comfortable rooms, breakfast, a restaurant and a rooftop bar, plus day tours and tuk-tuk rides arranged for you."
+      "seo_title": "Seagreen Guesthouse | Rooms and rooftop in Galle Fort, Sri Lanka",
+      "seo_description": "Five cosy rooms, a Sri Lankan restaurant and a sunset rooftop inside Galle Fort. Day tours, tuk-tuk trips and transfers."
     },
     "sections": [
       {
         "id": "top-banner",
         "type": "hero",
         "variant": "banner",
-        "bg": "primary",
-        "align": "left",
-        "hidden": false,
-        "menu": "",
-        "props": {
-          "eyebrow": "Guesthouse, restaurant and rooftop terrace in Galle Fort",
-          "title": "Good vibes. Ocean breeze. Sri Lankan soul.",
-          "text": "Comfortable rooms, breakfast, a restaurant and a rooftop bar, plus day tours and tuk-tuk rides arranged for you.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
-            {
-              "icon": "coffee",
-              "text": "Breakfast"
-            },
-            {
-              "icon": "sun",
-              "text": "Rooftop bar"
-            }
-          ],
-          "primary": {
-            "label": "Call us",
-            "to": "call"
-          },
-          "secondary": {
-            "label": "Rooms and services",
-            "to": "#stay"
-          }
-        }
-      },
-      {
-        "id": "about",
-        "type": "about",
-        "variant": "aside",
-        "bg": "plain",
-        "align": "left",
-        "hidden": false,
-        "menu": "About",
-        "props": {
-          "kicker": "About us",
-          "title": "Welcome to Seagreen",
-          "body": "Seagreen Guesthouse is in Galle Fort, with five double rooms, a Sri Lankan restaurant and a rooftop terrace over the Indian Ocean.\n\nWe also have our own tuk-tuk, so seeing the coast is easy.",
-          "list_title": "",
-          "list": [],
-          "image": "",
-          "image_alt": ""
-        }
-      },
-      {
-        "id": "stay",
-        "type": "cards",
-        "variant": "grid-3",
-        "bg": "soft",
-        "align": "left",
-        "hidden": false,
-        "menu": "Your stay",
-        "props": {
-          "title": "At Seagreen",
-          "intro": "",
-          "items": [
-            {
-              "icon": "bed",
-              "image": "",
-              "name": "Five double rooms",
-              "text": "Air conditioning, fan, free Wi-Fi and a private bathroom. Extra bed or baby cot on request.",
-              "price": ""
-            },
-            {
-              "icon": "utensils",
-              "image": "",
-              "name": "Sri Lankan restaurant",
-              "text": "Traditional rice and curry, fried rice and freshly caught fish.",
-              "price": ""
-            },
-            {
-              "icon": "sun",
-              "image": "",
-              "name": "Rooftop terrace",
-              "text": "Tropical juices and cold drinks with a sunset view of the ocean.",
-              "price": ""
-            },
-            {
-              "icon": "car",
-              "image": "",
-              "name": "Our own tuk-tuk",
-              "text": "For short trips or a longer day out.",
-              "price": ""
-            },
-            {
-              "icon": "map",
-              "image": "",
-              "name": "Transfers",
-              "text": "We can arrange transport to your next stop.",
-              "price": ""
-            },
-            {
-              "icon": "coffee",
-              "image": "",
-              "name": "Breakfast and half board",
-              "text": "Choose room only, breakfast or half board.",
-              "price": ""
-            }
-          ],
-          "kicker": "Stay with us"
-        }
-      },
-      {
-        "id": "tours",
-        "type": "text",
-        "variant": "narrow",
-        "bg": "plain",
-        "align": "left",
-        "hidden": false,
-        "menu": "Tours",
-        "props": {
-          "kicker": "By tuk-tuk",
-          "title": "Where we can take you",
-          "body": "• Jungle Beach\n• The turtle farm\n• Koggala Lake\n• A tea factory\n• Galle railway station\n\nTell us where you'd like to go and we'll plan it with you."
-        }
-      },
-      {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "big",
-        "bg": "accent",
-        "align": "center",
-        "hidden": false,
-        "menu": "",
-        "props": {
-          "title": "",
-          "icon": "check",
-          "items": [
-            "Restaurant",
-            "Rooftop bar",
-            "Day tours"
-          ]
-        }
-      },
-      {
-        "id": "call-to-action",
-        "type": "cta",
-        "variant": "band",
         "bg": "dark",
         "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Ready to book?",
-          "text": "Contact us with your dates to check availability and book.",
+          "eyebrow": "Guesthouse in Galle Fort, Sri Lanka",
+          "title": "Good vibes and an ocean breeze",
+          "text": "Five rooms, a Sri Lankan restaurant and a rooftop for the sunset, on Rampart Street.",
+          "image": "picture:004.jpg|asset:img/hero.svg",
+          "image_alt": "The rooftop terrace at sunset",
           "primary": {
-            "label": "Call us",
-            "to": "call"
+            "label": "Ask for a room",
+            "to": "#contact"
           },
           "secondary": {
-            "label": "Email us",
-            "to": "email"
+            "label": "See the rooms",
+            "to": "#rooms"
+          },
+          "facts": [
+            {
+              "icon": "bed",
+              "text": "5 double rooms"
+            },
+            {
+              "icon": "utensils",
+              "text": "Restaurant"
+            },
+            {
+              "icon": "sun",
+              "text": "Rooftop terrace"
+            }
+          ]
+        }
+      },
+      {
+        "id": "about",
+        "type": "about",
+        "variant": "image-left",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "About",
+        "props": {
+          "kicker": "Since 2010",
+          "title": "The house where Naman was born",
+          "body": "Naman turned the family home into a guesthouse in 2010. It was one of the first inside Galle Fort, and Naman is still active in the community here.\n\nMaike comes from Marburg in Germany and has been with Naman since 1996. Maike travels between both places and answers your emails. Together they speak Sinhala, English and German.\n\nTheir friends Pascal from Munich (since 1996) and Steffi both know the hospitality business well, and help. Emmie, a dog adopted from the street in 2023, says hello to every guest.",
+          "image": "picture:002.jpg",
+          "image_alt": "The house behind the ramparts",
+          "list_title": "",
+          "list": []
+        }
+      },
+      {
+        "id": "rooms",
+        "type": "cards",
+        "variant": "photos",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Rooms",
+        "props": {
+          "kicker": "Sleep in the Fort",
+          "title": "Five cosy double rooms",
+          "intro": "Every room has air-con, a fan, free Wi-Fi and its own bathroom. Ask us for an extra bed or a baby cot.",
+          "items": [
+            {
+              "icon": "",
+              "image": "picture:019.jpg",
+              "name": "Blue room",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:011.jpg",
+              "name": "Double room",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:012.jpg",
+              "name": "Double room",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:013.jpg",
+              "name": "Double room",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:014.jpg",
+              "name": "Private bathroom",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:016.jpg",
+              "name": "Private bathroom",
+              "text": "",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "rates",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Rates in US$",
+          "title": "Room rates",
+          "intro": "As last published. Please confirm the rate for your dates.",
+          "items": [
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Single",
+              "text": "Room only 60\nWith breakfast 65\nHalf board 85",
+              "price": "from $60"
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Double",
+              "text": "Room only 66\nWith breakfast 86\nHalf board 106",
+              "price": "from $66"
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Triple",
+              "text": "Room only 86\nWith breakfast 139\nHalf board 172",
+              "price": "from $86"
+            }
+          ]
+        }
+      },
+      {
+        "id": "restaurant",
+        "type": "about",
+        "variant": "image-right",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Restaurant",
+        "props": {
+          "kicker": "Eat with us",
+          "title": "The taste of Sri Lanka",
+          "body": "We cook rice and curry, fried rice and fresh fish from the Indian Ocean, with spices from the island. With it come tropical juices.",
+          "image": "picture:026.jpg",
+          "image_alt": "The restaurant",
+          "list_title": "",
+          "list": []
+        }
+      },
+      {
+        "id": "dishes",
+        "type": "gallery",
+        "variant": "grid-4",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "From our kitchen",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:022.jpg",
+              "caption": "Steak"
+            },
+            {
+              "image": "picture:023.jpg",
+              "caption": "Prawns"
+            },
+            {
+              "image": "picture:025.jpg",
+              "caption": "Fried rice"
+            },
+            {
+              "image": "picture:024.jpg",
+              "caption": "A flaming pan"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rooftop",
+        "type": "about",
+        "variant": "image-left",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "Rooftop",
+        "props": {
+          "kicker": "Open since 2024",
+          "title": "Elke & Sheela's Rooftop Terrace",
+          "body": "Watch the sun go down over the Indian Ocean, with a cold drink, a snack and relaxed music.",
+          "image": "picture:030.jpg",
+          "image_alt": "The rooftop terrace",
+          "list_title": "",
+          "list": []
+        }
+      },
+      {
+        "id": "drinks",
+        "type": "gallery",
+        "variant": "grid-4",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Evenings on the roof",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:028.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:031.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:032.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:027.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:033.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:034.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:035.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:042.jpg",
+              "caption": "View over the Fort"
+            }
+          ]
+        }
+      },
+      {
+        "id": "tours",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Tours",
+        "props": {
+          "kicker": "See the south",
+          "title": "Day tours",
+          "intro": "Prices in Sri Lankan rupees, as last published.",
+          "items": [
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Tour 1: tea, lake and turtles",
+              "text": "White tea factory, Koggala Lake with cinnamon and fish therapy, turtle farm, stilt fishing (boat safari), folk museum and the Koggala spice garden.",
+              "price": "Rs 10,000"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Tour 3: Fort, temple and forest",
+              "text": "Around the Fort, Yatagala Temple, Peace Pagoda, Jungle Beach (half an hour), Galle Dutch Market and Kottawa rain forest.",
+              "price": "Rs 13,000"
+            },
+            {
+              "icon": "wave",
+              "image": "",
+              "name": "Tour 2: river, mine and masks",
+              "text": "Madu River, moonstone mine, mask factory, tsunami museum, silk factory and Hikkaduwa beach (half an hour).",
+              "price": "Rs 15,000"
+            }
+          ]
+        }
+      },
+      {
+        "id": "tuk-tuk",
+        "type": "about",
+        "variant": "image-right",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Our own tuk-tuk",
+          "title": "Short trips and long ones",
+          "body": "Our tuk-tuk takes you where you want to go.",
+          "image": "picture:038.jpg",
+          "image_alt": "Tuk-tuks",
+          "list_title": "For example",
+          "list": [
+            "Railway station",
+            "Jungle Beach",
+            "Turtle farm",
+            "Koggala Lake",
+            "Tea factory"
+          ]
+        }
+      },
+      {
+        "id": "transfers",
+        "type": "cards",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Transfers",
+        "props": {
+          "kicker": "By car",
+          "title": "Transfers",
+          "intro": "Prices in Sri Lankan rupees, as last published.",
+          "items": [
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Colombo airport",
+              "text": "Pick-up: Rs 34,000",
+              "price": "Rs 31,000"
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Colombo",
+              "text": "",
+              "price": "Rs 28,000"
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Negombo",
+              "text": "",
+              "price": "Rs 33,000"
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Hikkaduwa",
+              "text": "",
+              "price": "Rs 6,000"
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Bentota",
+              "text": "",
+              "price": "Rs 14,000"
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Talalla",
+              "text": "",
+              "price": "Rs 16,000"
+            }
+          ]
+        }
+      },
+      {
+        "id": "transfers-2",
+        "type": "cards",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Further away",
+          "intro": "",
+          "items": [
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Sinharaja Forest",
+              "text": "",
+              "price": "Rs 31,000"
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Uda Walawe",
+              "text": "Pick-up: Rs 31,000",
+              "price": "Rs 29,000"
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Tissamaharama",
+              "text": "",
+              "price": "Rs 31,000"
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Ella",
+              "text": "",
+              "price": "Rs 43,000"
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Nuwara Eliya",
+              "text": "",
+              "price": "Rs 53,000"
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Arugam Bay",
+              "text": "",
+              "price": "Rs 72,000"
+            }
+          ]
+        }
+      },
+      {
+        "id": "team",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Team",
+        "props": {
+          "kicker": "Say hello",
+          "title": "The team in the house",
+          "intro": "",
+          "items": [
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Reception",
+              "text": "Rashini and Dineshi",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Housekeeping and restaurant",
+              "text": "Maneesha, Mahen and Sanduni",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Kitchen",
+              "text": "Pasindu and Sandeepa",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Rooftop bar",
+              "text": "Tharuka",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "house-notes",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Good to know",
+          "title": "House notes",
+          "items": [
+            {
+              "question": "What if I come home late?",
+              "answer": "The main door is closed from about 11 pm to 7 am. Tell us if you will be late, or ring the bell beside the sign."
+            },
+            {
+              "question": "Where do I leave my key?",
+              "answer": "You can leave it with our staff."
+            },
+            {
+              "question": "Can you wash my clothes?",
+              "answer": "Yes, ask us. Laundry takes about 2 days."
+            }
+          ]
+        }
+      },
+      {
+        "id": "reviews-link",
+        "type": "cta",
+        "variant": "band",
+        "bg": "primary",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "See what guests say",
+          "text": "Read our reviews, or send us your dates. We answer within 24 hours.",
+          "primary": {
+            "label": "Reviews on TripAdvisor",
+            "to": "https://www.tripadvisor.co.uk/Hotel_Review-g297896-d1884275-Reviews-Seagreen_Guesthouse-Galle_Southern_Province.html"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
           }
         }
       },
@@ -214,14 +587,14 @@
         "id": "contact",
         "type": "contact",
         "variant": "split",
-        "bg": "plain",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Bookings",
-          "title": "Book your stay",
-          "intro": "",
+          "kicker": "Contact",
+          "title": "Book your room",
+          "intro": "Tell us your dates and how many people are coming.",
           "note": "",
           "show_hours": true
         }
