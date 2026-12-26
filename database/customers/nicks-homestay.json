@@ -629,6 +629,78 @@
         }
       },
       {
+        "id": "galungan",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Festive days",
+          "title": "Galungan and Kuningan, day by day",
+          "intro": "Galungan starts on the Wednesday of Dunggulan, week 11 of the 210-day Pawukon calendar. That is often twice a year, about 7 months apart. You see penjor, decorated bamboo poles, along the roads. Schools close for about 2 weeks.",
+          "items": [
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "3 days before",
+              "text": "Penyekeban. Green bananas ripen in clay pots, for the offerings.",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "2 days before",
+              "text": "Penyajaan. Families make coloured rice cakes (jaja) and take time to reflect.",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "1 day before",
+              "text": "Families prepare meat for lawar, a spicy salad, and sate.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Galungan",
+              "text": "The spirits of the ancestors visit their old homes. Families in traditional dress pray at the temples and share offerings.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "1 day after",
+              "text": "Manis Galungan. Visits to family and day trips, for example to the Bedugul gardens. The roads are busy.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "10 days after: Kuningan",
+              "text": "More prayers and offerings. The spirits return to heaven.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "11 days after",
+              "text": "Manis Kuningan. A free day with the family.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Would you like to join?",
+              "text": "Ask us, or your Balinese friends, how to join at the public temples.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
         "id": "culture",
         "type": "faq",
         "variant": "two-column",
