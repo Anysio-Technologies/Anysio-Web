@@ -671,6 +671,20 @@
         }
       },
       {
+        "id": "find-your-cottage",
+        "type": "text",
+        "variant": "columns",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "From the sea to the road",
+          "title": "Find your cottage",
+          "body": "By the beach: hammock between the palms. Left the Verandah Suites, up and down. In the centre the Owner's Villa, with Sundeck 1 and 2 upstairs, and the Garden Bedroom and the office downstairs.\n\nIn the middle: grill, second hammock and gazebo. Left Cottage 4, the Garden Studios (up and down) and Cottage 3. Right Cottage 5.\n\nNear the road: Cottages 1 and 2, each with an extra bathroom building. Then the parking, guard house and gate on Norman Manley Boulevard."
+        }
+      },
+      {
         "id": "contact",
         "type": "contact",
         "variant": "split",

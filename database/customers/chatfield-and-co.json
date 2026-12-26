@@ -36,11 +36,11 @@
       "locations": [
         {
           "name": "Auckland office",
-          "address": "Level 7, 57 Symonds Street, Auckland, New Zealand"
+          "address": "Level 7, 57 Symonds Street, Grafton, Auckland 1010, New Zealand. Post: PO Box 750, Shortland Street, Auckland 1010"
         },
         {
           "name": "Pukekohe office",
-          "address": "3/233 Manukau Road, Pukekohe, New Zealand"
+          "address": "3/233 Manukau Road, Pukekohe, New Zealand. Post: PO Box 456, Pukekohe 2340"
         }
       ],
       "hours": [
@@ -501,6 +501,118 @@
           "kicker": "For clients",
           "title": "Questionnaires and newsletters",
           "body": "Our 2026 annual questionnaires for business and personal clients, and our payday filing package, are ready for you: ask us and we send them by email.\n\nOur free newsletter comes out every quarter."
+        }
+      },
+      {
+        "id": "newsletters",
+        "type": "faq",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Newsletters",
+        "props": {
+          "kicker": "From our newsletters 2025 and 2026",
+          "title": "Tips from our newsletters",
+          "items": [
+            {
+              "question": "How do I set a price without racing to the bottom?",
+              "answer": "Sell personal service, expertise and speed instead. A discount can cost you more than you think. (Winter 2026, Summer 2025)"
+            },
+            {
+              "question": "A quote or an estimate?",
+              "answer": "Add a margin of 10 to 15% and put every change in writing. (Winter 2026)"
+            },
+            {
+              "question": "A business with my deposit went broke. What can I do?",
+              "answer": "Creditors are paid in a fixed order. Look at a claim, a chargeback and the Consumer Guarantees Act. Laybys are protected up to $15,000. (Autumn 2026)"
+            },
+            {
+              "question": "How do I get paid on time?",
+              "answer": "Check new customers, keep good records, send a demand letter, and then use a debt agency. (Autumn 2025)"
+            },
+            {
+              "question": "What do I do before 31 March?",
+              "answer": "Write off bad debts, read the odometer, count your stock and do maintenance. Keep a vehicle logbook for 3 months every 3 years. (Autumn 2025)"
+            },
+            {
+              "question": "Can I write off new assets faster?",
+              "answer": "Since 22 May 2025, Investment Boost lets you write off 20% of a new asset at once, but not for residential buildings. (Spring 2025)"
+            },
+            {
+              "question": "What can I claim per kilometre?",
+              "answer": "For the first 14,000 km, then after: petrol $1.17 and 0.37, diesel $1.26 and 0.35, petrol hybrid $0.86 and 0.21, electric $1.08 and 0.19. (Spring 2025)"
+            },
+            {
+              "question": "Is crypto taxed?",
+              "answer": "Yes, a swap counts as a sale too. Since 1 April 2026 providers report to the tax office (CARF). (Winter 2026)"
+            },
+            {
+              "question": "What changed with KiwiSaver?",
+              "answer": "The default rate is 3.5% since 1 April 2026 and 4% from 1 April 2028. The government adds 25%, up to $260.72 a year: put in $1,042.86 by 30 June. Above an income of $180,000 there is none. (Winter 2026)"
+            },
+            {
+              "question": "Is PAYE my money?",
+              "answer": "No, you hold it in trust. Directors are liable, with up to 5 years in prison. (Winter 2026)"
+            },
+            {
+              "question": "Are gift cards from suppliers taxed?",
+              "answer": "Yes. A card that works everywhere counts like cash. The rules are changing, so ask us. (Autumn 2025, Summer 2025)"
+            },
+            {
+              "question": "How do I win more time?",
+              "answer": "Use time sheets and templates, look back each week, delegate, and say no to work without profit. (Autumn 2026)"
+            },
+            {
+              "question": "What about family trusts?",
+              "answer": "Keep minutes and separate funds. When a trust ends, imputation credits can be lost. (Autumn and Winter 2026)"
+            },
+            {
+              "question": "What else did you write about?",
+              "answer": "Pricing psychology, FamilyBoost, parental leave, share schemes, fringe benefit tax, leave rules, asbestos, sponsorship, bank deposit protection, CV tips, negotiation, AI, print adverts and managing emails."
+            }
+          ]
+        }
+      },
+      {
+        "id": "client-forms",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Forms",
+        "props": {
+          "kicker": "For our clients",
+          "title": "What we need for your 2026 accounts",
+          "items": [
+            {
+              "question": "What does the business questionnaire ask?",
+              "answer": "14 pages for the year to 31 March 2026: bank statements or your Xero or MYOB login, loans, investments, GST, wages, debtors, creditors, cash, stock, work in progress, assets, legal and loan papers, expenses, private use, vehicles, home office, donations, trusts, property sales, holiday homes and farming. Keep your stock sheets for 7 years."
+            },
+            {
+              "question": "And the personal one?",
+              "answer": "6 pages: you, your spouse and children, wages, ACC, benefits, student loan, interest, dividends, partnerships, trusts, companies, overseas and other income, donations, Working for Families, property sales and holiday homes."
+            },
+            {
+              "question": "What do I agree to?",
+              "answer": "You answer for the information you give. We do not audit it. We may ask for your ID (AML Act 2009), and you let us get data from IRD, your bank and ACC as your tax agent."
+            }
+          ]
+        }
+      },
+      {
+        "id": "newsletter-note",
+        "type": "text",
+        "variant": "narrow",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Please note",
+          "body": "These tips are general information from the date shown, and tax rules change. Ask us before you act."
         }
       },
       {
