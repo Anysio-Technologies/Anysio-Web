@@ -204,7 +204,7 @@
               "icon": "award",
               "image": "",
               "name": "College of Education",
-              "text": "For teachers. In April 2023, 170 students graduated.\n25 Association Avenue, Ilupeju, and Apapa",
+              "text": "For teachers. Provost: Dr Olajumoke Mekiliuwa. In April 2023, 170 students graduated.\n25 Association Avenue, Ilupeju, and Apapa",
               "price": ""
             }
           ]
@@ -262,7 +262,7 @@
               "icon": "users",
               "image": "",
               "name": "Educational Assessment Centre",
-              "text": "In Gbagada, and the first consultation is free.\n+234 803 560 7250\nCoronaEAC@coronaschools.org",
+              "text": "In Gbagada. We assess how a child learns, give clear advice, arrange exam access and support, and talk with the parents. The first consultation is free.\n+234 803 560 7250\nCoronaEAC@coronaschools.org",
               "price": ""
             }
           ]
@@ -592,6 +592,337 @@
             "Rugby awards 2015 to 2019",
             "British Council and NEASC",
             "AISEN and COBIS"
+          ]
+        }
+      },
+      {
+        "id": "news",
+        "type": "cards",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "News",
+        "props": {
+          "kicker": "What happened",
+          "title": "News",
+          "intro": "",
+          "items": [
+            {
+              "icon": "award",
+              "image": "",
+              "name": "June 2026",
+              "text": "Our teams Alpha and Beta are in the finals of Eurobot Junior, 11 to 13 June.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "2026",
+              "text": "4 of the 9 Nigerian winners of the Toyota Dream Car Art contest come from Corona and go to Japan. We also raised N11,374,645 for heart surgery for children, with From My Heart For Your Heart.",
+              "price": ""
+            },
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "April 2026",
+              "text": "MTN Champs in Ibadan, with over 170 schools: 4 gold, 2 silver and 8 bronze. Agbara is the best under-17 school. Our athletes were received at Lagos House after the World School Games and the African Youth Games.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "December 2025",
+              "text": "At the 59th AGM Olaniyi Yusuf becomes Chairman of the Governing Board, after eight years of Hon. Justice R.I.B. Adebiyi. Fifelomo Dawodu chairs the Secondary Schools Board, and Solomon Kadiri is vice chair.",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "July 2025",
+              "text": "Graduations with the theme \"Platinum Excellence, A Promising Future\".",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "2024",
+              "text": "Agbara wins the Private School Games for the second year: 11 gold, 11 silver and 7 bronze. Agbara Year 12 is first in the AISEN maths quiz, Victoria Island in our interschool quiz, and Agbara in the Staff Games.",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "June and July 2024",
+              "text": "Over 100 public school teachers get free training at CMS Grammar School. Primary graduations with the theme \"Dream, Believe, Achieve\".",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "April 2024",
+              "text": "A new three-storey building at Day Secondary Lekki, with lift, science lab and dining hall.",
+              "price": ""
+            },
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "January and February 2024",
+              "text": "Staff Day at Agbara. The LASUBEB quality team visits Gbagada, and Gbagada wins the All-Rugby Primary League again.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "Our robots",
+              "text": "EkoBot drives by itself. RoverBot finds its way through a maze, steered by phone.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "seventy",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "primary",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Corona at 70",
+          "title": "How we celebrated 70 years",
+          "intro": "",
+          "items": [
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "13 December 2024",
+              "text": "Start of the year and the new logo, at the Victoria Island school.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "February and March 2025",
+              "text": "A radio talk on 99.3 Nigeria Info, and an Educators' Roundtable at the MUSON Centre with Prof. Peter Okebukola and Prof. Folasade Ogunsola (keynote). The Governor of Lagos State was represented.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "14 June 2025",
+              "text": "Gala at Jewel Aeida in Lekki. The tech hub for STEM is the gift that stays.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "world",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "British Council International School Award 2023/24",
+          "title": "Agbara and the world",
+          "intro": "Agbara first won this award in 2019. The school has 420 students from 11 to 18 years, is a German PASCH partner, and works with Adamas International School in Kolkata.",
+          "items": [
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Breaking Barriers",
+              "text": "74 students raised money for the schooling of children in Nigeria and Benin.",
+              "price": ""
+            },
+            {
+              "icon": "music",
+              "image": "",
+              "name": "Cultural Heritage",
+              "text": "50 students and the cultures of Nigeria, India and Germany.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Hydroponic garden",
+              "text": "75 students grew kale, peppermint and dill.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "Digital literacy",
+              "text": "70 students taught a community school and gave it a computer.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Clean Earth",
+              "text": "420 students and recycling.",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Education Across Borders",
+              "text": "60 students in online lessons with India.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Leadership Through Service",
+              "text": "426 students helped orphanages, a health centre and the School of the Blind.",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Stress management",
+              "text": "420 students, with Dr Onyema Abazie.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "tuition-protection",
+        "type": "faq",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Tuition plan",
+        "props": {
+          "kicker": "With Custodian Life Assurance",
+          "title": "Tuition protection",
+          "items": [
+            {
+              "question": "What is it?",
+              "answer": "A group policy that pays the tuition directly to the school until graduation, if a named parent, guardian or sponsor dies."
+            },
+            {
+              "question": "Who can be named?",
+              "answer": "Two parents or guardians for each child. A sponsor may be up to 65 years old. Cover for life and disability is optional."
+            },
+            {
+              "question": "How do we pay?",
+              "answer": "Per term or per session. A term is one third of the yearly premium. The policy is renewed every year."
+            },
+            {
+              "question": "How does a claim work?",
+              "answer": "You tell us and send the documents. The school is paid within 72 hours of the discharge voucher."
+            },
+            {
+              "question": "What does it cost a year in nursery and primary?",
+              "answer": "As last published. Nursery only: N1 22,040, N2 14,020. Primary only: P1 101,037, P2 85,799, P3 70,561, P4 55,323, P5 38,882, P6 22,441. Nursery to Primary 6: N1 117,077, N2 109,057, then as primary only. In naira."
+            },
+            {
+              "question": "What does it cost up to Year 12, by day?",
+              "answer": "N1 261,437, N2 253,417, P1 245,397, P2 230,159, P3 214,921, P4 199,683, P5 183,242, P6 166,801, Y7 150,360, Y8 126,300, Y9 102,240, Y10 78,180, Y11 54,120, Y12 30,060. In naira."
+            },
+            {
+              "question": "And with boarding?",
+              "answer": "N1 357,677, N2 349,657, P1 341,637, P2 326,399, P3 311,161, P4 295,923, P5 279,482, P6 263,041, Y7 246,600, Y8 206,500, Y9 166,400, Y10 126,300, Y11 86,200, Y12 46,100. In naira."
+            }
+          ]
+        }
+      },
+      {
+        "id": "for-parents",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "For parents",
+        "props": {
+          "kicker": "From our blog",
+          "title": "Tips for parents",
+          "items": [
+            {
+              "question": "What do I ask before I choose a school?",
+              "answer": "Ask about learning style, support, the school day, assessment, activities, contact with parents, wellbeing, teachers, future skills and values."
+            },
+            {
+              "question": "How do I handle screen time?",
+              "answer": "Have places without screens, watch together, set the example, offer reading and play, and work with the school."
+            },
+            {
+              "question": "Which skills does my child need later?",
+              "answer": "Communication, critical thinking, adaptability, digital literacy and working together."
+            },
+            {
+              "question": "Can sport and study go together?",
+              "answer": "Yes. Sport is part of a good education."
+            },
+            {
+              "question": "What else do you write about?",
+              "answer": "Picky eaters, motivation, career paths, confidence for a new term, bonding, behaviour, autism, disappointment, teenagers, and social media with mental health."
+            }
+          ]
+        }
+      },
+      {
+        "id": "past-camps",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": true,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Past camps, as an example",
+          "intro": "These dates are over. Update before showing.",
+          "items": [
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "Easter Tech Quest, April 2025",
+              "text": "AI storytelling and app projects at 5 locations. N75,000, early bird N67,500, 5% less for brothers and sisters.",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Easter Fun Bug Camp, April 2024",
+              "text": "Ages 3 to 11, at 4 locations.",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Summer 2024, Colours of Play and Learning",
+              "text": "Ages 3 to 11. N175,000 for 4 weeks or N45,000 a week. Art, cooking, rugby, swimming, music, science, football, gardening, public speaking, first aid, skating, chess and more.",
+              "price": ""
+            },
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "Summer 2025",
+              "text": "Tech Meets Turf (ages 3 to 12) and a Soccer Camp with Southampton FC (ages 5 to 15).",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Language Boot Camp 2025",
+              "text": "Yoruba, Igbo and Hausa online, 6 weeks. N150,000, $99 or GBP 72.\ntechhub@coronaschools.org, WhatsApp +234 806 562 6314",
+              "price": ""
+            },
+            {
+              "icon": "phone",
+              "image": "",
+              "name": "Camp phones",
+              "text": "0705 081 3740, 0901 942 1274, 0805 652 5585",
+              "price": ""
+            }
           ]
         }
       },
