@@ -384,7 +384,7 @@
       {
         "id": "people",
         "type": "cards",
-        "variant": "photos",
+        "variant": "people",
         "bg": "soft",
         "align": "left",
         "hidden": false,
@@ -442,7 +442,7 @@
       {
         "id": "people-2",
         "type": "cards",
-        "variant": "photos",
+        "variant": "people",
         "bg": "soft",
         "align": "left",
         "hidden": false,

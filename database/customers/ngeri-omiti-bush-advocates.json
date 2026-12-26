@@ -192,7 +192,7 @@
       {
         "id": "partners",
         "type": "cards",
-        "variant": "photos",
+        "variant": "people",
         "bg": "plain",
         "align": "left",
         "hidden": false,

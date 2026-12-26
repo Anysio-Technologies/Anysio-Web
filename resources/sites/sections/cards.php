@@ -1,6 +1,6 @@
 <?php
 /**
- * Services, rooms, menu or products. Layouts: grid-3, grid-2, grid-4, list, photos.
+ * Services, rooms, menu or products. Layouts: grid-3, grid-2, grid-4, list, photos, people (portraits).
  *
  * @var array{id: string, variant: string, class: string} $block
  * @var array<string, mixed> $props

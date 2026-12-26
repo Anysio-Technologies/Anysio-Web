@@ -301,7 +301,7 @@ a { text-underline-offset: .18em; }
 .cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); }
 @media (min-width: 60rem) {
   .cards--grid-2 { grid-template-columns: repeat(2, 1fr); }
-  .cards--grid-3, .cards--photos { grid-template-columns: repeat(3, 1fr); }
+  .cards--grid-3, .cards--photos, .cards--people { grid-template-columns: repeat(3, 1fr); }
   .cards--grid-4 { grid-template-columns: repeat(4, 1fr); }
 }
 .card { display: flex; flex-direction: column; gap: .6rem; padding: 1.6rem; background: var(--c-bg); border: var(--card-border); border-radius: var(--radius); box-shadow: var(--card-shadow); overflow: hidden; }
@@ -318,10 +318,12 @@ a { text-underline-offset: .18em; }
 .cards--list .card__image { width: 7rem; margin: 0; flex: none; border-radius: calc(var(--radius) * .6); aspect-ratio: 1; }
 .cards--list .card__body { display: grid; gap: .3rem; }
 @media (min-width: 48rem) { .cards--list .card__body { grid-template-columns: 1fr 2fr auto; align-items: baseline; gap: 1.5rem; width: 100%; } }
-.cards--photos .card { padding: 0; }
-.cards--photos .card__body { padding: 1.2rem 1.4rem 1.5rem; display: grid; gap: .4rem; }
-.cards--photos .card__image { width: 100%; margin: 0; }
-.cards--photos .card__icon { margin: 1.4rem 1.4rem 0; }
+:is(.cards--photos, .cards--people) .card { padding: 0; }
+:is(.cards--photos, .cards--people) .card__body { padding: 1.2rem 1.4rem 1.5rem; display: grid; gap: .4rem; }
+:is(.cards--photos, .cards--people) .card__image { width: 100%; margin: 0; }
+/* Portraits: a taller frame that keeps the head, which is near the top. */
+.cards--people .card__image { aspect-ratio: 4 / 5; object-position: 50% 15%; }
+:is(.cards--photos, .cards--people) .card__icon { margin: 1.4rem 1.4rem 0; }
 
 /* ---------- Gallery and pictures ---------- */
 .gallery { list-style: none; margin: 0; padding: 0; display: grid; gap: .75rem; grid-template-columns: repeat(2, 1fr); }
