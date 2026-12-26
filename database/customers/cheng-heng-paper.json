@@ -15,7 +15,7 @@
     },
     "settings": {
       "tagline": "Carton box manufacturer in Singapore since 1980",
-      "logo": "",
+      "logo": "picture:001.jpg",
       "phones": [
         {
           "label": "Office",
@@ -31,11 +31,12 @@
         }
       ],
       "emails": [
-        "mail@chpaper.com.sg"
+        "mail@chpaper.com.sg",
+        "changliang@chpaper.com.sg"
       ],
       "locations": [
         {
-          "name": "Headquarters",
+          "name": "Head office",
           "address": "85 Loyang Way, Singapore 508768"
         }
       ],
@@ -51,51 +52,60 @@
         "id": "top-banner",
         "type": "hero",
         "variant": "split",
-        "bg": "accent",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Carton box manufacturer in Singapore since 1980",
-          "title": "Custom packaging for your business",
-          "text": "Custom-made and ready-made carton boxes with low minimum order quantities, from our Singapore headquarters and plants in Malaysia, Indonesia and China.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
-            {
-              "icon": "award",
-              "text": "Founded 1980"
-            },
-            {
-              "icon": "box",
-              "text": "Low minimum orders"
-            }
-          ],
+          "eyebrow": "Corrugated cartons since 1980",
+          "title": "Boxes you can depend on",
+          "text": "Ready-made and custom cartons, from a small order to a large one. Made in our own factories in Asia.",
+          "image": "picture:015.jpg|asset:img/hero.svg",
+          "image_alt": "Our building in Singapore",
           "primary": {
-            "label": "Request a quote",
-            "to": "#contact"
+            "label": "Ask for a quote",
+            "to": "email"
           },
           "secondary": {
-            "label": "WhatsApp us",
-            "to": "whatsapp"
-          }
+            "label": "See our products",
+            "to": "#products"
+          },
+          "facts": [
+            {
+              "icon": "box",
+              "text": "7 factories"
+            },
+            {
+              "icon": "users",
+              "text": "2,000 clients"
+            },
+            {
+              "icon": "award",
+              "text": "ISO 9001 and ISO 14001"
+            },
+            {
+              "icon": "leaf",
+              "text": "FSC since 2022"
+            }
+          ]
         }
       },
       {
-        "id": "highlights",
+        "id": "numbers",
         "type": "highlights",
         "variant": "big",
-        "bg": "accent",
+        "bg": "primary",
         "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
           "title": "",
-          "icon": "check",
+          "icon": "box",
           "items": [
-            "Since 1980",
-            "7 manufacturing facilities",
-            "2,000 clients"
+            "5 billion boxes",
+            "2,000 clients",
+            "7 factories",
+            "Since 1980"
           ]
         }
       },
@@ -108,182 +118,539 @@
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "Packaging since 1980",
-          "body": "Cheng Heng Paper is a carton box manufacturer and supplier headquartered in Singapore, with production facilities in Malaysia, Indonesia and China.\n\nFounded in 1980, we make custom and ready-made boxes and packaging, with low minimum order quantities.",
-          "list_title": "Production",
-          "list": [
-            "Headquarters in Singapore",
-            "Plants in Malaysia, Indonesia and China",
-            "Low minimum order quantities"
-          ],
+          "kicker": "Who we are",
+          "title": "Reliable and dependable",
+          "body": "Cheng Heng Paper Products has made corrugated cartons and packaging since 1980. Being reliable and dependable is our mission.\n\nChoose a box from stock, or have one made for your product. The minimum order is low, and you can ask us for a free sample or a quote.",
           "image": "",
-          "image_alt": ""
+          "image_alt": "",
+          "list_title": "For a quote, tell us",
+          "list": [
+            "Inside length, width and height (or the size of a flat sheet)",
+            "Type of box",
+            "Material",
+            "Printing"
+          ]
         }
       },
       {
         "id": "products",
         "type": "cards",
-        "variant": "list",
+        "variant": "photos",
         "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "Products",
         "props": {
-          "title": "Products",
-          "intro": "Custom-made and ready-made, with low minimum orders.",
+          "kicker": "What we make",
+          "title": "Boxes and cartons",
+          "intro": "",
           "items": [
+            {
+              "icon": "",
+              "image": "picture:019.jpg",
+              "name": "Regular slotted carton",
+              "text": "The all-round box.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:024.jpg",
+              "name": "Lock bottom box",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:022.jpg",
+              "name": "Document box",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:023.jpg",
+              "name": "Wine box",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:026.jpg",
+              "name": "Cake box",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:027.jpg",
+              "name": "Fruit tray",
+              "text": "",
+              "price": ""
+            },
             {
               "icon": "box",
               "image": "",
-              "name": "Regular slotted cartons",
-              "text": "Multi-purpose packing.",
-              "price": ""
-            },
-            {
-              "icon": "truck",
-              "image": "",
-              "name": "Mailer boxes",
-              "text": "For couriers and online shops.",
-              "price": ""
-            },
-            {
-              "icon": "utensils",
-              "image": "",
-              "name": "Pizza and cake boxes",
-              "text": "For takeaways and bakeries.",
-              "price": ""
-            },
-            {
-              "icon": "star",
-              "image": "",
-              "name": "Offset printed boxes",
-              "text": "Retail packaging with your design.",
+              "name": "Mailer box",
+              "text": "",
               "price": ""
             },
             {
               "icon": "box",
               "image": "",
-              "name": "Lock bottom boxes",
-              "text": "Retail and product packing.",
+              "name": "Pizza box",
+              "text": "",
               "price": ""
             },
             {
-              "icon": "flask",
+              "icon": "box",
               "image": "",
-              "name": "Wine boxes",
-              "text": "For wines and spirits.",
+              "name": "Offset printed box",
+              "text": "",
               "price": ""
             },
             {
-              "icon": "book",
+              "icon": "box",
               "image": "",
-              "name": "Document boxes",
-              "text": "For files and documents.",
+              "name": "Food packaging",
+              "text": "",
               "price": ""
-            },
-            {
-              "icon": "leaf",
-              "image": "",
-              "name": "Fruit trays",
-              "text": "For fruit and vegetable delivery.",
-              "price": ""
-            },
-            {
-              "icon": "shield",
-              "image": "",
-              "name": "Partitions and inserts",
-              "text": "Protection inside the box, and an alternative to foam.",
-              "price": ""
-            },
-            {
-              "icon": "anchor",
-              "image": "",
-              "name": "Pallet boxes",
-              "text": "For loading straight into containers.",
-              "price": ""
-            },
-            {
-              "icon": "mail",
-              "image": "",
-              "name": "Padded envelopes",
-              "text": "For small items.",
-              "price": ""
-            },
-            {
-              "icon": "heart",
-              "image": "",
-              "name": "Paper sculptures",
-              "text": "Toys, furniture and other paper creations.",
-              "price": ""
-            }
-          ],
-          "kicker": "Products"
-        }
-      },
-      {
-        "id": "questions",
-        "type": "faq",
-        "variant": "two-column",
-        "bg": "plain",
-        "align": "left",
-        "hidden": false,
-        "menu": "Questions",
-        "props": {
-          "kicker": "Good to know",
-          "title": "Questions and answers",
-          "items": [
-            {
-              "question": "Is there a minimum order?",
-              "answer": "Our minimum quantities are low. Tell us the size and quantity you need."
-            },
-            {
-              "question": "Can you print our design?",
-              "answer": "Yes, on offset printed and die-cut boxes."
-            },
-            {
-              "question": "Where do you manufacture?",
-              "answer": "We are headquartered in Singapore, with production in Malaysia, Indonesia and China."
-            },
-            {
-              "question": "How do I get a quote?",
-              "answer": "Send us the size, quantity and a photo by WhatsApp or email."
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
-        "type": "cta",
-        "variant": "band",
+        "id": "packaging",
+        "type": "cards",
+        "variant": "photos",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Protection and special packaging",
+          "intro": "",
+          "items": [
+            {
+              "icon": "",
+              "image": "picture:029.jpg",
+              "name": "Partitions",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:030.jpg",
+              "name": "Corrugated inserts",
+              "text": "Instead of foam.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:031.jpg",
+              "name": "Pallet box",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:032.jpg",
+              "name": "Padded envelope",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:034.jpg",
+              "name": "Paper sculptures",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "Glove box",
+              "text": "",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "shop",
+        "type": "cards",
+        "variant": "photos",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Shop",
+        "props": {
+          "kicker": "Ready-made",
+          "title": "Boxes from stock",
+          "intro": "Strong corrugated board to ISO and FSC specification, tested for compression and burst. Prices in Singapore dollars, as last published. Ask us what is in stock.",
+          "items": [
+            {
+              "icon": "",
+              "image": "picture:035.jpg",
+              "name": "Large document box",
+              "text": "410 x 315 x 300 mm outside, with handles. Stacks 8 high, for files and moving. Delivery within 2 working days when in stock; a minimum order may apply.",
+              "price": "SGD 1.30 (was 4.00)"
+            },
+            {
+              "icon": "",
+              "image": "picture:022.jpg",
+              "name": "Document box, 10 pieces",
+              "text": "350 x 300 x 210 mm. Stacks 8 high.",
+              "price": "SGD 40"
+            },
+            {
+              "icon": "",
+              "image": "picture:036.jpg",
+              "name": "Wine box",
+              "text": "For 3 or 6 standard bottles, with a handle.",
+              "price": "SGD 10 for the 3-bottle box"
+            },
+            {
+              "icon": "",
+              "image": "picture:037.jpg",
+              "name": "Mailer box, 25 or 50 pieces",
+              "text": "Self-locking, in 3 sizes that follow SingPost.",
+              "price": "from SGD 25"
+            },
+            {
+              "icon": "",
+              "image": "picture:038.jpg",
+              "name": "Pizza box, 50 or 100 pieces",
+              "text": "3 sizes and a choice of colour, with air holes. Liners are not included.",
+              "price": "from SGD 30"
+            },
+            {
+              "icon": "",
+              "image": "picture:040.jpg",
+              "name": "Regular slotted carton, 25 or 50 pieces",
+              "text": "For export, moving and online shops. Stacks 8 high and keeps for up to 5 years.",
+              "price": "from SGD 16.20"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sizes",
+        "type": "text",
+        "variant": "columns",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Size chart",
+          "title": "Carton sizes, in cm",
+          "body": "No. 1: 53 x 29 x 37\nNo. 2: 53 x 23 x 29\nNo. 3: 43 x 21 x 27\nNo. 4: 35 x 19 x 23\nNo. 5: 29 x 17 x 19\nNo. 6: 26 x 15 x 18\nNo. 7: 23 x 13 x 16\nNo. 8: 21 x 11 x 14\nNo. 9: 19.5 x 10.5 x 13.5\nNo. 10: 17.5 x 9.5 x 11.5\nNo. 11: 14.5 x 8.5 x 10.5\nNo. 12: 13 x 8 x 9"
+        }
+      },
+      {
+        "id": "quality",
+        "type": "gallery",
+        "variant": "grid-3",
         "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "Quality",
+        "props": {
+          "kicker": "Made and tested by us",
+          "title": "From board to box",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:002.jpg",
+              "caption": "Conveyor in the factory"
+            },
+            {
+              "image": "picture:042.jpg",
+              "caption": "Compression tester"
+            },
+            {
+              "image": "picture:051.jpg",
+              "caption": "Edge crush tester"
+            },
+            {
+              "image": "picture:052.jpg",
+              "caption": "Flexo press"
+            },
+            {
+              "image": "picture:054.jpg",
+              "caption": "Offset press"
+            },
+            {
+              "image": "picture:053.jpg",
+              "caption": "Inks"
+            }
+          ]
+        }
+      },
+      {
+        "id": "advice",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Advice",
+        "props": {
+          "kicker": "From our blog",
+          "title": "Good to know about cartons",
+          "items": [
+            {
+              "question": "How do cartons behave in humid air?",
+              "answer": "At 80% humidity a carton loses about 20 to 30% of its strength, and above 85% up to half. After 90 days under load it is nearly 45%. In Singapore the average is about 77% all year."
+            },
+            {
+              "question": "How do I stack cartons safely?",
+              "answer": "In straight columns, without overhang. Think about double wall, use first in, first out, and ask for a box compression test. For 12 kg cartons, 5 layers and two pallets high, a carton needs about 342 kgf in columns, but 586 kgf when interlocked."
+            },
+            {
+              "question": "How do you test?",
+              "answer": "In our own house: compression, edge crush and burst tests, and a plotter that cuts samples. Edge crush shows how much pressing the board resists. Burst shows how tough the wall is."
+            },
+            {
+              "question": "Which carton for frozen food?",
+              "answer": "Moisture is the problem, not the cold. Use double wall with BC flute (6.5 to 7 mm) and an oil-based, water-resistant varnish. Wax is only for iced goods, as it is hard to recycle."
+            },
+            {
+              "question": "How do I close and stack frozen cartons?",
+              "answer": "Seal them at room temperature with cold-store tape. For 10 kg cartons, 6 high for 90 days, count on about 182 kgf."
+            },
+            {
+              "question": "Flexo or offset printing?",
+              "answer": "Flexo prints straight on the carton with a flexible plate. Offset is for rigid and luxury boxes: the paper is printed first and then glued, at up to about 10,000 sheets an hour."
+            },
+            {
+              "question": "How do I get the right colour?",
+              "answer": "Give us the Pantone codes. We print up to 5 colours on one carton."
+            }
+          ]
+        }
+      },
+      {
+        "id": "eu-rules",
+        "type": "faq",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "EU rules",
+        "props": {
+          "kicker": "For exporters",
+          "title": "The EU packaging rules (PPWR), in short",
+          "items": [
+            {
+              "question": "What is it?",
+              "answer": "Regulation (EU) 2025/40. It has applied since 12 August 2026 to all packaging sold in the EU."
+            },
+            {
+              "question": "Who is responsible?",
+              "answer": "Usually the one who packs, or who sets the specification, counts as the manufacturer. The importer in the EU checks the papers."
+            },
+            {
+              "question": "What applies now?",
+              "answer": "Heavy metals up to 100 mg/kg, limits on PFAS for food contact, and a declaration of conformity."
+            },
+            {
+              "question": "What comes next?",
+              "answer": "About 2028: a material label on cartons of online shops. 2030: at most 50% empty space (filling counts as empty), the smallest size that works, and recyclable. Cardboard is exempt from the 40% reuse target. 2035 to 2038: recyclability grades."
+            },
+            {
+              "question": "What does 50% empty space mean?",
+              "answer": "A product of 300 x 200 x 150 mm in a carton of 400 x 300 x 200 leaves 62.5% empty and fails. A carton of 320 x 220 x 170 leaves 24.8% and passes."
+            },
+            {
+              "question": "Can you help?",
+              "answer": "Yes. We help you find the right size, and have a template for the report."
+            }
+          ]
+        }
+      },
+      {
+        "id": "factories",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Factories",
+        "props": {
+          "kicker": "Close to you",
+          "title": "Our factories",
+          "intro": "",
+          "items": [
+            {
+              "icon": "pin",
+              "image": "",
+              "name": "Singapore, head office",
+              "text": "85 Loyang Way, Singapore 508768\n+65 6542 3388",
+              "price": ""
+            },
+            {
+              "icon": "pin",
+              "image": "",
+              "name": "Johor Bahru, Malaysia",
+              "text": "IS Premier Container (South) Sdn Bhd\nLot 1575 Jalan Temenggong 2, Kawasan Perindustrian Temenggong, 81100 Johor Bahru\n+60 7-332 7779",
+              "price": ""
+            },
+            {
+              "icon": "pin",
+              "image": "",
+              "name": "Port Klang, Malaysia",
+              "text": "Rein Packaging Industrial Sdn Bhd\n2 Persiaran Sultan Hishamuddin, Selat Klang Utara, 42000 Pelabuhan Klang\n+60 16-370 7571",
+              "price": ""
+            },
+            {
+              "icon": "pin",
+              "image": "",
+              "name": "Kota Kinabalu, Malaysia",
+              "text": "Viking Packaging Sdn Bhd\n21 Lorong Damai Point, Damai Plaza, 88300 Kota Kinabalu\n+60 88-240 204",
+              "price": ""
+            },
+            {
+              "icon": "pin",
+              "image": "",
+              "name": "Batam, Indonesia",
+              "text": "P.T. Cheng Heng Paper Product\nJl. Punggowo No. 2, Baloi Permai, Batam 29444\n+62 778 460355\nptchengheng@yahoo.com",
+              "price": ""
+            },
+            {
+              "icon": "pin",
+              "image": "",
+              "name": "Jiaxing, China",
+              "text": "Jiashan Jinshan Packaging Industry Co. Ltd\n108 Golden Boulevard, Hui Min Da Dao, Jiashan, Jiaxing, Zhejiang",
+              "price": ""
+            },
+            {
+              "icon": "pin",
+              "image": "",
+              "name": "P.T. IS Premier Container",
+              "text": "Indonesia. Ask our head office for the address.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "careers",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Careers",
+        "props": {
+          "kicker": "Work with us",
+          "title": "Careers",
+          "intro": "Grace Tang from Human Resources has been here for over 10 years, and others for more than 30.",
+          "items": [
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Quality control assistant",
+              "text": "Checks and records.",
+              "price": ""
+            },
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Sales coordinator",
+              "text": "Sales support and administration.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "HR assistant",
+              "text": "Staff records and training.",
+              "price": ""
+            },
+            {
+              "icon": "chart",
+              "image": "",
+              "name": "Sales executive",
+              "text": "Finds new customers.",
+              "price": ""
+            },
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "Maintenance engineer",
+              "text": "Servicing and breakdowns.",
+              "price": ""
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "Procurement assistant",
+              "text": "Stock and orders.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "partners",
+        "type": "about",
+        "variant": "aside",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Partnerships",
+          "title": "Grow with us",
+          "body": "We like to work with others in packaging. Write to us if you see yourself in this list.",
+          "image": "",
+          "image_alt": "",
+          "list_title": "We look for",
+          "list": [
+            "Packaging makers",
+            "Equipment suppliers",
+            "Designers",
+            "Companies expanding in South East Asia",
+            "Technology providers",
+            "Wholesalers",
+            "Research institutions"
+          ]
+        }
+      },
+      {
+        "id": "sample",
+        "type": "cta",
+        "variant": "boxed",
+        "bg": "primary",
         "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Have a project in mind?",
-          "text": "Send us your drawings or requirements and we'll prepare a quote.",
+          "title": "Need a box?",
+          "text": "Ask us for a free sample or a quote.",
           "primary": {
             "label": "WhatsApp us",
             "to": "whatsapp"
           },
           "secondary": {
-            "label": "Call us",
-            "to": "call"
+            "label": "Email us",
+            "to": "email"
           }
         }
       },
       {
         "id": "contact",
         "type": "contact",
-        "variant": "cards",
-        "bg": "plain",
+        "variant": "split",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Enquiries",
-          "title": "Request a quote",
+          "kicker": "Contact",
+          "title": "Talk to us",
           "intro": "",
           "note": "",
           "show_hours": true
