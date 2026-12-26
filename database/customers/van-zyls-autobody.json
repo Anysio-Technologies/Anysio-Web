@@ -290,7 +290,7 @@
       {
         "id": "team",
         "type": "cards",
-        "variant": "grid-3",
+        "variant": "photos",
         "bg": "soft",
         "align": "left",
         "hidden": false,
@@ -301,29 +301,29 @@
           "intro": "",
           "items": [
             {
-              "icon": "users",
-              "image": "",
+              "icon": "",
+              "image": "picture:014.jpg",
               "name": "Hugo Van Zyl",
               "text": "",
               "price": ""
             },
             {
-              "icon": "users",
-              "image": "",
+              "icon": "",
+              "image": "picture:015.jpg",
               "name": "Yena Khuboni",
               "text": "",
               "price": ""
             },
             {
-              "icon": "users",
-              "image": "",
+              "icon": "",
+              "image": "picture:016.jpg",
               "name": "Elmarie Van Eeden",
               "text": "",
               "price": ""
             },
             {
-              "icon": "users",
-              "image": "",
+              "icon": "",
+              "image": "picture:017.jpg",
               "name": "Lucky Tshabalala",
               "text": "",
               "price": ""
@@ -347,7 +347,7 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "image": "picture:005.jpg",
+          "image": "picture:013.jpg",
           "image_alt": "The team in front of the building",
           "caption": "Our team in Jan Niemand Park, Pretoria."
         }
