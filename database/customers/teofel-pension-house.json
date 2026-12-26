@@ -14,18 +14,18 @@
       "accent": null
     },
     "settings": {
-      "tagline": "Pension house and café in downtown Cebu City",
-      "logo": "",
+      "tagline": "Family-run pension house in downtown Cebu City",
+      "logo": "picture:001.png",
       "phones": [
         {
           "label": "Phone",
-          "display": "(032) 253 2488",
+          "display": "+63 32 253 2488",
           "e164": "+63322532488",
           "whatsapp": false
         },
         {
           "label": "Phone",
-          "display": "(032) 253 2482",
+          "display": "+63 32 253 2482",
           "e164": "+63322532482",
           "whatsapp": false
         },
@@ -42,15 +42,15 @@
       "locations": [
         {
           "name": "Address",
-          "address": "4 Junquera Extension Street, Cebu City 6000"
+          "address": "4 Junquera Extension Street, Cebu City 6000, Philippines"
         }
       ],
       "hours": [],
-      "facebook": "https://www.facebook.com/Teofel-Pension-HOUSE-and-CAFE-258429227666867",
-      "instagram": "https://www.instagram.com/teofelpensionhouse",
+      "facebook": "https://www.facebook.com/Teofel-Pension-HOUSE-and-CAFE-258429227666867/",
+      "instagram": "https://www.instagram.com/teofelpensionhouse/",
       "float_button": "call",
-      "seo_title": "Teofel Pension House | Pension house and café in downtown Cebu City",
-      "seo_description": "A family-run pension house with modest, laid-back rooms. A quiet, safe place to rest after a busy day in the city."
+      "seo_title": "TeoFel Pension House | Family-run hotel in downtown Cebu",
+      "seo_description": "28 quiet rooms with rattan furniture, a Filipino cafe and a lounge on every floor, on Junquera Extension Street in downtown Cebu City."
     },
     "sections": [
       {
@@ -62,118 +62,36 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Pension house and café in downtown Cebu City",
-          "title": "Affordable, home-like accommodation in downtown Cebu",
-          "text": "A family-run pension house with modest, laid-back rooms. A quiet, safe place to rest after a busy day in the city.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
+          "eyebrow": "Family-run pension house in downtown Cebu",
+          "title": "A home away from home",
+          "text": "28 spacious rooms with rattan furniture made in Cebu, a cafe downstairs and a lounge on every floor.",
+          "image": "picture:017.jpg|asset:img/hero.svg",
+          "image_alt": "The front of TeoFel Pension House with its green awning",
+          "primary": {
+            "label": "Call to book",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "See the rooms",
+            "to": "#rooms"
+          },
           "facts": [
             {
               "icon": "bed",
               "text": "28 rooms"
             },
             {
-              "icon": "coffee",
-              "text": "Café with Filipino meals"
-            }
-          ],
-          "primary": {
-            "label": "Call us",
-            "to": "call"
-          },
-          "secondary": {
-            "label": "Rooms and services",
-            "to": "#stay"
-          }
-        }
-      },
-      {
-        "id": "stay",
-        "type": "cards",
-        "variant": "grid-3",
-        "bg": "plain",
-        "align": "center",
-        "hidden": false,
-        "menu": "Your stay",
-        "props": {
-          "title": "Rooms and café",
-          "intro": "Every room has a private toilet and bath, Wi-Fi, cable TV and a telephone.",
-          "items": [
-            {
-              "icon": "bed",
-              "image": "",
-              "name": "Standard Room",
-              "text": "For one guest, 13 square metres.",
-              "price": ""
+              "icon": "users",
+              "text": "Family operated"
             },
             {
-              "icon": "bed",
-              "image": "",
-              "name": "Superior Room",
-              "text": "For two guests, 16 square metres.",
-              "price": ""
-            },
-            {
-              "icon": "bed",
-              "image": "",
-              "name": "Deluxe Room",
-              "text": "For two guests, 18 square metres.",
-              "price": ""
-            },
-            {
-              "icon": "utensils",
-              "image": "",
-              "name": "Café",
-              "text": "Traditional Filipino meals, served in our own café.",
-              "price": ""
+              "icon": "wifi",
+              "text": "Wi-Fi in every room"
             },
             {
               "icon": "coffee",
-              "image": "",
-              "name": "Morning coffee",
-              "text": "Lounges on each floor for your first cup of the day.",
-              "price": ""
-            },
-            {
-              "icon": "home",
-              "image": "",
-              "name": "Made in Cebu",
-              "text": "Our 28 rooms are furnished with traditional rattan made in Cebu.",
-              "price": ""
+              "text": "Cafe downstairs"
             }
-          ],
-          "kicker": "Stay with us"
-        }
-      },
-      {
-        "id": "getting-here",
-        "type": "text",
-        "variant": "columns",
-        "bg": "soft",
-        "align": "left",
-        "hidden": false,
-        "menu": "Getting here",
-        "props": {
-          "kicker": "Directions",
-          "title": "How to find us",
-          "body": "From Mactan-Cebu International Airport\nAbout 40 minutes by car. Cross Osmeña Bridge, continue on A. C. Cortes Avenue and Ouano Avenue, then follow Imus Avenue to Pelaez Street.\n\nFrom Cebu City Port\nAbout 15 minutes by car. Take M. J. Cuenco Avenue, then A. Bonifacio, Dionisio Jakosalem and R. Landon Streets."
-        }
-      },
-      {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "boxes",
-        "bg": "soft",
-        "align": "left",
-        "hidden": false,
-        "menu": "",
-        "props": {
-          "title": "",
-          "icon": "check",
-          "items": [
-            "28 rooms with private baths",
-            "Filipino meals in our café",
-            "Coffee lounge on every floor"
           ]
         }
       },
@@ -181,26 +99,324 @@
         "id": "about",
         "type": "about",
         "variant": "image-left",
-        "bg": "soft",
+        "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "Family-run, with a home-like feel",
-          "body": "Teofel Pension House is a family-run pension house in downtown Cebu City. Our rooms are modest and laid-back, and furnished with locally made rattan.\n\nStart the day with coffee in the lounge on your floor, and enjoy traditional Filipino meals in our café.",
-          "list_title": "In every room",
-          "list": [
-            "Cable TV, Wi-Fi and telephone",
-            "Private bathroom",
-            "Locally made rattan furniture"
-          ],
-          "image": "",
-          "image_alt": ""
+          "kicker": "Welcome",
+          "title": "Modest, relaxed and quiet",
+          "body": "TeoFel is a small family hotel in the middle of downtown Cebu City. It is quiet and safe, good for families, and has the feeling of an old house with a history. Many guests have been coming back for years.\n\nTake your morning coffee to the lounge on your floor. 7-Eleven and Starbucks are steps away, and public transport stops at the door.",
+          "image": "picture:014.jpg",
+          "image_alt": "The lounge with rattan furniture",
+          "list_title": "",
+          "list": []
         }
       },
       {
-        "id": "call-to-action",
+        "id": "rooms",
+        "type": "cards",
+        "variant": "photos",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Rooms",
+        "props": {
+          "kicker": "Stay with us",
+          "title": "Our rooms",
+          "intro": "Every room has its own toilet and bath, telephone, Wi-Fi and cable TV. Call or email us for today's rates.",
+          "items": [
+            {
+              "icon": "",
+              "image": "picture:022.jpg",
+              "name": "Standard",
+              "text": "For 1 person. 13.23 sq m.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:027.jpg",
+              "name": "Deluxe",
+              "text": "For up to 2 people. 17.65 sq m, with a double bed, TV and desk.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:032.jpg",
+              "name": "Superior",
+              "text": "For up to 2 people. 15.88 sq m, with two beds.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "cafe",
+        "type": "about",
+        "variant": "image-right",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Cafe",
+        "props": {
+          "kicker": "Eat with us",
+          "title": "Traditional Filipino meals",
+          "body": "Our cafe serves traditional Filipino meals and a choice of breakfasts. We call it the house of the best sisig in Cebu: come and judge for yourself.",
+          "image": "picture:007.jpg",
+          "image_alt": "Sisig from the TeoFel cafe",
+          "list_title": "",
+          "list": []
+        }
+      },
+      {
+        "id": "photos",
+        "type": "gallery",
+        "variant": "grid-4",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Photos",
+        "props": {
+          "kicker": "",
+          "title": "Inside TeoFel",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:016.jpg",
+              "caption": "Entrance"
+            },
+            {
+              "image": "picture:013.jpg",
+              "caption": "Lounge"
+            },
+            {
+              "image": "picture:012.jpg",
+              "caption": "Stairs"
+            },
+            {
+              "image": "picture:015.jpg",
+              "caption": "Coffee and work"
+            },
+            {
+              "image": "picture:023.jpg",
+              "caption": "Standard room"
+            },
+            {
+              "image": "picture:024.jpg",
+              "caption": "Standard room"
+            },
+            {
+              "image": "picture:028.jpg",
+              "caption": "Deluxe room"
+            },
+            {
+              "image": "picture:029.jpg",
+              "caption": "Deluxe room"
+            },
+            {
+              "image": "picture:033.jpg",
+              "caption": "Superior room"
+            },
+            {
+              "image": "picture:034.jpg",
+              "caption": "Superior room"
+            },
+            {
+              "image": "picture:030.jpg",
+              "caption": "Deluxe room"
+            },
+            {
+              "image": "picture:048.jpg",
+              "caption": "Our street"
+            }
+          ]
+        }
+      },
+      {
+        "id": "distances",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Nearby",
+        "props": {
+          "kicker": "From our door",
+          "title": "How close is everything?",
+          "intro": "Travel times in minutes, as a guide.",
+          "items": [
+            {
+              "icon": "award",
+              "image": "",
+              "name": "Historic Cebu",
+              "text": "Yap-Sandiego Ancestral House 5, Magellan's Cross 8, Basilica del Sto. Niño 8, Metropolitan Cathedral 8, Fort San Pedro 9, Taoist Temple 17.",
+              "price": ""
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "Shopping",
+              "text": "Robinson's Place 4, Super Metro Hypermarket 5, Colonnade Supermarket 5.",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Universities",
+              "text": "San Carlos 3, Visayas 4, Cebu 5, San Jose Recoletos 9.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "city-sights",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Sights",
+        "props": {
+          "kicker": "In the city",
+          "title": "What to see in Cebu City",
+          "intro": "",
+          "items": [
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Fort San Pedro",
+              "text": "Begun on 8 May 1565 under Miguel Lopez de Legazpi. In the pier area, at Plaza Independencia.",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "Magellan's Cross",
+              "text": "In a chapel beside the Sto. Niño church. It marks the baptism of Rajah Humabon and Queen Juana in April 1521.",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Basilica del Sto. Niño",
+              "text": "Known as the oldest Roman Catholic church in the country, where the image of the Santo Niño was found in 1565.",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Cebu Metropolitan Cathedral",
+              "text": "The seat of the archdiocese.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Taoist Temple",
+              "text": "Built in 1972 by the Chinese community in Beverly Hills Subdivision. Open to visitors, with many steps.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Heritage of Cebu Monument",
+              "text": "Sculptures of Cebu's history, from Rajah Humabon to Pedro Calungsod, at Plaza Parian on Colon Street.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "day-trips",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Out of the city",
+          "title": "Day trips",
+          "intro": "",
+          "items": [
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Birhen sa Simala",
+              "text": "A church that looks like a castle, in Simala.",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Osmeña Peak",
+              "text": "The cool \"summer capital\" in Dalaguete, 80 km away. Walk up in 30 to 45 minutes from Mantalongon market.",
+              "price": ""
+            },
+            {
+              "icon": "wave",
+              "image": "",
+              "name": "Kawasan Falls",
+              "text": "Cold, clear water in Badian, 130 km southwest.",
+              "price": ""
+            },
+            {
+              "icon": "wave",
+              "image": "",
+              "name": "Aguinid Falls",
+              "text": "In Samboan, about 4 hours away.",
+              "price": ""
+            },
+            {
+              "icon": "wave",
+              "image": "",
+              "name": "Tumalog Falls",
+              "text": "Horseshoe-shaped falls in Oslob, 170 km away.",
+              "price": ""
+            },
+            {
+              "icon": "fish",
+              "image": "",
+              "name": "Oslob whale sharks",
+              "text": "Watch, snorkel or dive in Barangay Tan-awan, 10 km from the centre of Oslob.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "getting-here",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Find us",
+        "props": {
+          "kicker": "Getting here",
+          "title": "How to reach us",
+          "intro": "",
+          "items": [
+            {
+              "icon": "arrow",
+              "image": "",
+              "name": "From Mactan-Cebu airport",
+              "text": "About 42 minutes, by M.L. Quezon Highway, Osmeña Bridge, and A.C. Cortes, Briones, Ouano and Imus Avenues to Pelaez Street.",
+              "price": ""
+            },
+            {
+              "icon": "anchor",
+              "image": "",
+              "name": "From Cebu port",
+              "text": "About 15 minutes, by Legaspi Extension, M.J. Cuenco Avenue, and A. Bonifacio, Dionisio Jakosalem and R. Landon Streets.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "book",
         "type": "cta",
         "variant": "boxed",
         "bg": "primary",
@@ -208,8 +424,8 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Ready to book?",
-          "text": "Contact us with your dates to check availability and book.",
+          "title": "Ready to stay?",
+          "text": "Call us, or send your dates by email.",
           "primary": {
             "label": "Call us",
             "to": "call"
@@ -229,11 +445,11 @@
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Bookings",
+          "kicker": "Contact",
           "title": "Book your room",
-          "intro": "",
+          "intro": "Tell us your dates, the room you like and how many you are.",
           "note": "",
-          "show_hours": true
+          "show_hours": false
         }
       }
     ]

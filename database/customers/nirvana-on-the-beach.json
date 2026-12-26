@@ -14,12 +14,12 @@
       "accent": null
     },
     "settings": {
-      "tagline": "Beachfront cottages on Negril Beach, Jamaica",
+      "tagline": "Beachfront cottages and suites in Negril, Jamaica",
       "logo": "",
       "phones": [
         {
-          "label": "US booking line (ask for Lonnie Gottlieb)",
-          "display": "+1 941 708 0203",
+          "label": "Phone (Florida)",
+          "display": "+1 941-708-0203",
           "e164": "+19417080203",
           "whatsapp": false
         }
@@ -29,33 +29,45 @@
       ],
       "locations": [
         {
-          "name": "Location",
-          "address": "Negril Beach, Negril, Jamaica"
+          "name": "Address",
+          "address": "Nirvana on the Beach, Norman Manley Boulevard, Negril, Jamaica"
         }
       ],
       "hours": [],
       "facebook": "https://www.facebook.com/nirvananegril",
       "instagram": "",
       "float_button": "call",
-      "seo_title": "Nirvana on the Beach | Beachfront cottages on Negril Beach, Jamaica",
-      "seo_description": "Eight secluded rental units in a two-acre tropical garden on the beach. Rent one, several, or the whole property."
+      "seo_title": "Nirvana on the Beach | Cottages and suites in Negril, Jamaica",
+      "seo_description": "Small beachfront place on the seven-mile beach in Negril: 5 cottages, garden studios, suites and a villa in two acres of tropical garden."
     },
     "sections": [
       {
         "id": "top-banner",
         "type": "hero",
-        "variant": "center",
+        "variant": "split",
         "bg": "plain",
-        "align": "center",
+        "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Beachfront cottages on Negril Beach, Jamaica",
-          "title": "An intimate, unique 'un-hotel' on Negril Beach",
-          "text": "Eight secluded rental units in a two-acre tropical garden on the beach. Rent one, several, or the whole property.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
+          "eyebrow": "Cottages and suites on Negril beach, Jamaica",
+          "title": "Come as a guest, leave as a friend",
+          "text": "A small \"un-hotel\" on the seven-mile beach, with that old Negril feeling. Rent one unit, a few, or the whole place.",
+          "image": "picture:099.jpg|asset:img/hero.svg",
+          "image_alt": "Palm trees and loungers in front of the beach house",
+          "primary": {
+            "label": "Call Lonnie",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          },
           "facts": [
+            {
+              "icon": "leaf",
+              "text": "Two acres of tropical garden"
+            },
             {
               "icon": "wave",
               "text": "Private beach area"
@@ -63,20 +75,16 @@
             {
               "icon": "shield",
               "text": "24-hour security"
+            },
+            {
+              "icon": "wifi",
+              "text": "Free Wi-Fi"
             }
-          ],
-          "primary": {
-            "label": "Call us",
-            "to": "call"
-          },
-          "secondary": {
-            "label": "Rooms and services",
-            "to": "#stay"
-          }
+          ]
         }
       },
       {
-        "id": "highlights",
+        "id": "awards",
         "type": "highlights",
         "variant": "inline",
         "bg": "soft",
@@ -85,257 +93,597 @@
         "menu": "",
         "props": {
           "title": "",
-          "icon": "check",
+          "icon": "award",
           "items": [
-            "On Negril Beach",
-            "Two-acre tropical garden",
-            "24-hour security"
+            "Tripadvisor Travelers' Choice Best of the Best 2025",
+            "Travelers' Choice 2012",
+            "TripExpert Experts' Choice"
           ]
         }
       },
       {
         "id": "about",
         "type": "about",
-        "variant": "text",
+        "variant": "image-left",
         "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "Privacy, security and personal service",
-          "body": "Nirvana is a small beachfront property on Negril Beach, with eight secluded units set in a two-acre tropical garden.\n\nIt suits couples, singles, families and groups. Rent a single unit, a few, or the whole property for a wedding, reunion or retreat.",
-          "list_title": "Who stays here",
+          "kicker": "The un-hotel",
+          "title": "A small place where nobody runs to a schedule",
+          "body": "Nirvana on the Beach is a small beachfront place for couples, singles, families and groups. Two acres of garden run down to the sand, with hammocks, coconut palms, fruit trees and hummingbirds.\n\nOur private beach area has loungers, a charcoal grill and a picnic area. There is a beach guard by day and a watchman by night. Watersports, jerk and lobster stands, bars, restaurants, boutiques, craft markets and duty-free shops are all within a walk.\n\nTell our manager what you would like to do, and we arrange it. We follow no fixed plan here.",
+          "image": "picture:101.jpg",
+          "image_alt": "The beach seen through the trees",
+          "list_title": "",
           "list": [
-            "Couples and singles",
-            "Families, with nanny and babysitting on request",
-            "Groups renting the whole property"
-          ],
-          "image": "",
-          "image_alt": ""
+            "Every unit fully screened, with ceiling fans",
+            "Cottages with a full kitchen and a maid who cooks",
+            "Suites with a daily maid",
+            "Rollaway beds available",
+            "Cottage 5 has full wheelchair access"
+          ]
         }
       },
       {
-        "id": "stay",
+        "id": "cottages",
         "type": "cards",
-        "variant": "list",
+        "variant": "photos",
         "bg": "soft",
         "align": "left",
         "hidden": false,
-        "menu": "Your stay",
+        "menu": "Cottages",
         "props": {
-          "title": "Places to stay",
+          "kicker": "For families and groups",
+          "title": "Cottages",
+          "intro": "US$ per night for 2 people: winter (15 December to 15 April), then summer (16 April to 14 December). Each extra person is $35.",
+          "items": [
+            {
+              "icon": "",
+              "image": "picture:040.jpg",
+              "name": "Cottage 1",
+              "text": "3 bedrooms, for up to 6. One bathroom inside, and a second just outside with an open tiled shower. The bedrooms have air-con.",
+              "price": "$320 winter, $208 summer"
+            },
+            {
+              "icon": "",
+              "image": "picture:041.jpg",
+              "name": "Cottage 2",
+              "text": "Larger, with 3 bedrooms, for up to 6. One bathroom inside and another outside. Fans, no air-con.",
+              "price": "$320 winter, $208 summer"
+            },
+            {
+              "icon": "",
+              "image": "picture:042.jpg",
+              "name": "Cottages 3 and 4",
+              "text": "2 large bedrooms, for up to 4. Deluxe tiled bathroom, open family room and kitchen. Fans, no air-con.",
+              "price": "$320 winter, $208 summer"
+            },
+            {
+              "icon": "",
+              "image": "picture:043.jpg",
+              "name": "Cottage 5",
+              "text": "2 large bedrooms, a very large tiled bathroom, a spacious living and dining room and a kitchen. Full wheelchair access. Fans, no air-con.",
+              "price": "$320 winter, $208 summer"
+            }
+          ]
+        }
+      },
+      {
+        "id": "in-cottages",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "In every cottage",
+          "icon": "check",
+          "items": [
+            "One king bed, twin beds in the other rooms",
+            "Screened living and dining room, like a porch",
+            "Coffee maker, microwave, blender and toaster",
+            "Daily maid, and one meal a day cooked for you",
+            "You buy the groceries",
+            "No TV in the cottages"
+          ]
+        }
+      },
+      {
+        "id": "suites",
+        "type": "cards",
+        "variant": "photos",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Suites",
+        "props": {
+          "kicker": "For couples and small families",
+          "title": "Studios, suites and the villa",
+          "intro": "US$ per night for 2 people: winter, then summer. Each extra person is $35. All have air-con.",
+          "items": [
+            {
+              "icon": "",
+              "image": "picture:093.jpg",
+              "name": "Verandah Suites",
+              "text": "Two beachfront suites. A bamboo four-poster king bed with netting, kitchenette, bathroom with shower and bidet, private outdoor shower, his-and-hers dressing room and a covered ocean verandah.",
+              "price": "$382 winter, $248 summer"
+            },
+            {
+              "icon": "",
+              "image": "picture:102.jpg",
+              "name": "Sundeck I Studio",
+              "text": "Beachfront, with a king bed, a large private open sun deck, ocean view, tiled bathroom, walk-in closet and kitchenette.",
+              "price": "$350 winter, $228 summer"
+            },
+            {
+              "icon": "",
+              "image": "picture:109.jpg",
+              "name": "Sundeck II Studio",
+              "text": "Beachfront, with a king bed, covered porch with ocean view, tiled bathroom and kitchenette. A sofa bed sleeps 2 more.",
+              "price": "$350 winter, $228 summer"
+            },
+            {
+              "icon": "",
+              "image": "picture:068.jpg",
+              "name": "Garden Studios",
+              "text": "King or 2 twin beds, a sofa bed for 2 more, and a covered porch with garden view. Kitchenette with coffee maker, microwave, blender, toaster, fridge and a 2-burner hot plate.",
+              "price": "$301 winter, $196 summer"
+            },
+            {
+              "icon": "",
+              "image": "picture:083.jpg",
+              "name": "Garden Bedroom",
+              "text": "King or 2 twin beds, a large walk-in shower, 2 reading chairs, walk-in closet, small fridge, microwave, toaster oven and coffee maker. On the ground floor behind the Owner's Villa, with its own entrance and porch.",
+              "price": "$264 winter, $172 summer"
+            },
+            {
+              "icon": "",
+              "image": "picture:112.jpg",
+              "name": "Owner's Villa",
+              "text": "King bedroom with air-con, designer bathroom with bidet and double vanity, dressing room, full kitchen, dining area, and a living room with sofa bed and cable TV. Large ocean veranda with hammock and swing chair. A cook makes one meal a day. Rent it with a second bedroom for up to 6, at extra cost.",
+              "price": "$534 winter, $347 summer"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rooms-inside",
+        "type": "gallery",
+        "variant": "grid-4",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Photos",
+        "props": {
+          "kicker": "Look inside",
+          "title": "Rooms, verandas and gardens",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:117.jpg",
+              "caption": "Villa veranda"
+            },
+            {
+              "image": "picture:118.jpg",
+              "caption": "Sea view from the villa"
+            },
+            {
+              "image": "picture:124.jpg",
+              "caption": "Villa living room"
+            },
+            {
+              "image": "picture:119.jpg",
+              "caption": "Villa kitchen"
+            },
+            {
+              "image": "picture:120.jpg",
+              "caption": "Villa dining"
+            },
+            {
+              "image": "picture:113.jpg",
+              "caption": "Villa bedroom"
+            },
+            {
+              "image": "picture:121.jpg",
+              "caption": "Outdoor shower"
+            },
+            {
+              "image": "picture:110.jpg",
+              "caption": "Sundeck II porch"
+            },
+            {
+              "image": "picture:108.jpg",
+              "caption": "Sundeck I deck"
+            },
+            {
+              "image": "picture:107.jpg",
+              "caption": "View of the beach"
+            },
+            {
+              "image": "picture:103.jpg",
+              "caption": "Sundeck I kitchen"
+            },
+            {
+              "image": "picture:105.jpg",
+              "caption": "Sundeck I bathroom"
+            },
+            {
+              "image": "picture:095.jpg",
+              "caption": "Verandah Suite door"
+            },
+            {
+              "image": "picture:096.jpg",
+              "caption": "Verandah Suite kitchenette"
+            },
+            {
+              "image": "picture:070.jpg",
+              "caption": "Garden Studio"
+            },
+            {
+              "image": "picture:072.jpg",
+              "caption": "Garden Studio kitchenette"
+            },
+            {
+              "image": "picture:077.jpg",
+              "caption": "Garden Bedroom sitting area"
+            },
+            {
+              "image": "picture:080.jpg",
+              "caption": "Garden Bedroom bathroom"
+            },
+            {
+              "image": "picture:052.jpg",
+              "caption": "Cottage living room"
+            },
+            {
+              "image": "picture:051.jpg",
+              "caption": "Cottage kitchen"
+            },
+            {
+              "image": "picture:053.jpg",
+              "caption": "Cottage bedroom"
+            },
+            {
+              "image": "picture:060.jpg",
+              "caption": "Cottage bathroom"
+            },
+            {
+              "image": "picture:056.jpg",
+              "caption": "Cottage 1 outdoor shower"
+            },
+            {
+              "image": "picture:132.jpg",
+              "caption": "The gazebo"
+            }
+          ]
+        }
+      },
+      {
+        "id": "included",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Things to do",
+        "props": {
+          "kicker": "On the grounds",
+          "title": "Free for our guests",
           "intro": "",
           "items": [
             {
-              "icon": "home",
+              "icon": "wifi",
               "image": "",
-              "name": "Cottages 1 to 5",
-              "text": "Two and three-bedroom family cottages with full kitchens, and a maid or cook who can prepare your meals.",
-              "price": ""
-            },
-            {
-              "icon": "sun",
-              "image": "",
-              "name": "Verandah Suites",
-              "text": "Air-conditioned suites with a kitchenette and a large verandah facing the beach.",
-              "price": ""
-            },
-            {
-              "icon": "bed",
-              "image": "",
-              "name": "Garden Studio and Garden Bedroom",
-              "text": "Set in our tropical garden, a few steps from the sand.",
+              "name": "Wi-Fi",
+              "text": "Also in the shaded gazebo and the tiki hut.",
               "price": ""
             },
             {
               "icon": "wave",
               "image": "",
-              "name": "Sundeck Studios",
-              "text": "Two studios with a sundeck.",
+              "name": "Kayaks",
+              "text": "Two 2-person kayaks. Children under 12 go with an adult.",
               "price": ""
             },
             {
-              "icon": "star",
+              "icon": "flame",
               "image": "",
-              "name": "Owner's Villa",
-              "text": "Our largest place to stay.",
+              "name": "Barbecue",
+              "text": "Ask us for the grill.",
               "price": ""
             },
             {
               "icon": "heart",
               "image": "",
-              "name": "Accessible cottage",
-              "text": "Our newest two-bedroom cottage is wheelchair accessible.",
+              "name": "Playhouse and swings",
+              "text": "For children, in the garden.",
               "price": ""
             }
-          ],
-          "kicker": "Stay with us"
+          ]
         }
       },
       {
-        "id": "rates",
+        "id": "activities",
         "type": "cards",
         "variant": "grid-2",
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "Rates",
+        "menu": "",
         "props": {
-          "kicker": "Prices",
-          "title": "Rates",
-          "intro": "US dollars a night for two guests. Winter is 15 December to 15 April, summer is 16 April to 14 December.",
+          "kicker": "Beach and island",
+          "title": "Days out from Nirvana",
+          "intro": "",
           "items": [
             {
-              "icon": "home",
+              "icon": "wave",
               "image": "",
-              "name": "Cottages 1 to 5",
-              "text": "",
-              "price": "Winter $320 · Summer $208"
-            },
-            {
-              "icon": "bed",
-              "image": "",
-              "name": "Garden Studio",
-              "text": "",
-              "price": "Winter $301 · Summer $196"
-            },
-            {
-              "icon": "bed",
-              "image": "",
-              "name": "Garden Bedroom",
-              "text": "",
-              "price": "Winter $264 · Summer $172"
+              "name": "On the water",
+              "text": "Our beach guard sets up your lounger, looks after your things and books watersports: scuba (with a beginner course), snorkelling at the shallow reef, jet-ski, banana boat, kayak and a sunset cruise.",
+              "price": ""
             },
             {
               "icon": "sun",
               "image": "",
-              "name": "Verandah Suites",
-              "text": "",
-              "price": "Winter $382 · Summer $248"
+              "name": "On land",
+              "text": "Horse riding, waterfalls, and the 18-hole Negril Hills golf course, 5 minutes by car.",
+              "price": ""
             },
             {
-              "icon": "wave",
+              "icon": "car",
               "image": "",
-              "name": "Sundeck I and II Studios",
-              "text": "",
-              "price": "Winter $350 · Summer $228"
+              "name": "With a driver",
+              "text": "Groceries, craft markets, Savanna La Mar market, the Black River Safari and Lover's Leap.",
+              "price": ""
             },
             {
-              "icon": "star",
+              "icon": "music",
               "image": "",
-              "name": "Owner's Villa",
-              "text": "",
-              "price": "Winter $534 · Summer $347"
+              "name": "Nightlife",
+              "text": "Alfred's, Margaritaville, Risky Business, and Sea Star with its Saturday concert and buffet.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Eating on the beach",
+              "text": "Rainbow Arches (3 doors down), Angela's (Italian), Idle-A-While, Kuyaba and Sweet Spice.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Eating on the cliffs",
+              "text": "3 Dives, Hungry Lion, LTU, Rick's Cafe, Rock House, Sips and Bites, and ice cream at Randy's Internet Cafe.",
+              "price": ""
             }
           ]
         }
       },
       {
-        "id": "extras",
-        "type": "cards",
-        "variant": "grid-3",
-        "bg": "plain",
+        "id": "weddings",
+        "type": "about",
+        "variant": "aside",
+        "bg": "accent",
         "align": "left",
         "hidden": false,
-        "menu": "Extras",
+        "menu": "Weddings",
         "props": {
-          "title": "Extras on request",
-          "intro": "",
-          "items": [
-            {
-              "name": "Private beach area",
-              "text": "Lounge chairs on our own stretch of sand.",
-              "icon": "wave"
-            },
-            {
-              "name": "Nanny and babysitting",
-              "text": "Ask us when you book.",
-              "icon": "users"
-            },
-            {
-              "name": "Laundry service",
-              "text": "Available on request.",
-              "icon": "droplet"
-            }
-          ],
-          "kicker": "Extras"
+          "kicker": "Barefoot on the sand",
+          "title": "Weddings",
+          "body": "Get married on the beach, in the garden or on the villa veranda. We have a wedding planner, or we can give you contacts for a florist and a photographer.\n\nA Jamaican marriage officer, an ordained reverend, leads the ceremony. Your certificate is recognised internationally.",
+          "image": "",
+          "image_alt": "",
+          "list_title": "Choose your place",
+          "list": [
+            "On the beach",
+            "In the garden",
+            "On the villa veranda"
+          ]
         }
       },
       {
-        "id": "questions",
-        "type": "faq",
-        "variant": "list",
+        "id": "services",
+        "type": "cards",
+        "variant": "grid-4",
         "bg": "soft",
         "align": "left",
         "hidden": false,
-        "menu": "Questions",
+        "menu": "Services",
         "props": {
-          "kicker": "Good to know",
-          "title": "Questions and answers",
+          "kicker": "We can arrange it",
+          "title": "Extra services",
+          "intro": "",
           "items": [
             {
-              "question": "What is not included in the rate?",
-              "answer": "10% GCT tax and a room tax of $1 a night for each unit. Each extra guest is $35 a night."
+              "icon": "car",
+              "image": "",
+              "name": "Airport transfer",
+              "text": "From Montego Bay. Send us your airline, flight and time at least 1 week before. Call for rates.",
+              "price": ""
             },
             {
-              "question": "Is there a minimum stay?",
-              "answer": "Seven nights from 15 December to 15 April, unless there is a gap between bookings."
+              "icon": "heart",
+              "image": "",
+              "name": "Nannies",
+              "text": "By the hour or the day, with 24 hours' notice.",
+              "price": ""
             },
             {
-              "question": "How do I hold a booking?",
-              "answer": "A 50% deposit holds your reservation. The balance is due 30 days before you arrive."
+              "icon": "droplet",
+              "image": "",
+              "name": "Laundry",
+              "text": "",
+              "price": "US$30 a basket"
             },
             {
-              "question": "What if I need to cancel?",
-              "answer": "Tell us at least 60 days before arrival and we refund your deposit less one night. Later cancellations are refunded only if we can rent the unit again. For December to March, tell us by 1 October."
+              "icon": "leaf",
+              "image": "",
+              "name": "Massage",
+              "text": "A certified massage in your own unit. Ask us for rates.",
+              "price": ""
             },
             {
-              "question": "Can you arrange airport transfers?",
-              "answer": "Yes. We recommend licensed, insured drivers, by reservation."
+              "icon": "utensils",
+              "image": "",
+              "name": "Home cooking",
+              "text": "Our housekeepers have been with us for many years. They cook Jamaican food and squeeze fresh orange juice.",
+              "price": ""
             },
             {
-              "question": "Is it secure?",
-              "answer": "There is 24-hour security, with a beach guard and a night watchman."
+              "icon": "phone",
+              "image": "",
+              "name": "Office",
+              "text": "Phone and fax are in the office.",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Security box",
+              "text": "In every unit.",
+              "price": ""
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
-        "type": "cta",
-        "variant": "split",
+        "id": "booking",
+        "type": "faq",
+        "variant": "two-column",
         "bg": "plain",
         "align": "left",
         "hidden": false,
+        "menu": "Booking",
+        "props": {
+          "kicker": "Before you book",
+          "title": "Prices and booking",
+          "items": [
+            {
+              "question": "What is added to the price?",
+              "answer": "10% GCT tax, and a room tax of $1 per unit per night."
+            },
+            {
+              "question": "What about Thanksgiving?",
+              "answer": "Thanksgiving week is at the winter rate."
+            },
+            {
+              "question": "Is there a minimum stay?",
+              "answer": "7 nights from 15 December to 15 April, unless there is a gap between bookings."
+            },
+            {
+              "question": "How do I pay?",
+              "answer": "A 50% deposit when you book. The balance is due 30 days before you arrive. We confirm by email or post."
+            },
+            {
+              "question": "What if I cancel?",
+              "answer": "Every cancellation costs 1 night. With 60 days' notice we refund the rest of the deposit. Later cancellations or shorter stays are not refunded, unless we can rent the unit again."
+            },
+            {
+              "question": "And from December to March?",
+              "answer": "For these months, changes must reach us by 1 October. After that nothing is refunded."
+            },
+            {
+              "question": "Are there special offers?",
+              "answer": "There are none at the moment. Call or email us to ask."
+            },
+            {
+              "question": "Where can I see a map of the grounds?",
+              "answer": "There is a map in the photo below. You can also ask us for the PDF."
+            }
+          ]
+        }
+      },
+      {
+        "id": "grounds-map",
+        "type": "image",
+        "variant": "contained",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
         "menu": "",
         "props": {
-          "title": "Ready to book?",
-          "text": "Contact us with your dates to check availability and book.",
-          "primary": {
-            "label": "Call us",
-            "to": "call"
-          },
-          "secondary": {
-            "label": "Email us",
-            "to": "email"
-          }
+          "image": "picture:160.jpg",
+          "image_alt": "Map of the cottages, suites and gardens",
+          "caption": "The grounds, from the garden to the beach."
+        }
+      },
+      {
+        "id": "reviews",
+        "type": "testimonials",
+        "variant": "cards",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Reviews",
+        "props": {
+          "kicker": "In short",
+          "title": "What guests told us, in short",
+          "items": [
+            {
+              "quote": "Beautiful and clean. Loved the dinners and the trip to the falls.",
+              "name": "Alison",
+              "detail": ""
+            },
+            {
+              "quote": "Fourth stay, with a group of up to nine. Right in the centre of the beach.",
+              "name": "Ken",
+              "detail": ""
+            },
+            {
+              "quote": "Stayed twice. A Jamaican breakfast cooked for us, and the fridge stocked when we asked.",
+              "name": "Dick and Estelle",
+              "detail": ""
+            },
+            {
+              "quote": "The cleanest place we have seen, with wonderful staff.",
+              "name": "Lynn and Bob",
+              "detail": ""
+            },
+            {
+              "quote": "Our second Negril trip, with grilled snapper. Next time we bring our daughter.",
+              "name": "Jason and Mitzi",
+              "detail": "Wisconsin"
+            },
+            {
+              "quote": "Knew at once it was the right place, and would stay nowhere else.",
+              "name": "Christina",
+              "detail": ""
+            },
+            {
+              "quote": "July, and no air-con needed. We felt safe.",
+              "name": "Craig and Donna",
+              "detail": ""
+            },
+            {
+              "quote": "The best vacation, in the honeymoon suite.",
+              "name": "Lisa and David",
+              "detail": "Montreal"
+            },
+            {
+              "quote": "Two weeks in Cottage 3. Sand raked every day, safe for children, plenty of hot water. Quiet, not a party place.",
+              "name": "A family",
+              "detail": ""
+            }
+          ]
         }
       },
       {
         "id": "contact",
         "type": "contact",
         "variant": "split",
-        "bg": "soft",
+        "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Bookings",
-          "title": "Plan your stay",
-          "intro": "Call or email us about dates, units and group bookings.",
-          "note": "",
-          "show_hours": true
+          "kicker": "Contact",
+          "title": "Ask for Lonnie Gottlieb",
+          "intro": "A call is the best way to reach us. Our phone is in Florida.",
+          "note": "Approved by the Jamaica Tourist Board under its COVID-19 rules in 2021.",
+          "show_hours": false
         }
       }
     ]

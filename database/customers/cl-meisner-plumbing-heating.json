@@ -14,12 +14,12 @@
       "accent": null
     },
     "settings": {
-      "tagline": "Plumbing and heating in Natick and MetroWest",
+      "tagline": "Family plumbers in MetroWest since 1952",
       "logo": "",
       "phones": [
         {
-          "label": "Phone",
-          "display": "508-655-2568",
+          "label": "Phone and emergencies",
+          "display": "+1 508-655-2568",
           "e164": "+15086552568",
           "whatsapp": false
         }
@@ -29,16 +29,16 @@
       ],
       "locations": [
         {
-          "name": "Address",
-          "address": "7 Lakeview Ave., Natick, MA 01760"
+          "name": "Office",
+          "address": "7 Lakeview Avenue, Natick, MA 01760, USA"
         }
       ],
       "hours": [],
       "facebook": "",
       "instagram": "",
       "float_button": "call",
-      "seo_title": "C.L. Meisner Plumbing & Heating | Natick, Massachusetts",
-      "seo_description": "A family-owned, third-generation plumbing and heating company serving Natick and the MetroWest area. Clean, dependable and honest."
+      "seo_title": "C.L. Meisner Plumbing and Heating | Natick, MA since 1952",
+      "seo_description": "Family plumbing and heating for MetroWest homes and businesses since 1952. Water heaters, boilers, bathrooms, gas piping. Free estimates by phone."
     },
     "sections": [
       {
@@ -50,89 +50,154 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Plumbing and heating in Natick and MetroWest",
-          "title": "Plumbing and heating needs since 1952",
-          "text": "A family-owned, third-generation plumbing and heating company serving Natick and the MetroWest area. Clean, dependable and honest.",
+          "eyebrow": "Family plumbers in MetroWest since 1952",
+          "title": "Three generations of plumbing and heating",
+          "text": "Repairs, replacements and installations for homes and businesses. Clean, dependable and honest work, with free estimates by phone.",
           "image": "asset:img/hero.svg",
           "image_alt": "",
+          "primary": {
+            "label": "Call 508-655-2568",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "Email us",
+            "to": "email"
+          },
           "facts": [
+            {
+              "icon": "award",
+              "text": "Since 1952"
+            },
+            {
+              "icon": "users",
+              "text": "Third generation"
+            },
             {
               "icon": "shield",
               "text": "Licensed and insured"
             },
             {
               "icon": "phone",
-              "text": "Free estimates over the phone"
+              "text": "All calls returned"
             }
-          ],
-          "primary": {
-            "label": "Call us",
-            "to": "call"
-          },
-          "secondary": {
-            "label": "Our services",
-            "to": "#services"
-          }
+          ]
         }
       },
       {
         "id": "services",
         "type": "cards",
-        "variant": "grid-2",
+        "variant": "grid-3",
         "bg": "plain",
-        "align": "center",
+        "align": "left",
         "hidden": false,
         "menu": "Services",
         "props": {
-          "title": "Services",
-          "intro": "",
+          "kicker": "Homes and businesses",
+          "title": "What we do",
+          "intro": "Residential and commercial work across MetroWest.",
           "items": [
             {
-              "icon": "droplet",
+              "icon": "flame",
               "image": "",
-              "name": "Plumbing",
-              "text": "All areas of plumbing for homes in MetroWest.",
+              "name": "Water heaters",
+              "text": "Repair and replacement.",
               "price": ""
             },
             {
               "icon": "flame",
               "image": "",
-              "name": "Heating",
-              "text": "All areas of heating, from the same family team.",
+              "name": "Boilers",
+              "text": "Repair and replacement.",
               "price": ""
             },
             {
-              "icon": "phone",
+              "icon": "sun",
               "image": "",
-              "name": "Free estimates by phone",
-              "text": "Tell us about the job and we'll give you an estimate over the phone.",
+              "name": "Baseboard heat",
+              "text": "Installation of forced hot water baseboard heating.",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "Bathrooms",
+              "text": "Remodelling. We also repair, replace and upgrade faucets, toilets, tubs, shower heads and valves.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Kitchens",
+              "text": "We repair, replace and upgrade faucets, sinks and garbage disposals.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "Appliances",
+              "text": "Installation of appliances and icemakers.",
+              "price": ""
+            },
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "Drain cleaning",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "Water and gas piping",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "Outside water",
+              "text": "Outside faucets, spigots, wall hydrants and irrigation meters.",
               "price": ""
             },
             {
               "icon": "shield",
               "image": "",
-              "name": "Licensed and insured",
-              "text": "Peace of mind while we work in your home.",
+              "name": "Backflow protection",
+              "text": "Repair and installation of backflow devices.",
+              "price": ""
+            },
+            {
+              "icon": "wave",
+              "image": "",
+              "name": "Sump pumps",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "phone",
+              "image": "",
+              "name": "Something else?",
+              "text": "We do more than this list. Just ask.",
               "price": ""
             }
-          ],
-          "kicker": "What we do"
+          ]
         }
       },
       {
-        "id": "highlights",
+        "id": "promises",
         "type": "highlights",
-        "variant": "inline",
+        "variant": "boxes",
         "bg": "soft",
-        "align": "center",
+        "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "",
+          "title": "What you can count on",
           "icon": "check",
           "items": [
-            "Family owned since 1952",
-            "Free phone estimates",
+            "Free estimates by phone",
+            "Clean, dependable and honest",
+            "All calls returned",
             "Licensed and insured"
           ]
         }
@@ -141,23 +206,42 @@
         "id": "about",
         "type": "about",
         "variant": "aside",
-        "bg": "soft",
+        "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "Three generations of service",
-          "body": "C.L. Meisner Plumbing & Heating is a family-owned company in Natick, Massachusetts. We've served the MetroWest area since 1952 and are now in our third generation.\n\nWe take care of every side of plumbing and heating, and our work is clean, dependable and honest. We return every phone call.",
-          "list_title": "Our promise",
-          "list": [
-            "Clean, dependable and honest",
-            "All phone calls returned",
-            "Licensed and insured",
-            "Free estimates over the phone"
-          ],
+          "kicker": "Our story",
+          "title": "From Newton in 1952 to Natick today",
+          "body": "The business started in Newton, Massachusetts in 1952. Today it is in Natick, in its third generation, and Jeff Meisner runs it.\n\nJeff has worked in the trade since 1995. Our customers expect a lot, and we hold ourselves to the same high standards.",
           "image": "",
-          "image_alt": ""
+          "image_alt": "",
+          "list_title": "Jeff's licences",
+          "list": [
+            "Master Plumbing and Gasfitting, MPL #13658",
+            "Journeyman, JPL #26277"
+          ]
+        }
+      },
+      {
+        "id": "areas",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Where we work",
+          "icon": "pin",
+          "items": [
+            "Natick",
+            "Framingham, Ashland and Holliston",
+            "Weston and Wellesley",
+            "Dover and Sherborn",
+            "Newton",
+            "Nearby towns: just ask"
+          ]
         }
       },
       {
@@ -167,41 +251,37 @@
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "Questions",
+        "menu": "",
         "props": {
-          "kicker": "Good to know",
-          "title": "Questions and answers",
+          "kicker": "",
+          "title": "Common questions",
           "items": [
             {
-              "question": "Which area do you serve?",
-              "answer": "We are based in Natick and work across the MetroWest area of Massachusetts."
+              "question": "Is an estimate free?",
+              "answer": "Yes. Call us and we give you a free estimate by phone."
             },
             {
-              "question": "How do I get an estimate?",
-              "answer": "Call 508-655-2568. Estimates over the phone are free."
+              "question": "What do I do in an emergency?",
+              "answer": "Call 508-655-2568. For other questions and appointments you can also email us."
             },
             {
-              "question": "What if nobody answers?",
-              "answer": "Leave a message. We return all phone calls."
-            },
-            {
-              "question": "Are you licensed and insured?",
-              "answer": "Yes, both."
+              "question": "Do you work for businesses?",
+              "answer": "Yes, for homes and businesses."
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
+        "id": "call",
         "type": "cta",
         "variant": "boxed",
-        "bg": "soft",
+        "bg": "primary",
         "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Need a hand?",
-          "text": "Call us today for friendly advice and a quote.",
+          "title": "Need a plumber?",
+          "text": "Call for a free estimate, or in an emergency.",
           "primary": {
             "label": "Call us",
             "to": "call"
@@ -216,16 +296,16 @@
         "id": "contact",
         "type": "contact",
         "variant": "centered",
-        "bg": "plain",
+        "bg": "soft",
         "align": "center",
         "hidden": false,
         "menu": "Contact",
         "props": {
           "kicker": "Contact",
-          "title": "Call for a free estimate",
-          "intro": "",
-          "note": "",
-          "show_hours": true
+          "title": "Talk to Jeff",
+          "intro": "For an appointment, send us your name, phone number and what you need done.",
+          "note": "In an emergency, please call.",
+          "show_hours": false
         }
       }
     ]

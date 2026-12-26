@@ -433,7 +433,7 @@
         "menu": "Reviews",
         "props": {
           "kicker": "From our guest book",
-          "title": "What guests told us",
+          "title": "What guests told us, in short",
           "items": [
             {
               "quote": "Excellent location and wonderful hospitality.",
