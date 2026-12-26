@@ -22,6 +22,18 @@
           "display": "+254 20 240 0043",
           "e164": "+254202400043",
           "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "+254 721 378 063",
+          "e164": "+254721378063",
+          "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "+254 727 583 028",
+          "e164": "+254727583028",
+          "whatsapp": false
         }
       ],
       "emails": [
@@ -188,8 +200,99 @@
               "name": "Energy and environment",
               "text": "Natural resources, benefit-sharing agreements, concessions, exploration contracts, compliance, and oil and mineral disputes.\nYour contact: Stella Murugi",
               "price": ""
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Immigration",
+              "text": "Work permits, residence and citizenship, for companies and their staff too.",
+              "price": ""
+            },
+            {
+              "icon": "clock",
+              "image": "",
+              "name": "Debt recovery",
+              "text": "A demand letter within 24 hours and court papers within 48 hours. We sue as soon as the notice ends, ask for an early hearing and carry out the judgment at once.",
+              "price": ""
             }
           ]
+        }
+      },
+      {
+        "id": "experience",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Experience",
+        "props": {
+          "kicker": "From our firm profile, 2018",
+          "title": "Some of our work",
+          "intro": "",
+          "items": [
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Companies",
+              "text": "Sale of a local manufacturer to a global group, merger of two consultancies (KSh 166 million), exit of a hotel investor (US$7 million), a staff share scheme, and lead adviser to an oil marketer.",
+              "price": ""
+            },
+            {
+              "icon": "chart",
+              "image": "",
+              "name": "Finance",
+              "text": "Convertible bond for a medical provider (US$4.5 million), bond for a technology company (US$380,000), energy joint venture (US$15 million) and a forex company (US$250,000).",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Property",
+              "text": "Purchase in the Maasai Mara (US$10 million), land for a coast resort (KSh 343 million), housing in Nairobi and Machakos, warehouses, serviced offices and a motorbike factory.",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Intellectual property",
+              "text": "Trademarks, plant breeders' rights in East Africa, ARIPO and OAPI, oppositions and anti-counterfeiting. Agent for foreign firms at KIPI.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "assurance",
+        "type": "highlights",
+        "variant": "inline",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "",
+          "icon": "shield",
+          "items": [
+            "Professional indemnity cover of KSh 100 million",
+            "Network across Africa",
+            "Digital files with backup",
+            "Fees by the Advocates Remuneration Order, or as agreed"
+          ]
+        }
+      },
+      {
+        "id": "client-names",
+        "type": "text",
+        "variant": "wide",
+        "bg": "plain",
+        "align": "left",
+        "hidden": true,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Clients in the firm profile, to confirm",
+          "body": "Ask these clients before showing this section.\n\nBeijing Xinwei Telecom, Foshan Suoer, Suzhou Greenleaf, Shen Zhen Xin Sheng, FJ Smart Agriculture, China Mobile International, Shenzhen Mingren Era, Treatt Plc UK, Grassroots Business Fund, TBL Mirror Fund, Giorgio Armani, Enterprise Holdings, Meridian Health Group, Lamu Oil and Gas, Transport and Lifting Services, Alliance Technologies Group, Kibo Africa, Commission on Administrative Justice, Francolin, Desert Rose Kenya, Rubber Products, iSpot Electronics, Amani Institute, Bradford Property Group, Bloom Investments, Vintage Warehouse Agencies, Baringo County Assembly, Embu County, Kenya Film Commission, Nassefu Sacco, Asili Sacco, National Aids Council, National Industrial Training Institute, Institute of Quantity Surveyors, Kenya Forest Service, Athi Water Services Board, Water Services Trust Fund, Agricultural Development Corporation, National Cereals and Produce Board, Retirement Benefits Authority, Kenya Industrial Estates, KIRDI, Spark Fund, Kuramo Capital, Anglican Development Services North Rift, Collindale Security and Sekunde Technologies."
         }
       },
       {
@@ -209,14 +312,14 @@
               "icon": "",
               "image": "picture:004.jpg",
               "name": "Dominic Ogega Mwale, founder and managing partner",
-              "text": "LL.B, diploma of the Kenya School of Law, and diploma in human relations. Associate of the Chartered Institute of Arbitrators, and member of the Pharmaceutical Trademark Group.\ndominic@mwalelegal.co.ke",
+              "text": "LL.B (CUEA, 2010), Diploma in Law (2011) and diploma in human relations. Started the firm in December 2012 after work at three other firms. Transactions, property, family, tax, banking, procurement and immigration. Registered patent agent. English, Kiswahili and basic French. Associate of the Chartered Institute of Arbitrators, and member of the Pharmaceutical Trademark Group.\ndominic@mwalelegal.co.ke",
               "price": ""
             },
             {
               "icon": "",
               "image": "picture:003.jpg",
               "name": "Stella Murugi, senior partner",
-              "text": "LL.B, Certified Public Secretary, LL.M candidate. Associate of the arbitrators' institute. Member of the Law Society of Kenya, East Africa Law Society, ICPS(K) and International Trademark Association.\nstella@mwalelegal.co.ke",
+              "text": "LL.B (CUEA, 2010), Diploma in Law (2011), Certified Public Secretary, LL.M candidate. Here since September 2013. Corporate, commercial and IP. Registered patent agent. English and Kiswahili. Associate of the arbitrators' institute. Member of the Law Society of Kenya, East Africa Law Society, ICPS(K) and International Trademark Association.\nstella@mwalelegal.co.ke",
               "price": ""
             }
           ]

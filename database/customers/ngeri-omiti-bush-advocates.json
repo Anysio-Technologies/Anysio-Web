@@ -299,7 +299,7 @@
               "icon": "users",
               "image": "",
               "name": "Also in our team",
-              "text": "Hanifa Said, Rhoda Nakanwagi and Beryl Marube",
+              "text": "Moureen Lagat (Senior Associate, disputes), Tim Chetambe (Associate), Hanifa Said, Rhoda Nakanwagi and Beryl Marube",
               "price": ""
             }
           ]
@@ -412,8 +412,32 @@
               "answer": "Someone with 10% or more. Send the details within 30 days."
             },
             {
+              "question": "What happens to the bank account of someone who died? (2019)",
+              "answer": "The bank deals with the executor, the administrator or the Public Trustee. It asks for the confirmed grant, IDs and the death certificate. A nominee needs only the death certificate."
+            },
+            {
+              "question": "Can a bank open an account for a child? (2019)",
+              "answer": "Yes, with the birth certificate, the ID and address of a parent, and the source of the money. The child takes over at 18. For a person with a mental disorder a court order is needed."
+            },
+            {
+              "question": "Who decides when an account is disputed? (2019)",
+              "answer": "For a joint, partnership or company account look at the mandate and the board resolutions. An account is only frozen by court order, and the bank tells the customer."
+            },
+            {
+              "question": "Can family claims bind registered land? (2018)",
+              "answer": "Yes. In Kiebia v M'Lintari the Supreme Court said that a customary trust binds registered land, also without possession. Banks and buyers should ask for the consent of the beneficiaries."
+            },
+            {
+              "question": "What do we say about capital gains tax? (2020)",
+              "answer": "It came back in 2015 at 5% and hurts housing and investors. We propose to make it simpler and faster. In a forced sale the lender does not pay it. The rate may have changed."
+            },
+            {
+              "question": "My title is converted. What do I do? (2021)",
+              "answer": "Size, owner and interests stay the same. Check the Gazette notice and complain within 90 days. We do this for you and apply for the new title."
+            },
+            {
               "question": "What else have we written about?",
-              "answer": "Land Control Bill 2022, conversion of land titles (2021), Civil Procedure Rules and capital gains tax (2020), customary trusts and East African integration (2018), and a newsletter for banks. Ask us for a copy."
+              "answer": "Islamic finance in Kenya, Land Control Bill 2022, Civil Procedure Rules (2020) and East African integration (2018). Ask us for a copy."
             }
           ]
         }
@@ -430,6 +454,43 @@
           "kicker": "",
           "title": "Please note",
           "body": "This is general information, not legal advice, and the law may have changed."
+        }
+      },
+      {
+        "id": "network",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Network and community",
+          "intro": "",
+          "items": [
+            {
+              "icon": "map",
+              "image": "",
+              "name": "W-Akili Africa",
+              "text": "Started on 1 February 2019 by three firms in Kenya, Tanzania and Burundi. Tom Ngeri was its Secretary-General.",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "SME Law Firm of the Year 2019",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "For students",
+              "text": "We sponsored the career week of CUEA and the All Kenya Moot Court Competition.",
+              "price": ""
+            }
+          ]
         }
       },
       {
