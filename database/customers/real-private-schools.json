@@ -14,19 +14,13 @@
       "accent": null
     },
     "settings": {
-      "tagline": "Crèche, nursery, primary and secondary school in Igando, Lagos",
+      "tagline": "Creche to college in Igando, Lagos",
       "logo": "",
       "phones": [
         {
-          "label": "Admissions",
-          "display": "0802 352 1391",
+          "label": "Phone",
+          "display": "+234 802 352 1391",
           "e164": "+2348023521391",
-          "whatsapp": false
-        },
-        {
-          "label": "Admissions",
-          "display": "0805 585 8718",
-          "e164": "+2348055858718",
           "whatsapp": false
         }
       ],
@@ -34,15 +28,20 @@
       "locations": [
         {
           "name": "School",
-          "address": "KM 42, Isheri-LASU Road (Plot 234B), opposite Rosellas Amusement Park, Oko Filling Bus Stop, Igando, Lagos"
+          "address": "Plot 234B, KM 42 Isheri-LASU Road, opposite Rosellas Amusement Park, Oko Filling bus stop, Igando, Lagos, Nigeria"
         }
       ],
-      "hours": [],
+      "hours": [
+        {
+          "days": "Monday to Friday (office)",
+          "time": "8:30 am to 4:00 pm"
+        }
+      ],
       "facebook": "https://www.facebook.com/realprivateschools",
       "instagram": "https://www.instagram.com/realprivateschools",
       "float_button": "call",
-      "seo_title": "Real Private Schools | Igando, Lagos",
-      "seo_description": "Child-friendly classrooms, Montessori materials and qualified, experienced teachers, from crèche to secondary school."
+      "seo_title": "Real Private Schools | Creche to college in Igando, Lagos",
+      "seo_description": "Creche, nursery, primary and Real Private College in Igando, Lagos. British, Nigerian and Montessori learning, laboratories and school buses."
     },
     "sections": [
       {
@@ -54,29 +53,33 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Crèche, nursery, primary and secondary school in Igando, Lagos",
-          "title": "A centre of high academic excellence and pragmatic education",
-          "text": "Child-friendly classrooms, Montessori materials and qualified, experienced teachers, from crèche to secondary school.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
+          "eyebrow": "Creche, nursery, primary and college in Igando, Lagos",
+          "title": "Service and Power",
+          "text": "A safe and happy school for the whole child, from 6 weeks old to the end of secondary school.",
+          "image": "picture:007.jpg|asset:img/hero.svg",
+          "image_alt": "The Real Private Schools building",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "How to join",
+            "to": "#admission"
+          },
           "facts": [
             {
-              "icon": "users",
-              "text": "Crèche to secondary"
+              "icon": "calendar",
+              "text": "Since 2004"
+            },
+            {
+              "icon": "book",
+              "text": "British, Nigerian and Montessori"
             },
             {
               "icon": "truck",
               "text": "School transport"
             }
-          ],
-          "primary": {
-            "label": "Admissions enquiry",
-            "to": "#contact"
-          },
-          "secondary": {
-            "label": "Our programmes",
-            "to": "#programmes"
-          }
+          ]
         }
       },
       {
@@ -88,142 +91,363 @@
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "About Real Private Schools",
-          "body": "Mr. and Mrs. Anthony Etim founded the school out of their passion for children. The primary school opened on 27 September 2004 with four pupils and seven staff, and was approved by the Lagos State Ministry of Education in 2007. The secondary section, Real Private College, followed in September 2006.\n\nToday we have crèche, nursery, primary and secondary sections in Igando. Our child-friendly classrooms support each child's social, emotional, physical and cognitive development.",
-          "list_title": "Sections",
-          "list": [
-            "Crèche",
-            "Nursery",
-            "Primary",
-            "Secondary"
-          ],
+          "kicker": "Who we are",
+          "title": "Small beginnings, strong growth",
+          "body": "Real Private Schools stands in a quiet area on LASU Road in Igando, with large, airy and child-friendly classrooms. Children grow here socially, emotionally, physically and in their thinking. Our teachers are qualified and creative, and work as a team.\n\nWe believe in hard work and sound morals, and in practical, humane education for the whole person. We want every child to learn, to grow and to become a leader who serves others.",
           "image": "",
-          "image_alt": ""
+          "image_alt": "",
+          "list_title": "What you will find",
+          "list": [
+            "Purpose-built school building",
+            "Science laboratories",
+            "ICT laboratory",
+            "Montessori materials",
+            "School buses with caregivers on board",
+            "Regular training for teachers and parents"
+          ]
         }
       },
       {
-        "id": "programmes",
+        "id": "classes",
         "type": "cards",
         "variant": "grid-2",
         "bg": "soft",
-        "align": "center",
+        "align": "left",
         "hidden": false,
-        "menu": "Programmes",
+        "menu": "Classes",
         "props": {
-          "title": "Our facilities",
+          "kicker": "Every age",
+          "title": "Our classes",
           "intro": "",
           "items": [
             {
-              "icon": "home",
+              "icon": "heart",
               "image": "",
-              "name": "Purpose-built school",
-              "text": "A calm, focused place to learn.",
+              "name": "Creche",
+              "text": "From 6 weeks to 2 years. A caring team in a clean and hygienic place.",
               "price": ""
             },
             {
-              "icon": "flask",
+              "icon": "star",
               "image": "",
-              "name": "Science laboratories",
-              "text": "Fully equipped labs for practical science.",
-              "price": ""
-            },
-            {
-              "icon": "gear",
-              "image": "",
-              "name": "ICT lab",
-              "text": "Modern computers and facilities.",
+              "name": "Nursery",
+              "text": "Learning with Montessori materials: thinking, moving and feeling.",
               "price": ""
             },
             {
               "icon": "book",
               "image": "",
-              "name": "Montessori materials",
-              "text": "Used in our nursery and primary sections.",
+              "name": "Primary",
+              "text": "We prepare children for the Common Entrance and other external exams.",
               "price": ""
             },
             {
-              "icon": "users",
+              "icon": "flask",
               "image": "",
-              "name": "Team teaching",
-              "text": "Qualified, experienced teachers and caregivers working together.",
-              "price": ""
-            },
-            {
-              "icon": "car",
-              "image": "",
-              "name": "School transport",
-              "text": "An organised transport system.",
+              "name": "Real Private College",
+              "text": "Junior and senior secondary, with science and ICT laboratories, up to WAEC and NECO.",
               "price": ""
             }
-          ],
-          "kicker": "Learning"
+          ]
         }
       },
       {
-        "id": "highlights",
+        "id": "subjects",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Subjects",
+        "props": {
+          "kicker": "Real Private College",
+          "title": "What students learn",
+          "intro": "",
+          "items": [
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Junior secondary",
+              "text": "English, Mathematics, Basic Science, Basic Technology, Physical Education, Business Studies, Christian Religious Knowledge, Social Studies, Home Economics, Music, Agricultural Science, Yoruba, French, Computer Studies and Fine Art.",
+              "price": ""
+            },
+            {
+              "icon": "flask",
+              "image": "",
+              "name": "Senior secondary",
+              "text": "English, Mathematics, Further Mathematics, Literature, Geography, Typewriting, French, Physics, Chemistry, Biology, Food and Nutrition, History, Agricultural Science, Home Economics, Economics, Visual Art, Commerce, Government, Technical Drawing and Yoruba.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "results",
         "type": "highlights",
-        "variant": "inline",
-        "bg": "soft",
+        "variant": "big",
+        "bg": "primary",
         "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "",
-          "icon": "check",
+          "title": "Results",
+          "icon": "award",
           "items": [
-            "Montessori materials",
-            "Fully equipped science and ICT labs",
-            "Organised school transport"
+            "First JSCE in 2009: excellent",
+            "First SSCE in 2011/2012: 100 percent",
+            "Graduates in Nigeria, Canada, China and the USA"
+          ]
+        }
+      },
+      {
+        "id": "photos",
+        "type": "gallery",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Photos",
+        "props": {
+          "kicker": "",
+          "title": "Our school",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:008.jpg",
+              "caption": "Our school buses"
+            },
+            {
+              "image": "picture:004.jpg",
+              "caption": "Science laboratory"
+            },
+            {
+              "image": "picture:012.jpg",
+              "caption": "Computer room"
+            },
+            {
+              "image": "picture:033.jpg",
+              "caption": "The school building"
+            },
+            {
+              "image": "picture:037.jpg",
+              "caption": "School transport"
+            },
+            {
+              "image": "picture:005.jpg",
+              "caption": "Technical drawing"
+            }
+          ]
+        }
+      },
+      {
+        "id": "infrastructure",
+        "type": "text",
+        "variant": "narrow",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "The building",
+          "title": "Room to learn",
+          "body": "Our school is a two-storey building in pink and blue. It has about 22 classrooms, 10 toilets, an assembly ground, science laboratories and an ICT centre. A very large hall on the second floor is used for exams and events. Buses and parents park beside the security gate."
+        }
+      },
+      {
+        "id": "history",
+        "type": "cards",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "History",
+        "props": {
+          "kicker": "Since 2004",
+          "title": "Our story",
+          "intro": "Mr and Mrs Anthony Etim founded the school from their Christian faith and their love of children. Mrs Iniobong A. Etim is the Proprietress.",
+          "items": [
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "27 September 2004",
+              "text": "The primary school opens with 4 pupils and 7 staff, including the head teacher.",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "September 2006",
+              "text": "Real Private College starts with about 12 students in JSS 1 and 7 staff. By the end of the first term there are 25 students.",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "2007",
+              "text": "The Lagos State Ministry of Education approves the primary school.",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "2009",
+              "text": "Our first JSCE exams, and first place in the \"Face of Alimosho 2009\" pageant.",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "2011/2012",
+              "text": "Our first SSCE exams, with 100 percent success.",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "2014",
+              "text": "The primary school celebrates 10 years, with guests from the community, banking, customs and MITV, and about seven other schools.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "activities",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "School life",
+        "props": {
+          "kicker": "Outside the classroom",
+          "title": "Trips and activities",
+          "intro": "",
+          "items": [
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Trips",
+              "text": "MITV (2008), Silverbird Gallery on Victoria Island (2009), LTV (2010), Admiral Nigeria fishing company and Murtala Muhammed Airport MM2 (2013), Rosellas Amusement Park and Whispering Palms in Badagry (2015), and Olumo Rock in Abeokuta (2016).",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Sports",
+              "text": "Our own inter-house sports day, and awards at the sports days of neighbouring schools.",
+              "price": ""
+            },
+            {
+              "icon": "music",
+              "image": "",
+              "name": "REAL Talents Day",
+              "text": "A quiz, a cultural show, music, dance and art.",
+              "price": ""
+            },
+            {
+              "icon": "fish",
+              "image": "",
+              "name": "Entrepreneurship",
+              "text": "Students have learned fish farming.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Red Cross",
+              "text": "Our students can join the Red Cross group.",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Holiday coaching",
+              "text": "We have offered lessons in the long holiday. Ask us about this year.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "admission",
+        "type": "cards",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Admission",
+        "props": {
+          "kicker": "How to join",
+          "title": "Admission",
+          "intro": "Children from anywhere in the country can apply for creche, nursery, primary, JSS 1 and 2, and SSS 1 and 2.",
+          "items": [
+            {
+              "icon": "book",
+              "image": "",
+              "name": "1. Get the form",
+              "text": "Collect it from the school.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "2. Test and interview",
+              "text": "Children take a written and an oral test. For creche, parents talk with us first. For JSS 1 a child must be at least 10 years old.",
+              "price": ""
+            },
+            {
+              "icon": "mail",
+              "image": "",
+              "name": "3. The result",
+              "text": "We send a letter to parents and put the list on our notice board. A creche place is complete when tuition is paid.",
+              "price": ""
+            }
           ]
         }
       },
       {
         "id": "questions",
         "type": "faq",
-        "variant": "list",
+        "variant": "two-column",
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "Admissions",
+        "menu": "",
         "props": {
-          "kicker": "Good to know",
-          "title": "Admissions",
+          "kicker": "Parents ask",
+          "title": "Questions",
           "items": [
             {
-              "question": "How do I apply?",
-              "answer": "Collect an admission form from the school and return it completed."
+              "question": "How much are the fees?",
+              "answer": "Please call or visit us for the current fees."
             },
             {
-              "question": "Is there a test?",
-              "answer": "Yes, a written and an oral test for every class except the crèche."
+              "question": "Is there a school bus?",
+              "answer": "Yes, with a caregiver on board."
             },
             {
-              "question": "How does crèche admission work?",
-              "answer": "We talk with you first. The place is confirmed once the tuition fee is received."
+              "question": "Which exams do you prepare for?",
+              "answer": "Common Entrance, JSCE, WAEC and NECO."
             },
             {
-              "question": "How old must my child be for JSS 1?",
-              "answer": "At least 10 years old at admission."
-            },
-            {
-              "question": "How will I know the result?",
-              "answer": "Successful candidates get an admission letter, and the list goes up on the school notice board."
+              "question": "What is the youngest age?",
+              "answer": "6 weeks, in our creche."
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
+        "id": "visit",
         "type": "cta",
         "variant": "boxed",
-        "bg": "soft",
+        "bg": "primary",
         "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Come and visit us",
-          "text": "See our classrooms and meet our teachers. Call or email to arrange a visit.",
+          "title": "Come and see the school",
+          "text": "Call us to arrange a visit.",
           "primary": {
             "label": "Call us",
             "to": "call"
@@ -238,15 +462,15 @@
         "id": "contact",
         "type": "contact",
         "variant": "centered",
-        "bg": "plain",
+        "bg": "soft",
         "align": "center",
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Admissions",
-          "title": "Admissions enquiries",
-          "intro": "Call us to book a visit to the school.",
-          "note": "",
+          "kicker": "Contact",
+          "title": "Find us on LASU Road",
+          "intro": "",
+          "note": "We are opposite Rosellas Amusement Park, at Oko Filling bus stop.",
           "show_hours": true
         }
       }

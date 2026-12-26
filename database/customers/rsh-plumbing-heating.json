@@ -19,13 +19,13 @@
       "phones": [
         {
           "label": "Office",
-          "display": "0113 808 0502",
+          "display": "+44 113 808 0502",
           "e164": "+441138080502",
           "whatsapp": false
         },
         {
-          "label": "24-hour line",
-          "display": "07429 479870",
+          "label": "24 hours",
+          "display": "+44 7429 479870",
           "e164": "+447429479870",
           "whatsapp": false
         }
@@ -33,69 +33,64 @@
       "emails": [
         "info@rshplumbing.com"
       ],
-      "locations": [],
-      "hours": [
+      "locations": [
         {
-          "days": "Every day",
-          "time": "24 hours, 365 days a year"
+          "name": "Address",
+          "address": "9 Seven Hill Close, Morley, Leeds, West Yorkshire LS27 8FB, United Kingdom"
         }
       ],
-      "facebook": "https://www.facebook.com/rshplumbing.co.uk",
+      "hours": [
+        {
+          "days": "Every day of the year",
+          "time": "Open 24 hours"
+        }
+      ],
+      "facebook": "https://www.facebook.com/rshplumbing.co.uk/",
       "instagram": "",
       "float_button": "call",
-      "seo_title": "RSH Plumbing & Heating | Plumbing and heating in Leeds and Yorkshire",
-      "seo_description": "Family-run since 2010. Gas Safe registered engineers for boilers, bathrooms and central heating. No call-out fees and free estimates."
+      "seo_title": "RSH Plumbing & Heating | 24-hour plumbers in Leeds",
+      "seo_description": "Family plumbing and heating firm in Leeds since 2010. Boilers from £1,395 fitted, bathrooms, care plans and 24/7 emergencies. No call-out charge."
     },
     "sections": [
       {
         "id": "top-banner",
         "type": "hero",
-        "variant": "center",
-        "bg": "soft",
-        "align": "center",
-        "hidden": false,
-        "menu": "",
-        "props": {
-          "eyebrow": "Plumbing and heating in Leeds and Yorkshire",
-          "title": "Emergency plumber in Leeds and Yorkshire",
-          "text": "Family-run since 2010. Gas Safe registered engineers for boilers, bathrooms and central heating. No call-out fees and free estimates.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
-            {
-              "icon": "clock",
-              "text": "24/7, 365 days a year"
-            },
-            {
-              "icon": "shield",
-              "text": "Gas Safe registered"
-            }
-          ],
-          "primary": {
-            "label": "Call us",
-            "to": "call"
-          },
-          "secondary": {
-            "label": "Our services",
-            "to": "#services"
-          }
-        }
-      },
-      {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "boxes",
+        "variant": "split",
         "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "",
-          "icon": "check",
-          "items": [
-            "No call-out fees",
-            "Free estimates",
-            "Emergency callouts 24/7"
+          "eyebrow": "Plumbing and heating in Leeds and Yorkshire",
+          "title": "Boilers, bathrooms and emergencies, day and night",
+          "text": "A family firm since 2010 for homes, businesses and industry. No call-out charge, and free estimates.",
+          "image": "picture:001.jpg|asset:img/hero.svg",
+          "image_alt": "A modern dark bathroom",
+          "primary": {
+            "label": "Call 24 hours",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "See our prices",
+            "to": "#boilers"
+          },
+          "facts": [
+            {
+              "icon": "clock",
+              "text": "Open 24/7, all year"
+            },
+            {
+              "icon": "shield",
+              "text": "Gas Safe registered"
+            },
+            {
+              "icon": "check",
+              "text": "No call-out charge"
+            },
+            {
+              "icon": "award",
+              "text": "£2 million insurance"
+            }
           ]
         }
       },
@@ -108,18 +103,20 @@
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "Local, family-run and fully insured",
-          "body": "RSH Plumbing & Heating is a family-run company in Leeds, established in 2010. We do domestic and commercial plumbing, heating and gas work across Leeds, Bradford and the rest of Yorkshire.\n\nWe don't charge call-out fees, estimates are free, and we're fully insured.",
-          "list_title": "Why RSH",
-          "list": [
-            "No call-out fees",
-            "Free estimates",
-            "Gas Safe registered engineers",
-            "Fully insured"
-          ],
+          "kicker": "Who we are",
+          "title": "A family firm with more than 10 years behind it",
+          "body": "We started RSH Plumbing & Heating in 2010 and still run it as a family. We work for homes, businesses and industry in Leeds, Bradford and all of Yorkshire.\n\nOur engineers are Gas Safe registered, with City & Guilds and NVQ Level 4 qualifications. We follow the Gas Safe, HSE and WRAS rules, and we have £2 million of public liability insurance. We guarantee our work, and we aim to match like-for-like quotes.",
           "image": "",
-          "image_alt": ""
+          "image_alt": "",
+          "list_title": "Good to know",
+          "list": [
+            "Free estimates, no obligation",
+            "No call-out charge",
+            "Same-day visits often possible",
+            "Fixed prices available",
+            "Boiler warranties of 5, 7 and 10 years",
+            "References available"
+          ]
         }
       },
       {
@@ -127,137 +124,359 @@
         "type": "cards",
         "variant": "grid-4",
         "bg": "soft",
-        "align": "center",
+        "align": "left",
         "hidden": false,
         "menu": "Services",
         "props": {
-          "title": "Services",
+          "kicker": "What we do",
+          "title": "Our services",
           "intro": "",
           "items": [
             {
               "icon": "flame",
               "image": "",
-              "name": "Boiler installation",
-              "text": "New boilers fitted by Gas Safe registered engineers, with 5, 7 or 10-year warranties.",
+              "name": "Boilers",
+              "text": "Installation, replacement, servicing and repair.",
               "price": ""
             },
             {
-              "icon": "wrench",
-              "image": "",
-              "name": "Boiler repairs and servicing",
-              "text": "Repairs, servicing and replacement.",
-              "price": ""
-            },
-            {
-              "icon": "home",
+              "icon": "sun",
               "image": "",
               "name": "Central heating",
-              "text": "New systems and work on the one you have.",
+              "text": "From one radiator to a full system, with powerflushing and balancing.",
               "price": ""
             },
             {
               "icon": "droplet",
               "image": "",
-              "name": "Bathroom installation",
-              "text": "Complete bathrooms, fitted.",
+              "name": "Bathrooms",
+              "text": "Designed, supplied and fitted, up to wet rooms.",
               "price": ""
             },
             {
               "icon": "clock",
               "image": "",
-              "name": "Emergency plumbing",
+              "name": "Emergencies",
               "text": "24 hours a day, 7 days a week.",
+              "price": ""
+            },
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "General plumbing",
+              "text": "Leaks, taps, toilets, showers, pumps and valves.",
+              "price": ""
+            },
+            {
+              "icon": "wave",
+              "image": "",
+              "name": "Drains",
+              "text": "Blockages cleared.",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Landlord certificates",
+              "text": "Gas inspections and gas pipe re-routing.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Gas cookers",
+              "text": "Range, dual fuel and gas cookers fitted and repaired.",
+              "price": ""
+            },
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "Gas fires",
+              "text": "Flueless, wall mounted and outset: fitted, serviced and repaired.",
               "price": ""
             },
             {
               "icon": "gear",
               "image": "",
-              "name": "Drain blockages",
-              "text": "Blocked drains cleared.",
+              "name": "Water and air heaters",
+              "text": "Water heaters, warm air units and cylinders.",
               "price": ""
-            },
-            {
-              "icon": "shield",
-              "image": "",
-              "name": "Landlord certificates",
-              "text": "Gas safety checks for landlords.",
-              "price": ""
-            },
-            {
-              "icon": "briefcase",
-              "image": "",
-              "name": "Commercial work",
-              "text": "Plumbing and heating for business customers, nationwide.",
-              "price": ""
-            }
-          ],
-          "kicker": "What we do"
-        }
-      },
-      {
-        "id": "areas",
-        "type": "text",
-        "variant": "narrow",
-        "bg": "plain",
-        "align": "left",
-        "hidden": false,
-        "menu": "Areas",
-        "props": {
-          "kicker": "Where we work",
-          "title": "Leeds and across Yorkshire",
-          "body": "We cover Leeds, Wakefield, Bradford, Halifax, Harrogate, Huddersfield, Keighley, Wetherby, York and the wider Yorkshire area.\n\nFor commercial customers we travel nationwide."
-        }
-      },
-      {
-        "id": "questions",
-        "type": "faq",
-        "variant": "two-column",
-        "bg": "soft",
-        "align": "left",
-        "hidden": false,
-        "menu": "Questions",
-        "props": {
-          "kicker": "Good to know",
-          "title": "Questions and answers",
-          "items": [
-            {
-              "question": "Do you charge a call-out fee?",
-              "answer": "No, there is no call-out charge."
-            },
-            {
-              "question": "Are estimates free?",
-              "answer": "Yes."
-            },
-            {
-              "question": "Are you insured?",
-              "answer": "Yes, with £2 million public liability cover."
-            },
-            {
-              "question": "Are you Gas Safe registered?",
-              "answer": "Yes, our engineers are Gas Safe registered."
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
-        "type": "cta",
-        "variant": "boxed",
-        "bg": "primary",
-        "align": "center",
+        "id": "boilers",
+        "type": "about",
+        "variant": "image-right",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Boilers",
+        "props": {
+          "kicker": "From £1,395 fitted",
+          "title": "A new boiler within 24 hours",
+          "body": "We supply and fit combination, system and conventional boilers from Baxi, Vaillant, Worcester Bosch and Ideal, 7 days a week. Prices start at £1,395, or £12 a month with finance. Parts and labour are covered for 5, 7 or 10 years.\n\nHave your boiler serviced every year. It keeps your warranty valid, and it is a legal duty for landlords.",
+          "image": "picture:016.jpg",
+          "image_alt": "A hand on a boiler control",
+          "list_title": "",
+          "list": [
+            "Free quote any day, also at weekends",
+            "Repairs from £45, with same-day appointments",
+            "Landlord certificates from £35"
+          ]
+        }
+      },
+      {
+        "id": "care-plans",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Care plans",
+        "props": {
+          "kicker": "Cover for your home",
+          "title": "Home care cover",
+          "intro": "All plans: parts and labour, unlimited call-outs with no charge, and a yearly gas safety inspection. Prices as last published, please confirm them.",
+          "items": [
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Bronze",
+              "text": "Your gas boiler, thermostats and controls, motorised valves and pumps, clocks and programmers, and gate and bypass valves. Yearly visit with condensate trap cleaning, radiator check and bleed, visual boiler check, flue gas test, pressure adjustment and written confirmation.",
+              "price": "£14.99 a month"
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Silver",
+              "text": "Everything in Bronze, plus pipes, fittings, radiators and valves, hot water feeds, immersion, expansion tanks and cylinders, pipework from boiler to radiators, powerflush where needed, the gas supply pipe and gas leak repairs. No excess.",
+              "price": "£19.99 a month"
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "Gold",
+              "text": "Everything in Silver, plus internal water pipes, blocked or leaking drains and waste pipes inside and outside, safe digging to underground drains, leaking taps, running toilets, ball cocks, valves, non-ceramic tap washers and a gas fire service.",
+              "price": "£24.99 a month"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gold-boiler",
+        "type": "text",
+        "variant": "narrow",
+        "bg": "plain",
+        "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Need a hand?",
-          "text": "Call us today for friendly advice and a quote.",
-          "primary": {
-            "label": "Call us",
-            "to": "call"
-          },
-          "secondary": {
-            "label": "Email us",
-            "to": "email"
-          }
+          "kicker": "Gold plan",
+          "title": "Help with a new boiler",
+          "body": "The Gold plan pays up to £2,000 towards a new boiler, if yours was under 5 years old when you joined and is under 7 at renewal.\n\nIt pays up to £400 if your boiler was over 5 and under 7 years old when you joined, and is under 10 at renewal."
+        }
+      },
+      {
+        "id": "bathrooms",
+        "type": "cards",
+        "variant": "list",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Bathrooms",
+        "props": {
+          "kicker": "Start to finish",
+          "title": "Your new bathroom in five steps",
+          "intro": "From one tap to a full suite. We are not tied to one maker, and we also fit a bathroom you bought yourself. The first consultation is free.",
+          "items": [
+            {
+              "icon": "users",
+              "image": "",
+              "name": "1. Talk",
+              "text": "We discuss what you want, measure the room and give you a quote.",
+              "price": ""
+            },
+            {
+              "icon": "truck",
+              "image": "",
+              "name": "2. Order",
+              "text": "We find the materials.",
+              "price": ""
+            },
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "3. Clear",
+              "text": "We take out the old bathroom.",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "4. Install",
+              "text": "We fit the new bathroom, with plumbing, heating and electrics.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "5. Finish",
+              "text": "We plaster, tile, lay the floor and clean up.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "photos",
+        "type": "gallery",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Photos",
+        "props": {
+          "kicker": "",
+          "title": "Bathrooms and heating",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:002.jpg",
+              "caption": "Modern bathroom"
+            },
+            {
+              "image": "picture:050.jpg",
+              "caption": "Bath with screen"
+            },
+            {
+              "image": "picture:040.jpg",
+              "caption": "Bathroom in warm colours"
+            },
+            {
+              "image": "picture:051.jpg",
+              "caption": "Shower room"
+            },
+            {
+              "image": "picture:007.jpg",
+              "caption": "Dark bathroom"
+            },
+            {
+              "image": "picture:060.jpg",
+              "caption": "Commercial washroom"
+            }
+          ]
+        }
+      },
+      {
+        "id": "emergency",
+        "type": "about",
+        "variant": "aside",
+        "bg": "primary",
+        "align": "left",
+        "hidden": false,
+        "menu": "Emergency",
+        "props": {
+          "kicker": "Any hour, any day",
+          "title": "Water where it should not be?",
+          "body": "Call us at any time. We arrive fully equipped, often on the same day.",
+          "image": "",
+          "image_alt": "",
+          "list_title": "We come out for",
+          "list": [
+            "Burst pipes and leaks",
+            "Boiler breakdowns",
+            "Blocked drains",
+            "Showers, sinks and toilets",
+            "Pumps, valves and overflows"
+          ]
+        }
+      },
+      {
+        "id": "commercial",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Business and landlords",
+          "title": "For companies, landlords and councils",
+          "intro": "",
+          "items": [
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Commercial",
+              "text": "Day and night: boilers, central heating, warm air units, cookers and gas appliances, toilets and siphons, drains, showers and taps, leaks and burst pipes, descaling and resealing. Nationwide for commercial customers.",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Landlords, councils and contractors",
+              "text": "Gas inspections, certificates, and complete bathrooms for local authorities and contractors.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "areas",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Where we work",
+          "icon": "pin",
+          "items": [
+            "Leeds and Bradford",
+            "Wakefield",
+            "Halifax and Huddersfield",
+            "Harrogate and Wetherby",
+            "Keighley",
+            "York and all Yorkshire"
+          ]
+        }
+      },
+      {
+        "id": "tips",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Tips",
+        "props": {
+          "kicker": "Save on your bill",
+          "title": "Five ways to save on heating",
+          "items": [
+            {
+              "question": "Do you use the timer?",
+              "answer": "Set the heating to run only when you need it."
+            },
+            {
+              "question": "Is every room as warm?",
+              "answer": "Set each radiator separately, lower in rooms you use less."
+            },
+            {
+              "question": "Do you have a smart meter?",
+              "answer": "Look at it often. It shows what costs you most."
+            },
+            {
+              "question": "Is your boiler old?",
+              "answer": "A new one can save about £200 a year on average, says the Energy Saving Trust."
+            },
+            {
+              "question": "When was the last service?",
+              "answer": "Have your boiler serviced every year."
+            }
+          ]
         }
       },
       {
@@ -270,9 +489,9 @@
         "menu": "Contact",
         "props": {
           "kicker": "Contact",
-          "title": "Need a plumber?",
-          "intro": "",
-          "note": "",
+          "title": "Call us at any time",
+          "intro": "Tell us your name, phone number and what is wrong or what you would like.",
+          "note": "VAT number 300632459.",
           "show_hours": true
         }
       }
