@@ -59,7 +59,7 @@
           "eyebrow": "Guesthouse in Galle Fort, Sri Lanka",
           "title": "Good vibes and an ocean breeze",
           "text": "Five rooms, a Sri Lankan restaurant and a rooftop for the sunset, on Rampart Street.",
-          "image": "picture:042.jpg|asset:img/hero.svg",
+          "image": "picture:002.jpg|asset:img/hero.svg",
           "image_alt": "The rooftop terrace at sunset",
           "primary": {
             "label": "Ask for a room",
@@ -88,7 +88,7 @@
       {
         "id": "about",
         "type": "about",
-        "variant": "image-left",
+        "variant": "text",
         "bg": "plain",
         "align": "left",
         "hidden": false,
@@ -97,7 +97,7 @@
           "kicker": "Since 2010",
           "title": "The house where Naman was born",
           "body": "Naman turned the family home into a guesthouse in 2010. It was one of the first inside Galle Fort, and Naman is still active in the community here.\n\nMaike comes from Marburg in Germany and has been with Naman since 1996. Maike travels between both places and answers your emails. Together they speak Sinhala, English and German.\n\nTheir friends Pascal from Munich (since 1996) and Steffi both know the hospitality business well, and help. Emmie, a dog adopted from the street in 2023, says hello to every guest.",
-          "image": "picture:002.jpg",
+          "image": "",
           "image_alt": "The house behind the ramparts",
           "list_title": "",
           "list": []
