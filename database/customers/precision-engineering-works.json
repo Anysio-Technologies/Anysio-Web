@@ -18,26 +18,38 @@
       "logo": "",
       "phones": [
         {
-          "label": "Office",
-          "display": "(020) 6614 2131",
-          "e164": "+912066142131",
-          "whatsapp": false
-        },
-        {
           "label": "Mobile",
           "display": "+91 90495 83043",
           "e164": "+919049583043",
           "whatsapp": false
+        },
+        {
+          "label": "Factory",
+          "display": "+91 20 6614 2131",
+          "e164": "+912066142131",
+          "whatsapp": false
+        },
+        {
+          "label": "Head office",
+          "display": "+91 20 2566 0176",
+          "e164": "+912025660176",
+          "whatsapp": false
+        },
+        {
+          "label": "Head office, second line",
+          "display": "+91 20 2566 0276",
+          "e164": "+912025660276",
+          "whatsapp": false
         }
       ],
       "emails": [
-        "laxmikant@pewpune.com",
-        "aypathan@pewpune.com"
+        "aypathan@pewpune.com",
+        "laxmikant@pewpune.com"
       ],
       "locations": [
         {
           "name": "Works",
-          "address": "S-134, S-Block, MIDC, Bhosari, Pune, Maharashtra 411026"
+          "address": "S-134, S-Block, MIDC, Bhosari, Pune 411026, Maharashtra, India"
         }
       ],
       "hours": [],
@@ -52,173 +64,558 @@
         "id": "top-banner",
         "type": "hero",
         "variant": "center",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "eyebrow": "Bhosari, Pune",
+          "title": "Machined parts, held to the micron",
+          "text": "Precision components for the automotive industry and others, in small and large volumes under one roof.",
+          "image": "asset:img/hero.svg",
+          "image_alt": "",
+          "primary": {
+            "label": "Email us",
+            "to": "email"
+          },
+          "secondary": {
+            "label": "See our products",
+            "to": "#products"
+          },
+          "facts": [
+            {
+              "icon": "award",
+              "text": "IATF 16949:2016 certified"
+            },
+            {
+              "icon": "users",
+              "text": "Over 200 staff"
+            },
+            {
+              "icon": "gear",
+              "text": "32 CNC turning centres"
+            },
+            {
+              "icon": "truck",
+              "text": "Exports to 6 countries"
+            }
+          ]
+        }
+      },
+      {
+        "id": "numbers",
+        "type": "highlights",
+        "variant": "big",
         "bg": "primary",
         "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Precision machined components, Pune",
-          "title": "Machined components for automotive and industry",
-          "text": "Over 25 years manufacturing machined components for automotive and non-automotive customers. IATF 16949:2016 certified.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
-            {
-              "icon": "award",
-              "text": "IATF 16949:2016"
-            },
-            {
-              "icon": "pin",
-              "text": "MIDC Bhosari, Pune"
-            }
-          ],
-          "primary": {
-            "label": "Request a quote",
-            "to": "#contact"
-          },
-          "secondary": {
-            "label": "Call us",
-            "to": "call"
-          }
-        }
-      },
-      {
-        "id": "products",
-        "type": "cards",
-        "variant": "list",
-        "bg": "plain",
-        "align": "left",
-        "hidden": false,
-        "menu": "Products",
-        "props": {
-          "title": "Products and capabilities",
-          "intro": "",
-          "items": [
-            {
-              "icon": "car",
-              "image": "",
-              "name": "Automotive components",
-              "text": "Machined parts, about two-thirds of our business.",
-              "price": ""
-            },
-            {
-              "icon": "gear",
-              "image": "",
-              "name": "Two-wheeler EV shafts",
-              "text": "Shafts for electric two-wheelers.",
-              "price": ""
-            },
-            {
-              "icon": "wrench",
-              "image": "",
-              "name": "Non-automotive components",
-              "text": "Precision parts for other industries.",
-              "price": ""
-            },
-            {
-              "icon": "box",
-              "image": "",
-              "name": "Hydraulic manifold blocks",
-              "text": "Machined manifold blocks.",
-              "price": ""
-            },
-            {
-              "icon": "gear",
-              "image": "",
-              "name": "Sliding head and VMC machining",
-              "text": "Citizen sliding head machines and vertical machining centres.",
-              "price": ""
-            },
-            {
-              "icon": "check",
-              "image": "",
-              "name": "Inspection and testing",
-              "text": "Quality checked in-house.",
-              "price": ""
-            },
-            {
-              "icon": "droplet",
-              "image": "",
-              "name": "Ultrasonic cleaning",
-              "text": "Components cleaned in-house.",
-              "price": ""
-            }
-          ],
-          "kicker": "Products"
-        }
-      },
-      {
-        "id": "quality",
-        "type": "text",
-        "variant": "narrow",
-        "bg": "soft",
-        "align": "left",
-        "hidden": false,
-        "menu": "Quality",
-        "props": {
-          "kicker": "Certified",
-          "title": "Quality and recognition",
-          "body": "• IATF 16949:2016, certified by DNV\n• EcoVadis sustainability assessment, 2024\n• Approved as a Tier 2 Sustenance GREEN supplier by Maruti Suzuki\n\nWe practise TPM, and support customers with process development and value engineering. Approved partners handle heat treatment, surface treatment and forging."
-        }
-      },
-      {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "big",
-        "bg": "accent",
-        "align": "center",
-        "hidden": false,
-        "menu": "",
-        "props": {
           "title": "",
-          "icon": "check",
+          "icon": "chart",
           "items": [
-            "200+ employees",
-            "25+ years of experience",
-            "6 export markets"
+            "520 million INR sales in 2023-24",
+            "35 technical engineers",
+            "20,000 sq ft plant",
+            "Over 25 years of experience"
           ]
         }
       },
       {
         "id": "about",
         "type": "about",
-        "variant": "text",
-        "bg": "soft",
+        "variant": "aside",
+        "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "About Precision Engineering Works",
-          "body": "Precision Engineering Works was founded by first-generation entrepreneurs with more than 25 years of experience in machined components. Our plant in Bhosari, Pune, was set up in 2010, and more than 200 people work here, including 35 technical and engineering staff.\n\nWe machine alloy steel, stainless steel, aluminium and brass, and make our own bright bar through Vipul Bright Steels Pvt. Ltd. We export to the US, the UK, Brazil, Germany, the Netherlands and China.",
-          "list_title": "Quality",
-          "list": [
-            "IATF 16949:2016 certified",
-            "In-house inspection and testing",
-            "In-house ultrasonic cleaning"
-          ],
+          "kicker": "Who we are",
+          "title": "From bright bar to finished part",
+          "body": "Precision Engineering Works (PEW) was started by first-generation entrepreneurs with over 25 years in machined components. Our plant was set up in 2010.\n\nWe work in alloy steel, stainless steel, aluminium and brass. Bright bars come from our own company, Vipul Bright Steels Pvt. Ltd. Approved partners do heat and surface treatment, and cold and hot forging. We are a Tier 2 \"green\" supplier approved by Maruti Suzuki.",
           "image": "",
-          "image_alt": ""
+          "image_alt": "",
+          "list_title": "How we help you",
+          "list": [
+            "A dedicated development team",
+            "Value engineering",
+            "Total productive maintenance (TPM)",
+            "Live machine data (Industry 4.0)"
+          ]
         }
       },
       {
-        "id": "call-to-action",
-        "type": "cta",
-        "variant": "band",
+        "id": "products",
+        "type": "cards",
+        "variant": "photos",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Products",
+        "props": {
+          "kicker": "What we make",
+          "title": "Products",
+          "intro": "",
+          "items": [
+            {
+              "icon": "",
+              "image": "picture:048.jpg",
+              "name": "Starter and ignition",
+              "text": "For cars: drive shafts, plungers, cores, pulleys and bushes.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:049.jpg",
+              "name": "Two-wheeler parts",
+              "text": "Forks, push rods, inserts, control shafts, ball joints, cams, and hubs for brake, mirror, clutch, air filter and starter.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:050.jpg",
+              "name": "Water pump parts",
+              "text": "For cars: hubs and drive shafts.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:051.jpg",
+              "name": "EV and drive shafts",
+              "text": "For example 35 x 190 mm, and a hub motor shaft of 38 x 320 mm.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:055.jpg",
+              "name": "Hydraulic valve parts",
+              "text": "Bodies, poppets, spools, spindles, screw adjusters and manifolds.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:056.jpg",
+              "name": "Hydraulic assemblies",
+              "text": "Spool end, solenoid valve, shut-off plug and cam.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:057.jpg",
+              "name": "Compressor parts",
+              "text": "For cold storage: gauge blocks, tension nuts and shaft discs.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:058.jpg",
+              "name": "Manifold blocks",
+              "text": "With over 650 dimensions held.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "facilities",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Facilities",
+        "props": {
+          "kicker": "Under one roof",
+          "title": "Machines",
+          "intro": "",
+          "items": [
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "32 CNC turning centres",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "10 vertical machining centres",
+              "text": "One with a 4th axis, for angled holes in one set-up.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "7 sliding-head machines",
+              "text": "5-axis, Tsugami and Citizen, for 20, 25 and 32 mm. Three new Citizen machines mean fewer set-ups and a shorter lead time.",
+              "price": ""
+            },
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "10 grinders",
+              "text": "3 CNC cylindrical grinders (500 mm) and 7 centreless grinders.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "42 single-spindle automats",
+              "text": "Up to 60 mm.",
+              "price": ""
+            },
+            {
+              "icon": "wrench",
+              "image": "",
+              "name": "4 thread rolling machines",
+              "text": "15 and 30 tonnes.",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "2 ultrasonic cleaners",
+              "text": "",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "inspection",
+        "type": "about",
+        "variant": "aside",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Quality",
+        "props": {
+          "kicker": "Measured, not guessed",
+          "title": "Inspection",
+          "body": "Our quality policy is simple: to specification, on time and cost-effective. A CMM, a roundness tester and automatic gauging are planned.",
+          "image": "",
+          "image_alt": "",
+          "list_title": "We measure with",
+          "list": [
+            "CNC vision measuring, 300 x 200 x 150 mm, 1 micron",
+            "Trimos 2D height gauge, 0 to 600 mm",
+            "Contour tester and profile projector",
+            "Mitutoyo roughness tester",
+            "Hardness tester",
+            "Air gauges",
+            "Millipore cleanliness test"
+          ]
+        }
+      },
+      {
+        "id": "testing",
+        "type": "gallery",
+        "variant": "grid-4",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Cleaning and testing",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:068.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:069.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:070.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:071.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "awards",
+        "type": "cards",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Awards",
+        "props": {
+          "kicker": "Certificates and awards",
+          "title": "What others say about our work",
+          "intro": "",
+          "items": [
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "IATF 16949:2016, DNV",
+              "text": "For precision machined components, excluding product design. Valid from 28 June 2024 to 27 June 2027.",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "ZED Bronze, Ministry of MSME",
+              "text": "Issued on 6 August 2024, valid for 3 years.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "EcoVadis, January 2024",
+              "text": "Badge \"Committed\", with a score of 50 out of 100. Valid to January 2025.",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "Valeo India",
+              "text": "Best Upcoming Potential Supplier 2013-14.",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "Husco",
+              "text": "Best Emerging Supplier, and a Supplier Excellence Award.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "clients",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Clients",
+        "props": {
+          "kicker": "Who we work for",
+          "title": "Our clients",
+          "intro": "",
+          "items": [
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Automotive",
+              "text": "Valeo, Mann+Hummel, Comstar, Bosch, TBK, Varroc, Fleetguard Filtrum, Brembo, Duroshox and CentroMotion.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "Other industries",
+              "text": "Husco, Regal Rexnord, Hydac, GEA and Tengco.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "figures",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "2023-24",
+          "title": "Our sales in numbers",
+          "intro": "",
+          "items": [
+            {
+              "icon": "chart",
+              "image": "",
+              "name": "By market",
+              "text": "Domestic 397 million INR (76%)\nExport 109 million INR (21%)\nOther 14 million INR (3%)",
+              "price": "520 million INR (about USD 6.5 million)"
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "By industry",
+              "text": "Automotive 348 million INR (67%)\nOther 172 million INR (33%)",
+              "price": ""
+            },
+            {
+              "icon": "truck",
+              "image": "",
+              "name": "Export by country",
+              "text": "USA 40%, UK 26%, Brazil 16%, Germany 8%, Netherlands 8%, China 2%",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "expansion",
+        "type": "about",
+        "variant": "image-right",
         "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "Expansion",
+        "props": {
+          "kicker": "Our next step",
+          "title": "A new plant in Chakan",
+          "body": "We are building our own plant of 37,000 sq ft in Chakan, Pune, 34 km from the airport. Our plant in Bhosari is 16 km from the airport.",
+          "image": "picture:007.jpg",
+          "image_alt": "Drawing of the new plant",
+          "list_title": "Planned machines",
+          "list": [
+            "Larger CNC, up to 350 mm",
+            "6-axis sliding heads, up to 42 mm",
+            "Horizontal machining centre",
+            "Gear machines"
+          ]
+        }
+      },
+      {
+        "id": "values",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Values",
+        "props": {
+          "kicker": "What guides us",
+          "title": "Policies",
+          "intro": "",
+          "items": [
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Vision and mission",
+              "text": "Our vision is to grow worldwide and keep improving our quality together with our staff. Our mission is excellence through sustainability.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Values",
+              "text": "Safety first, respect, honesty, customer satisfaction, teamwork and efficiency.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Environment",
+              "text": "We prevent pollution, obey the law, handle waste safely and save resources.",
+              "price": ""
+            },
+            {
+              "icon": "scale",
+              "image": "",
+              "name": "Ethics",
+              "text": "Anyone can report a concern without fear of retaliation.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "people",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "People",
+        "props": {
+          "kicker": "Our people",
+          "title": "Work, life and community",
+          "intro": "",
+          "items": [
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Community",
+              "text": "Health checks, a blood donation camp (17 January 2023), tree planting, visits to old age homes, and festival visits with sweets for paramilitary forces. We are part of a Maruti Suzuki excellence group.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Work-life balance",
+              "text": "A Dasahera get-together with a cultural show, two trips a year, family visits to the plant, training, counselling and a commitment to diversity.",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "News from 2025",
+              "text": "Safety Week, 4 to 11 March\nWomen's Day, 8 March",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "greenhouse",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": true,
+        "menu": "",
+        "props": {
+          "kicker": "2024, ISO 14064-1:2018",
+          "title": "Greenhouse gases, in tonnes CO2e",
+          "intro": "Please check the figures before showing this section.",
+          "items": [
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Scope 1",
+              "text": "Target: 35% less by 2030.",
+              "price": "34.56"
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Scope 2",
+              "text": "Target: 35% less by 2030.",
+              "price": "0.772"
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Scope 3",
+              "text": "Target: 10% less by 2030.",
+              "price": "24.7"
+            }
+          ]
+        }
+      },
+      {
+        "id": "quote",
+        "type": "cta",
+        "variant": "split",
+        "bg": "primary",
         "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Have a project in mind?",
-          "text": "Send us your drawings or requirements and we'll prepare a quote.",
+          "title": "Do you have a drawing?",
+          "text": "Send it to us with the quantity you need.",
           "primary": {
-            "label": "Call us",
-            "to": "call"
-          },
-          "secondary": {
             "label": "Email us",
             "to": "email"
+          },
+          "secondary": {
+            "label": "Call us",
+            "to": "call"
           }
         }
       },
@@ -231,8 +628,8 @@
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Enquiries",
-          "title": "Send an enquiry",
+          "kicker": "Contact",
+          "title": "Talk to us",
           "intro": "",
           "note": "",
           "show_hours": true
