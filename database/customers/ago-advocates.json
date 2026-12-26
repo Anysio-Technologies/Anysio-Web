@@ -28,6 +28,12 @@
           "display": "+254 100 211 122",
           "e164": "+254100211122",
           "whatsapp": false
+        },
+        {
+          "label": "Mobile",
+          "display": "+254 777 211 122",
+          "e164": "+254777211122",
+          "whatsapp": false
         }
       ],
       "emails": [
@@ -37,6 +43,10 @@
         {
           "name": "Office",
           "address": "4th Floor, Fortis Suites, Hospital Road, Upper Hill, Nairobi, Kenya"
+        },
+        {
+          "name": "Post",
+          "address": "P.O. Box 29346-00100 Nairobi, Kenya"
         }
       ],
       "hours": [],
@@ -447,6 +457,57 @@
         }
       },
       {
+        "id": "insights-more",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Questions and answers",
+          "title": "Land titles and trademarks",
+          "items": [
+            {
+              "question": "Why are old land titles converted? (2021)",
+              "answer": "There were several old land laws, double titles and fraud. The Land Registration Act 2012 and the Units Order 2017 replace them. Nairobi came first, from 1 April 2021."
+            },
+            {
+              "question": "How does the conversion work? (2021)",
+              "answer": "1. Maps and a conversion list. 2. They go to the registrar. 3. Publication within 30 days. 4. Old registers close, with 90 days for complaints. 5. A notice in 2 newspapers and on radio. 6. You apply with your original title and ID. 7. You get the new title, and the old one is cancelled."
+            },
+            {
+              "question": "Does my land change? (2021)",
+              "answer": "No. Size and registered interests stay the same. If a bank holds your title, talk to the bank."
+            },
+            {
+              "question": "How do I transfer land online? (2018)",
+              "answer": "Since April 2018 the Nairobi and Central registries work through eCitizen. Verify the title, then upload the title, county clearance and the transfer made by an advocate. Farm land also needs the consent of the Land Control Board."
+            },
+            {
+              "question": "What does a sectional plan need? (2022)",
+              "answer": "A licensed surveyor, at least 2 units, a geo-reference, parcel and unit numbers, floor area, the use, the signature of the owner and the seal of the Director of Survey. Then come registration, county approval and rates per unit."
+            },
+            {
+              "question": "What do I get as the owner of a flat? (2022)",
+              "answer": "Your own register and title or lease certificate, with a share of the common property. You can charge your unit without the consent of the developer. The owners' corporation takes care of repairs, a fund, insurance and disputes."
+            },
+            {
+              "question": "What about my old sublease? (2022)",
+              "answer": "It had to be converted by 28 December 2022, without a second stamp duty."
+            },
+            {
+              "question": "Which marks can I register in Kenya? (2019)",
+              "answer": "Marks for goods and services, and collective, certification, defensive, part and series marks. One application can hold several classes. After examination it is advertised, and others can oppose it."
+            },
+            {
+              "question": "Why is it hard to stop fake goods? (2019)",
+              "answer": "The laws are scattered, penalties are light, and no single body is in charge. We propose one joint agency, more training and specialised judges."
+            }
+          ]
+        }
+      },
+      {
         "id": "downloads",
         "type": "cards",
         "variant": "grid-2",
@@ -537,7 +598,7 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Service beyond duty",
+          "title": "Service beyond the call of duty",
           "text": "Tell us what you need, and we tell you how we can help.",
           "primary": {
             "label": "Call us",
