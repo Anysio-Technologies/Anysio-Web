@@ -232,8 +232,8 @@
               "icon": "",
               "image": "asset:img/cave.svg",
               "name": "Chiang Dao caves and Thaton",
-              "text": "The caves, a \"long neck\" village and a Hmong village. Private tour, at least 2 people. 8 am to 6 pm.",
-              "price": "Ask us for the price"
+              "text": "The caves, Thaton, a \"long neck\" village and a Hmong village. Private tour, at least 2 people. 8 am to 6 pm.",
+              "price": "฿900"
             }
           ]
         }
@@ -262,29 +262,29 @@
               "icon": "wave",
               "image": "",
               "name": "2 days, Sanpathong",
-              "text": "A night in a Karen village, 1½ hours by elephant and 1½ hours by raft.",
+              "text": "Day 1: a 1½ hour elephant ride, then a 2½ hour walk past two waterfalls to a Karen village for the night. Day 2: a 1 hour walk and 1½ hours of bamboo rafting.",
               "price": "฿1,200"
             },
             {
               "icon": "heart",
               "image": "",
               "name": "2 days, Mae Taeng (popular)",
-              "text": "A hot spring, a night in a Karen village, an elephant ride and 2 hours by raft.",
+              "text": "Day 1: the market, a waterfall, lunch at a hot spring and a 3 hour walk to a Karen village for the night. Day 2: a 1½ hour walk, a 1 hour elephant ride to a Lahu village, about 2 hours by raft, and lunch in a Shan village.",
               "price": "฿1,300"
             },
             {
               "icon": "map",
               "image": "",
               "name": "3 days, Mae Taeng",
-              "text": "Nights in Karen and Lahu villages, 2 hours by elephant and 2 hours by raft.",
+              "text": "Day 1 as in the 2 day trek. Day 2: a 3 hour walk to a Karen village, a 2 hour elephant ride and a night in a Lahu village. Day 3: about 2 hours by raft.",
               "price": "฿1,500"
             },
             {
               "icon": "star",
               "image": "",
               "name": "3 days, Phrao (recommended)",
-              "text": "Nights in Akha and Palong villages, an elephant ride and rafting on the Ping River. Private, at least 4 people.",
-              "price": "Ask us for the price"
+              "text": "Day 1: a 2 hour drive, a Lisu village, a 3 hour walk, a waterfall and a night in an Akha village. Day 2: a 2½ hour walk, lunch with the Lahu, 2 hours by elephant and a night in a Palong village. Day 3: a 2½ hour walk to the Ping River and up to 2 hours by raft. Private, at least 4 people.",
+              "price": "฿2,600"
             }
           ]
         }
@@ -422,6 +422,13 @@
               "name": "Chiang Mai, Chiang Rai, Cook Thai",
               "text": "Sights in both cities and a cookery course. 3 nights.\nFan room: ฿1,975 sharing a twin, ฿2,200 single\nAir-con room: ฿2,200 sharing a twin, ฿2,650 single",
               "price": "from ฿1,975"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Around the Sights",
+              "text": "Ask us what is included and for how many nights.\nFan room: ฿2,275 sharing a twin, ฿2,500 single\nAir-con room: ฿2,500 sharing a twin, ฿2,950 single",
+              "price": "from ฿2,275"
             }
           ]
         }
@@ -447,6 +454,83 @@
             "Welcome drink",
             "Recipe book to take home",
             "Transport there and back"
+          ]
+        }
+      },
+      {
+        "id": "cooking-menus",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "What you can cook",
+          "title": "Three menus to choose from",
+          "intro": "From one of our cookery courses. Each one starts at the market and includes seasonal fruit. Vegetarian versions are possible.",
+          "items": [
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Menu A",
+              "text": "Green chicken curry, beef salad, chicken with basil, papaya salad, Thai fried noodles, and fried banana with ice cream.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Menu B",
+              "text": "Chicken coconut soup, grilled fish salad, chicken with ginger, fish cake, Thai fried rice and Bua Loi.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Menu C",
+              "text": "Muslim-style chicken curry, spicy minced beef, mushrooms with baby corn, fish with red curry and basil, and black sticky rice pudding.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "house-photos",
+        "type": "gallery",
+        "variant": "grid-4",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Our photos",
+          "title": "The house and the hills",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:017.jpg",
+              "caption": "Our wooden Thai house"
+            },
+            {
+              "image": "picture:038.jpg",
+              "caption": "The open sitting and eating area"
+            },
+            {
+              "image": "picture:037.jpg",
+              "caption": "A twin room"
+            },
+            {
+              "image": "picture:075.jpg",
+              "caption": "A waterfall on the way"
+            },
+            {
+              "image": "picture:068.jpg",
+              "caption": "A hill village"
+            },
+            {
+              "image": "picture:120.jpg",
+              "caption": "Doi Suthep"
+            }
           ]
         }
       },
