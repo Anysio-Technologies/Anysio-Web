@@ -1,15 +1,13 @@
 {
   "slug": "grants-mots",
   "template_version": 1,
-  "name": "Grant's MOT's",
+  "name": "Gearlatch Garage",
   "business_type": "MOT garage",
   "category": "trade",
   "schema_type": "AutoRepair",
   "country": "GB",
   "currency": "GBP",
   "locale": "en-GB",
-  "city": "Inverness",
-  "initials": "GM",
   "theme": {
     "palette": "red",
     "font": "geometric",
@@ -18,25 +16,27 @@
     "color": "#a51d1d"
   },
   "sources": {
-    "content_from": "https://www.grantsmots.co.uk/",
+    "business": "Grant's MOT's",
+    "initials": "GM",
+    "look_from": "https://www.grantsmots.co.uk/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "MOT testing and repairs in Inverness"
+      "default": "Vehicle tests, servicing and repairs"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Big enough to cope, small enough to care"
+      "default": "Keeping your car safe on the road"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "Fair, honest MOTs and repairs from a family-run Highland garage. No upselling, no unnecessary work."
+      "default": "Servicing and repairs with clear explanations, so you know what your car needs and why."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "calendar",
-          "text": "Book your MOT online"
+          "text": "Easy booking"
         },
         {
           "icon": "pin",
-          "text": "Seafield Road, Inverness"
+          "text": "Easy to reach"
         }
       ]
     },
@@ -61,41 +61,41 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Fair, honest MOTs",
-        "ATL inspection lane",
-        "Trade and retail customers"
+        "Clear explanations",
+        "Prices agreed first",
+        "Friendly team"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Honest MOTs from a family garage"
+      "default": "About Gearlatch Garage"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Grant's MOT's is a family-run business in the Highlands offering MOTs and repairs. We test to current inspection guidelines and we never upsell or do work you don't need.</p><p>Our technicians are fully qualified and experienced with many makes and models. We work for trade and retail customers.</p>"
+      "default": "<p>Welcome to Gearlatch Garage. We keep cars safe and reliable, and we explain the work before we start.</p><p>Use this space to tell customers about your team and the cars you work on.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Why Grant's"
+      "default": "What to expect"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "No upselling",
-        "No unnecessary work",
-        "Fully qualified technicians",
-        "Trade and retail welcome"
+        "A price before we start",
+        "Work explained simply",
+        "We call if anything changes",
+        "Keys back on time"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Services"
+      "default": "Our services"
     },
     "services_intro": {
       "type": "textarea",
@@ -112,23 +112,23 @@
       },
       "default": [
         {
-          "name": "MOT tests",
-          "text": "Tested to current inspection guidelines.",
+          "name": "Vehicle checks",
+          "text": "Know the condition of your car.",
           "icon": "check"
         },
         {
-          "name": "MOT repairs",
-          "text": "Repairs to get you through your MOT.",
+          "name": "Repairs",
+          "text": "Brakes, exhausts, suspension and more.",
           "icon": "wrench"
         },
         {
-          "name": "ATL inspection lane",
-          "text": "Automated test lane.",
+          "name": "Servicing",
+          "text": "Regular care to keep your car running well.",
           "icon": "car"
         },
         {
-          "name": "Online booking",
-          "text": "Pick a time that suits you.",
+          "name": "Book a time",
+          "text": "Choose a day that suits you.",
           "icon": "calendar"
         }
       ]
@@ -136,17 +136,17 @@
     "cta_title": {
       "type": "text",
       "max": 80,
-      "default": "Need a hand?"
+      "default": "Time for a service?"
     },
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Call us today for friendly advice and a quote."
+      "default": "Call us to book a time that suits you."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Book your MOT"
+      "default": "Book your car in"
     },
     "contact_intro": {
       "type": "textarea",
@@ -169,9 +169,9 @@
       },
       "default": [
         {
-          "label": "Garage",
-          "display": "01463 214218",
-          "e164": "+441463214218",
+          "label": "Workshop",
+          "display": "+1 202-555-0117",
+          "e164": "+12025550117",
           "whatsapp": false
         }
       ]
@@ -181,7 +181,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "grantsmots@gmail.com"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -194,7 +194,7 @@
       "default": [
         {
           "name": "Address",
-          "address": "40C Seafield Road, Inverness IV1 1SG"
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -208,11 +208,11 @@
       "default": [
         {
           "days": "Monday to Friday",
-          "time": "8:00 am to 5:00 pm"
+          "time": "8:00 am to 5:30 pm"
         },
         {
           "days": "Saturday",
-          "time": "By appointment"
+          "time": "9:00 am to 1:00 pm"
         },
         {
           "days": "Sunday",
@@ -230,12 +230,12 @@
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Grant's MOT's | MOT testing and repairs in Inverness"
+      "default": "Gearlatch Garage | Vehicle tests, servicing and repairs"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "Fair, honest MOTs and repairs from a family-run Highland garage. No upselling, no unnecessary work."
+      "default": "Servicing and repairs with clear explanations, so you know what your car needs and why."
     }
   },
   "allow_scripts": [],

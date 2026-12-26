@@ -1,15 +1,13 @@
 {
   "slug": "precision-engineering-works",
   "template_version": 1,
-  "name": "Precision Engineering Works",
+  "name": "Cogsworth & Vale Engineering",
   "business_type": "Engineering workshop",
   "category": "industrial",
   "schema_type": "Organization",
   "country": "IN",
   "currency": "INR",
   "locale": "en-IN",
-  "city": "Bhosari, Pune",
-  "initials": "PEW",
   "theme": {
     "palette": "indigo",
     "font": "sans",
@@ -18,25 +16,27 @@
     "color": "#3730a3"
   },
   "sources": {
-    "content_from": "https://pewpune.in/",
+    "business": "Precision Engineering Works",
+    "initials": "PEW",
+    "look_from": "https://pewpune.in/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Precision machined components, Pune"
+      "default": "Machined parts and assemblies"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Machined components for automotive and industry"
+      "default": "Parts made to your drawing"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "Over 25 years manufacturing machined components for automotive and non-automotive customers. IATF 16949:2016 certified."
+      "default": "Machined parts and small assemblies, from a single sample to regular orders."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "award",
-          "text": "IATF 16949:2016"
+          "text": "Care in every detail"
         },
         {
           "icon": "pin",
-          "text": "MIDC Bhosari, Pune"
+          "text": "Easy to find"
         }
       ]
     },
@@ -61,40 +61,40 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "25+ years of machining",
-        "IATF 16949:2016",
-        "EV components"
+        "Made to your drawing",
+        "Samples and regular orders",
+        "Checked before delivery"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "About Precision Engineering Works"
+      "default": "About Cogsworth & Vale Engineering"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Precision Engineering Works was founded by first-generation entrepreneurs with more than 25 years of experience in manufacturing machined components.</p><p>We supply automotive and non-automotive segments, and we're certified to IATF 16949:2016.</p>"
+      "default": "<p>Welcome to Cogsworth &amp; Vale Engineering. We are an engineering workshop making parts for other businesses.</p><p>Use this space to describe your machines, your materials and your quality checks.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Quality"
+      "default": "Send us"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "IATF 16949:2016 certified",
-        "In-house inspection and testing",
-        "In-house ultrasonic cleaning"
+        "Your drawing",
+        "The material you need",
+        "How many and by when"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Products and capabilities"
+      "default": "What we make"
     },
     "services_intro": {
       "type": "textarea",
@@ -111,33 +111,33 @@
       },
       "default": [
         {
-          "name": "Automotive components",
-          "text": "Machined parts for vehicle makers.",
+          "name": "Vehicle parts",
+          "text": "Machined parts for vehicles.",
           "icon": "car"
         },
         {
-          "name": "Two-wheeler EV shafts",
-          "text": "Shafts for electric two-wheelers.",
+          "name": "Gears and shafts",
+          "text": "Made to your sizes.",
           "icon": "gear"
         },
         {
-          "name": "Non-automotive components",
-          "text": "Precision parts for other industries.",
+          "name": "Machined parts",
+          "text": "Turning, milling and drilling.",
           "icon": "gear"
         },
         {
-          "name": "Hydraulic manifold blocks",
-          "text": "Machined manifold blocks.",
+          "name": "Pump parts",
+          "text": "Parts for pumps and valves.",
           "icon": "droplet"
         },
         {
-          "name": "Inspection and testing",
-          "text": "Quality checked in-house.",
+          "name": "Inspection",
+          "text": "Parts checked before delivery.",
           "icon": "check"
         },
         {
-          "name": "Ultrasonic cleaning",
-          "text": "In-house component cleaning.",
+          "name": "Surface finishing",
+          "text": "Finishes to suit the job.",
           "icon": "droplet"
         }
       ]
@@ -150,12 +150,12 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Send us your drawings or requirements and we'll prepare a quote."
+      "default": "Send us your drawing and we will prepare a quote."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Send an enquiry"
+      "default": "Ask for a quote"
     },
     "contact_intro": {
       "type": "textarea",
@@ -179,14 +179,8 @@
       "default": [
         {
           "label": "Office",
-          "display": "(020) 6614 2131",
-          "e164": "+912066142131",
-          "whatsapp": false
-        },
-        {
-          "label": "Mobile",
-          "display": "+91 90495 83043",
-          "e164": "+919049583043",
+          "display": "+1 202-555-0132",
+          "e164": "+12025550132",
           "whatsapp": false
         }
       ]
@@ -196,8 +190,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "laxmikant@pewpune.com",
-        "aypathan@pewpune.com"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -209,8 +202,8 @@
       },
       "default": [
         {
-          "name": "Works",
-          "address": "S-134, S-Block, MIDC, Bhosari, Pune, Maharashtra 411026"
+          "name": "Address",
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -233,12 +226,12 @@
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Precision Engineering Works | Precision machined components, Pune"
+      "default": "Cogsworth & Vale Engineering | Machined parts and assemblies"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "Over 25 years manufacturing machined components for automotive and non-automotive customers. IATF 16949:2016 certified."
+      "default": "Machined parts and small assemblies, from a single sample to regular orders."
     }
   },
   "allow_scripts": [],

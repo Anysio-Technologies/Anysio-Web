@@ -1,15 +1,13 @@
 {
   "slug": "seagreen-guesthouse",
   "template_version": 1,
-  "name": "Seagreen Guesthouse",
+  "name": "Tidefern Guesthouse",
   "business_type": "Guesthouse",
   "category": "stay",
   "schema_type": "LodgingBusiness",
   "country": "LK",
   "currency": "LKR",
   "locale": "en",
-  "city": "Sri Lanka",
-  "initials": "SG",
   "theme": {
     "palette": "ocean",
     "font": "humanist",
@@ -18,25 +16,27 @@
     "color": "#035a75"
   },
   "sources": {
-    "content_from": "https://www.seagreen-guesthouse.com/",
+    "business": "Seagreen Guesthouse",
+    "initials": "SG",
+    "look_from": "https://www.seagreen-guesthouse.com/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Guesthouse, restaurant and rooftop bar in Sri Lanka"
+      "default": "Guesthouse near the beach"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Good vibes. Ocean breeze. Sri Lankan soul."
+      "default": "Wake up to the sound of the waves"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "Comfortable rooms, breakfast, a restaurant and a rooftop bar, plus day tours and tuk-tuk rides arranged for you."
+      "default": "A relaxed place to stay near the sea, with comfortable rooms and a personal welcome."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "coffee",
-          "text": "Breakfast"
+          "text": "Breakfast available"
         },
         {
           "icon": "sun",
-          "text": "Rooftop bar"
+          "text": "Sunny terrace"
         }
       ]
     },
@@ -61,20 +61,20 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Restaurant",
-        "Rooftop bar",
-        "Day tours"
+        "Close to the sea",
+        "Relaxed atmosphere",
+        "Personal welcome"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Welcome to Seagreen"
+      "default": "About Tidefern Guesthouse"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Seagreen Guesthouse brings together comfortable rooms, a restaurant and a rooftop bar, with day tours to help you see more of Sri Lanka.</p>"
+      "default": "<p>Welcome to Tidefern Guesthouse. We welcome guests who want to slow down and enjoy the sea.</p><p>Use this space to tell guests about your rooms, the beach and what they can do nearby.</p>"
     },
     "aside_title": {
       "type": "text",
@@ -90,7 +90,7 @@
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "At Seagreen"
+      "default": "Rooms and services"
     },
     "services_intro": {
       "type": "textarea",
@@ -107,28 +107,28 @@
       },
       "default": [
         {
-          "name": "Restaurant",
-          "text": "Meals served at the guesthouse.",
+          "name": "Meals",
+          "text": "Fresh local dishes, cooked to order.",
           "icon": "utensils"
         },
         {
-          "name": "Rooftop bar",
-          "text": "Drinks with a view on our roof.",
+          "name": "Terrace",
+          "text": "Enjoy the sunshine and the fresh air.",
           "icon": "sun"
         },
         {
           "name": "Breakfast",
-          "text": "Start the day well.",
+          "text": "Start the day with a fresh breakfast.",
           "icon": "coffee"
         },
         {
-          "name": "Day tours",
-          "text": "Trips arranged for you.",
+          "name": "Tours",
+          "text": "We help you plan day trips and activities.",
           "icon": "map"
         },
         {
-          "name": "Tuk-tuk",
-          "text": "Get around easily.",
+          "name": "Transport",
+          "text": "Ask us to arrange a pick-up or a car.",
           "icon": "car"
         }
       ]
@@ -141,7 +141,7 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Book directly with us for the best rate and a personal reply."
+      "default": "Contact us directly to check your dates."
     },
     "contact_title": {
       "type": "text",
@@ -151,7 +151,7 @@
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": ""
+      "default": "Tell us your dates and we will reply personally."
     },
     "contact_note": {
       "type": "textarea",
@@ -169,15 +169,9 @@
       },
       "default": [
         {
-          "label": "Office",
-          "display": "+94 91 224 2754",
-          "e164": "+94912242754",
-          "whatsapp": false
-        },
-        {
-          "label": "Mobile",
-          "display": "+94 77 762 6571",
-          "e164": "+94777626571",
+          "label": "Reception",
+          "display": "+1 202-555-0138",
+          "e164": "+12025550138",
           "whatsapp": false
         }
       ]
@@ -187,7 +181,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "seagreen_tours@yahoo.com"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -197,7 +191,12 @@
         "name": "text",
         "address": "text"
       },
-      "default": []
+      "default": [
+        {
+          "name": "Address",
+          "address": "1 Example Street, Your Town"
+        }
+      ]
     },
     "hours": {
       "type": "list",
@@ -213,17 +212,17 @@
       "hosts": [
         "www.facebook.com"
       ],
-      "default": "https://www.facebook.com/SeagreenGuesthouse"
+      "default": ""
     },
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Seagreen Guesthouse | Sri Lanka"
+      "default": "Tidefern Guesthouse | Guesthouse near the beach"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "Comfortable rooms, breakfast, a restaurant and a rooftop bar, plus day tours and tuk-tuk rides arranged for you."
+      "default": "A relaxed place to stay near the sea, with comfortable rooms and a personal welcome."
     }
   },
   "allow_scripts": [],

@@ -44,7 +44,7 @@ class SiteRenderer
         return $this->render((string) $site->template, $name ?? $site->name, $page ?? $this->pages->draft($site), $nonce, isEditing: true);
     }
 
-    /** A design as Anysio prepared it for a business (sales demo, with the "Demo" bar and noindex). */
+    /** A design with its made-up sample business (with the "Demo" bar and noindex). */
     public function demo(string $slug, string $nonce, ?string $claimUrl): string
     {
         return $this->render($slug, null, $this->presets->build($this->templates->find($slug)), $nonce, isDemo: true, claimUrl: $claimUrl);
@@ -75,7 +75,8 @@ class SiteRenderer
                 currency: $data['currency'],
                 locale: $data['locale'] ?? 'en',
                 city: $data['city'] ?? '',
-                initials: $name === $data['name'] ? ($data['initials'] ?? self::initials($name)) : self::initials($name),
+                // The business a design was first made for keeps the initials it uses itself (e.g. AGO).
+                initials: $name === ($data['sources']['business'] ?? null) ? $data['sources']['initials'] : self::initials($name),
                 themeColor: $colours['primary'] ?? $template->color(),
                 lead: $isDemo ? ($data['lead'] ?? []) : [],
                 claimUrl: $claimUrl,

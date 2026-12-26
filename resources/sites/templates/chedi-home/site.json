@@ -1,15 +1,13 @@
 {
   "slug": "chedi-home",
   "template_version": 1,
-  "name": "Chedi Home",
+  "name": "Teakwillow House",
   "business_type": "Guesthouse",
   "category": "stay",
   "schema_type": "LodgingBusiness",
   "country": "TH",
   "currency": "THB",
   "locale": "en",
-  "city": "Chiang Mai Old City",
-  "initials": "CH",
   "theme": {
     "palette": "teak",
     "font": "serif",
@@ -18,25 +16,27 @@
     "color": "#7a4419"
   },
   "sources": {
-    "content_from": "https://www.chedihome.com/",
+    "business": "Chedi Home",
+    "initials": "CH",
+    "look_from": "https://www.chedihome.com/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Lanna-style guesthouse in Chiang Mai's Old City"
+      "default": "Guesthouse with a garden"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Traditional Lanna style with boutique interiors"
+      "default": "A peaceful garden stay"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "A family-owned guesthouse with 20 rooms and a swimming pool in Chiang Mai's Old City, a short walk from the Night Market."
+      "default": "A small, friendly place to stay with comfortable rooms, quiet surroundings and helpful hosts."
     },
     "hero_facts": {
       "type": "list",
@@ -52,7 +52,7 @@
         },
         {
           "icon": "users",
-          "text": "Thai, Chinese and English spoken"
+          "text": "Friendly team"
         }
       ]
     },
@@ -61,40 +61,40 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Swimming pool",
-        "Free Wi-Fi in every room",
-        "24-hour security"
+        "Quiet surroundings",
+        "Helpful hosts",
+        "Comfortable rooms"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Welcome to Chedi Home"
+      "default": "About Teakwillow House"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Chedi Home is a family-owned guesthouse in Chiang Mai's Old City, built in traditional northern Lanna style with boutique interior design.</p><p>We have 20 rooms. The airport is about ten minutes away and the Night Market is a short walk. Our staff speak Thai, Chinese and English.</p>"
+      "default": "<p>Welcome to Teakwillow House. We are a small guest house where every guest gets a personal welcome.</p><p>Use this space to tell guests about your rooms, your story and the places you love nearby.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Getting here"
+      "default": "Good to know"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "About 10 minutes from Chiang Mai airport",
-        "Short walk to the Night Market",
-        "In the Old City"
+        "Tell us your arrival time",
+        "Ask us about longer stays",
+        "Local tips from our team"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "At Chedi Home"
+      "default": "Rooms and services"
     },
     "services_intro": {
       "type": "textarea",
@@ -111,33 +111,33 @@
       },
       "default": [
         {
-          "name": "20 rooms",
-          "text": "Lanna-style rooms with boutique interiors.",
+          "name": "Comfortable rooms",
+          "text": "Clean rooms with fresh linen and a private bathroom.",
           "icon": "bed"
         },
         {
           "name": "Swimming pool",
-          "text": "Cool off after a day of temples.",
+          "text": "Cool off after a day out.",
           "icon": "droplet"
         },
         {
-          "name": "Thai massage",
-          "text": "Traditional Thai massage.",
+          "name": "Relaxing moments",
+          "text": "Take time to rest and enjoy your stay.",
           "icon": "heart"
         },
         {
           "name": "Tours",
-          "text": "Tour guide services.",
+          "text": "We help you plan day trips and activities.",
           "icon": "map"
         },
         {
           "name": "Breakfast",
-          "text": "Available, or included with some rates.",
+          "text": "Start the day with a fresh breakfast.",
           "icon": "coffee"
         },
         {
-          "name": "24-hour security",
-          "text": "For peace of mind.",
+          "name": "Peace of mind",
+          "text": "Someone is here to help, day and night.",
           "icon": "shield"
         }
       ]
@@ -150,17 +150,17 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Book directly with us for the best rate and a personal reply."
+      "default": "Contact us directly to check your dates."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Book your room"
+      "default": "Book your stay"
     },
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": ""
+      "default": "Tell us your dates and we will reply personally."
     },
     "contact_note": {
       "type": "textarea",
@@ -178,15 +178,9 @@
       },
       "default": [
         {
-          "label": "Phone",
-          "display": "053 232 126",
-          "e164": "+6653232126",
-          "whatsapp": false
-        },
-        {
-          "label": "Mobile",
-          "display": "064 269 7946",
-          "e164": "+66642697946",
+          "label": "Reception",
+          "display": "+1 202-555-0107",
+          "e164": "+12025550107",
           "whatsapp": false
         }
       ]
@@ -196,7 +190,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "chedihome@gmail.com"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -209,7 +203,7 @@
       "default": [
         {
           "name": "Address",
-          "address": "22/5 Chaiyaphum Road, Soi 1, Chang Moi, Mueang, Chiang Mai 50300"
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -227,17 +221,17 @@
       "hosts": [
         "www.facebook.com"
       ],
-      "default": "https://www.facebook.com/Chedihomechiangmai"
+      "default": ""
     },
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Chedi Home | Lanna-style guesthouse in Chiang Mai's Old City"
+      "default": "Teakwillow House | Guesthouse with a garden"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "A family-owned guesthouse with 20 rooms and a swimming pool in Chiang Mai's Old City, a short walk from the Night Market."
+      "default": "A small, friendly place to stay with comfortable rooms, quiet surroundings and helpful hosts."
     }
   },
   "allow_scripts": [],

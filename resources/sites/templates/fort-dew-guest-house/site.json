@@ -1,15 +1,13 @@
 {
   "slug": "fort-dew-guest-house",
   "template_version": 1,
-  "name": "Fort Dew Guest House",
+  "name": "Rampartine Guest House",
   "business_type": "Guesthouse",
   "category": "stay",
   "schema_type": "LodgingBusiness",
   "country": "LK",
   "currency": "LKR",
   "locale": "en",
-  "city": "Galle Fort, Sri Lanka",
-  "initials": "FD",
   "theme": {
     "palette": "terracotta",
     "font": "serif",
@@ -18,25 +16,27 @@
     "color": "#9a3f1f"
   },
   "sources": {
-    "content_from": "https://fortdew.com/",
+    "business": "Fort Dew Guest House",
+    "initials": "FD",
+    "look_from": "https://fortdew.com/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Guesthouse and restaurant in Galle Fort"
+      "default": "Guest house in the old town"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "A family guesthouse 100 metres from the ocean"
+      "default": "A quiet corner of the old town"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "Family owned since 2006, inside Galle Fort, with comfortable air-conditioned rooms and an ocean-view restaurant."
+      "default": "A small, friendly place to stay with comfortable rooms, quiet surroundings and helpful hosts."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "wave",
-          "text": "100 m from the ocean"
+          "text": "Near the water"
         },
         {
           "icon": "utensils",
-          "text": "Restaurant 8 am to 11 pm"
+          "text": "Fresh food"
         }
       ]
     },
@@ -61,34 +61,34 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Inside Galle Fort",
-        "Ocean-view restaurant",
-        "Family owned since 2006"
+        "Quiet surroundings",
+        "Helpful hosts",
+        "Comfortable rooms"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Welcome to Fort Dew"
+      "default": "About Rampartine Guest House"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Fort Dew is a family-owned guesthouse and restaurant in Galle Fort, open since 2006 and about 100 metres from the ocean.</p><p>Our rooms combine European comfort with Sri Lankan charm. The restaurant has ocean views and a vegetarian option, and the city, bus and railway stations are about ten minutes' walk away.</p>"
+      "default": "<p>Welcome to Rampartine Guest House. We are a small guest house where every guest gets a personal welcome.</p><p>Use this space to tell guests about your rooms, your story and the places you love nearby.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Getting around"
+      "default": "Good to know"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "10 minutes' walk to the bus station",
-        "10 minutes' walk to the railway station",
-        "Inside Galle Fort"
+        "Tell us your arrival time",
+        "Ask us about longer stays",
+        "Local tips from our team"
       ]
     },
     "services_title": {
@@ -111,28 +111,28 @@
       },
       "default": [
         {
-          "name": "Air-conditioned rooms",
-          "text": "With in-room safe; TV in three rooms.",
+          "name": "Comfortable rooms",
+          "text": "Clean rooms with fresh linen and a private bathroom.",
           "icon": "bed"
         },
         {
-          "name": "Restaurant",
-          "text": "Ocean views and vegetarian options, open 8 am to 11 pm.",
+          "name": "Meals",
+          "text": "Fresh local dishes, cooked to order.",
           "icon": "utensils"
         },
         {
-          "name": "Sri Lankan food",
-          "text": "Cooked on request.",
+          "name": "Relaxing moments",
+          "text": "Take time to rest and enjoy your stay.",
           "icon": "heart"
         },
         {
           "name": "Free Wi-Fi",
-          "text": "Throughout the guesthouse.",
+          "text": "Stay connected in every room.",
           "icon": "wifi"
         },
         {
-          "name": "Laundry",
-          "text": "Laundry service available.",
+          "name": "Swimming pool",
+          "text": "Cool off after a day out.",
           "icon": "droplet"
         }
       ]
@@ -145,17 +145,17 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Book directly with us for the best rate and a personal reply."
+      "default": "Contact us directly to check your dates."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Book your room"
+      "default": "Book your stay"
     },
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": ""
+      "default": "Tell us your dates and we will reply personally."
     },
     "contact_note": {
       "type": "textarea",
@@ -173,21 +173,9 @@
       },
       "default": [
         {
-          "label": "Mobile",
-          "display": "072 752 6260",
-          "e164": "+94727526260",
-          "whatsapp": false
-        },
-        {
-          "label": "Mobile",
-          "display": "077 752 6260",
-          "e164": "+94777526260",
-          "whatsapp": false
-        },
-        {
-          "label": "Phone",
-          "display": "091 222 4365",
-          "e164": "+94912224365",
+          "label": "Reception",
+          "display": "+1 202-555-0116",
+          "e164": "+12025550116",
           "whatsapp": false
         }
       ]
@@ -197,7 +185,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "fortdew@yahoo.com"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -210,7 +198,7 @@
       "default": [
         {
           "name": "Address",
-          "address": "No. 22, Sri Sudharmalaya Road, Fort, Galle, Sri Lanka"
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -223,8 +211,8 @@
       },
       "default": [
         {
-          "days": "Restaurant",
-          "time": "8:00 am to 11:00 pm daily"
+          "days": "Reception",
+          "time": "8:00 am to 8:00 pm"
         }
       ]
     },
@@ -238,12 +226,12 @@
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Fort Dew Guest House | Guesthouse and restaurant in Galle Fort"
+      "default": "Rampartine Guest House | Guest house in the old town"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "Family owned since 2006, inside Galle Fort, with comfortable air-conditioned rooms and an ocean-view restaurant."
+      "default": "A small, friendly place to stay with comfortable rooms, quiet surroundings and helpful hosts."
     }
   },
   "allow_scripts": [],

@@ -3,7 +3,7 @@
 namespace App\Services\Sites;
 
 /**
- * Designs start with the sample business's details. Contact details must not go live by mistake,
+ * Designs start with the made-up sample business's details. Contact details must not go live by mistake,
  * so publishing asks the customer to confirm when any are unchanged.
  */
 class SamplePolicy

@@ -1,15 +1,13 @@
 {
   "slug": "cl-meisner-plumbing-heating",
   "template_version": 1,
-  "name": "C.L. Meisner Plumbing & Heating",
+  "name": "Copperwren Plumbing & Heating",
   "business_type": "Plumber",
   "category": "trade",
   "schema_type": "Plumber",
   "country": "US",
   "currency": "USD",
   "locale": "en-US",
-  "city": "Natick, Massachusetts",
-  "initials": "CM",
   "theme": {
     "palette": "navy",
     "font": "slab",
@@ -18,25 +16,27 @@
     "color": "#1d3557"
   },
   "sources": {
-    "content_from": "https://clmeisnerplumbing.com/",
+    "business": "C.L. Meisner Plumbing & Heating",
+    "initials": "CM",
+    "look_from": "https://clmeisnerplumbing.com/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Plumbing and heating in Natick and MetroWest"
+      "default": "Plumbing and heating"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Plumbing and heating needs since 1952"
+      "default": "Plumbing and heating done properly"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "A family-owned, third-generation plumbing and heating company serving Natick and the MetroWest area. Clean, dependable and honest."
+      "default": "Repairs, servicing and new installations for homes and small businesses."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "shield",
-          "text": "Licensed and insured"
+          "text": "Work you can trust"
         },
         {
           "icon": "phone",
-          "text": "Free estimates over the phone"
+          "text": "Call for a quote"
         }
       ]
     },
@@ -61,41 +61,41 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Family owned since 1952",
-        "Free phone estimates",
-        "Licensed and insured"
+        "Clear quotes",
+        "Tidy work",
+        "Friendly service"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Three generations of service"
+      "default": "About Copperwren Plumbing & Heating"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>C.L. Meisner Plumbing &amp; Heating is a family-owned company in Natick, Massachusetts. We've served the MetroWest area since 1952 and are now in our third generation.</p><p>We offer complete plumbing and heating services, and we return every phone call.</p>"
+      "default": "<p>Welcome to Copperwren Plumbing &amp; Heating. We look after plumbing and heating for homes and small businesses.</p><p>Use this space to tell customers about your experience, your qualifications and the areas you cover.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Our promise"
+      "default": "What to expect"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "Clean, dependable and honest",
-        "All phone calls returned",
-        "Licensed and insured",
-        "Free estimates over the phone"
+        "A clear price before we start",
+        "We arrive when we say",
+        "We leave your home tidy",
+        "Advice in plain words"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Services"
+      "default": "Our services"
     },
     "services_intro": {
       "type": "textarea",
@@ -113,17 +113,17 @@
       "default": [
         {
           "name": "Plumbing",
-          "text": "Repairs, replacements and new installations for homes in MetroWest.",
+          "text": "Leaks, taps, toilets and pipes.",
           "icon": "droplet"
         },
         {
-          "name": "Heating",
-          "text": "Heating system service, repair and installation.",
+          "name": "Heating repairs",
+          "text": "We find the fault and explain the options.",
           "icon": "flame"
         },
         {
-          "name": "Free estimates",
-          "text": "Call us and we'll give you an estimate over the phone.",
+          "name": "Quotes",
+          "text": "Tell us about the job and ask for a price.",
           "icon": "phone"
         }
       ]
@@ -136,17 +136,17 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Call us today for friendly advice and a quote."
+      "default": "Call us for friendly advice and a quote."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Call for a free estimate"
+      "default": "Get in touch"
     },
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": ""
+      "default": "Tell us what is wrong and where you are."
     },
     "contact_note": {
       "type": "textarea",
@@ -165,8 +165,8 @@
       "default": [
         {
           "label": "Phone",
-          "display": "508-655-2568",
-          "e164": "+15086552568",
+          "display": "+1 202-555-0109",
+          "e164": "+12025550109",
           "whatsapp": false
         }
       ]
@@ -176,7 +176,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "jeff@clmeisnerplumbing.com"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -189,7 +189,7 @@
       "default": [
         {
           "name": "Address",
-          "address": "7 Lakeview Ave., Natick, MA 01760"
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -212,12 +212,12 @@
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "C.L. Meisner Plumbing & Heating | Natick, Massachusetts"
+      "default": "Copperwren Plumbing & Heating | Plumbing and heating"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "A family-owned, third-generation plumbing and heating company serving Natick and the MetroWest area. Clean, dependable and honest."
+      "default": "Repairs, servicing and new installations for homes and small businesses."
     }
   },
   "allow_scripts": [],

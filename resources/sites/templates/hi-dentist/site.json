@@ -1,15 +1,13 @@
 {
   "slug": "hi-dentist",
   "template_version": 1,
-  "name": "Hi-Dentist",
+  "name": "Mintsmile Dental",
   "business_type": "Dental clinic",
   "category": "clinic",
   "schema_type": "Dentist",
   "country": "MY",
   "currency": "MYR",
   "locale": "en-MY",
-  "city": "Alam Damai, Cheras",
-  "initials": "HD",
   "theme": {
     "palette": "sky",
     "font": "rounded",
@@ -18,25 +16,27 @@
     "color": "#1d4ed8"
   },
   "sources": {
-    "content_from": "https://hidentist.com.my/",
+    "business": "Hi-Dentist",
+    "initials": "HD",
+    "look_from": "https://hidentist.com.my/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Family dental clinic in Alam Damai, Cheras"
+      "default": "Family dental clinic"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Your smile is our passion"
+      "default": "Gentle care for your smile"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "General, children's and specialised dental treatment in a comfortable clinic, with flexible instalment payments."
+      "default": "Check-ups and treatment for children and adults, explained clearly and done with care."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "calendar",
-          "text": "Open Monday to Saturday"
+          "text": "Easy booking"
         },
         {
           "icon": "heart",
-          "text": "Flexible instalments"
+          "text": "Gentle care"
         }
       ]
     },
@@ -61,34 +61,34 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "General and children's dentistry",
-        "Braces and clear aligners",
-        "Flexible instalments"
+        "Children and adults",
+        "Treatment explained clearly",
+        "Appointments that suit you"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "A family dental clinic"
+      "default": "About Mintsmile Dental"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Hi-Dentist is a family dental clinic in Alam Damai, Cheras. Our team of dentists aims to make every visit a positive experience in a comfortable setting.</p><p>We offer general, children's and specialised dental treatments, and you can pay in flexible instalments.</p>"
+      "default": "<p>Welcome to Mintsmile Dental. We help patients of all ages look after their teeth.</p><p>Use this space to introduce your dentists, their registration and your clinic.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Good to know"
+      "default": "Your first visit"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "Children welcome",
-        "Flexible instalment payments",
-        "Open on selected public holidays"
+        "Bring your medical details",
+        "Ask any question",
+        "Get a clear treatment plan"
       ]
     },
     "services_title": {
@@ -111,23 +111,23 @@
       },
       "default": [
         {
-          "name": "Braces",
-          "text": "Straighten your teeth.",
+          "name": "Check-ups",
+          "text": "Regular visits keep small problems small.",
           "icon": "tooth"
         },
         {
-          "name": "Clear aligners",
-          "text": "Discreet teeth straightening.",
+          "name": "Cleaning",
+          "text": "Remove plaque and stains.",
           "icon": "tooth"
         },
         {
-          "name": "Tooth whitening",
+          "name": "Whitening",
           "text": "A brighter smile.",
           "icon": "star"
         },
         {
-          "name": "Wisdom tooth extraction",
-          "text": "Gentle, careful removal.",
+          "name": "Fillings",
+          "text": "Repair teeth and stop pain.",
           "icon": "tooth"
         },
         {
@@ -136,8 +136,8 @@
           "icon": "tooth"
         },
         {
-          "name": "Dentures",
-          "text": "Comfortable dentures.",
+          "name": "Braces",
+          "text": "Straighten teeth, step by step.",
           "icon": "tooth"
         }
       ]
@@ -150,12 +150,12 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Message us on WhatsApp and we'll find a time that suits you."
+      "default": "Contact us to choose a time."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Book an appointment"
+      "default": "Make an appointment"
     },
     "contact_intro": {
       "type": "textarea",
@@ -178,9 +178,9 @@
       },
       "default": [
         {
-          "label": "WhatsApp",
-          "display": "+60 18-239 6678",
-          "e164": "+60182396678",
+          "label": "Clinic",
+          "display": "+1 202-555-0119",
+          "e164": "+12025550119",
           "whatsapp": true
         }
       ]
@@ -190,7 +190,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "klinikpergigianhidentist@gmail.com"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -202,8 +202,8 @@
       },
       "default": [
         {
-          "name": "Clinic",
-          "address": "45, Jalan Damai Niaga 1, Alam Damai, 56000 Cheras, Kuala Lumpur"
+          "name": "Address",
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -217,19 +217,19 @@
       "default": [
         {
           "days": "Monday to Friday",
-          "time": "9:30 am to 1:00 pm, 2:00 pm to 6:30 pm"
+          "time": "9:00 am to 6:00 pm"
         },
         {
           "days": "Saturday",
-          "time": "9:00 am to 1:00 pm, 2:00 pm to 6:00 pm"
+          "time": "9:00 am to 1:00 pm"
         },
         {
           "days": "Sunday",
           "time": "Closed"
         },
         {
-          "days": "Selected public holidays",
-          "time": "9:00 am to 5:00 pm"
+          "days": "Public holidays",
+          "time": "Closed"
         }
       ]
     },
@@ -238,17 +238,17 @@
       "hosts": [
         "www.facebook.com"
       ],
-      "default": "https://www.facebook.com/klinikpergigianhidentist"
+      "default": ""
     },
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Hi-Dentist | Family dental clinic in Alam Damai, Cheras"
+      "default": "Mintsmile Dental | Family dental clinic"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "General, children's and specialised dental treatment in a comfortable clinic, with flexible instalment payments."
+      "default": "Check-ups and treatment for children and adults, explained clearly and done with care."
     }
   },
   "allow_scripts": [],

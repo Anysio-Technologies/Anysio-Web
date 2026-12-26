@@ -1,15 +1,13 @@
 {
   "slug": "thoms-beach-homestay",
   "template_version": 1,
-  "name": "Thoms Beach Homestay",
+  "name": "Shorelark Homestay",
   "business_type": "Homestay",
   "category": "stay",
   "schema_type": "LodgingBusiness",
   "country": "IN",
   "currency": "INR",
   "locale": "en-IN",
-  "city": "Alleppey, Kerala",
-  "initials": "TB",
   "theme": {
     "palette": "jungle",
     "font": "humanist",
@@ -18,25 +16,27 @@
     "color": "#2c6236"
   },
   "sources": {
-    "content_from": "https://www.thomsbeachhomestay.com/",
+    "business": "Thoms Beach Homestay",
+    "initials": "TB",
+    "look_from": "https://www.thomsbeachhomestay.com/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Homestay near Alleppey Beach, Kerala"
+      "default": "Homestay by the beach"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Stay with a local family in Alleppey"
+      "default": "Stay with us by the sea"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "Our ancestral home near Alleppey Beach, ten minutes from the backwaters, with the privacy and comfort of a boutique hotel."
+      "default": "A relaxed place to stay near the sea, with comfortable rooms and a personal welcome."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "wave",
-          "text": "Near Alleppey Beach"
+          "text": "Near the water"
         },
         {
           "icon": "leaf",
-          "text": "10 minutes to the backwaters"
+          "text": "Quiet and green"
         }
       ]
     },
@@ -61,39 +61,39 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Family home near the beach",
-        "Backwater trips arranged",
-        "A/C and non-A/C rooms"
+        "Close to the sea",
+        "Relaxed atmosphere",
+        "Personal welcome"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "The Valuvuchirakkal family home"
+      "default": "About Shorelark Homestay"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Thoms Beach Homestay is the ancestral home of the Valuvuchirakkal family in Alleppey town, close to the beach and about ten minutes from the backwaters.</p><p>We have a few rooms with modern amenities. You get the warmth of a local family, with privacy and comfort close to a boutique hotel.</p>"
+      "default": "<p>Welcome to Shorelark Homestay. We welcome guests who want to slow down and enjoy the sea.</p><p>Use this space to tell guests about your rooms, the beach and what they can do nearby.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Rooms"
+      "default": "Good to know"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "Standard Room, A/C or non-A/C",
-        "Deluxe Suite, A/C or non-A/C"
+        "Tell us your arrival time",
+        "Ask us about longer stays"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Explore the backwaters"
+      "default": "Rooms and services"
     },
     "services_intro": {
       "type": "textarea",
@@ -110,18 +110,18 @@
       },
       "default": [
         {
-          "name": "Canoe rides",
-          "text": "Paddle through the narrow canals.",
+          "name": "By the water",
+          "text": "Swim, walk or simply enjoy the view.",
           "icon": "wave"
         },
         {
-          "name": "Shikara boats",
-          "text": "Sightseeing on a traditional covered boat.",
+          "name": "Boat trips",
+          "text": "See the area from the water.",
           "icon": "anchor"
         },
         {
-          "name": "Houseboat stays",
-          "text": "Spend a night on the backwaters.",
+          "name": "Private cottages",
+          "text": "Your own space, with a place to sit outside.",
           "icon": "home"
         }
       ]
@@ -134,7 +134,7 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Book directly with us for the best rate and a personal reply."
+      "default": "Contact us directly to check your dates."
     },
     "contact_title": {
       "type": "text",
@@ -144,7 +144,7 @@
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": ""
+      "default": "Tell us your dates and we will reply personally."
     },
     "contact_note": {
       "type": "textarea",
@@ -162,9 +162,9 @@
       },
       "default": [
         {
-          "label": "Phone",
-          "display": "+91 96562 81423",
-          "e164": "+919656281423",
+          "label": "Reception",
+          "display": "+1 202-555-0142",
+          "e164": "+12025550142",
           "whatsapp": false
         }
       ]
@@ -174,7 +174,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "thomshomestay@gmail.com"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -187,7 +187,7 @@
       "default": [
         {
           "name": "Address",
-          "address": "Cullen Road, near Vijay Beach Park, Sea View Ward, Alleppey, Kerala 688012"
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -205,17 +205,17 @@
       "hosts": [
         "www.facebook.com"
       ],
-      "default": "https://www.facebook.com/thomshomestay"
+      "default": ""
     },
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Thoms Beach Homestay | Homestay near Alleppey Beach, Kerala"
+      "default": "Shorelark Homestay | Homestay by the beach"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "Our ancestral home near Alleppey Beach, ten minutes from the backwaters, with the privacy and comfort of a boutique hotel."
+      "default": "A relaxed place to stay near the sea, with comfortable rooms and a personal welcome."
     }
   },
   "allow_scripts": [],

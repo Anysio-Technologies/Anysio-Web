@@ -1,15 +1,13 @@
 {
   "slug": "cheng-heng-paper",
   "template_version": 1,
-  "name": "Cheng Heng Paper",
+  "name": "Foldmere Packaging",
   "business_type": "Packaging maker",
   "category": "industrial",
   "schema_type": "Organization",
   "country": "SG",
   "currency": "SGD",
   "locale": "en-SG",
-  "city": "Singapore",
-  "initials": "CH",
   "theme": {
     "palette": "steel",
     "font": "geometric",
@@ -18,25 +16,27 @@
     "color": "#1e3a5f"
   },
   "sources": {
-    "content_from": "https://www.chenghengpaper.com/",
+    "business": "Cheng Heng Paper",
+    "initials": "CH",
+    "look_from": "https://www.chenghengpaper.com/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Carton box manufacturer in Singapore since 1980"
+      "default": "Carton boxes and packaging"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Custom packaging for your business"
+      "default": "Packaging made for your product"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "Custom-made and ready-made carton boxes with low minimum order quantities, from our Singapore headquarters and plants in Malaysia, Indonesia and China."
+      "default": "Ready-made and custom boxes for shops, food businesses and online sellers."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "award",
-          "text": "Founded 1980"
+          "text": "Care in every detail"
         },
         {
           "icon": "box",
-          "text": "Low minimum orders"
+          "text": "Many sizes"
         }
       ]
     },
@@ -61,34 +61,34 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Custom and ready-made boxes",
-        "Low MOQ",
-        "Regional production"
+        "Ready-made and custom",
+        "Many sizes",
+        "Help with your design"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Packaging since 1980"
+      "default": "About Foldmere Packaging"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Cheng Heng Paper is a carton box manufacturer and supplier headquartered in Singapore, with production facilities in Malaysia, Indonesia and China.</p><p>Founded in 1980, we make custom and ready-made boxes and packaging, with low minimum order quantities.</p>"
+      "default": "<p>Welcome to Foldmere Packaging. We make boxes and packaging for businesses of every size.</p><p>Use this space to describe your products, your factory and your minimum order.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Production"
+      "default": "Tell us"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "Headquarters in Singapore",
-        "Plants in Malaysia, Indonesia and China",
-        "Low minimum order quantities"
+        "What you are packing",
+        "The size you need",
+        "How many boxes"
       ]
     },
     "services_title": {
@@ -111,23 +111,23 @@
       },
       "default": [
         {
-          "name": "Regular slotted cartons",
-          "text": "Standard shipping boxes in many sizes.",
+          "name": "Shipping cartons",
+          "text": "Strong boxes in many sizes.",
           "icon": "box"
         },
         {
-          "name": "Pizza boxes",
-          "text": "For F&B outlets.",
+          "name": "Food boxes",
+          "text": "Boxes for takeaway and bakery items.",
           "icon": "box"
         },
         {
-          "name": "E-commerce and logistics",
-          "text": "Boxes built for shipping.",
+          "name": "Online shop boxes",
+          "text": "Boxes that travel well.",
           "icon": "truck"
         },
         {
-          "name": "F&B packaging",
-          "text": "Packaging for food and beverage.",
+          "name": "Food packaging",
+          "text": "Packaging for food and drinks.",
           "icon": "utensils"
         },
         {
@@ -136,8 +136,8 @@
           "icon": "box"
         },
         {
-          "name": "Die-cut boxes",
-          "text": "Custom shapes and printing.",
+          "name": "Custom shapes",
+          "text": "Cut and printed to your design.",
           "icon": "scissors"
         }
       ]
@@ -145,17 +145,17 @@
     "cta_title": {
       "type": "text",
       "max": 80,
-      "default": "Have a project in mind?"
+      "default": "Need packaging?"
     },
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Send us your drawings or requirements and we'll prepare a quote."
+      "default": "Send us your sizes and we will prepare a quote."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Request a quote"
+      "default": "Ask for a quote"
     },
     "contact_intro": {
       "type": "textarea",
@@ -179,14 +179,8 @@
       "default": [
         {
           "label": "Office",
-          "display": "+65 6542 3388",
-          "e164": "+6565423388",
-          "whatsapp": false
-        },
-        {
-          "label": "WhatsApp",
-          "display": "+65 9487 1043",
-          "e164": "+6594871043",
+          "display": "+1 202-555-0108",
+          "e164": "+12025550108",
           "whatsapp": true
         }
       ]
@@ -196,7 +190,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "mail@chpaper.com.sg"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -208,8 +202,8 @@
       },
       "default": [
         {
-          "name": "Headquarters",
-          "address": "85 Loyang Way, Singapore 508768"
+          "name": "Address",
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -232,12 +226,12 @@
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Cheng Heng Paper | Carton box manufacturer in Singapore since 1980"
+      "default": "Foldmere Packaging | Carton boxes and packaging"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "Custom-made and ready-made carton boxes with low minimum order quantities, from our Singapore headquarters and plants in Malaysia, Indonesia and China."
+      "default": "Ready-made and custom boxes for shops, food businesses and online sellers."
     }
   },
   "allow_scripts": [],

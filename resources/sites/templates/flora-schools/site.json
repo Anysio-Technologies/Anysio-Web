@@ -1,15 +1,13 @@
 {
   "slug": "flora-schools",
   "template_version": 1,
-  "name": "Flora Schools",
+  "name": "Marigold Lane School",
   "business_type": "School",
   "category": "school",
   "schema_type": "School",
   "country": "NG",
   "currency": "NGN",
   "locale": "en-NG",
-  "city": "Ogba, Lagos",
-  "initials": "FS",
   "theme": {
     "palette": "jungle",
     "font": "rounded",
@@ -18,25 +16,27 @@
     "color": "#2c6236"
   },
   "sources": {
-    "content_from": "https://flora-schools.com/",
+    "business": "Flora Schools",
+    "initials": "FS",
+    "look_from": "https://flora-schools.com/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Nursery, primary and high school in Ogba, Lagos"
+      "default": "A caring school for young learners"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Committed to academic excellence since 1985"
+      "default": "A happy place to learn"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "Nursery, primary and high school programmes under the National Curriculum, with extra-curricular activities that develop the whole child."
+      "default": "A caring school where children learn to think, create and work together."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "award",
-          "text": "Since 1985"
+          "text": "Care in every detail"
         },
         {
           "icon": "clock",
-          "text": "Mon to Fri, 8 am to 5 pm"
+          "text": "Full school day"
         }
       ]
     },
@@ -61,41 +61,41 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Since 1985",
-        "National Curriculum",
-        "WAEC and NECO preparation"
+        "Caring teachers",
+        "Learning by doing",
+        "Safe surroundings"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "About Flora Schools"
+      "default": "About Marigold Lane School"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Flora School is a private school in Ogba, Lagos, operating since 1985.</p><p>We offer nursery, primary and high school programmes under the National Curriculum, with extra-curricular activities to develop the whole child.</p>"
+      "default": "<p>Welcome to Marigold Lane School. We want every child to feel safe, curious and proud of what they learn.</p><p>Use this space to tell parents about your teachers, your curriculum and your values.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Exam preparation"
+      "default": "For parents"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "Common Entrance",
-        "BECE",
-        "WAEC",
-        "NECO"
+        "Visit us during a school day",
+        "Meet the teachers",
+        "Ask about fees and transport",
+        "Get the term calendar"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Programmes"
+      "default": "Learning with us"
     },
     "services_intro": {
       "type": "textarea",
@@ -113,22 +113,22 @@
       "default": [
         {
           "name": "Nursery",
-          "text": "A caring start to school life.",
+          "text": "Learning through play, in small steps.",
           "icon": "heart"
         },
         {
           "name": "Primary",
-          "text": "Strong foundations in core subjects.",
+          "text": "Strong reading, writing and maths.",
           "icon": "book"
         },
         {
-          "name": "High school",
-          "text": "Preparation for BECE, WAEC and NECO.",
+          "name": "Secondary",
+          "text": "Preparing students for exams and beyond.",
           "icon": "award"
         },
         {
-          "name": "Extra-curricular",
-          "text": "Activities that develop the whole child.",
+          "name": "Music and arts",
+          "text": "Room to create and perform.",
           "icon": "music"
         }
       ]
@@ -141,7 +141,7 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "See our classrooms and meet our teachers. Call or email to arrange a visit."
+      "default": "See our classrooms and meet our teachers."
     },
     "contact_title": {
       "type": "text",
@@ -151,7 +151,7 @@
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": ""
+      "default": "Tell us the age of your child and when you would like to start."
     },
     "contact_note": {
       "type": "textarea",
@@ -169,15 +169,9 @@
       },
       "default": [
         {
-          "label": "Admissions",
-          "display": "0803 347 8426",
-          "e164": "+2348033478426",
-          "whatsapp": false
-        },
-        {
-          "label": "Admissions",
-          "display": "0802 317 6620",
-          "e164": "+2348023176620",
+          "label": "School office",
+          "display": "+1 202-555-0114",
+          "e164": "+12025550114",
           "whatsapp": false
         }
       ]
@@ -187,7 +181,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "info@flora-schools.com"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -199,8 +193,8 @@
       },
       "default": [
         {
-          "name": "School",
-          "address": "Oke-Ira and Sunmonu Street, Aguda, Ogba, Lagos"
+          "name": "Address",
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -214,7 +208,7 @@
       "default": [
         {
           "days": "Monday to Friday",
-          "time": "8:00 am to 5:00 pm"
+          "time": "8:00 am to 3:00 pm"
         }
       ]
     },
@@ -228,12 +222,12 @@
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Flora Schools | Nursery, primary and high school in Ogba, Lagos"
+      "default": "Marigold Lane School | A caring school for young learners"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "Nursery, primary and high school programmes under the National Curriculum, with extra-curricular activities that develop the whole child."
+      "default": "A caring school where children learn to think, create and work together."
     }
   },
   "allow_scripts": [],

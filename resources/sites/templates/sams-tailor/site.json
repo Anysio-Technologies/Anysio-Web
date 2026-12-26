@@ -1,15 +1,13 @@
 {
   "slug": "sams-tailor",
   "template_version": 1,
-  "name": "Sam's Tailor",
+  "name": "Threadmoor Tailors",
   "business_type": "Tailor",
   "category": "tailor",
   "schema_type": "ClothingStore",
   "country": "HK",
   "currency": "HKD",
   "locale": "en-HK",
-  "city": "Tsim Sha Tsui, Hong Kong",
-  "initials": "S",
   "theme": {
     "palette": "charcoal",
     "font": "serif",
@@ -18,25 +16,27 @@
     "color": "#2a2724"
   },
   "sources": {
-    "content_from": "https://samstailor.com/",
+    "business": "Sam's Tailor",
+    "initials": "S",
+    "look_from": "https://samstailor.com/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Bespoke tailor in Tsim Sha Tsui since 1957"
+      "default": "Suits and shirts made to measure"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Legendary tailoring"
+      "default": "A suit that is truly yours"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "One of Hong Kong's longest-standing bespoke tailors, in the same place since 1957 and now in its third generation."
+      "default": "Choose your fabric, get measured and wear clothes made for you."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "award",
-          "text": "Since 1957"
+          "text": "Care in every detail"
         },
         {
           "icon": "pin",
-          "text": "Burlington Arcade, TST"
+          "text": "Easy to find"
         }
       ]
     },
@@ -61,34 +61,34 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Since 1957",
-        "Third-generation family business",
-        "Fabrics from Italy, Japan and the UK"
+        "Made to measure",
+        "Wide choice of fabrics",
+        "Careful finishing"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Three generations of tailoring"
+      "default": "About Threadmoor Tailors"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Sam's Tailor has worked from the same location since opening in 1957, passed down through three generations.</p><p>We're known for fine service, fine fabrics and discretion. Our fabrics come from Italy, Japan and the UK.</p>"
+      "default": "<p>Welcome to Threadmoor Tailors. We make clothes that fit well and feel good to wear.</p><p>Use this space to tell customers about your fabrics, your fittings and how long an order takes.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Our fabrics"
+      "default": "You choose"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "Italy",
-        "Japan",
-        "United Kingdom"
+        "Fabric",
+        "Lapels and pockets",
+        "Buttons"
       ]
     },
     "services_title": {
@@ -111,28 +111,28 @@
       },
       "default": [
         {
-          "name": "Custom suits",
-          "text": "Cut and made for you.",
+          "name": "Suits",
+          "text": "Cut to your measurements.",
           "icon": "scissors"
         },
         {
-          "name": "Made-to-measure shirts",
-          "text": "In fabrics you choose.",
+          "name": "Jackets and blazers",
+          "text": "For work, evenings and weekends.",
           "icon": "scissors"
         },
         {
-          "name": "Bespoke evening wear",
-          "text": "For your special occasions.",
+          "name": "Special occasions",
+          "text": "Outfits for weddings and events.",
           "icon": "star"
         },
         {
-          "name": "Wedding attire",
-          "text": "For the groom and his party.",
+          "name": "Alterations",
+          "text": "Make the clothes you love fit again.",
           "icon": "heart"
         },
         {
-          "name": "Accessories",
-          "text": "Pocket squares, ties and cufflinks.",
+          "name": "Business wear",
+          "text": "Smart clothes for every working day.",
           "icon": "briefcase"
         }
       ]
@@ -140,12 +140,12 @@
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Book a fitting"
+      "default": "Visit the shop"
     },
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": ""
+      "default": "Walk in, or call ahead to book a fitting."
     },
     "contact_note": {
       "type": "textarea",
@@ -163,9 +163,9 @@
       },
       "default": [
         {
-          "label": "WhatsApp",
-          "display": "+852 9883 5727",
-          "e164": "+85298835727",
+          "label": "Shop",
+          "display": "+1 202-555-0135",
+          "e164": "+12025550135",
           "whatsapp": true
         }
       ]
@@ -174,7 +174,9 @@
       "type": "list",
       "max_items": 3,
       "item": "email",
-      "default": []
+      "default": [
+        "hello@example.com"
+      ]
     },
     "locations": {
       "type": "list",
@@ -185,8 +187,8 @@
       },
       "default": [
         {
-          "name": "Shop",
-          "address": "Burlington Arcade, Tsim Sha Tsui, Kowloon, Hong Kong"
+          "name": "Address",
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -204,17 +206,17 @@
       "hosts": [
         "www.facebook.com"
       ],
-      "default": "https://www.facebook.com/samstailor"
+      "default": ""
     },
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Sam's Tailor | Bespoke tailor in Tsim Sha Tsui since 1957"
+      "default": "Threadmoor Tailors | Suits and shirts made to measure"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "One of Hong Kong's longest-standing bespoke tailors, in the same place since 1957 and now in its third generation."
+      "default": "Choose your fabric, get measured and wear clothes made for you."
     }
   },
   "allow_scripts": [],

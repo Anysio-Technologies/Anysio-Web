@@ -5,6 +5,7 @@ namespace App\Services\Sites;
 /**
  * One website design: resources/sites/templates/<slug>/ with site.json (sample content as fields with
  * defaults, and "design": look and starting sections) and assets/ (colours in css/theme.css, pictures in img/).
+ * The sample business is made up; "sources" says whose website the look was first drawn for, and is never shown.
  * The 50 demo sites are the first designs. Pages are drawn by the shared renderer, never by design code.
  */
 final class Template

@@ -1,15 +1,13 @@
 {
   "slug": "real-private-schools",
   "template_version": 1,
-  "name": "Real Private Schools",
+  "name": "Hollowbrook School",
   "business_type": "School",
   "category": "school",
   "schema_type": "School",
   "country": "NG",
   "currency": "NGN",
   "locale": "en-NG",
-  "city": "Igando, Lagos",
-  "initials": "RPS",
   "theme": {
     "palette": "maroon",
     "font": "serif",
@@ -18,25 +16,27 @@
     "color": "#7b1e1e"
   },
   "sources": {
-    "content_from": "https://realprivateschools.com.ng/",
+    "business": "Real Private Schools",
+    "initials": "RPS",
+    "look_from": "https://realprivateschools.com.ng/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Crèche, nursery, primary and secondary school in Igando, Lagos"
+      "default": "Day school for all ages"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "A centre of high academic excellence and pragmatic education"
+      "default": "Learning with purpose"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "Child-friendly classrooms, Montessori materials and qualified, experienced teachers, from crèche to secondary school."
+      "default": "A caring school where children learn to think, create and work together."
     },
     "hero_facts": {
       "type": "list",
@@ -48,7 +48,7 @@
       "default": [
         {
           "icon": "users",
-          "text": "Crèche to secondary"
+          "text": "Small classes"
         },
         {
           "icon": "truck",
@@ -61,41 +61,41 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Montessori materials",
-        "Fully equipped science and ICT labs",
-        "Organised school transport"
+        "Caring teachers",
+        "Learning by doing",
+        "Safe surroundings"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "About Real Private Schools"
+      "default": "About Hollowbrook School"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Real Private Schools in Igando, Lagos, has crèche, nursery, primary and secondary sections. Our child-friendly classrooms support each child's social, emotional, physical and cognitive development.</p><p>We use Montessori materials in the nursery and primary sections, and our qualified, experienced teachers and caregivers work as teams.</p>"
+      "default": "<p>Welcome to Hollowbrook School. We want every child to feel safe, curious and proud of what they learn.</p><p>Use this space to tell parents about your teachers, your curriculum and your values.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Sections"
+      "default": "For parents"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "Crèche",
-        "Nursery",
-        "Primary",
-        "Secondary"
+        "Visit us during a school day",
+        "Meet the teachers",
+        "Ask about fees and transport",
+        "Get the term calendar"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Our facilities"
+      "default": "Learning with us"
     },
     "services_intro": {
       "type": "textarea",
@@ -112,33 +112,33 @@
       },
       "default": [
         {
-          "name": "Purpose-built school",
-          "text": "A purpose-built building with a calm, focused learning environment.",
+          "name": "Classrooms",
+          "text": "Bright rooms made for learning.",
           "icon": "home"
         },
         {
-          "name": "Science laboratories",
-          "text": "Fully equipped labs for practical science.",
+          "name": "Science",
+          "text": "Hands-on lessons and experiments.",
           "icon": "flask"
         },
         {
-          "name": "ICT lab",
-          "text": "Modern computers and facilities.",
+          "name": "Computer studies",
+          "text": "Useful skills for a digital world.",
           "icon": "chart"
         },
         {
-          "name": "Montessori materials",
-          "text": "The latest Montessori materials in nursery and primary.",
+          "name": "Primary",
+          "text": "Strong reading, writing and maths.",
           "icon": "book"
         },
         {
-          "name": "Team teaching",
-          "text": "Qualified teachers and caregivers working together.",
+          "name": "Clubs and sports",
+          "text": "Teamwork, games and new friends.",
           "icon": "users"
         },
         {
-          "name": "Transport",
-          "text": "An organised school transport system.",
+          "name": "School transport",
+          "text": "Ask us about routes and pick-up times.",
           "icon": "truck"
         }
       ]
@@ -151,7 +151,7 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "See our classrooms and meet our teachers. Call or email to arrange a visit."
+      "default": "See our classrooms and meet our teachers."
     },
     "contact_title": {
       "type": "text",
@@ -161,7 +161,7 @@
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": "Call us to book a visit to the school."
+      "default": "Tell us the age of your child and when you would like to start."
     },
     "contact_note": {
       "type": "textarea",
@@ -179,15 +179,9 @@
       },
       "default": [
         {
-          "label": "Admissions",
-          "display": "0802 352 1391",
-          "e164": "+2348023521391",
-          "whatsapp": false
-        },
-        {
-          "label": "Admissions",
-          "display": "0805 585 8718",
-          "e164": "+2348055858718",
+          "label": "School office",
+          "display": "+1 202-555-0133",
+          "e164": "+12025550133",
           "whatsapp": false
         }
       ]
@@ -196,7 +190,9 @@
       "type": "list",
       "max_items": 3,
       "item": "email",
-      "default": []
+      "default": [
+        "hello@example.com"
+      ]
     },
     "locations": {
       "type": "list",
@@ -207,8 +203,8 @@
       },
       "default": [
         {
-          "name": "School",
-          "address": "KM 42, Isheri-LASU Road (Plot 234B), opposite Rosellas Amusement Park, Oko Filling Bus Stop, Igando, Lagos"
+          "name": "Address",
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -226,17 +222,17 @@
       "hosts": [
         "www.facebook.com"
       ],
-      "default": "https://www.facebook.com/realprivateschools"
+      "default": ""
     },
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Real Private Schools | Igando, Lagos"
+      "default": "Hollowbrook School | Day school for all ages"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "Child-friendly classrooms, Montessori materials and qualified, experienced teachers, from crèche to secondary school."
+      "default": "A caring school where children learn to think, create and work together."
     }
   },
   "allow_scripts": [],

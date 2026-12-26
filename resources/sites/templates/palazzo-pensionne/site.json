@@ -1,15 +1,13 @@
 {
   "slug": "palazzo-pensionne",
   "template_version": 1,
-  "name": "Palazzo Pensionne",
+  "name": "Solferra Rooms",
   "business_type": "Small hotel",
   "category": "stay",
   "schema_type": "Hotel",
   "country": "PH",
   "currency": "PHP",
   "locale": "en-PH",
-  "city": "Cebu City, Philippines",
-  "initials": "PP",
   "theme": {
     "palette": "terracotta",
     "font": "geometric",
@@ -18,25 +16,27 @@
     "color": "#9a3f1f"
   },
   "sources": {
-    "content_from": "http://www.palazzopensionne.com.ph/",
+    "business": "Palazzo Pensionne",
+    "initials": "PP",
+    "look_from": "http://www.palazzopensionne.com.ph/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Small hotel in Cebu City, Philippines"
+      "default": "Small hotel in the city"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Your homey residence in Cebu"
+      "default": "A calm place to stay in a busy city"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "A small pension in a safe, quiet residential area, close to Downtown, Uptown and Midtown Cebu, and away from the worst of the traffic."
+      "default": "Comfortable rooms for work trips and holidays, with shops, food and transport close by."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "wifi",
-          "text": "Fiber Wi-Fi throughout"
+          "text": "Free Wi-Fi"
         },
         {
           "icon": "star",
-          "text": "Best rate when you book direct"
+          "text": "Personal service"
         }
       ]
     },
@@ -61,40 +61,40 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Fiber Wi-Fi in the whole hotel",
-        "Best Rate Guarantee",
-        "Central, quiet location"
+        "Clean, comfortable rooms",
+        "Close to shops and food",
+        "Friendly service"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Quiet, central and comfortable"
+      "default": "About Solferra Rooms"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Palazzo Pensionne is a small pension in a safe residential area of Cebu City. You're close to Downtown, Uptown and Midtown, with less traffic than the commercial districts.</p><p>Book with us directly for our Best Rate Guarantee.</p>"
+      "default": "<p>Welcome to Solferra Rooms. We offer simple, comfortable rooms in the city, for business and holidays.</p><p>Use this space to tell guests what makes your place special, how to get there and what is nearby.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Why book direct"
+      "default": "Good to know"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "Best Rate Guarantee on direct bookings",
-        "Fiber Wi-Fi in every room",
-        "Central but quiet location"
+        "Tell us your arrival time",
+        "Ask us about longer stays",
+        "Local tips from our team"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Rooms"
+      "default": "Rooms and services"
     },
     "services_intro": {
       "type": "textarea",
@@ -111,18 +111,18 @@
       },
       "default": [
         {
-          "name": "Suites",
-          "text": "Spacious suites with urban touches.",
+          "name": "Comfortable rooms",
+          "text": "Clean rooms with fresh linen and a private bathroom.",
           "icon": "bed"
         },
         {
-          "name": "Cozy rooms",
-          "text": "Earthy-toned rooms with warm lighting.",
+          "name": "Family rooms",
+          "text": "Extra space for families and small groups.",
           "icon": "bed"
         },
         {
-          "name": "Wi-Fi",
-          "text": "Fiber connection covering the whole hotel and all rooms.",
+          "name": "Free Wi-Fi",
+          "text": "Stay connected in every room.",
           "icon": "wifi"
         }
       ]
@@ -135,17 +135,17 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Book directly with us for the best rate and a personal reply."
+      "default": "Contact us directly to check your dates."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Book direct"
+      "default": "Book your stay"
     },
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": "Email us for rates and availability."
+      "default": "Tell us your dates and we will reply personally."
     },
     "contact_note": {
       "type": "textarea",
@@ -161,14 +161,21 @@
         "e164": "phone",
         "whatsapp": "boolean"
       },
-      "default": []
+      "default": [
+        {
+          "label": "Reception",
+          "display": "+1 202-555-0131",
+          "e164": "+12025550131",
+          "whatsapp": false
+        }
+      ]
     },
     "emails": {
       "type": "list",
       "max_items": 3,
       "item": "email",
       "default": [
-        "palazzo_pensionne@hotmail.com"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -178,7 +185,12 @@
         "name": "text",
         "address": "text"
       },
-      "default": []
+      "default": [
+        {
+          "name": "Address",
+          "address": "1 Example Street, Your Town"
+        }
+      ]
     },
     "hours": {
       "type": "list",
@@ -194,17 +206,17 @@
       "hosts": [
         "www.facebook.com"
       ],
-      "default": "https://www.facebook.com/pages/Palazzo-Pensionne/168685010970"
+      "default": ""
     },
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Palazzo Pensionne | Small hotel in Cebu City, Philippines"
+      "default": "Solferra Rooms | Small hotel in the city"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "A small pension in a safe, quiet residential area, close to Downtown, Uptown and Midtown Cebu, and away from the worst of the traffic."
+      "default": "Comfortable rooms for work trips and holidays, with shops, food and transport close by."
     }
   },
   "allow_scripts": [],

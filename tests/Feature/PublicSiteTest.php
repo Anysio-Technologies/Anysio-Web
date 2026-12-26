@@ -47,7 +47,7 @@ class PublicSiteTest extends TestCase
         $page = app(SitePages::class)->draft($site);
         $page['sections'][0]['props']['title'] = 'Unpublished headline';
         $site->update(['page' => $page]);
-        $this->get('http://draft-check.anysio.test/')->assertOk()->assertSee('We fight fiercely'); // published copy, from before the page builder
+        $this->get('http://draft-check.anysio.test/')->assertOk()->assertSee('Clear advice when it matters'); // published copy, from before the page builder
 
         $this->get('http://draft-check.anysio.test/')->assertOk()->assertDontSee('Unpublished headline');
     }

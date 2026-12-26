@@ -1,15 +1,13 @@
 {
   "slug": "threewin-homestay",
   "template_version": 1,
-  "name": "Threewin Homestay",
+  "name": "Three Ferns Homestay",
   "business_type": "Homestay",
   "category": "stay",
   "schema_type": "BedAndBreakfast",
   "country": "ID",
   "currency": "IDR",
   "locale": "en",
-  "city": "Ubud, Bali",
-  "initials": "3W",
   "theme": {
     "palette": "jungle",
     "font": "serif",
@@ -18,25 +16,27 @@
     "color": "#2c6236"
   },
   "sources": {
-    "content_from": "https://www.threewinhomestay.com/",
+    "business": "Threewin Homestay",
+    "initials": "3W",
+    "look_from": "https://www.threewinhomestay.com/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Bed and breakfast in central Ubud, Bali"
+      "default": "Homestay with breakfast"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "A quiet, natural oasis in the middle of Ubud"
+      "default": "Simple rooms, green views"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "A bed and breakfast run by a Balinese family since 2014, with four king-bed rooms and breakfast served on your own terrace."
+      "default": "A small, friendly place to stay with comfortable rooms, quiet surroundings and helpful hosts."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "bed",
-          "text": "Four king-bed rooms"
+          "text": "Comfortable rooms"
         },
         {
           "icon": "coffee",
-          "text": "Breakfast included"
+          "text": "Breakfast available"
         }
       ]
     },
@@ -61,41 +61,41 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "King-size beds",
-        "Breakfast on your private terrace",
-        "Airport shuttle on request"
+        "Quiet surroundings",
+        "Helpful hosts",
+        "Comfortable rooms"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "A Balinese family welcome"
+      "default": "About Three Ferns Homestay"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Threewin Homestay is a bed and breakfast run by a Balinese family in a quiet backwater of central Ubud. We opened in April 2014 with four bedrooms, and we live next door with our three children.</p><p>Check-in is from 2 pm to 10 pm and check-out is before 12 noon.</p>"
+      "default": "<p>Welcome to Three Ferns Homestay. We are a small guest house where every guest gets a personal welcome.</p><p>Use this space to tell guests about your rooms, your story and the places you love nearby.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Included"
+      "default": "Good to know"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "Air conditioning",
-        "Daily room service",
-        "Breakfast on your terrace",
-        "Free Wi-Fi, parking and luggage storage"
+        "Tell us your arrival time",
+        "Ask us about longer stays",
+        "Local tips from our team",
+        "Families are welcome"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Your stay"
+      "default": "Rooms and services"
     },
     "services_intro": {
       "type": "textarea",
@@ -112,23 +112,23 @@
       },
       "default": [
         {
-          "name": "Four bedrooms",
-          "text": "Each with a king-size bed and air conditioning.",
+          "name": "Comfortable rooms",
+          "text": "Clean rooms with fresh linen and a private bathroom.",
           "icon": "bed"
         },
         {
           "name": "Breakfast",
-          "text": "Served on your private terrace.",
+          "text": "Start the day with a fresh breakfast.",
           "icon": "coffee"
         },
         {
-          "name": "Airport shuttle",
-          "text": "Arranged on request.",
+          "name": "Transport",
+          "text": "Ask us to arrange a pick-up or a car.",
           "icon": "car"
         },
         {
-          "name": "Free extras",
-          "text": "Wi-Fi, parking and luggage storage.",
+          "name": "Free Wi-Fi",
+          "text": "Stay connected in every room.",
           "icon": "wifi"
         }
       ]
@@ -141,17 +141,17 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Book directly with us for the best rate and a personal reply."
+      "default": "Contact us directly to check your dates."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Book your room"
+      "default": "Book your stay"
     },
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": ""
+      "default": "Tell us your dates and we will reply personally."
     },
     "contact_note": {
       "type": "textarea",
@@ -169,16 +169,10 @@
       },
       "default": [
         {
-          "label": "Windi (WhatsApp)",
-          "display": "+62 812 3819 7835",
-          "e164": "+6281238197835",
+          "label": "Reception",
+          "display": "+1 202-555-0143",
+          "e164": "+12025550143",
           "whatsapp": true
-        },
-        {
-          "label": "Sampo",
-          "display": "+62 821 4681 3186",
-          "e164": "+6282146813186",
-          "whatsapp": false
         }
       ]
     },
@@ -186,7 +180,9 @@
       "type": "list",
       "max_items": 3,
       "item": "email",
-      "default": []
+      "default": [
+        "hello@example.com"
+      ]
     },
     "locations": {
       "type": "list",
@@ -198,7 +194,7 @@
       "default": [
         {
           "name": "Address",
-          "address": "Gang Anila 13, Ubud, Bali 80571"
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -211,12 +207,12 @@
       },
       "default": [
         {
-          "days": "Check-in",
-          "time": "2:00 pm to 10:00 pm"
+          "days": "Reception",
+          "time": "8:00 am to 8:00 pm"
         },
         {
-          "days": "Check-out",
-          "time": "Before 12:00 noon"
+          "days": "Check-in",
+          "time": "From 2:00 pm"
         }
       ]
     },
@@ -225,17 +221,17 @@
       "hosts": [
         "www.facebook.com"
       ],
-      "default": "https://www.facebook.com/Threewin.Homestay"
+      "default": ""
     },
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Threewin Homestay | Bed and breakfast in central Ubud, Bali"
+      "default": "Three Ferns Homestay | Homestay with breakfast"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "A bed and breakfast run by a Balinese family since 2014, with four king-bed rooms and breakfast served on your own terrace."
+      "default": "A small, friendly place to stay with comfortable rooms, quiet surroundings and helpful hosts."
     }
   },
   "allow_scripts": [],

@@ -1,15 +1,13 @@
 {
   "slug": "villieria-radiators",
   "template_version": 1,
-  "name": "Villieria Radiators",
+  "name": "Coolcrest Radiators",
   "business_type": "Radiator workshop",
   "category": "trade",
   "schema_type": "AutoRepair",
   "country": "ZA",
   "currency": "ZAR",
   "locale": "en-ZA",
-  "city": "Pretoria West",
-  "initials": "VR",
   "theme": {
     "palette": "steel",
     "font": "geometric",
@@ -18,25 +16,27 @@
     "color": "#1e3a5f"
   },
   "sources": {
-    "content_from": "https://vilrad.co.za/",
+    "business": "Villieria Radiators",
+    "initials": "VR",
+    "look_from": "https://vilrad.co.za/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Radiator and vehicle cooling specialists, Pretoria"
+      "default": "Radiator repairs and parts"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Your one point of supply for all your vehicle cooling needs"
+      "default": "Keep your engine cool"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "44 years of cleaning, repairing and supplying radiators and coolers for domestic, commercial and earth-moving vehicles."
+      "default": "Radiators repaired, cleaned and replaced for cars, trucks and machines."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "award",
-          "text": "44 years in the industry"
+          "text": "Care in every detail"
         },
         {
           "icon": "truck",
-          "text": "Collection and delivery"
+          "text": "Cars and trucks"
         }
       ]
     },
@@ -61,35 +61,35 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "44 years in vehicle cooling",
-        "Any make or model",
-        "Collect and deliver in Gauteng and North West"
+        "Repairs and replacements",
+        "Cars, trucks and machines",
+        "Practical advice"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Vehicle cooling, done properly"
+      "default": "About Coolcrest Radiators"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Villieria Radiators has been in the vehicle cooling industry for 44 years. We clean, repair and supply radiators, condensers, intercoolers, oil coolers and fuel tanks for domestic, commercial and earth-moving clients.</p><p>We also repair and maintain genset radiators and intercoolers of any make or model, and we collect and deliver in Gauteng and North West.</p>"
+      "default": "<p>Welcome to Coolcrest Radiators. We repair and supply radiators for vehicles and machines.</p><p>Use this space to tell customers about your workshop and the brands you work with.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Who we work for"
+      "default": "We work on"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "Domestic vehicles",
-        "Commercial fleets",
-        "Earth-moving equipment",
-        "Generator sets"
+        "Cars",
+        "Trucks",
+        "Farm machines",
+        "Generators"
       ]
     },
     "services_title": {
@@ -112,33 +112,33 @@
       },
       "default": [
         {
-          "name": "Radiators",
-          "text": "Cleaning, repair and supply.",
+          "name": "Radiator repairs",
+          "text": "Leaks and damage repaired.",
           "icon": "gear"
         },
         {
-          "name": "Condensers",
-          "text": "Repair and supply.",
+          "name": "New radiators",
+          "text": "Replacements for many vehicles.",
           "icon": "gear"
         },
         {
-          "name": "Intercoolers",
-          "text": "Repair and supply.",
+          "name": "Radiator parts",
+          "text": "Caps, hoses and fittings.",
           "icon": "gear"
         },
         {
-          "name": "Oil coolers",
-          "text": "Repair and supply.",
+          "name": "Industrial radiators",
+          "text": "Cooling for machines and generators.",
           "icon": "gear"
         },
         {
-          "name": "Fuel tanks",
-          "text": "Cleaning and repair.",
+          "name": "Cleaning and flushing",
+          "text": "Clear blockages and improve cooling.",
           "icon": "droplet"
         },
         {
-          "name": "Gensets",
-          "text": "Genset radiator and intercooler repair and maintenance.",
+          "name": "Overheating checks",
+          "text": "Find out why your engine runs hot.",
           "icon": "flame"
         }
       ]
@@ -146,17 +146,17 @@
     "cta_title": {
       "type": "text",
       "max": 80,
-      "default": "Need a hand?"
+      "default": "Engine running hot?"
     },
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Call us today for friendly advice and a quote."
+      "default": "Call us before it becomes a bigger problem."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Get a quote"
+      "default": "Contact the workshop"
     },
     "contact_intro": {
       "type": "textarea",
@@ -179,21 +179,9 @@
       },
       "default": [
         {
-          "label": "Office",
-          "display": "012 327 1734",
-          "e164": "+27123271734",
-          "whatsapp": false
-        },
-        {
-          "label": "Louis",
-          "display": "082 551 1775",
-          "e164": "+27825511775",
-          "whatsapp": false
-        },
-        {
-          "label": "Martin",
-          "display": "082 561 6546",
-          "e164": "+27825616546",
+          "label": "Workshop",
+          "display": "+1 202-555-0148",
+          "e164": "+12025550148",
           "whatsapp": false
         }
       ]
@@ -203,7 +191,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "info@vilrad.co.za"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -216,7 +204,7 @@
       "default": [
         {
           "name": "Address",
-          "address": "296 Soutter Street, Pretoria West"
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -239,12 +227,12 @@
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Villieria Radiators | Pretoria West"
+      "default": "Coolcrest Radiators | Radiator repairs and parts"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "44 years of cleaning, repairing and supplying radiators and coolers for domestic, commercial and earth-moving vehicles."
+      "default": "Radiators repaired, cleaned and replaced for cars, trucks and machines."
     }
   },
   "allow_scripts": [],

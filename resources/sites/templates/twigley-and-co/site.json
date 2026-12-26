@@ -1,15 +1,13 @@
 {
   "slug": "twigley-and-co",
   "template_version": 1,
-  "name": "Twigley & Co",
+  "name": "Ledgerfern Accountants",
   "business_type": "Accountant",
   "category": "pro",
   "schema_type": "AccountingService",
   "country": "NZ",
   "currency": "NZD",
   "locale": "en-NZ",
-  "city": "Auckland",
-  "initials": "T&C",
   "theme": {
     "palette": "plum",
     "font": "geometric",
@@ -18,25 +16,27 @@
     "color": "#5b2a86"
   },
   "sources": {
-    "content_from": "https://charteredaccountantauckland.co.nz/",
+    "business": "Twigley & Co",
+    "initials": "T&C",
+    "look_from": "https://charteredaccountantauckland.co.nz/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Chartered accountants for small business in Auckland"
+      "default": "Accounting and tax help"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "A small business accountant in Auckland"
+      "default": "More time for your business, less on paperwork"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "Personal, tailored accounting and business advice for small and medium businesses, explained in plain language and delivered on time."
+      "default": "Accounts, tax and practical advice for small businesses and individuals."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "calendar",
-          "text": "Deadlines met"
+          "text": "Easy booking"
         },
         {
           "icon": "users",
-          "text": "Personal service"
+          "text": "For small businesses"
         }
       ]
     },
@@ -61,34 +61,34 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Plain-language advice",
-        "Agreed timetables",
-        "Expert accountants"
+        "Clear advice",
+        "Personal service",
+        "Deadlines met"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "About Twigley & Co"
+      "default": "About Ledgerfern Accountants"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Twigley &amp; Co Chartered Accountants is a small suburban Auckland firm working with small and medium businesses.</p><p>We give personal, tailored service with timely accounting and business advice. We agree a timetable for your work with you, and we meet our deadlines.</p>"
+      "default": "<p>Welcome to Ledgerfern Accountants. We help small businesses keep their accounts in order and understand their numbers.</p><p>Use this space to introduce your team, your qualifications and the clients you work with.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "How we work"
+      "default": "Bring along"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "Plain-language business and tax advice",
-        "Agreed work timetables",
-        "Deadlines met"
+        "Your latest accounts",
+        "Your questions",
+        "Your plans for the year"
       ]
     },
     "services_title": {
@@ -112,17 +112,17 @@
       "default": [
         {
           "name": "Accounting",
-          "text": "Annual accounts for small and medium businesses.",
+          "text": "Accounts and bookkeeping support.",
           "icon": "chart"
         },
         {
           "name": "Tax",
-          "text": "Tax advice you can understand.",
+          "text": "Tax returns and planning.",
           "icon": "book"
         },
         {
           "name": "Business advice",
-          "text": "Practical advice when you need it.",
+          "text": "Plan your next step with clear numbers.",
           "icon": "briefcase"
         }
       ]
@@ -130,7 +130,7 @@
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Talk to us"
+      "default": "Talk to an accountant"
     },
     "contact_intro": {
       "type": "textarea",
@@ -154,8 +154,8 @@
       "default": [
         {
           "label": "Office",
-          "display": "09 950 3647",
-          "e164": "+6499503647",
+          "display": "+1 202-555-0144",
+          "e164": "+12025550144",
           "whatsapp": false
         }
       ]
@@ -165,7 +165,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "info@twigley.co.nz"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -175,7 +175,12 @@
         "name": "text",
         "address": "text"
       },
-      "default": []
+      "default": [
+        {
+          "name": "Address",
+          "address": "1 Example Street, Your Town"
+        }
+      ]
     },
     "hours": {
       "type": "list",
@@ -196,12 +201,12 @@
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Twigley & Co | Chartered accountants for small business in Auckland"
+      "default": "Ledgerfern Accountants | Accounting and tax help"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "Personal, tailored accounting and business advice for small and medium businesses, explained in plain language and delivered on time."
+      "default": "Accounts, tax and practical advice for small businesses and individuals."
     }
   },
   "allow_scripts": [],

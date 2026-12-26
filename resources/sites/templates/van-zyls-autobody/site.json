@@ -1,15 +1,13 @@
 {
   "slug": "van-zyls-autobody",
   "template_version": 1,
-  "name": "Van Zyl's Autobody",
+  "name": "Redfinch Autobody",
   "business_type": "Panel beater",
   "category": "trade",
   "schema_type": "AutoBodyShop",
   "country": "ZA",
   "currency": "ZAR",
   "locale": "en-ZA",
-  "city": "Pretoria",
-  "initials": "VZ",
   "theme": {
     "palette": "red",
     "font": "geometric",
@@ -18,25 +16,27 @@
     "color": "#a51d1d"
   },
   "sources": {
-    "content_from": "https://vanzylsautobody.co.za/",
+    "business": "Van Zyl's Autobody",
+    "initials": "VZ",
+    "look_from": "https://vanzylsautobody.co.za/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Panel beaters in Jan Niemand Park, Pretoria"
+      "default": "Autobody repairs and paint"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Assess. Repair. Satisfaction."
+      "default": "From dents to a smooth finish"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "Quality, safe repairs and good customer care, from a Pretoria panel beater founded in 1980."
+      "default": "Dents, scratches and accident damage repaired, with paint matched to your car."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "award",
-          "text": "Since 1980"
+          "text": "Care in every detail"
         },
         {
           "icon": "car",
-          "text": "Own paint shop"
+          "text": "All makes welcome"
         }
       ]
     },
@@ -61,41 +61,41 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Panel beating since 1980",
-        "Spray painting in our own paint shop",
-        "Valet and polishing"
+        "Careful repairs",
+        "Matched paint",
+        "Clear quotes"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Over 40 years of panel beating"
+      "default": "About Redfinch Autobody"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Hennie Van Zyl founded the business in 1980. In 1989 we added a second premises with a paint shop, in 2007 we became Van Zyl's Autobody, and in 2020 the company became 52% black-owned.</p><p>Our aim hasn't changed: quality, safe repairs and good customer care.</p>"
+      "default": "<p>Welcome to Redfinch Autobody. We repair damaged cars and bring back their finish.</p><p>Use this space to show your best repairs and tell customers how you work.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Our history"
+      "default": "What to expect"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "1980: founded by Hennie Van Zyl",
-        "1989: paint shop added",
-        "2007: renamed Van Zyl's Autobody",
-        "2020: 52% black-owned"
+        "A written quote",
+        "Regular updates",
+        "Careful colour matching",
+        "A final check with you"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Services"
+      "default": "What we do"
     },
     "services_intro": {
       "type": "textarea",
@@ -112,18 +112,18 @@
       },
       "default": [
         {
-          "name": "Panel beating",
-          "text": "Accident and dent repairs, done safely and properly.",
+          "name": "Panel repairs",
+          "text": "Dents, scratches and accident damage.",
           "icon": "car"
         },
         {
           "name": "Spray painting",
-          "text": "Professional finishes from our own paint shop.",
+          "text": "Colour matched to your car.",
           "icon": "droplet"
         },
         {
-          "name": "Valet and polishing",
-          "text": "Bring back the shine after your repair.",
+          "name": "Polishing",
+          "text": "A clean, smooth finish.",
           "icon": "star"
         }
       ]
@@ -131,17 +131,17 @@
     "cta_title": {
       "type": "text",
       "max": 80,
-      "default": "Need a hand?"
+      "default": "Has your car been damaged?"
     },
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Call us today for friendly advice and a quote."
+      "default": "Send us a message and we will tell you what we can do."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Get a quote"
+      "default": "Ask for a quote"
     },
     "contact_intro": {
       "type": "textarea",
@@ -164,15 +164,9 @@
       },
       "default": [
         {
-          "label": "Office",
-          "display": "012 800 1564",
-          "e164": "+27128001564",
-          "whatsapp": false
-        },
-        {
-          "label": "Mobile",
-          "display": "071 227 1485",
-          "e164": "+27712271485",
+          "label": "Workshop",
+          "display": "+1 202-555-0147",
+          "e164": "+12025550147",
           "whatsapp": false
         }
       ]
@@ -182,7 +176,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "info@vanzylsautobody.co.za"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -195,7 +189,7 @@
       "default": [
         {
           "name": "Address",
-          "address": "258 Brander Street, Jan Niemand Park, Pretoria, 0186"
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -218,12 +212,12 @@
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Van Zyl's Autobody | Panel beaters in Jan Niemand Park, Pretoria"
+      "default": "Redfinch Autobody | Autobody repairs and paint"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "Quality, safe repairs and good customer care, from a Pretoria panel beater founded in 1980."
+      "default": "Dents, scratches and accident damage repaired, with paint matched to your car."
     }
   },
   "allow_scripts": [],

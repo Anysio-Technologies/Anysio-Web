@@ -1,15 +1,13 @@
 {
   "slug": "rsh-plumbing-heating",
   "template_version": 1,
-  "name": "RSH Plumbing & Heating",
+  "name": "Tapwell & Pike",
   "business_type": "Plumber",
   "category": "trade",
   "schema_type": "Plumber",
   "country": "GB",
   "currency": "GBP",
   "locale": "en-GB",
-  "city": "Leeds",
-  "initials": "RSH",
   "theme": {
     "palette": "orange",
     "font": "sans",
@@ -18,25 +16,27 @@
     "color": "#b13a0b"
   },
   "sources": {
-    "content_from": "https://rshplumbing.com/",
+    "business": "RSH Plumbing & Heating",
+    "initials": "RSH",
+    "look_from": "https://rshplumbing.com/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Plumbing and heating in Leeds and Yorkshire"
+      "default": "Plumbers and heating engineers"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Emergency plumber in Leeds and Yorkshire"
+      "default": "Leaks fixed, homes kept warm"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "Family-run since 2010. Gas Safe registered engineers for boilers, bathrooms and central heating. No call-out fees and free estimates."
+      "default": "Repairs, servicing and new installations for homes and small businesses."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "clock",
-          "text": "24/7, 365 days a year"
+          "text": "Ask about urgent jobs"
         },
         {
           "icon": "shield",
-          "text": "Gas Safe registered"
+          "text": "Work you can trust"
         }
       ]
     },
@@ -61,41 +61,41 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "No call-out fees",
-        "Free estimates",
-        "Emergency callouts 24/7"
+        "Clear quotes",
+        "Tidy work",
+        "Friendly service"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Local, family-run and fully insured"
+      "default": "About Tapwell & Pike"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>RSH Plumbing &amp; Heating is a family-run company in Leeds, established in 2010. We do domestic and commercial plumbing, heating and gas work across Leeds, Bradford and the rest of Yorkshire.</p><p>We don't charge call-out fees, estimates are free, and we're fully insured.</p>"
+      "default": "<p>Welcome to Tapwell &amp; Pike. We look after plumbing and heating for homes and small businesses.</p><p>Use this space to tell customers about your experience, your qualifications and the areas you cover.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Why RSH"
+      "default": "What to expect"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "No call-out fees",
-        "Free estimates",
-        "Gas Safe registered engineers",
-        "Fully insured"
+        "A clear price before we start",
+        "We arrive when we say",
+        "We leave your home tidy",
+        "Advice in plain words"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Services"
+      "default": "Our services"
     },
     "services_intro": {
       "type": "textarea",
@@ -112,33 +112,33 @@
       },
       "default": [
         {
-          "name": "Boiler installation",
-          "text": "New boilers fitted by Gas Safe registered engineers.",
+          "name": "Heating repairs",
+          "text": "We find the fault and explain the options.",
           "icon": "flame"
         },
         {
-          "name": "Boiler repairs",
-          "text": "Fast fixes when your boiler lets you down.",
+          "name": "Repairs",
+          "text": "Small jobs and replacements.",
           "icon": "wrench"
         },
         {
-          "name": "Central heating",
-          "text": "New central heating systems installed.",
+          "name": "Boiler servicing",
+          "text": "Regular checks that keep heating reliable.",
           "icon": "flame"
         },
         {
-          "name": "Bathroom installation",
-          "text": "Complete bathrooms, fitted.",
+          "name": "Plumbing",
+          "text": "Leaks, taps, toilets and pipes.",
           "icon": "droplet"
         },
         {
-          "name": "Emergency callouts",
-          "text": "24 hours a day, 7 days a week.",
+          "name": "Urgent jobs",
+          "text": "Call us when it cannot wait.",
           "icon": "clock"
         },
         {
-          "name": "Drain blockages",
-          "text": "Blocked drains cleared.",
+          "name": "Bathrooms",
+          "text": "New bathrooms, from plan to finish.",
           "icon": "droplet"
         }
       ]
@@ -151,17 +151,17 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Call us today for friendly advice and a quote."
+      "default": "Call us for friendly advice and a quote."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Need a plumber?"
+      "default": "Get in touch"
     },
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": ""
+      "default": "Tell us what is wrong and where you are."
     },
     "contact_note": {
       "type": "textarea",
@@ -179,15 +179,9 @@
       },
       "default": [
         {
-          "label": "Office",
-          "display": "0113 808 0502",
-          "e164": "+441138080502",
-          "whatsapp": false
-        },
-        {
-          "label": "24-hour line",
-          "display": "07429 479870",
-          "e164": "+447429479870",
+          "label": "Phone",
+          "display": "+1 202-555-0134",
+          "e164": "+12025550134",
           "whatsapp": false
         }
       ]
@@ -197,7 +191,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "info@rshplumbing.com"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -207,7 +201,12 @@
         "name": "text",
         "address": "text"
       },
-      "default": []
+      "default": [
+        {
+          "name": "Address",
+          "address": "1 Example Street, Your Town"
+        }
+      ]
     },
     "hours": {
       "type": "list",
@@ -218,8 +217,8 @@
       },
       "default": [
         {
-          "days": "Every day",
-          "time": "24 hours, 365 days a year"
+          "days": "Monday to Friday",
+          "time": "8:00 am to 5:00 pm"
         }
       ]
     },
@@ -228,17 +227,17 @@
       "hosts": [
         "www.facebook.com"
       ],
-      "default": "https://www.facebook.com/rshplumbing.co.uk"
+      "default": ""
     },
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "RSH Plumbing & Heating | Plumbing and heating in Leeds and Yorkshire"
+      "default": "Tapwell & Pike | Plumbers and heating engineers"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "Family-run since 2010. Gas Safe registered engineers for boilers, bathrooms and central heating. No call-out fees and free estimates."
+      "default": "Repairs, servicing and new installations for homes and small businesses."
     }
   },
   "allow_scripts": [],

@@ -1,15 +1,13 @@
 {
   "slug": "brookfields-guest-house",
   "template_version": 1,
-  "name": "Brookfields Guest House",
+  "name": "Fernwhistle Guest House",
   "business_type": "B&B",
   "category": "stay",
   "schema_type": "BedAndBreakfast",
   "country": "GB",
   "currency": "GBP",
   "locale": "en-GB",
-  "city": "Church Stretton, Shropshire",
-  "initials": "BG",
   "theme": {
     "palette": "sage",
     "font": "serif",
@@ -18,25 +16,27 @@
     "color": "#3d5a40"
   },
   "sources": {
-    "content_from": "https://www.churchstretton-guesthouse.co.uk/",
+    "business": "Brookfields Guest House",
+    "initials": "BG",
+    "look_from": "https://www.churchstretton-guesthouse.co.uk/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Bed and breakfast in Church Stretton, Shropshire"
+      "default": "Bed and breakfast in the hills"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "An Edwardian guest house with views of the Long Mynd"
+      "default": "A warm welcome in the hills"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "Quality bed and breakfast in a friendly, relaxing home, set in spacious grounds a five-minute walk from the centre of Church Stretton."
+      "default": "A small, friendly place to stay with comfortable rooms, quiet surroundings and helpful hosts."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "award",
-          "text": "ETC 5 Star Silver Award"
+          "text": "Care in every detail"
         },
         {
           "icon": "bed",
-          "text": "Seven bedrooms"
+          "text": "Comfortable rooms"
         }
       ]
     },
@@ -61,20 +61,20 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Panoramic views of the Long Mynd",
-        "Five-minute walk to town and station",
-        "Free station pick-up"
+        "Quiet surroundings",
+        "Helpful hosts",
+        "Comfortable rooms"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Welcome from James and Julie"
+      "default": "About Fernwhistle Guest House"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Brookfields is an Edwardian guest house in Church Stretton, run by James and Julie Evans. It stands in spacious grounds with panoramic views of the Long Mynd hills.</p><p>We're in a quiet residential area, about five minutes' walk from the town's shops, pubs and cafés, the golf course and the railway station. Arriving by train? We're happy to collect you and your luggage from the station.</p>"
+      "default": "<p>Welcome to Fernwhistle Guest House. We are a small guest house where every guest gets a personal welcome.</p><p>Use this space to tell guests about your rooms, your story and the places you love nearby.</p>"
     },
     "aside_title": {
       "type": "text",
@@ -86,16 +86,16 @@
       "max_items": 6,
       "item": "text",
       "default": [
-        "ETC 5 Star Silver Award",
-        "Quiet residential location",
-        "Station pick-up for guests and luggage",
-        "Five minutes' walk to town"
+        "Tell us your arrival time",
+        "Ask us about longer stays",
+        "Local tips from our team",
+        "Families are welcome"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Rooms and comforts"
+      "default": "Rooms and services"
     },
     "services_intro": {
       "type": "textarea",
@@ -112,18 +112,18 @@
       },
       "default": [
         {
-          "name": "Seven bedrooms",
-          "text": "Five luxury en-suite rooms and two rooms with private facilities.",
+          "name": "Comfortable rooms",
+          "text": "Clean rooms with fresh linen and a private bathroom.",
           "icon": "bed"
         },
         {
-          "name": "In your room",
-          "text": "Colour TV (some with DVD players), hot drinks tray, radio alarm, shaver point and hair dryer.",
+          "name": "Private cottages",
+          "text": "Your own space, with a place to sit outside.",
           "icon": "home"
         },
         {
-          "name": "The setting",
-          "text": "Spacious grounds and views across to the Long Mynd hills.",
+          "name": "Garden",
+          "text": "A green, quiet place to sit and read.",
           "icon": "leaf"
         }
       ]
@@ -136,7 +136,7 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Book directly with us for the best rate and a personal reply."
+      "default": "Contact us directly to check your dates."
     },
     "contact_title": {
       "type": "text",
@@ -146,7 +146,7 @@
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": "Call or email us to check availability."
+      "default": "Tell us your dates and we will reply personally."
     },
     "contact_note": {
       "type": "textarea",
@@ -164,9 +164,9 @@
       },
       "default": [
         {
-          "label": "Phone",
-          "display": "01694 722314",
-          "e164": "+441694722314",
+          "label": "Reception",
+          "display": "+1 202-555-0104",
+          "e164": "+12025550104",
           "whatsapp": false
         }
       ]
@@ -176,7 +176,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "info@churchstretton-guesthouse.co.uk"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -189,7 +189,7 @@
       "default": [
         {
           "name": "Address",
-          "address": "Brookfields Guest House, Watling Street North, Church Stretton, Shropshire SY6 7AR"
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -212,12 +212,12 @@
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Brookfields Guest House | Church Stretton, Shropshire"
+      "default": "Fernwhistle Guest House | Bed and breakfast in the hills"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "Quality bed and breakfast in a friendly, relaxing home, set in spacious grounds a five-minute walk from the centre of Church Stretton."
+      "default": "A small, friendly place to stay with comfortable rooms, quiet surroundings and helpful hosts."
     }
   },
   "allow_scripts": [],

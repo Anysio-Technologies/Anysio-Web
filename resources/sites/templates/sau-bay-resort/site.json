@@ -1,15 +1,13 @@
 {
   "slug": "sau-bay-resort",
   "template_version": 1,
-  "name": "Sau Bay Resort (Fiji Dive Resort)",
+  "name": "Coralwisp Bay Resort",
   "business_type": "Small resort",
   "category": "stay",
   "schema_type": "Resort",
   "country": "FJ",
   "currency": "FJD",
   "locale": "en-FJ",
-  "city": "Vanua Levu, Fiji",
-  "initials": "SB",
   "theme": {
     "palette": "ocean",
     "font": "geometric",
@@ -18,25 +16,27 @@
     "color": "#035a75"
   },
   "sources": {
-    "content_from": "https://www.fijidiveresort.net/",
+    "business": "Sau Bay Resort (Fiji Dive Resort)",
+    "initials": "SB",
+    "look_from": "https://www.fijidiveresort.net/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Boutique dive resort on Fiji's Rainbow Reef"
+      "default": "Small resort on a quiet bay"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Luxury boutique diving on the Rainbow Reef"
+      "default": "A quiet bay, all to yourself"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "A boat-access-only resort on Vanua Levu, five minutes by boat from the Rainbow Reef, with oceanfront bures and small-group diving."
+      "default": "A relaxed place to stay near the sea, with comfortable rooms and a personal welcome."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "award",
-          "text": "PADI 5-Star Dive Resort"
+          "text": "Care in every detail"
         },
         {
           "icon": "users",
-          "text": "Max 7 divers per boat"
+          "text": "Families and friends"
         }
       ]
     },
@@ -61,41 +61,41 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "5 minutes to the Rainbow Reef",
-        "All-inclusive packages",
-        "Oceanfront bures"
+        "Close to the sea",
+        "Relaxed atmosphere",
+        "Personal welcome"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Welcome to Sau Bay"
+      "default": "About Coralwisp Bay Resort"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Sau Bay Resort &amp; Spa is a boat-access-only dive resort on Vanua Levu, about five minutes by boat from Fiji's Rainbow Reef.</p><p>We take no more than seven divers per boat. Stay in an oceanfront bure on an all-inclusive package.</p>"
+      "default": "<p>Welcome to Coralwisp Bay Resort. We welcome guests who want to slow down and enjoy the sea.</p><p>Use this space to tell guests about your rooms, the beach and what they can do nearby.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Diving"
+      "default": "Good to know"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "PADI 5-Star Dive Resort",
-        "Fiji's first PADI Eco Center",
-        "Nitrox facility",
-        "Small groups, up to 7 per boat"
+        "Tell us your arrival time",
+        "Ask us about longer stays",
+        "Local tips from our team",
+        "Families are welcome"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "At Sau Bay"
+      "default": "Rooms and services"
     },
     "services_intro": {
       "type": "textarea",
@@ -112,33 +112,33 @@
       },
       "default": [
         {
-          "name": "Oceanfront bures",
-          "text": "Wake up beside the sea.",
+          "name": "Private cottages",
+          "text": "Your own space, with a place to sit outside.",
           "icon": "home"
         },
         {
-          "name": "Small-group diving",
-          "text": "Up to seven divers per boat.",
+          "name": "Fishing trips",
+          "text": "Go out on the water with a local guide.",
           "icon": "fish"
         },
         {
-          "name": "Nitrox",
-          "text": "A state-of-the-art Nitrox facility.",
+          "name": "Equipment hire",
+          "text": "Borrow or hire what you need for the day.",
           "icon": "gear"
         },
         {
-          "name": "The Castaway",
-          "text": "Northern Fiji's only floating bar.",
+          "name": "Terrace",
+          "text": "Enjoy the sunshine and the fresh air.",
           "icon": "sun"
         },
         {
-          "name": "Waterfront spa",
-          "text": "Relax between dives.",
+          "name": "Relaxing moments",
+          "text": "Take time to rest and enjoy your stay.",
           "icon": "heart"
         },
         {
-          "name": "All-inclusive",
-          "text": "Packages that cover your stay.",
+          "name": "Special occasions",
+          "text": "Tell us what you are celebrating.",
           "icon": "star"
         }
       ]
@@ -151,17 +151,17 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Book directly with us for the best rate and a personal reply."
+      "default": "Contact us directly to check your dates."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Plan your dive trip"
+      "default": "Book your stay"
     },
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": ""
+      "default": "Tell us your dates and we will reply personally."
     },
     "contact_note": {
       "type": "textarea",
@@ -179,9 +179,9 @@
       },
       "default": [
         {
-          "label": "Reservations (US)",
-          "display": "+1 949 532 0224",
-          "e164": "+19495320224",
+          "label": "Reception",
+          "display": "+1 202-555-0137",
+          "e164": "+12025550137",
           "whatsapp": false
         }
       ]
@@ -191,7 +191,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "info@divesaubay.com"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -203,8 +203,8 @@
       },
       "default": [
         {
-          "name": "Postal address",
-          "address": "PO Box 52, Waiyevo, Taveuni, Fiji"
+          "name": "Address",
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -222,17 +222,17 @@
       "hosts": [
         "www.facebook.com"
       ],
-      "default": "https://www.facebook.com/SauBayFijiRetreat"
+      "default": ""
     },
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Sau Bay Resort (Fiji Dive Resort) | Vanua Levu, Fiji"
+      "default": "Coralwisp Bay Resort | Small resort on a quiet bay"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "A boat-access-only resort on Vanua Levu, five minutes by boat from the Rainbow Reef, with oceanfront bures and small-group diving."
+      "default": "A relaxed place to stay near the sea, with comfortable rooms and a personal welcome."
     }
   },
   "allow_scripts": [],
