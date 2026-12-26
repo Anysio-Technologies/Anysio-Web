@@ -60,7 +60,7 @@
           "eyebrow": "Family homestay in Ubud, Bali",
           "title": "Your own room in a Balinese family home",
           "text": "Four modern rooms in a family compound, on a quiet lane off Jalan Hanoman. Breakfast on your terrace every morning.",
-          "image": "picture:010.jpg|asset:img/hero.svg",
+          "image": "asset:img/hero.svg",
           "image_alt": "A bedroom seen from the terrace",
           "primary": {
             "label": "Chat on WhatsApp",
@@ -151,34 +151,6 @@
           "image_alt": "A breakfast tray",
           "list_title": "",
           "list": []
-        }
-      },
-      {
-        "id": "photos",
-        "type": "gallery",
-        "variant": "grid-3",
-        "bg": "soft",
-        "align": "left",
-        "hidden": false,
-        "menu": "Photos",
-        "props": {
-          "kicker": "",
-          "title": "The house and the rooms",
-          "intro": "",
-          "images": [
-            {
-              "image": "picture:002.jpg",
-              "caption": "The house"
-            },
-            {
-              "image": "picture:007.jpg",
-              "caption": "A terrace"
-            },
-            {
-              "image": "picture:010.jpg",
-              "caption": "Bedroom"
-            }
-          ]
         }
       },
       {

@@ -184,15 +184,11 @@
           "intro": "",
           "images": [
             {
-              "image": "picture:095.jpg",
+              "image": "picture:060.jpg",
               "caption": ""
             },
             {
               "image": "picture:127.jpg",
-              "caption": ""
-            },
-            {
-              "image": "picture:060.jpg",
               "caption": ""
             },
             {
@@ -237,6 +233,10 @@
             },
             {
               "image": "picture:050.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:095.jpg",
               "caption": ""
             }
           ]

@@ -10,7 +10,7 @@
       "font": "",
       "header": "dark",
       "corners": "square",
-      "primary": null,
+      "primary": "#2b2523",
       "accent": null,
       "logo_at": "center",
       "menu_at": "below"

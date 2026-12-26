@@ -60,7 +60,7 @@
       {
         "id": "top-banner",
         "type": "hero",
-        "variant": "banner",
+        "variant": "stacked",
         "bg": "dark",
         "align": "left",
         "hidden": false,

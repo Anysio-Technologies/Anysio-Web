@@ -144,14 +144,14 @@
               "icon": "",
               "image": "picture:029.jpg",
               "name": "Your bed",
-              "text": "You also have a dressing area with a triple wardrobe and a safe drawer.",
+              "text": "You also have a dressing area with a triple wardrobe and a safe drawer. Your private terrace looks out on the garden.",
               "price": ""
             },
             {
               "icon": "",
               "image": "picture:030.jpg",
               "name": "Reception",
-              "text": "Your private terrace looks out on the garden.",
+              "text": "",
               "price": ""
             }
           ]

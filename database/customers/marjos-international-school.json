@@ -583,7 +583,7 @@
       {
         "id": "awards",
         "type": "about",
-        "variant": "image-right",
+        "variant": "text",
         "bg": "primary",
         "align": "left",
         "hidden": false,
@@ -592,10 +592,24 @@
           "kicker": "Recognition",
           "title": "Awards",
           "body": "Lagos State Government recognition as Best Private School 2009, Mushin Zone.\n\nWinner of the KB Klub Annual Secondary School Essay Competition.\n\nBest Organized of the Year, African Entrepreneur Magazine.\n\nEagle Educational Merit Award of Excellence.",
-          "image": "picture:026.jpg",
+          "image": "",
           "image_alt": "Four award plaques",
           "list_title": "",
           "list": []
+        }
+      },
+      {
+        "id": "award-plaques",
+        "type": "image",
+        "variant": "contained",
+        "bg": "primary",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "image": "picture:026.jpg",
+          "image_alt": "Four award plaques",
+          "caption": ""
         }
       },
       {

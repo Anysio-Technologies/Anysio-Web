@@ -182,8 +182,8 @@ a { text-underline-offset: .18em; }
   .site-nav a { padding: .4rem .7rem; font-size: .95rem; }
   .brand__sub { display: none; }
   .brand { font-size: 1.02rem; }
-  .brand__text { min-width: 0; overflow-wrap: anywhere; }
-  .site-header__cta { padding-inline: .85rem; }
+  .brand__text { min-width: 0; overflow-wrap: break-word; }
+  .site-header__inner .btn.site-header__cta { padding-inline: .7rem; font-size: .8rem; letter-spacing: .02em; }
   .logo-size-l .brand__logo, .logo-size-xl .brand__logo { height: 3rem; max-width: 10rem; }
   body:not(.brand-none) .brand__logo { max-width: 6.5rem; } /* leaves room for the name beside it */
 }
