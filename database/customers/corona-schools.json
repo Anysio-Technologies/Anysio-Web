@@ -15,25 +15,43 @@
     },
     "settings": {
       "tagline": "Corona Schools Trust Council · Lagos and Ogun",
-      "logo": "",
+      "logo": "picture:001.jpg",
       "phones": [
         {
           "label": "Central office",
           "display": "+234 903 111 0555",
           "e164": "+2349031110555",
           "whatsapp": false
+        },
+        {
+          "label": "Second line",
+          "display": "+234 906 000 4651",
+          "e164": "+2349060004651",
+          "whatsapp": false
+        },
+        {
+          "label": "Third line",
+          "display": "+234 906 000 4652",
+          "e164": "+2349060004652",
+          "whatsapp": false
         }
       ],
       "emails": [
-        "info@coronaschools.org"
+        "info@coronaschools.org",
+        "admissions@coronaschools.org"
       ],
       "locations": [
         {
           "name": "Central office",
-          "address": "72 Raymond Njoku Street, Ikoyi, Lagos"
+          "address": "72 Raymond Njoku Street, Ikoyi, Lagos, Nigeria"
         }
       ],
-      "hours": [],
+      "hours": [
+        {
+          "days": "Monday to Friday",
+          "time": "8:00 am to 4:00 pm"
+        }
+      ],
       "facebook": "https://www.facebook.com/coronastc",
       "instagram": "https://www.instagram.com/coronaschoolstrustcouncil",
       "float_button": "call",
@@ -50,240 +68,626 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Corona Schools Trust Council · Lagos and Ogun",
-          "title": "Recognised among the best schools in Nigeria",
-          "text": "World-class education, strong moral and ethical values, and preparation for lifelong learning, service and fulfilment, for over 70 years.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
+          "eyebrow": "Lagos and Ogun, since 1955",
+          "title": "World-class education, proudly Nigerian",
+          "text": "Eight schools and a College of Education, from the creche to the last year of secondary school.",
+          "image": "picture:033.jpg|asset:img/hero.svg",
+          "image_alt": "One of our schools",
+          "primary": {
+            "label": "Ask about admission",
+            "to": "email"
+          },
+          "secondary": {
+            "label": "Our schools",
+            "to": "#schools"
+          },
           "facts": [
             {
-              "icon": "award",
-              "text": "70+ years"
+              "icon": "calendar",
+              "text": "70 years"
             },
             {
               "icon": "users",
-              "text": "35,000+ students"
+              "text": "Over 35,000 students so far"
+            },
+            {
+              "icon": "heart",
+              "text": "Not for profit"
             }
-          ],
-          "primary": {
-            "label": "Admissions enquiry",
-            "to": "#contact"
-          },
-          "secondary": {
-            "label": "Our programmes",
-            "to": "#programmes"
-          }
+          ]
         }
       },
       {
         "id": "about",
         "type": "about",
-        "variant": "aside",
+        "variant": "image-right",
         "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "About Corona Schools",
-          "body": "Corona Schools Trust Council builds world-class schools across Lagos and Ogun State. Our mission is to provide world-class education, instil high moral and ethical values, and prepare students for lifelong learning, service and fulfilment.\n\nOur vision is to be Nigeria's leading educational institution. Over more than 70 years, our 8 schools have taught over 35,000 students.",
-          "list_title": "Our schools",
-          "list": [
-            "8 schools in Lagos and Ogun",
-            "Nursery, primary and secondary",
-            "Corona Secondary School Agbara is NEASC accredited"
-          ],
-          "image": "",
-          "image_alt": ""
+          "kicker": "Who we are",
+          "title": "Corona Schools' Trust Council",
+          "body": "We are a not-for-profit organisation in Lagos. Our vision is to be Nigeria's leading educational institution and to form well-rounded, proudly Nigerian young people. Our mission is world-class education with high moral values.\n\nAbout 15% of our students are international, and 37% receive a scholarship abroad. More than 600 people work with us, among them 187 Microsoft certified experts and 158 innovative experts.",
+          "image": "picture:109.jpg",
+          "image_alt": "A library",
+          "list_title": "",
+          "list": []
         }
       },
       {
-        "id": "programmes",
+        "id": "schools",
         "type": "cards",
-        "variant": "grid-3",
+        "variant": "photos",
         "bg": "soft",
-        "align": "center",
+        "align": "left",
         "hidden": false,
-        "menu": "Programmes",
+        "menu": "Schools",
         "props": {
-          "title": "Curriculum",
+          "kicker": "Primary and nursery",
+          "title": "Our schools",
           "intro": "",
           "items": [
             {
-              "icon": "users",
+              "icon": "",
+              "image": "picture:064.jpg",
+              "name": "Corona Day Nursery, Ikoyi",
+              "text": "\"The Happy School\". Creche, playschool and nursery.\n35 Mobolaji Johnson Avenue, off Osborne Road\n0816 715 0366, WhatsApp 0809 056 5469\nidn@coronaschools.org",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:060.jpg",
+              "name": "Gbagada",
+              "text": "For children up to 11 years. Pool, basketball, library, learning support, and rooms for science, music, art, ICT and home economics.\n2/10 Olujobi Crescent\n0903 111 0444, 0906 737 6442\ngbs@coronaschools.org",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:061.jpg",
+              "name": "Ikoyi",
+              "text": "Primary only, with a new 3-storey block since 2023.\n6 Mekunwen Road\n0809 056 5468, 0810 956 1046, 0814 871 6985\niks@coronaschools.org",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:062.jpg",
+              "name": "Lekki",
+              "text": "Nursery and primary. Microsoft Showcase School 2019 to 2024.\nBlock 35 Corona Drive, Abijo GRA Scheme 2\n0707 271 3342, 0704 305 8186, 0908 784 2219\nlks@coronaschools.org",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:063.jpg",
+              "name": "Victoria Island",
+              "text": "\"The Friendly School\". About 570 pupils in 24 classes.\nWaziri Ibrahim Crescent, off Adeola Odeku\n0903 111 0222, 0909 864 4785, 0810 435 5603\nvis@coronaschools.org",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "secondary",
+        "type": "cards",
+        "variant": "photos",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Secondary schools and college",
+          "intro": "",
+          "items": [
+            {
+              "icon": "",
+              "image": "picture:066.jpg",
+              "name": "Day Secondary, Lekki",
+              "text": "Years 7 to 11, by day or weekly boarding. About 20 in a class, 25 at most. Monday to Thursday 7:45 am to 4 pm, Friday to 3 pm.\nBlock 36 Corona Drive\n0704 845 6701, 0707 196 9130, 0809 056 5455\ncdssinfo@coronaschools.org",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:065.jpg",
+              "name": "Secondary, Agbara",
+              "text": "Girls and boys, full boarding. IGCSE, WASSCE, SAT, ACCA and DELF. Over 10,000 books, laptops and Moodle. NEASC since 2017, Cambridge, AISA, AISEN and APEN.\n1 Yenagoa Road, Agbara Estate, Ogun State\n0707 245 8394, 0908 784 2143, 0908 784 2144\ncssinfo@coronaschools.org",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:125.jpg",
+              "name": "Secondary, Gbagada",
+              "text": "Coming soon.",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "College of Education",
+              "text": "For teachers. In April 2023, 170 students graduated.\n25 Association Avenue, Ilupeju, and Apapa",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "learning",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Learning",
+        "props": {
+          "kicker": "How we teach",
+          "title": "Curriculum and activities",
+          "intro": "",
+          "items": [
+            {
+              "icon": "heart",
               "image": "",
               "name": "Nursery",
-              "text": "The Montessori method.",
+              "text": "Montessori.",
               "price": ""
             },
             {
               "icon": "book",
               "image": "",
               "name": "Primary",
-              "text": "Nigerian and international curricula, aligned with the International Primary Curriculum (IPC).",
+              "text": "The Nigerian and the International Primary Curriculum.",
               "price": ""
             },
             {
               "icon": "award",
               "image": "",
               "name": "Secondary",
-              "text": "Nigerian and British curricula. Our school in Agbara is accredited by NEASC.",
+              "text": "The Nigerian and the British curriculum.",
               "price": ""
             },
             {
               "icon": "music",
               "image": "",
-              "name": "Co-curricular",
-              "text": "Sports, arts, languages, STEAM, debating, Model UN and rugby.",
+              "name": "Activities",
+              "text": "Music, ballet, taekwondo, golf, chess, coding, robotics, rugby, languages, Model UN and more.",
               "price": ""
             },
             {
               "icon": "gear",
               "image": "",
-              "name": "Technology",
-              "text": "A Microsoft Showcase school, with a tech hub at our Lekki campus.",
-              "price": ""
-            }
-          ],
-          "kicker": "Learning"
-        }
-      },
-      {
-        "id": "schools",
-        "type": "cards",
-        "variant": "grid-2",
-        "bg": "plain",
-        "align": "center",
-        "hidden": false,
-        "menu": "Our schools",
-        "props": {
-          "kicker": "Lagos and Ogun",
-          "title": "Our eight schools",
-          "intro": "",
-          "items": [
-            {
-              "icon": "home",
-              "image": "",
-              "name": "Corona Day Nursery School, Ikoyi",
-              "text": "Early years",
+              "name": "TechHub",
+              "text": "In Lekki since 4 June 2026, a gift of our alumni. AI, robotics, VR and a media studio.",
               "price": ""
             },
             {
-              "icon": "book",
+              "icon": "users",
               "image": "",
-              "name": "Corona School, Ikoyi",
-              "text": "Primary",
-              "price": ""
-            },
-            {
-              "icon": "book",
-              "image": "",
-              "name": "Corona School, Gbagada",
-              "text": "Early years to primary",
-              "price": ""
-            },
-            {
-              "icon": "book",
-              "image": "",
-              "name": "Corona School, Lekki (Abijo)",
-              "text": "Early years to primary",
-              "price": ""
-            },
-            {
-              "icon": "book",
-              "image": "",
-              "name": "Corona School, Victoria Island",
-              "text": "Early years to primary",
-              "price": ""
-            },
-            {
-              "icon": "award",
-              "image": "",
-              "name": "Corona Secondary School, Agbara",
-              "text": "Ogun State",
-              "price": ""
-            },
-            {
-              "icon": "award",
-              "image": "",
-              "name": "Corona Day Secondary School, Lekki (Abijo)",
-              "text": "Secondary",
-              "price": ""
-            },
-            {
-              "icon": "award",
-              "image": "",
-              "name": "Corona Secondary School, Gbagada",
-              "text": "Secondary",
+              "name": "Educational Assessment Centre",
+              "text": "In Gbagada, and the first consultation is free.\n+234 803 560 7250\nCoronaEAC@coronaschools.org",
               "price": ""
             }
           ]
         }
       },
       {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "boxes",
-        "bg": "soft",
+        "id": "rooms",
+        "type": "gallery",
+        "variant": "grid-4",
+        "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "",
-          "icon": "check",
-          "items": [
-            "Over 70 years",
-            "8 schools",
-            "35,000+ students"
+          "kicker": "",
+          "title": "Where we learn",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:115.jpg",
+              "caption": "Dining room"
+            },
+            {
+              "image": "picture:116.jpg",
+              "caption": "Classroom"
+            },
+            {
+              "image": "picture:120.jpg",
+              "caption": "Laboratory"
+            },
+            {
+              "image": "picture:160.jpg",
+              "caption": "Laboratory"
+            },
+            {
+              "image": "picture:143.jpg",
+              "caption": "Music room"
+            },
+            {
+              "image": "picture:146.jpg",
+              "caption": "Creche"
+            },
+            {
+              "image": "picture:144.jpg",
+              "caption": "Classroom"
+            },
+            {
+              "image": "picture:034.jpg",
+              "caption": "Ikoyi"
+            }
           ]
         }
       },
       {
-        "id": "questions",
+        "id": "admissions",
         "type": "faq",
-        "variant": "list",
-        "bg": "plain",
+        "variant": "two-column",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "Admissions",
         "props": {
-          "kicker": "Good to know",
+          "kicker": "All year round",
           "title": "Admissions",
           "items": [
             {
-              "question": "When can my child join?",
-              "answer": "We admit children to all classes throughout the year."
+              "question": "At what age can my child start?",
+              "answer": "Creche from 3 months, playschool from 18 months, nursery from 3 years, primary from 5 and secondary from 11 (by 31 December, or after 6 years of primary)."
             },
             {
-              "question": "Is there an entrance exam?",
-              "answer": "Yes, for Years 7 to 11, for day and boarding places."
+              "question": "Is there a test?",
+              "answer": "For Nursery One there is an interview. For all other classes there is a written test and an interview."
             },
             {
-              "question": "How do I apply?",
-              "answer": "Choose a school, then ask for an admission form. Email info@coronaschools.org and we reply within one or two working days."
+              "question": "When do I hear from you?",
+              "answer": "You get a letter within a week. Please pay within two weeks."
+            },
+            {
+              "question": "What does the form cost?",
+              "answer": "As last published: nursery and primary N15,000, playschool N20,000, creche N30,000, secondary N20,000."
+            },
+            {
+              "question": "Is there a discount for brothers and sisters?",
+              "answer": "Yes, up to 15%."
+            },
+            {
+              "question": "What are the school hours in primary?",
+              "answer": "7:00 am to 1:00 pm, with activities until 2:00 pm."
+            },
+            {
+              "question": "What else do you offer?",
+              "answer": "Lunch, a school bus, learning support, transfers, and a scholarship exam for Year 7."
+            },
+            {
+              "question": "Is every faith welcome?",
+              "answer": "Yes. We ask that no other religious items are worn with the uniform."
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
-        "type": "cta",
-        "variant": "boxed",
-        "bg": "primary",
-        "align": "center",
+        "id": "history",
+        "type": "cards",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "History",
+        "props": {
+          "kicker": "70 years",
+          "title": "An Odyssey of Influence",
+          "intro": "",
+          "items": [
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "1954 and 1955",
+              "text": "Anne MacDonald of the Corona Women's Society makes the proposal. In March 1955 the Ikoyi Day Nursery opens with 5 children. The first money, £50, comes from Chief Mandilas.",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "1956",
+              "text": "The second school opens in Ebute-Metta. It moves to Yaba and later to Gbagada.",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "1958 to 1960",
+              "text": "Apapa opens in 1958, and Ikoyi in 1960.",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "1967 and 1972",
+              "text": "Victoria Island opens. We get our logo in 1972.",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "1988 to 1999",
+              "text": "A primary school in Agbara. The secondary school there opens in January 1992.",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "2007 and 2008",
+              "text": "The teacher college opens, then Lekki (in Abijo since 2013).",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "2020",
+              "text": "The day secondary school opens in Lekki. The Apapa school closes.",
+              "price": ""
+            },
+            {
+              "icon": "calendar",
+              "image": "",
+              "name": "2025",
+              "text": "We celebrate 70 years.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "people",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "People",
+        "props": {
+          "kicker": "Who leads us",
+          "title": "Trustees, board and management",
+          "intro": "",
+          "items": [
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Trustees",
+              "text": "Dr Myma Belo-Osagie (President), Adedotun Sulaiman, Bridget Itsueli, Chief Odunayo Olagundoye, Prof. Oyinade Elebute and Demi Ibare-Akinsan.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Governing board",
+              "text": "Olaniyi Yusuf (Chairman), Adebayo Adeyemi (Treasurer), Adeyoyin Adesina (CEO), Hon. Justice R.I.B Adebiyi, Engr. Kunle Adebajo, Arc. Fred Coker, Bisi Lamikanra, Prof. Alero Roberts, Obafemi Onashile, Henrietta Joseph, Hamda Ambah, Ayaba Ayo-Joseph, Ayopeju Njideaka, Solomon Kadiri and Fifelomo Dawodu.",
+              "price": ""
+            },
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Management",
+              "text": "Adetokunbo Matilukuro (Education), Adewale Soremi (Finance), Ngozi Ebo (Corporate Services), Christie Yellowe (HR) and Kike Adewolu (Infrastructure).",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "heads",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": true,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Heads of school to check",
+          "intro": "The old website gives different names on different pages.",
+          "items": [
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Day Nursery",
+              "text": "Ijeoma Nnaji",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Gbagada",
+              "text": "Funmilola Olorunnishola, or Henrietta Eguagie",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Ikoyi",
+              "text": "Ifeoluwatomi Adeniyi, or Funlola Olorunishola",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Lekki",
+              "text": "Adejoke Oaikhena, or Grace Omo-Egbekuseo",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Victoria Island",
+              "text": "Olaitan Shogaolu",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Day Secondary",
+              "text": "Oluwagbemileke Amoo",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Agbara",
+              "text": "Innocent Oaikhena",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Also listed with the board",
+              "text": "Deji Adeniyi, Osakpamwan Imasogie, Damilola Salawu, Ovie Adasen, Ngozi Adebiyi, Adanma Kadiri and Olaoluwajide Oluteye",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "community",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "dark",
+        "align": "left",
+        "hidden": false,
+        "menu": "Community",
+        "props": {
+          "kicker": "Since 2019",
+          "title": "We share what we have",
+          "intro": "csr@coronaschools.org",
+          "items": [
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Children",
+              "text": "100 children in Makoko and Tarkwa Bay, together with Slum2School, and 75 children in Ago-Egun, Bariga.",
+              "price": ""
+            },
+            {
+              "icon": "book",
+              "image": "",
+              "name": "Schools and teachers",
+              "text": "We adopt schools, renewed a library in October 2023 and trained over 100 teachers in June 2024. One full scholarship was worth over N45 million.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "awards",
+        "type": "highlights",
+        "variant": "boxes",
+        "bg": "plain",
+        "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Come and visit us",
-          "text": "See our classrooms and meet our teachers. Call or email to arrange a visit.",
-          "primary": {
-            "label": "Call us",
-            "to": "call"
-          },
-          "secondary": {
-            "label": "Email us",
-            "to": "email"
-          }
+          "title": "Awards and memberships",
+          "icon": "award",
+          "items": [
+            "Toyota Dream Car Art 2022/23, USD 5,000",
+            "MTN Champs April 2026, 14 medals and a N2 million grant",
+            "PENGASSAN essay 2023",
+            "Rugby awards 2015 to 2019",
+            "British Council and NEASC",
+            "AISEN and COBIS"
+          ]
+        }
+      },
+      {
+        "id": "more",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "More",
+        "props": {
+          "kicker": "Also from Corona",
+          "title": "Camps, shop and alumni",
+          "intro": "",
+          "items": [
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Summer camp",
+              "text": "In 2026 it ran from 27 July to 21 August for children from 2 to 14 years, with a Creators Bootcamp (15 to 17 years) and football. Ask us about the next one.\nholidaycamps@coronaschools.org",
+              "price": ""
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "Online shop",
+              "text": "Since April 2023, with delivery in Lagos.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Alumni association",
+              "text": "President Adebayo Ademiluyi, Vice President Sola Alamutu, events Adeyanju Olowodola. We have had an endowment fund since 2005.\nalumni@coronaschools.org",
+              "price": ""
+            },
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Work with us",
+              "text": "Send us your application by email.",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Speak up",
+              "text": "Report a concern in confidence.\nwhistleblowing@coronaschools.org",
+              "price": ""
+            },
+            {
+              "icon": "check",
+              "image": "",
+              "name": "Your data",
+              "text": "Questions about privacy.\ndpo@coronaschools.org",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "camp-2026",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "plain",
+        "align": "left",
+        "hidden": true,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Summer camp 2026 prices",
+          "intro": "This camp is over. Update before showing.",
+          "items": [
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Ages 2 to 14, 9:00 to 14:00",
+              "text": "2 weeks N110,000, or N65,000 a week.",
+              "price": "N210,000 for 4 weeks"
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "Creators Bootcamp, 15 to 17",
+              "text": "",
+              "price": "N110,000"
+            },
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "Football",
+              "text": "",
+              "price": "N145,000 and N280,000"
+            }
+          ]
         }
       },
       {
@@ -295,9 +699,9 @@
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Admissions",
-          "title": "Admissions enquiries",
-          "intro": "",
+          "kicker": "Contact",
+          "title": "Our central office",
+          "intro": "Each school has its own phone number above.",
           "note": "",
           "show_hours": true
         }
