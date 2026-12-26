@@ -15,16 +15,16 @@
     },
     "settings": {
       "tagline": "Lanna-style guesthouse in Chiang Mai's Old City",
-      "logo": "",
+      "logo": "picture:191.jpg",
       "phones": [
         {
           "label": "Phone",
-          "display": "053 232 126",
+          "display": "+66 53 232 126",
           "e164": "+6653232126",
           "whatsapp": false
         },
         {
-          "label": "WhatsApp",
+          "label": "Mobile and WhatsApp",
           "display": "+66 64 269 7946",
           "e164": "+66642697946",
           "whatsapp": true
@@ -36,11 +36,20 @@
       "locations": [
         {
           "name": "Address",
-          "address": "22/5 Chaiyaphum Road, Soi 1, Chang Moi, Mueang, Chiang Mai 50300"
+          "address": "22/5 Chaiyaphum Road, Soi 1, Chang Moi, Mueang, Chiang Mai 50300, Thailand"
         }
       ],
-      "hours": [],
-      "facebook": "https://www.facebook.com/Chedihomechiangmai",
+      "hours": [
+        {
+          "days": "Check-in",
+          "time": "1:00 pm to midnight"
+        },
+        {
+          "days": "Check-out",
+          "time": "7:00 am to 11:00 am"
+        }
+      ],
+      "facebook": "https://www.facebook.com/Chedihomechiangmai/",
       "instagram": "",
       "float_button": "whatsapp",
       "seo_title": "Chedi Home | Lanna-style guesthouse in Chiang Mai's Old City",
@@ -50,238 +59,488 @@
       {
         "id": "top-banner",
         "type": "hero",
-        "variant": "split",
+        "variant": "split-left",
         "bg": "dark",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Lanna-style guesthouse in Chiang Mai's Old City",
-          "title": "Traditional Lanna style with boutique interiors",
-          "text": "A family-owned guesthouse with 20 rooms and a swimming pool in Chiang Mai's Old City, a short walk from the Night Market.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
+          "eyebrow": "Guesthouse in Chiang Mai, Thailand",
+          "title": "Lanna style, family warmth",
+          "text": "20 rooms and a pool beside an old chedi, on foot from the Night Market.",
+          "image": "picture:171.jpg|asset:img/hero.svg",
+          "image_alt": "The house in the evening",
+          "primary": {
+            "label": "Book online",
+            "to": "https://www.1hotelrez.com/hotelbookings2/?MPage=0&HotelID=WBE-TH-2022-08-00001&ChainID=WBG-TH-2022-08-00001"
+          },
+          "secondary": {
+            "label": "See the rooms",
+            "to": "#rooms"
+          },
           "facts": [
             {
               "icon": "droplet",
               "text": "Swimming pool"
             },
             {
+              "icon": "bed",
+              "text": "20 rooms"
+            },
+            {
               "icon": "users",
-              "text": "Thai, Chinese and English spoken"
+              "text": "Thai, English and Chinese"
+            },
+            {
+              "icon": "shield",
+              "text": "24-hour security"
             }
-          ],
-          "primary": {
-            "label": "WhatsApp us",
-            "to": "whatsapp"
-          },
-          "secondary": {
-            "label": "Rooms and services",
-            "to": "#stay"
-          }
+          ]
         }
       },
       {
         "id": "about",
         "type": "about",
-        "variant": "aside",
+        "variant": "image-right",
         "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "Welcome to Chedi Home",
-          "body": "Chedi Home is a family-owned guesthouse in Chiang Mai's Old City, built in traditional northern Lanna style with boutique interior design.\n\nWe have 20 rooms. The airport is about ten minutes away and the Night Market is a short walk. Our staff speak Thai, Chinese and English.",
-          "list_title": "Getting here",
-          "list": [
-            "About 10 minutes from Chiang Mai airport",
-            "Short walk to the Night Market",
-            "In the Old City"
-          ],
-          "image": "",
-          "image_alt": ""
+          "kicker": "Sawasdee",
+          "title": "A family house in northern Thai style",
+          "body": "Chedi Home is a family-run guesthouse in Lanna style with a boutique interior. We speak Thai, English and Chinese.\n\nChiang Mai airport is about 10 minutes away. Warorot market, the night market at Chang Klan, Somphet market and the Sunday market are about 10 minutes on foot.",
+          "image": "picture:178.jpg",
+          "image_alt": "The pool with the old chedi behind it",
+          "list_title": "",
+          "list": []
         }
       },
       {
-        "id": "stay",
+        "id": "rooms",
         "type": "cards",
+        "variant": "photos",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Rooms",
+        "props": {
+          "kicker": "Sleep well",
+          "title": "Four kinds of rooms",
+          "intro": "A welcome drink, tea, coffee and fruit wait for you in your room.",
+          "items": [
+            {
+              "icon": "",
+              "image": "picture:005.jpg",
+              "name": "Standard Double",
+              "text": "20 sqm, 1 king bed, for 2 guests.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:003.jpg",
+              "name": "Superior Double",
+              "text": "24 sqm, for 2 guests.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:008.jpg",
+              "name": "Triple",
+              "text": "28 sqm, 1 king and 1 single bed, for 3 guests.",
+              "price": ""
+            },
+            {
+              "icon": "",
+              "image": "picture:007.jpg",
+              "name": "Family",
+              "text": "60 sqm with balcony, 2 king beds, for 4 guests.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "room-photos",
+        "type": "gallery",
         "variant": "grid-4",
         "bg": "soft",
         "align": "left",
         "hidden": false,
-        "menu": "Your stay",
+        "menu": "",
         "props": {
-          "title": "Rooms",
-          "intro": "20 rooms with free Wi-Fi, air conditioning, a fridge and a shower.",
+          "kicker": "",
+          "title": "More of our rooms",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:043.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:077.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:162.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:045.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:050.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:078.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:025.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:056.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:060.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:067.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:070.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:081.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "prices",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Prices",
+        "props": {
+          "kicker": "Per night, in baht",
+          "title": "Room prices",
+          "intro": "From 2022, so please ask us for the price today. Paying by card adds 3%. An extra bed with breakfast is 500 baht.",
           "items": [
             {
               "icon": "bed",
               "image": "",
-              "name": "Standard Double",
-              "text": "With or without breakfast.",
+              "name": "Standard",
+              "text": "May to October: 700, with breakfast 900\nNovember and December, with breakfast: 1,200",
               "price": ""
             },
             {
               "icon": "bed",
               "image": "",
-              "name": "Superior Double",
-              "text": "With or without breakfast.",
+              "name": "Superior",
+              "text": "May to October: 900, with breakfast 1,100\nNovember and December, with breakfast: 1,500",
               "price": ""
             },
             {
               "icon": "bed",
               "image": "",
               "name": "Triple",
-              "text": "For three guests.",
+              "text": "May to October: 1,250, with breakfast 1,450\nNovember and December, with breakfast: 1,900",
               "price": ""
             },
             {
-              "icon": "users",
+              "icon": "home",
               "image": "",
-              "name": "Family room",
-              "text": "For the whole family.",
+              "name": "Family",
+              "text": "May to October: 1,900, with breakfast 2,200\nNovember and December, with breakfast: 2,700",
               "price": ""
             }
-          ],
-          "kicker": "Stay with us"
+          ]
         }
       },
       {
         "id": "facilities",
         "type": "cards",
-        "variant": "grid-3",
-        "bg": "plain",
+        "variant": "grid-4",
+        "bg": "dark",
         "align": "left",
         "hidden": false,
         "menu": "Facilities",
         "props": {
-          "kicker": "At the guesthouse",
-          "title": "Facilities",
+          "kicker": "At the house",
+          "title": "What you find here",
           "intro": "",
           "items": [
             {
-              "icon": "wave",
+              "icon": "droplet",
               "image": "",
-              "name": "Swimming pool",
-              "text": "Cool off after a day of temples.",
+              "name": "Pool",
+              "text": "",
               "price": ""
             },
             {
               "icon": "heart",
               "image": "",
-              "name": "Thai massage",
-              "text": "Traditional massage at the guesthouse.",
+              "name": "Massage",
+              "text": "Thai, foot and oil.",
+              "price": ""
+            },
+            {
+              "icon": "flame",
+              "image": "",
+              "name": "Gym",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "coffee",
+              "image": "",
+              "name": "Breakfast and snack bar",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "wifi",
+              "image": "",
+              "name": "In your room",
+              "text": "Wi-Fi, air-con, fridge, safe and hot shower. Cleaned daily.",
               "price": ""
             },
             {
               "icon": "map",
               "image": "",
-              "name": "Tour guides",
-              "text": "We arrange tours for you.",
+              "name": "Tour desk",
+              "text": "Tours, tickets and taxi.",
+              "price": ""
+            },
+            {
+              "icon": "arrow",
+              "image": "",
+              "name": "Bicycles",
+              "text": "",
               "price": ""
             },
             {
               "icon": "car",
               "image": "",
-              "name": "Car parking",
-              "text": "For guests who drive.",
-              "price": ""
-            },
-            {
-              "icon": "shield",
-              "image": "",
-              "name": "24-hour security",
-              "text": "Day and night.",
-              "price": ""
-            },
-            {
-              "icon": "users",
-              "image": "",
-              "name": "Three languages",
-              "text": "Our staff speak Thai, Chinese and English.",
+              "name": "Parking",
+              "text": "For 2 cars.",
               "price": ""
             }
           ]
         }
       },
       {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "inline",
-        "bg": "soft",
-        "align": "center",
+        "id": "house-photos",
+        "type": "gallery",
+        "variant": "feature",
+        "bg": "plain",
+        "align": "left",
         "hidden": false,
-        "menu": "",
+        "menu": "Photos",
         "props": {
-          "title": "",
-          "icon": "check",
-          "items": [
-            "Swimming pool",
-            "Free Wi-Fi in every room",
-            "24-hour security"
+          "kicker": "",
+          "title": "Around the house",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:172.jpg",
+              "caption": "Evening"
+            },
+            {
+              "image": "picture:173.jpg",
+              "caption": "Evening"
+            },
+            {
+              "image": "picture:179.jpg",
+              "caption": "Pool"
+            },
+            {
+              "image": "picture:030.jpg",
+              "caption": "Pool"
+            },
+            {
+              "image": "picture:176.jpg",
+              "caption": "Reception"
+            },
+            {
+              "image": "picture:183.jpg",
+              "caption": "Gym"
+            },
+            {
+              "image": "picture:182.jpg",
+              "caption": "Bicycles"
+            },
+            {
+              "image": "picture:192.jpg",
+              "caption": "Orchids"
+            }
           ]
         }
       },
       {
-        "id": "questions",
-        "type": "faq",
+        "id": "explore",
+        "type": "cards",
         "variant": "list",
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "Questions",
+        "menu": "Explore",
         "props": {
-          "kicker": "Good to know",
-          "title": "Questions and answers",
+          "kicker": "Around Chiang Mai",
+          "title": "Things to do",
+          "intro": "These tours are run by other companies. Our tour desk helps you book.",
           "items": [
             {
-              "question": "How far is the airport?",
-              "answer": "About 10 minutes by car."
+              "icon": "map",
+              "image": "",
+              "name": "Doi Inthanon",
+              "text": "Thailand's highest peak, with the King's and Queen's pagodas (1987 and 1992), the Wachirathan and Sirithan waterfalls, a Karen village and a Hmong market.",
+              "price": ""
             },
             {
-              "question": "Is breakfast included?",
-              "answer": "You can choose a rate with or without breakfast."
+              "icon": "car",
+              "image": "",
+              "name": "Mon Mae Kha Nin by ATV",
+              "text": "45 km in about 4 hours, also for beginners. Buffalo centre, Royal Project farms, a Hmong village, a view all around, and the Tak Ka Tan cave in Ob Luang.",
+              "price": ""
             },
             {
-              "question": "Can I pay by credit card?",
-              "answer": "Yes, with a 3% charge."
+              "icon": "wave",
+              "image": "",
+              "name": "8Adventures",
+              "text": "ATV, rafting, kayak, trekking, zip line and village stays on the Mae Taeng river, an hour away. Founded by Kriangsak Boonsom and Ekwit Chuapoon.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Night Safari",
+              "text": "A walking zone, a tram through two zones with tigers, lions, zebras and giraffes, and a musical fountain. They pick you up here.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Cheeva Spa",
+              "text": "Private villas in Lanna style, and Thai herbs.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Asia Scenic cooking school",
+              "text": "Near Tha Pae Gate. Choose your own dishes, see the herb garden and take home a cookbook.",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Night cycling with SpiceRoads",
+              "text": "13 to 15 km in 2.5 to 3 hours, with bike, helmet, drinks and snacks. Starts at 1 Moon Muang Road Lane 7. Cover shoulders and knees for the temples.",
+              "price": ""
+            },
+            {
+              "icon": "arrow",
+              "image": "",
+              "name": "Skyline zip line",
+              "text": "With a line of 900 m.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Elephant Caretaker Village",
+              "text": "Learn how elephants lost their forest.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Mae Sa",
+              "text": "Elephant camp, with orchid and butterfly farms close by.",
+              "price": ""
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
-        "type": "cta",
-        "variant": "split",
-        "bg": "accent",
+        "id": "good-to-know",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "soft",
         "align": "left",
+        "hidden": false,
+        "menu": "Good to know",
+        "props": {
+          "kicker": "Before you come",
+          "title": "House rules",
+          "items": [
+            {
+              "question": "When can I check in and out?",
+              "answer": "Check in from 1 pm to midnight. Check out from 7 am to 11 am."
+            },
+            {
+              "question": "Do children stay free?",
+              "answer": "One child under 5 stays free in the beds of the room."
+            },
+            {
+              "question": "Can I bring a pet?",
+              "answer": "Sorry, no pets."
+            },
+            {
+              "question": "May I smoke?",
+              "answer": "Not in the rooms."
+            },
+            {
+              "question": "Can I pay by card?",
+              "answer": "Yes, with 3% added."
+            }
+          ]
+        }
+      },
+      {
+        "id": "book",
+        "type": "cta",
+        "variant": "band",
+        "bg": "primary",
+        "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Ready to book?",
-          "text": "Contact us with your dates to check availability and book.",
+          "title": "See you in Chiang Mai",
+          "text": "Book online, or send us a WhatsApp message.",
           "primary": {
-            "label": "WhatsApp us",
-            "to": "whatsapp"
+            "label": "Book online",
+            "to": "https://www.1hotelrez.com/hotelbookings2/?MPage=0&HotelID=WBE-TH-2022-08-00001&ChainID=WBG-TH-2022-08-00001"
           },
           "secondary": {
-            "label": "Call us",
-            "to": "call"
+            "label": "WhatsApp us",
+            "to": "whatsapp"
           }
         }
       },
       {
         "id": "contact",
         "type": "contact",
-        "variant": "cards",
+        "variant": "split",
         "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Bookings",
-          "title": "Book your room",
+          "kicker": "Contact",
+          "title": "Find us near the Old City",
           "intro": "",
           "note": "",
           "show_hours": true
