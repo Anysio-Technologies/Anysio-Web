@@ -773,6 +773,53 @@
         }
       },
       {
+        "id": "more-guides",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "And more",
+          "title": "More legal questions",
+          "items": [
+            {
+              "question": "Must my company register for data protection?",
+              "answer": "Above a turnover of KES 5 million, or with more than 10 staff."
+            },
+            {
+              "question": "How do I change my name?",
+              "answer": "By deed poll. A resident who has known you for 10 years or more makes a declaration. Then come the notice in the Gazette and a new ID."
+            },
+            {
+              "question": "Who can become a permanent resident?",
+              "answer": "Former citizens, permit holders, children of citizens, and people married to a citizen for 3 years or more. Citizenship is possible after 7 years of lawful residence."
+            },
+            {
+              "question": "What goes wrong in business contracts?",
+              "answer": "Five things: unclear terms, no clause for disputes, the governing law, how it ends or renews, and the terms of payment."
+            },
+            {
+              "question": "I cannot pay my debts. Is bankruptcy the only way?",
+              "answer": "No. For debts of KES 100,000 to 4 million there is also a no-asset procedure."
+            },
+            {
+              "question": "How do I buy gold safely?",
+              "answer": "Check the licence of the dealer. The export levy is 20% and the import tariff 25%."
+            },
+            {
+              "question": "What if I must resign because of my employer?",
+              "answer": "That can be constructive dismissal. Talk to us before you leave."
+            },
+            {
+              "question": "What else have we written about?",
+              "answer": "Redundancy, joint ventures, share purchases, compliance in mergers, aviation agreements, and lost baggage (Montreal Convention)."
+            }
+          ]
+        }
+      },
+      {
         "id": "guides",
         "type": "faq",
         "variant": "list",
