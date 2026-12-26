@@ -509,46 +509,44 @@
       },
       {
         "id": "downloads",
-        "type": "cards",
-        "variant": "grid-2",
+        "type": "cta",
+        "variant": "split",
         "bg": "soft",
-        "align": "left",
+        "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
-          "kicker": "PDF files",
-          "title": "Read more",
-          "intro": "Copy the address into your browser.",
-          "items": [
-            {
-              "icon": "book",
-              "image": "",
-              "name": "Digitisation of land transactions",
-              "text": "https://agoadvocates.com/wp-content/uploads/2024/12/DIGITIZATION-OF-LAND-TRANSACTIONS.pdf",
-              "price": ""
-            },
-            {
-              "icon": "book",
-              "image": "",
-              "name": "Conversion of titles",
-              "text": "https://agoadvocates.com/wp-content/uploads/2024/12/Circular-on-conversion-of-titles.pdf",
-              "price": ""
-            },
-            {
-              "icon": "book",
-              "image": "",
-              "name": "Sectional Properties Act 2020",
-              "text": "https://agoadvocates.com/wp-content/uploads/2024/12/SECTIONAL-PROPERTIES-ACT-2020_compressed-1.pdf",
-              "price": ""
-            },
-            {
-              "icon": "book",
-              "image": "",
-              "name": "Enforcement of trademark rights in Kenya",
-              "text": "https://agoadvocates.com/wp-content/uploads/2024/12/Challenges-in-Enforcement-of-Trademark-Rights-in-Kenya-Final-Version-11.12.19.pdf",
-              "price": ""
-            }
-          ]
+          "title": "Papers about land",
+          "text": "Digitisation of land transactions (2018), and conversion of titles (2021).",
+          "primary": {
+            "label": "Online transactions",
+            "to": "https://agoadvocates.com/wp-content/uploads/2024/12/DIGITIZATION-OF-LAND-TRANSACTIONS.pdf"
+          },
+          "secondary": {
+            "label": "Conversion of titles",
+            "to": "https://agoadvocates.com/wp-content/uploads/2024/12/Circular-on-conversion-of-titles.pdf"
+          }
+        }
+      },
+      {
+        "id": "downloads-2",
+        "type": "cta",
+        "variant": "split",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Papers about flats and trademarks",
+          "text": "The Sectional Properties Act 2020, and the enforcement of trademark rights in Kenya.",
+          "primary": {
+            "label": "Sectional Properties Act",
+            "to": "https://agoadvocates.com/wp-content/uploads/2024/12/SECTIONAL-PROPERTIES-ACT-2020_compressed-1.pdf"
+          },
+          "secondary": {
+            "label": "Trademark rights",
+            "to": "https://agoadvocates.com/wp-content/uploads/2024/12/Challenges-in-Enforcement-of-Trademark-Rights-in-Kenya-Final-Version-11.12.19.pdf"
+          }
         }
       },
       {

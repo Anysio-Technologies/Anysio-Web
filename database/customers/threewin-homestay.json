@@ -325,39 +325,44 @@
       },
       {
         "id": "videos",
-        "type": "cards",
-        "variant": "grid-3",
+        "type": "cta",
+        "variant": "split",
         "bg": "plain",
-        "align": "left",
+        "align": "center",
         "hidden": false,
-        "menu": "Videos",
+        "menu": "",
         "props": {
-          "kicker": "On YouTube",
-          "title": "See our home",
-          "intro": "",
-          "items": [
-            {
-              "icon": "home",
-              "image": "",
-              "name": "Welcome to Threewin",
-              "text": "https://www.youtube.com/watch?v=QIP6c2JuF0g",
-              "price": ""
-            },
-            {
-              "icon": "leaf",
-              "image": "",
-              "name": "Making offerings in the garden",
-              "text": "https://www.youtube.com/watch?v=eearI4qMnjo",
-              "price": ""
-            },
-            {
-              "icon": "music",
-              "image": "",
-              "name": "Balinese drums, played by our son",
-              "text": "https://www.youtube.com/watch?v=pEUxm2GeQdw",
-              "price": ""
-            }
-          ]
+          "title": "See our home on YouTube",
+          "text": "Welcome to Threewin, and how we make offerings in the garden.",
+          "primary": {
+            "label": "Welcome",
+            "to": "https://www.youtube.com/watch?v=QIP6c2JuF0g"
+          },
+          "secondary": {
+            "label": "Offerings",
+            "to": "https://www.youtube.com/watch?v=eearI4qMnjo"
+          }
+        }
+      },
+      {
+        "id": "drums",
+        "type": "cta",
+        "variant": "boxed",
+        "bg": "plain",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Balinese drums",
+          "text": "Played by our son.",
+          "primary": {
+            "label": "Watch the film",
+            "to": "https://www.youtube.com/watch?v=pEUxm2GeQdw"
+          },
+          "secondary": {
+            "label": "",
+            "to": ""
+          }
         }
       },
       {
@@ -376,8 +381,8 @@
             "to": "whatsapp"
           },
           "secondary": {
-            "label": "Watch our video",
-            "to": "https://www.youtube.com/watch?v=QIP6c2JuF0g"
+            "label": "Prices",
+            "to": "#prices"
           }
         }
       },

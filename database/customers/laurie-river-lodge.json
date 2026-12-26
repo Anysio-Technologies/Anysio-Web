@@ -748,46 +748,44 @@
       },
       {
         "id": "videos",
-        "type": "cards",
-        "variant": "grid-4",
-        "bg": "plain",
-        "align": "left",
+        "type": "cta",
+        "variant": "split",
+        "bg": "soft",
+        "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
-          "kicker": "On YouTube",
           "title": "Watch our films",
-          "intro": "",
-          "items": [
-            {
-              "icon": "star",
-              "image": "",
-              "name": "The lodge",
-              "text": "https://www.youtube.com/watch?v=8y7YUElPyfU",
-              "price": ""
-            },
-            {
-              "icon": "star",
-              "image": "",
-              "name": "Welcome",
-              "text": "https://www.youtube.com/watch?v=cfoR0NsHeYU",
-              "price": ""
-            },
-            {
-              "icon": "fish",
-              "image": "",
-              "name": "Lake trout specialists",
-              "text": "https://www.youtube.com/watch?v=r0lYC54Lido",
-              "price": ""
-            },
-            {
-              "icon": "fish",
-              "image": "",
-              "name": "Lake trout on your own",
-              "text": "https://www.youtube.com/watch?v=6jqUq3LRQos",
-              "price": ""
-            }
-          ]
+          "text": "The lodge, and a warm welcome.",
+          "primary": {
+            "label": "The lodge",
+            "to": "https://www.youtube.com/watch?v=8y7YUElPyfU"
+          },
+          "secondary": {
+            "label": "Welcome",
+            "to": "https://www.youtube.com/watch?v=cfoR0NsHeYU"
+          }
+        }
+      },
+      {
+        "id": "videos-2",
+        "type": "cta",
+        "variant": "split",
+        "bg": "soft",
+        "align": "center",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "title": "Lake trout on film",
+          "text": "With our specialists, or on your own.",
+          "primary": {
+            "label": "With specialists",
+            "to": "https://www.youtube.com/watch?v=r0lYC54Lido"
+          },
+          "secondary": {
+            "label": "On your own",
+            "to": "https://www.youtube.com/watch?v=6jqUq3LRQos"
+          }
         }
       },
       {
