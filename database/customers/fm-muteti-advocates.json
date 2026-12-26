@@ -505,6 +505,274 @@
         }
       },
       {
+        "id": "services-detail",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Services",
+        "props": {
+          "kicker": "More in detail",
+          "title": "What we can do for you",
+          "intro": "",
+          "items": [
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Property",
+              "text": "Conveyancing, land, beach plots, apartments, villas, sectional property, foreign buyers, land transfer and agreements, lost title deeds, property management, in Nairobi, Westlands and Thika.",
+              "price": ""
+            },
+            {
+              "icon": "briefcase",
+              "image": "",
+              "name": "Business",
+              "text": "Company formation, foreign companies, contracts, fintech, mergers, start-ups, acquisitions, restructuring, insolvency, compliance, due diligence, general counsel, international trade, tax, data protection, trademarks, consumer protection, and registration of churches and NGOs.",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Family",
+              "text": "Divorce, child custody, adoption, matrimonial property, wills, trusts, succession and probate, and disputes about an estate.",
+              "price": ""
+            },
+            {
+              "icon": "scale",
+              "image": "",
+              "name": "Disputes",
+              "text": "Civil litigation, small claims, debt recovery, constitutional, election and criminal cases, personal injury, road accidents and medical negligence.",
+              "price": ""
+            },
+            {
+              "icon": "users",
+              "image": "",
+              "name": "Work",
+              "text": "Employment and labour law, for employers and employees.",
+              "price": ""
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Immigration",
+              "text": "Permits, investor permit, residency and Class K.",
+              "price": ""
+            },
+            {
+              "icon": "gear",
+              "image": "",
+              "name": "And also",
+              "text": "Construction, aviation, notary and deed polls, legal research, and sale agreements for motor vehicles.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "property-guides",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Property",
+          "title": "Property questions",
+          "items": [
+            {
+              "question": "How long does a purchase take?",
+              "answer": "30 to 90 days. A transfer takes 4 to 12 weeks. A search takes 5 to 7 working days, or 24 to 48 hours when urgent."
+            },
+            {
+              "question": "Which taxes do I pay?",
+              "answer": "Stamp duty is 4% in town and 2% in the country. Capital gains tax is 15%. For shares it is 1%."
+            },
+            {
+              "question": "My title deed is lost. What now?",
+              "answer": "A new one takes 2 to 4 months, with a notice of 60 days in the Gazette. Costs: Gazette KES 4,000, registry 1,000, search 3,000, legal fees 30,000 to 50,000."
+            },
+            {
+              "question": "Can a bad title become good?",
+              "answer": "No. In the Dina Management case (2023) the Supreme Court said that an illegal title cannot be cured, also not for an innocent buyer."
+            },
+            {
+              "question": "What does a foreigner pay for an apartment?",
+              "answer": "Legal fees of 1.5 to 2%, and a valuation of KES 30,000 to 80,000."
+            },
+            {
+              "question": "What does a property lawyer cost?",
+              "answer": "Usually KES 50,000 to 200,000."
+            },
+            {
+              "question": "Can I be evicted?",
+              "answer": "Not without the protection of the law. The Mitu-Bell case is about these rights, and Article 40 of the Constitution protects property."
+            },
+            {
+              "question": "What else have we written about?",
+              "answer": "Buying land, villas, apartments and off-plan, sectional titles, private sale or auction, and mistakes to avoid."
+            }
+          ]
+        }
+      },
+      {
+        "id": "family-guides",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Family",
+          "title": "Family questions",
+          "items": [
+            {
+              "question": "How long does a divorce take?",
+              "answer": "3 to 6 months. We also write about grounds, annulment, separation, alimony and foreign marriages."
+            },
+            {
+              "question": "How do we get married?",
+              "answer": "Give notice 21 days before (KES 600). At Sheria House it costs KES 3,300, at another venue or with a special licence 7,200, and at a private venue 14,200."
+            },
+            {
+              "question": "Who can adopt a child?",
+              "answer": "Someone of 25 or older who is at least 21 years older than the child. After 3 months of foster care it takes about 6 to 18 months."
+            },
+            {
+              "question": "How long does succession take?",
+              "answer": "3 to 6 months without a dispute, and 1 to 3 years with one."
+            },
+            {
+              "question": "How do I set up a family trust?",
+              "answer": "In about 2.5 to 3.5 months. Name KES 150, duty 200, registration 10,000 and Gazette 2,000 to 5,000."
+            },
+            {
+              "question": "What else do you explain?",
+              "answer": "Prenuptial and post-nuptial agreements, matrimonial property, come-we-stay marriage, custody, parental agreements, guardianship, and inheritance under Islamic law."
+            }
+          ]
+        }
+      },
+      {
+        "id": "work-guides",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Work and business",
+          "title": "Questions about work and business",
+          "items": [
+            {
+              "question": "How long can probation be?",
+              "answer": "6 months, or up to 12 with written consent. To end it, give 7 days of notice."
+            },
+            {
+              "question": "I was dismissed unfairly. What can I get?",
+              "answer": "Bring your claim within 3 years. It can be up to 12 months of salary."
+            },
+            {
+              "question": "How long does it take to register a company?",
+              "answer": "3 to 10 working days, or 7 to 14 for foreigners. The government fee starts at KES 10,650. There is no minimum capital, and foreigners can own 100%."
+            },
+            {
+              "question": "How long does an acquisition take?",
+              "answer": "4 to 8 weeks. The competition authority takes 60 to 90 days."
+            },
+            {
+              "question": "How long does a trademark take?",
+              "answer": "About 12 to 18 months. It is valid for 10 years. A patent takes 3 to 5 years."
+            },
+            {
+              "question": "How high are data protection fines?",
+              "answer": "Up to KES 5 million, or 1% of turnover."
+            },
+            {
+              "question": "How fast do you write a contract?",
+              "answer": "In 3 to 5 working days, an NDA in 1 to 2 days."
+            },
+            {
+              "question": "How do I register a church?",
+              "answer": "It takes 30 to 90 days."
+            },
+            {
+              "question": "What else have we written about?",
+              "answer": "Discrimination, fixed-term and casual work, transfers, labour law for CEOs, public companies, shares, foreign companies, construction contracts, and closing a company."
+            }
+          ]
+        }
+      },
+      {
+        "id": "dispute-guides",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Disputes",
+          "title": "Questions about disputes",
+          "items": [
+            {
+              "question": "How long do I have after an accident?",
+              "answer": "3 years. A case takes about 1 to 2 years. You can agree to pay only if you win, usually 30%."
+            },
+            {
+              "question": "How long does it take to recover a debt?",
+              "answer": "With letters 2 to 6 weeks, with a summary judgment 2 to 4 months, with a dispute 6 to 18 months. You have 6 years to claim."
+            },
+            {
+              "question": "Which court takes my case?",
+              "answer": "Small claims up to KES 1 million, the magistrate up to 20 million."
+            },
+            {
+              "question": "I was arrested. What are my rights?",
+              "answer": "You must be brought to court within 24 hours."
+            },
+            {
+              "question": "What else have we written about?",
+              "answer": "Defamation, foreign judgments and companies, access to information (Constitution), fair administrative action (Article 47) and joining claims."
+            }
+          ]
+        }
+      },
+      {
+        "id": "immigration-guides",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Immigration",
+          "title": "Questions about permits",
+          "items": [
+            {
+              "question": "What is Class K?",
+              "answer": "A permit for people from 35 years with a yearly income of USD 24,000. The fee is KES 20,000 plus 250,000 a year, with a bond of about USD 5,000. It takes 6 to 8 weeks."
+            },
+            {
+              "question": "What do other permits cost a year?",
+              "answer": "Class A KES 500,000, Class B and C 250,000, Class I 50,000, a student pass 5,000. A special pass is 15,000 a month, up to 6 months."
+            },
+            {
+              "question": "When can I become a permanent resident?",
+              "answer": "After 7 years on permits, or after 3 years of marriage to a citizen."
+            },
+            {
+              "question": "What if I stay too long?",
+              "answer": "The fine is about USD 200."
+            }
+          ]
+        }
+      },
+      {
         "id": "guides",
         "type": "faq",
         "variant": "list",
