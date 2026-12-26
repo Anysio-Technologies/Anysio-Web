@@ -27,6 +27,7 @@
                         <x-form.primary-button loading="loading" class="w-full" :disabled="! Gate::allows('publish', $site) || ! $site->subdomain">
                             {{ $site->isPublished() ? 'Publish changes' : 'Publish my website' }}
                         </x-form.primary-button>
+                        @if ($site->subscription?->isWaitingToStart())<p class="text-xs text-gray-500">The free month has not started yet. You can publish once Anysio starts it.</p>@endif
                         @unless ($site->subdomain)<p class="text-xs text-gray-500">Choose the address above first.</p>@endunless
                     </x-form.form>
                     @if ($errors->publish->has('free_month') && Gate::allows('pay', $site))

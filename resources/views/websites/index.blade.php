@@ -23,7 +23,7 @@
                     <x-form.secondary-button size="sm" href="{{ route($site->template ? 'sites.edit' : 'sites.design', $site) }}">
                         {{ $site->isUsable() ? 'Design' : 'Pay to continue' }}
                     </x-form.secondary-button>
-                    @if ($site->isPublished() && $site->isUsable())
+                    @if ($site->isPublished() && $site->canBeLive())
                         <x-form.secondary-button size="sm" href="{{ $site->publicUrl() }}" target="_blank" rel="noopener">View website</x-form.secondary-button>
                     @endif
                 </div>

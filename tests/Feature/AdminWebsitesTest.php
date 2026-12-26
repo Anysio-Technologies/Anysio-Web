@@ -134,6 +134,39 @@ class AdminWebsitesTest extends TestCase
         $this->actingAs($this->admin)->get(route('admin.websites.index'))->assertSee('Free month not started');
     }
 
+    /** Otherwise it would be online for free with no end date. */
+    public function test_a_prepared_website_can_be_edited_but_not_published_until_its_free_month_starts(): void
+    {
+        $this->fakeHubGoLive();
+        $site = Site::factory()->freeMonthNotStarted()->create(['subdomain' => 'sarah']);
+
+        foreach ([$site->user, $this->admin] as $user) {
+            $this->actingAs($user)->put(route('sites.design.update', $site), ['template' => 'chedi-home'])->assertRedirect(route('sites.edit', $site));
+            $this->post(route('sites.publish', $site), ['confirm_sample' => '1'])->assertForbidden();
+            $this->get(route('sites.edit', $site))->assertOk()->assertSee('The free month has not started yet');
+        }
+        $this->assertFalse($site->fresh()->isPublished());
+
+        $site->subscription->update(['trial_ends_at' => today()->addDays(30), 'start_date' => today(), 'end_date' => today()->addDays(30)]);
+        $this->actingAs($site->user)->get(route('sites.edit', $site))->assertDontSee('The free month has not started yet');
+        $this->post(route('sites.publish', $site), ['confirm_sample' => '1'])->assertSessionHasNoErrors();
+        $this->assertTrue($site->fresh()->isPublished());
+    }
+
+    public function test_visitors_do_not_see_a_website_published_before_its_free_month_started(): void
+    {
+        $site = Site::factory()->freeMonthNotStarted()->published('sarah')->create();
+
+        $this->get('http://sarah.anysio.test/')->assertStatus(503);
+        $this->get('http://sarah.anysio.test/robots.txt')->assertSee('Disallow: /');
+        $this->get('http://sarah.anysio.test/sitemap.xml')->assertNotFound();
+        $this->actingAs($this->admin)->get(route('admin.websites.show', $site))->assertSee('Off until the free month starts');
+        $this->assertCount(0, $this->get(route('admin.websites.index', ['status' => 'live']))->viewData('sites'));
+
+        $site->subscription->update(['trial_ends_at' => today()->addDays(30), 'end_date' => today()->addDays(30)]);
+        $this->get('http://sarah.anysio.test/')->assertOk();
+    }
+
     public function test_removing_admin_access_on_hub_ends_it_here_even_when_an_older_event_comes_late(): void
     {
         $hubUser = fn (bool $admin, $at) => [

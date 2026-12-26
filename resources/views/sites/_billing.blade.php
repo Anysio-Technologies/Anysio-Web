@@ -8,7 +8,7 @@
     {{-- A system admin on a customer's website: say whose it is; paying stays with the customer. --}}
     <div class="mb-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-indigo-200 bg-indigo-50 px-4 py-3 text-sm text-indigo-900">
         <span>You are managing <strong>{{ $site->user->name }}</strong>'s website as system admin.
-            @unless ($site->isUsable()) Visitors can't see it until the customer has a running free month or has paid. @endunless</span>
+            @unless ($site->canBeLive()) Visitors can't see it until the customer has a running free month or has paid. @endunless</span>
         <x-form.secondary-button size="sm" href="{{ route('admin.websites.show', $site) }}">Customer and plan</x-form.secondary-button>
     </div>
 @elseif (! $site->isUsable())
