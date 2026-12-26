@@ -1,15 +1,13 @@
 {
   "slug": "elsas-homestay",
   "template_version": 1,
-  "name": "Elsa's Homestay",
+  "name": "Lilywater Homestay",
   "business_type": "Homestay",
   "category": "stay",
   "schema_type": "LodgingBusiness",
   "country": "IN",
   "currency": "INR",
   "locale": "en-IN",
-  "city": "Alleppey, Kerala",
-  "initials": "E",
   "theme": {
     "palette": "lagoon",
     "font": "serif",
@@ -18,25 +16,27 @@
     "color": "#0b6170"
   },
   "sources": {
-    "content_from": "https://elsashomestay.com/",
+    "business": "Elsa's Homestay",
+    "initials": "E",
+    "look_from": "https://elsashomestay.com/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Homestay in Alleppey, the Venice of the East"
+      "default": "Homestay by the water"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "The perfect choice for visitors to Alleppey"
+      "default": "Slow down by the water"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "A cozy stay in the Kerala backwaters, with home-style Kerala cooking and a warm, personal welcome."
+      "default": "A small, friendly place to stay with comfortable rooms, quiet surroundings and helpful hosts."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "leaf",
-          "text": "Kerala backwaters"
+          "text": "Quiet and green"
         },
         {
           "icon": "utensils",
-          "text": "Home-style Kerala food"
+          "text": "Fresh food"
         }
       ]
     },
@@ -61,40 +61,40 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Comfortable rooms",
-        "Delicious Kerala cuisine",
-        "Friendly hospitality"
+        "Quiet surroundings",
+        "Helpful hosts",
+        "Comfortable rooms"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Welcome to Elsa's Homestay"
+      "default": "About Lilywater Homestay"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Elsa's Homestay in Alappuzha offers a cozy stay in the Kerala backwaters. Our rooms look out over the nature around us, and we cook home-style Kerala food.</p><p>Staying longer? Ask about our 2 to 7 night packages with Ayurveda treatments and a houseboat cruise.</p>"
+      "default": "<p>Welcome to Lilywater Homestay. We are a small guest house where every guest gets a personal welcome.</p><p>Use this space to tell guests about your rooms, your story and the places you love nearby.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Packages"
+      "default": "Good to know"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "2 to 7 nights",
-        "Ayurveda treatments",
-        "Houseboat cruise"
+        "Tell us your arrival time",
+        "Ask us about longer stays",
+        "Local tips from our team"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Why guests choose us"
+      "default": "Rooms and services"
     },
     "services_intro": {
       "type": "textarea",
@@ -111,33 +111,33 @@
       },
       "default": [
         {
-          "name": "Great location",
-          "text": "Near Cullen Bridge, close to the beach and backwaters.",
+          "name": "Easy to find",
+          "text": "Shops, food and transport are close by.",
           "icon": "pin"
         },
         {
           "name": "Comfortable rooms",
-          "text": "Rooms that look out over nature.",
+          "text": "Clean rooms with fresh linen and a private bathroom.",
           "icon": "bed"
         },
         {
-          "name": "Kerala cuisine",
-          "text": "Home-style cooking.",
+          "name": "Meals",
+          "text": "Fresh local dishes, cooked to order.",
           "icon": "utensils"
         },
         {
-          "name": "Cultural activities",
-          "text": "Experience local Kerala life.",
+          "name": "Relaxing moments",
+          "text": "Take time to rest and enjoy your stay.",
           "icon": "heart"
         },
         {
-          "name": "Ayurveda packages",
-          "text": "Treatments with 2 to 7 night stays.",
+          "name": "Garden",
+          "text": "A green, quiet place to sit and read.",
           "icon": "leaf"
         },
         {
-          "name": "Houseboat cruise",
-          "text": "Included in our packages.",
+          "name": "Boat trips",
+          "text": "See the area from the water.",
           "icon": "anchor"
         }
       ]
@@ -150,7 +150,7 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Book directly with us for the best rate and a personal reply."
+      "default": "Contact us directly to check your dates."
     },
     "contact_title": {
       "type": "text",
@@ -160,7 +160,7 @@
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": ""
+      "default": "Tell us your dates and we will reply personally."
     },
     "contact_note": {
       "type": "textarea",
@@ -178,15 +178,9 @@
       },
       "default": [
         {
-          "label": "Phone",
-          "display": "+91 98460 45386",
-          "e164": "+919846045386",
-          "whatsapp": false
-        },
-        {
-          "label": "Phone",
-          "display": "+91 94465 45386",
-          "e164": "+919446545386",
+          "label": "Reception",
+          "display": "+1 202-555-0113",
+          "e164": "+12025550113",
           "whatsapp": false
         }
       ]
@@ -196,7 +190,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "elsashomestay@gmail.com"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -209,7 +203,7 @@
       "default": [
         {
           "name": "Address",
-          "address": "Edayadil House, No. 19/743 B, AVT Colony, Bazar P.O., near Cullen Bridge, Alleppey 688012"
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -232,12 +226,12 @@
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Elsa's Homestay | Homestay in Alleppey, the Venice of the East"
+      "default": "Lilywater Homestay | Homestay by the water"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "A cozy stay in the Kerala backwaters, with home-style Kerala cooking and a warm, personal welcome."
+      "default": "A small, friendly place to stay with comfortable rooms, quiet surroundings and helpful hosts."
     }
   },
   "allow_scripts": [],

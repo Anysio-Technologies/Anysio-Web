@@ -1,15 +1,13 @@
 {
   "slug": "wins-pension-house",
   "template_version": 1,
-  "name": "Wins Pension House",
+  "name": "Bluelatch Pension House",
   "business_type": "Pension house",
   "category": "stay",
   "schema_type": "Hotel",
   "country": "PH",
   "currency": "PHP",
   "locale": "en-PH",
-  "city": "Zapatera, Cebu City",
-  "initials": "W",
   "theme": {
     "palette": "lagoon",
     "font": "humanist",
@@ -18,25 +16,27 @@
     "color": "#0b6170"
   },
   "sources": {
-    "content_from": "https://www.winspensionhouse.com.ph/",
+    "business": "Wins Pension House",
+    "initials": "W",
+    "look_from": "https://www.winspensionhouse.com.ph/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Pension house in Zapatera, Cebu City"
+      "default": "Easy stays for work or holidays"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Relaxing pleasure in Cebu City"
+      "default": "Arrive, relax, feel at home"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "17 air-conditioned rooms with a 24-hour front desk, parking and a 24/7 mini mart, with easy access to local attractions."
+      "default": "Comfortable rooms for work trips and holidays, with shops, food and transport close by."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "clock",
-          "text": "24-hour front desk"
+          "text": "Open all week"
         },
         {
           "icon": "car",
-          "text": "Car park"
+          "text": "Parking available"
         }
       ]
     },
@@ -61,41 +61,41 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "24-hour front desk",
-        "24/7 mini mart",
-        "Free Wi-Fi in public areas"
+        "Clean, comfortable rooms",
+        "Close to shops and food",
+        "Friendly service"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Welcome to Win's Pension House"
+      "default": "About Bluelatch Pension House"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Win's Pension House is in the Zapatera area of Cebu City, with easy access to local attractions. We have 17 rooms over three floors.</p>"
+      "default": "<p>Welcome to Bluelatch Pension House. We offer simple, comfortable rooms in the city, for business and holidays.</p><p>Use this space to tell guests what makes your place special, how to get there and what is nearby.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Rooms"
+      "default": "Good to know"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "Single",
-        "Twin",
-        "Deluxe",
-        "All air-conditioned"
+        "Tell us your arrival time",
+        "Ask us about longer stays",
+        "Local tips from our team",
+        "Families are welcome"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Facilities"
+      "default": "Rooms and services"
     },
     "services_intro": {
       "type": "textarea",
@@ -112,28 +112,28 @@
       },
       "default": [
         {
-          "name": "Air-conditioned rooms",
-          "text": "Single, twin and deluxe rooms.",
+          "name": "Comfortable rooms",
+          "text": "Clean rooms with fresh linen and a private bathroom.",
           "icon": "bed"
         },
         {
-          "name": "24-hour front desk",
-          "text": "Someone is always here.",
+          "name": "Flexible arrival",
+          "text": "Tell us when you arrive and we will be ready.",
           "icon": "clock"
         },
         {
-          "name": "Car park",
-          "text": "Parking for guests.",
+          "name": "Transport",
+          "text": "Ask us to arrange a pick-up or a car.",
           "icon": "car"
         },
         {
           "name": "Luggage storage",
-          "text": "Leave your bags with us.",
+          "text": "Leave your bags with us before or after your stay.",
           "icon": "box"
         },
         {
-          "name": "24/7 mini mart",
-          "text": "Snacks and essentials any time.",
+          "name": "Breakfast",
+          "text": "Start the day with a fresh breakfast.",
           "icon": "coffee"
         }
       ]
@@ -146,17 +146,17 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Book directly with us for the best rate and a personal reply."
+      "default": "Contact us directly to check your dates."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Book your room"
+      "default": "Book your stay"
     },
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": ""
+      "default": "Tell us your dates and we will reply personally."
     },
     "contact_note": {
       "type": "textarea",
@@ -174,15 +174,9 @@
       },
       "default": [
         {
-          "label": "Aiza",
-          "display": "+63 32 256 1977",
-          "e164": "+63322561977",
-          "whatsapp": false
-        },
-        {
-          "label": "Wing-wing",
-          "display": "+63 925 725 1202",
-          "e164": "+639257251202",
+          "label": "Reception",
+          "display": "+1 202-555-0149",
+          "e164": "+12025550149",
           "whatsapp": false
         }
       ]
@@ -192,7 +186,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "inquiry@winspensionhouse.com.ph"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -205,7 +199,7 @@
       "default": [
         {
           "name": "Address",
-          "address": "Zapatera, Cebu City"
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -223,17 +217,17 @@
       "hosts": [
         "www.facebook.com"
       ],
-      "default": "https://www.facebook.com/Wins-Pension-House-445668492437344"
+      "default": ""
     },
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Wins Pension House | Pension house in Zapatera, Cebu City"
+      "default": "Bluelatch Pension House | Easy stays for work or holidays"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "17 air-conditioned rooms with a 24-hour front desk, parking and a 24/7 mini mart, with easy access to local attractions."
+      "default": "Comfortable rooms for work trips and holidays, with shops, food and transport close by."
     }
   },
   "allow_scripts": [],

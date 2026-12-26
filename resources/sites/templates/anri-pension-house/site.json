@@ -1,15 +1,13 @@
 {
   "slug": "anri-pension-house",
   "template_version": 1,
-  "name": "ANRI Pension House",
+  "name": "Velloway Pension House",
   "business_type": "Pension house",
   "category": "stay",
   "schema_type": "Hotel",
   "country": "PH",
   "currency": "PHP",
   "locale": "en-PH",
-  "city": "Lahug, Cebu",
-  "initials": "AP",
   "theme": {
     "palette": "coral",
     "font": "geometric",
@@ -18,25 +16,27 @@
     "color": "#a3303f"
   },
   "sources": {
-    "content_from": "https://www.anripensionhouse.com/",
+    "business": "ANRI Pension House",
+    "initials": "AP",
+    "look_from": "https://www.anripensionhouse.com/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Pension house in Apas, Lahug, Cebu City"
+      "default": "Simple rooms in the city"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Clean. Comfortable. Affordable."
+      "default": "Clean rooms, friendly prices"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "Budget-friendly rooms for business and leisure travellers, close to Cebu's business district, attractions and major universities."
+      "default": "Comfortable rooms for work trips and holidays, with shops, food and transport close by."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "pin",
-          "text": "Apas, Lahug"
+          "text": "Easy to find"
         },
         {
           "icon": "car",
-          "text": "Van and car rental"
+          "text": "Parking available"
         }
       ]
     },
@@ -61,35 +61,35 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Air-conditioned rooms",
-        "Near the business district",
-        "Van and car rental"
+        "Clean, comfortable rooms",
+        "Close to shops and food",
+        "Friendly service"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Cebu's newest pension house"
+      "default": "About Velloway Pension House"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>ANRI Pension House offers budget-friendly accommodation for business and leisure travellers.</p><p>We're close to popular landmarks, the business district, tourist attractions and major universities in Cebu.</p>"
+      "default": "<p>Welcome to Velloway Pension House. We offer simple, comfortable rooms in the city, for business and holidays.</p><p>Use this space to tell guests what makes your place special, how to get there and what is nearby.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Every room has"
+      "default": "Good to know"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "Air conditioning",
-        "Shower",
-        "Cable TV",
-        "Telephone"
+        "Tell us your arrival time",
+        "Ask us about longer stays",
+        "Local tips from our team",
+        "Families are welcome"
       ]
     },
     "services_title": {
@@ -112,18 +112,18 @@
       },
       "default": [
         {
-          "name": "Air-conditioned rooms",
-          "text": "With shower, cable TV and telephone.",
+          "name": "Comfortable rooms",
+          "text": "Clean rooms with fresh linen and a private bathroom.",
           "icon": "bed"
         },
         {
-          "name": "Van and car rental",
-          "text": "Get around Cebu easily.",
+          "name": "Transport",
+          "text": "Ask us to arrange a pick-up or a car.",
           "icon": "car"
         },
         {
-          "name": "Great location",
-          "text": "Close to the business district, attractions and universities.",
+          "name": "Easy to find",
+          "text": "Shops, food and transport are close by.",
           "icon": "pin"
         }
       ]
@@ -136,17 +136,17 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Book directly with us for the best rate and a personal reply."
+      "default": "Contact us directly to check your dates."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Reserve your room"
+      "default": "Book your stay"
     },
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": ""
+      "default": "Tell us your dates and we will reply personally."
     },
     "contact_note": {
       "type": "textarea",
@@ -164,15 +164,9 @@
       },
       "default": [
         {
-          "label": "Phone",
-          "display": "+63 32 416 0200",
-          "e164": "+63324160200",
-          "whatsapp": false
-        },
-        {
-          "label": "Mobile",
-          "display": "+63 977 621 0516",
-          "e164": "+639776210516",
+          "label": "Reception",
+          "display": "+1 202-555-0101",
+          "e164": "+12025550101",
           "whatsapp": false
         }
       ]
@@ -182,7 +176,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "reservations@anripensionhouse.com"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -195,7 +189,7 @@
       "default": [
         {
           "name": "Address",
-          "address": "2nd Villa Amores Street, Apas, Lahug, Cebu City"
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -213,17 +207,17 @@
       "hosts": [
         "www.facebook.com"
       ],
-      "default": "https://www.facebook.com/anripensionhouse"
+      "default": ""
     },
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "ANRI Pension House | Pension house in Apas, Lahug, Cebu City"
+      "default": "Velloway Pension House | Simple rooms in the city"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "Budget-friendly rooms for business and leisure travellers, close to Cebu's business district, attractions and major universities."
+      "default": "Comfortable rooms for work trips and holidays, with shops, food and transport close by."
     }
   },
   "allow_scripts": [],

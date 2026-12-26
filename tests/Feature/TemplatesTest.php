@@ -77,6 +77,26 @@ class TemplatesTest extends TestCase
         }
     }
 
+    public function test_sample_businesses_are_made_up(): void
+    {
+        $templates = app(TemplateCatalog::class)->all();
+        $names = array_map(fn ($t) => $t->name(), $templates);
+        $this->assertCount(count($templates), array_unique($names));
+
+        foreach ($templates as $template) {
+            $sample = $template->defaults();
+            $shown = json_encode([$template->name(), $sample, $template->design()], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+            $this->assertStringNotContainsString($template->data['sources']['business'], $shown, $template->slug());
+            $this->assertSame(['hello@example.com'], $sample['emails'], $template->slug());
+            $this->assertSame('', $sample['facebook'] ?? '', $template->slug());
+            $this->assertSame(['1 Example Street, Your Town'], array_column($sample['locations'], 'address'), $template->slug());
+            foreach ($sample['phones'] as $phone) {
+                // 555-0100 to 555-0199 are kept for examples and never belong to anyone.
+                $this->assertMatchesRegularExpression('/^\+120255501\d{2}$/', $phone['e164'], $template->slug());
+            }
+        }
+    }
+
     public function test_the_designs_really_differ(): void
     {
         $looks = [];

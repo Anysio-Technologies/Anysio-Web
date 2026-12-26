@@ -1,15 +1,13 @@
 {
   "slug": "lucas-auto-center",
   "template_version": 1,
-  "name": "Lucas Auto Center",
+  "name": "Sparrowhill Auto Center",
   "business_type": "Auto repair",
   "category": "trade",
   "schema_type": "AutoRepair",
   "country": "US",
   "currency": "USD",
   "locale": "en-US",
-  "city": "Lakewood, Ohio",
-  "initials": "LA",
   "theme": {
     "palette": "slate",
     "font": "geometric",
@@ -18,25 +16,27 @@
     "color": "#2b3a4a"
   },
   "sources": {
-    "content_from": "https://www.lucasautocenterohio.com/",
+    "business": "Lucas Auto Center",
+    "initials": "LA",
+    "look_from": "https://www.lucasautocenterohio.com/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Auto repair, car wash and gas in Lakewood, Ohio"
+      "default": "Car repairs and servicing"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Family owned since 1975"
+      "default": "Honest car repairs, explained simply"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "Auto repair and tires, a soft-touch drive-through car wash, and a convenience store with gas, all on Madison Avenue."
+      "default": "Servicing and repairs with clear explanations, so you know what your car needs and why."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "pin",
-          "text": "14005 Madison Avenue"
+          "text": "Easy to reach"
         },
         {
           "icon": "clock",
-          "text": "Open 7 days"
+          "text": "Open Monday to Saturday"
         }
       ]
     },
@@ -61,20 +61,20 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Family owned since 1975",
-        "Repairs and tires",
-        "Drive-through car wash"
+        "Clear explanations",
+        "Prices agreed first",
+        "Friendly team"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Everything for your car in one stop"
+      "default": "About Sparrowhill Auto Center"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Lucas Auto Center in Lakewood, Ohio has been family owned since 1975.</p><p>Bring your car in for repairs or tires, run it through the car wash, and fill up with gas and coffee while you're here. Limited service is available evenings, Sundays and most holidays, so call us for details.</p>"
+      "default": "<p>Welcome to Sparrowhill Auto Center. We keep cars safe and reliable, and we explain the work before we start.</p><p>Use this space to tell customers about your team and the cars you work on.</p>"
     },
     "aside_title": {
       "type": "text",
@@ -90,7 +90,7 @@
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Services"
+      "default": "Our services"
     },
     "services_intro": {
       "type": "textarea",
@@ -107,23 +107,23 @@
       },
       "default": [
         {
-          "name": "Auto service",
-          "text": "General repairs, specialist repairs and tires.",
+          "name": "Repairs",
+          "text": "Brakes, exhausts, suspension and more.",
           "icon": "wrench"
         },
         {
-          "name": "Car wash",
-          "text": "Soft-touch automated drive-through wash.",
+          "name": "Oil change",
+          "text": "Fresh oil and filters.",
           "icon": "droplet"
         },
         {
-          "name": "Gas station",
-          "text": "Sunoco gas.",
+          "name": "Servicing",
+          "text": "Regular care to keep your car running well.",
           "icon": "car"
         },
         {
-          "name": "Convenience store",
-          "text": "Groceries, snacks, fresh coffee, lottery and beer.",
+          "name": "Waiting area",
+          "text": "Have a coffee while we work.",
           "icon": "coffee"
         }
       ]
@@ -131,17 +131,17 @@
     "cta_title": {
       "type": "text",
       "max": 80,
-      "default": "Need a hand?"
+      "default": "Time for a service?"
     },
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Call us today for friendly advice and a quote."
+      "default": "Call us to book a time that suits you."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Visit or call us"
+      "default": "Book your car in"
     },
     "contact_intro": {
       "type": "textarea",
@@ -151,7 +151,7 @@
     "contact_note": {
       "type": "textarea",
       "max": 240,
-      "default": "Limited service evenings, Sundays and most holidays. Call for details."
+      "default": ""
     },
     "phones": {
       "type": "list",
@@ -164,15 +164,9 @@
       },
       "default": [
         {
-          "label": "Service",
-          "display": "(216) 521-3017",
-          "e164": "+12165213017",
-          "whatsapp": false
-        },
-        {
-          "label": "Store",
-          "display": "(216) 521-3019",
-          "e164": "+12165213019",
+          "label": "Workshop",
+          "display": "+1 202-555-0124",
+          "e164": "+12025550124",
           "whatsapp": false
         }
       ]
@@ -181,7 +175,9 @@
       "type": "list",
       "max_items": 3,
       "item": "email",
-      "default": []
+      "default": [
+        "hello@example.com"
+      ]
     },
     "locations": {
       "type": "list",
@@ -193,7 +189,7 @@
       "default": [
         {
           "name": "Address",
-          "address": "14005 Madison Avenue, Lakewood, OH 44107"
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -206,12 +202,12 @@
       },
       "default": [
         {
-          "days": "Monday to Saturday",
-          "time": "6:30 to 8:00"
+          "days": "Monday to Friday",
+          "time": "8:00 am to 5:30 pm"
         },
         {
-          "days": "Sunday",
-          "time": "8:00 to 7:00"
+          "days": "Saturday",
+          "time": "9:00 am to 1:00 pm"
         }
       ]
     },
@@ -225,12 +221,12 @@
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Lucas Auto Center | Auto repair, car wash and gas in Lakewood, Ohio"
+      "default": "Sparrowhill Auto Center | Car repairs and servicing"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "Auto repair and tires, a soft-touch drive-through car wash, and a convenience store with gas, all on Madison Avenue."
+      "default": "Servicing and repairs with clear explanations, so you know what your car needs and why."
     }
   },
   "allow_scripts": [],

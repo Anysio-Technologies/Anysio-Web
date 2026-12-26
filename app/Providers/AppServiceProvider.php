@@ -5,6 +5,7 @@ namespace App\Providers;
 use App\Models\Site;
 use App\Services\Sites\Builder\DesignPreset;
 use App\Services\Sites\Builder\SitePages;
+use App\Services\Sites\CpanelAddresses;
 use App\Services\Sites\IconSet;
 use App\Services\Sites\Prepared\PreparedCustomerCatalog;
 use App\Services\Sites\Prepared\PreparedPictures;
@@ -21,6 +22,7 @@ class AppServiceProvider extends ServiceProvider
         $this->app->singleton(TemplateCatalog::class, fn () => new TemplateCatalog(config('sites.templates_path')));
         $this->app->singleton(PreparedCustomerCatalog::class, fn () => new PreparedCustomerCatalog(config('sites.customers_path')));
         $this->app->when(PreparedPictures::class)->needs('$root')->giveConfig('sites.customers_pictures_path');
+        $this->app->bind(CpanelAddresses::class, fn () => new CpanelAddresses(config('sites.public_domain'), config('sites.cpanel.document_root')));
         $this->app->singleton(IconSet::class, fn () => new IconSet(config('sites.partials_path').'/icons.php'));
         $this->app->singleton(SiteRenderer::class, fn ($app) => new SiteRenderer(
             $app->make(TemplateCatalog::class), config('sites.partials_path'), config('sites.sites_path'),

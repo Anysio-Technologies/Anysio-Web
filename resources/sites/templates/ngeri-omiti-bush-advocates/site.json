@@ -1,15 +1,13 @@
 {
   "slug": "ngeri-omiti-bush-advocates",
   "template_version": 1,
-  "name": "Ngeri Omiti & Bush Advocates",
+  "name": "Verrimont Law",
   "business_type": "Law firm",
   "category": "pro",
   "schema_type": "LegalService",
   "country": "KE",
   "currency": "KES",
   "locale": "en-KE",
-  "city": "Upper Hill, Nairobi",
-  "initials": "NOB",
   "theme": {
     "palette": "emerald",
     "font": "humanist",
@@ -18,25 +16,27 @@
     "color": "#0f4c3a"
   },
   "sources": {
-    "content_from": "https://nobadvocates.co.ke/",
+    "business": "Ngeri Omiti & Bush Advocates",
+    "initials": "NOB",
+    "look_from": "https://nobadvocates.co.ke/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Full-service law firm in Upper Hill, Nairobi"
+      "default": "Business, property and family law"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "The law firm of choice for quality work"
+      "default": "Your matter, handled with care"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "A dynamic team of experienced, dedicated advocates who are passionate about the law and committed to making a difference for clients."
+      "default": "We help companies and individuals understand their options and take the next step with confidence."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "pin",
-          "text": "Shelter Afrique Centre"
+          "text": "Easy to find"
         },
         {
           "icon": "scale",
-          "text": "Full-service firm"
+          "text": "Clear advice"
         }
       ]
     },
@@ -61,20 +61,20 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Full-service law firm",
-        "Experienced advocates",
-        "Upper Hill, Nairobi"
+        "Clear advice",
+        "Personal attention",
+        "Straightforward fees"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "About Ngeri, Omiti & Bush"
+      "default": "About Verrimont Law"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Ngeri, Omiti &amp; Bush Advocates LLP is a full-service law firm based in Nairobi.</p><p>Our team of experienced, dedicated advocates and support staff is passionate about the legal profession and committed to making a difference for our clients.</p>"
+      "default": "<p>Welcome to Verrimont Law. We are a law firm that explains things clearly and keeps you informed.</p><p>Use this space to introduce your team, your experience and the clients you work with.</p>"
     },
     "aside_title": {
       "type": "text",
@@ -90,7 +90,7 @@
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Practice areas"
+      "default": "How we can help"
     },
     "services_intro": {
       "type": "textarea",
@@ -107,33 +107,33 @@
       },
       "default": [
         {
-          "name": "Corporate and commercial law",
-          "text": "",
+          "name": "Business law",
+          "text": "Contracts, companies and everyday advice.",
           "icon": "briefcase"
         },
         {
-          "name": "Dispute resolution",
-          "text": "",
+          "name": "Disputes",
+          "text": "Advice and representation when things go wrong.",
           "icon": "scale"
         },
         {
-          "name": "Media, technology and IP",
-          "text": "",
+          "name": "Compliance",
+          "text": "Understand the rules for your business.",
           "icon": "shield"
         },
         {
-          "name": "Real estate, banking and finance",
-          "text": "",
+          "name": "Property",
+          "text": "Help with buying, selling and leasing.",
           "icon": "home"
         },
         {
-          "name": "Employment and labour relations",
-          "text": "",
+          "name": "Employment",
+          "text": "Advice for employers and employees.",
           "icon": "users"
         },
         {
-          "name": "Policy and legislative drafting",
-          "text": "",
+          "name": "Company records",
+          "text": "Paperwork and filings kept in order.",
           "icon": "book"
         }
       ]
@@ -141,12 +141,12 @@
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Speak to an advocate"
+      "default": "Speak to us"
     },
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": ""
+      "default": "Tell us briefly what you need help with."
     },
     "contact_note": {
       "type": "textarea",
@@ -165,14 +165,8 @@
       "default": [
         {
           "label": "Office",
-          "display": "+254 720 516 612",
-          "e164": "+254720516612",
-          "whatsapp": false
-        },
-        {
-          "label": "Office",
-          "display": "+254 755 775 765",
-          "e164": "+254755775765",
+          "display": "+1 202-555-0127",
+          "e164": "+12025550127",
           "whatsapp": false
         }
       ]
@@ -182,7 +176,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "info@nobadvocates.co.ke"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -194,8 +188,8 @@
       },
       "default": [
         {
-          "name": "Office",
-          "address": "Shelter Afrique Centre, Wing A, 2nd Floor, Longonot Road, Upper Hill, Nairobi"
+          "name": "Address",
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -218,12 +212,12 @@
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Ngeri Omiti & Bush Advocates | Upper Hill, Nairobi"
+      "default": "Verrimont Law | Business, property and family law"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "A dynamic team of experienced, dedicated advocates who are passionate about the law and committed to making a difference for clients."
+      "default": "We help companies and individuals understand their options and take the next step with confidence."
     }
   },
   "allow_scripts": [],

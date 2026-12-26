@@ -1,15 +1,13 @@
 {
   "slug": "ubud-ku-guest-house",
   "template_version": 1,
-  "name": "Ubud Ku Guest House",
+  "name": "Mossgate Guest House",
   "business_type": "Homestay",
   "category": "stay",
   "schema_type": "LodgingBusiness",
   "country": "ID",
   "currency": "IDR",
   "locale": "en",
-  "city": "Ubud, Bali",
-  "initials": "UK",
   "theme": {
     "palette": "jungle",
     "font": "rounded",
@@ -18,25 +16,27 @@
     "color": "#2c6236"
   },
   "sources": {
-    "content_from": "http://ubudku.com/",
+    "business": "Ubud Ku Guest House",
+    "initials": "UK",
+    "look_from": "http://ubudku.com/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Family-run homestay in Ubud, Bali"
+      "default": "Guest house near the village"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "A quiet family homestay in the heart of Ubud"
+      "default": "Stay close to nature and the village"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "Four rooms in our family compound, on a quiet lane off Jalan Hanoman, a short walk from Ubud's restaurants, shops and sights."
+      "default": "A small, friendly place to stay with comfortable rooms, quiet surroundings and helpful hosts."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "coffee",
-          "text": "Homemade breakfast"
+          "text": "Breakfast available"
         },
         {
           "icon": "pin",
-          "text": "Off Jalan Hanoman"
+          "text": "Easy to find"
         }
       ]
     },
@@ -61,40 +61,40 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Homemade breakfast on the terrace",
-        "Bike and car rental",
-        "Airport transport"
+        "Quiet surroundings",
+        "Helpful hosts",
+        "Comfortable rooms"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Stay with a Balinese family"
+      "default": "About Mossgate Guest House"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Ubud Ku is a family-run homestay with four new rooms in our family compound. You have your own private room, and you can be as involved in family life as you like.</p><p>We're on a quiet lane off Jalan Hanoman, a short walk from restaurants, shops and Ubud's main sights.</p>"
+      "default": "<p>Welcome to Mossgate Guest House. We are a small guest house where every guest gets a personal welcome.</p><p>Use this space to tell guests about your rooms, your story and the places you love nearby.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "House rules"
+      "default": "Good to know"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "Non-smoking rooms",
-        "Smoking welcome on the terrace",
-        "Refill your bottle with purified water"
+        "Tell us your arrival time",
+        "Ask us about longer stays",
+        "Local tips from our team"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Services"
+      "default": "Rooms and services"
     },
     "services_intro": {
       "type": "textarea",
@@ -112,22 +112,22 @@
       "default": [
         {
           "name": "Breakfast",
-          "text": "Complimentary homemade breakfast on the terrace.",
+          "text": "Start the day with a fresh breakfast.",
           "icon": "coffee"
         },
         {
-          "name": "Airport and island transport",
-          "text": "We can arrange transport (extra charge).",
+          "name": "Transport",
+          "text": "Ask us to arrange a pick-up or a car.",
           "icon": "car"
         },
         {
-          "name": "Bike and car rental",
-          "text": "Explore Ubud and beyond.",
+          "name": "Tours",
+          "text": "We help you plan day trips and activities.",
           "icon": "map"
         },
         {
-          "name": "Purified water",
-          "text": "Refill your bottle, free.",
+          "name": "Swimming pool",
+          "text": "Cool off after a day out.",
           "icon": "droplet"
         }
       ]
@@ -140,17 +140,17 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Book directly with us for the best rate and a personal reply."
+      "default": "Contact us directly to check your dates."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Book your room"
+      "default": "Book your stay"
     },
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": ""
+      "default": "Tell us your dates and we will reply personally."
     },
     "contact_note": {
       "type": "textarea",
@@ -168,15 +168,9 @@
       },
       "default": [
         {
-          "label": "Phone",
-          "display": "+62 361 976391",
-          "e164": "+62361976391",
-          "whatsapp": false
-        },
-        {
-          "label": "WhatsApp",
-          "display": "+62 812 3663 9445",
-          "e164": "+6281236639445",
+          "label": "Reception",
+          "display": "+1 202-555-0145",
+          "e164": "+12025550145",
           "whatsapp": true
         }
       ]
@@ -186,8 +180,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "ubudkuguesthouse@gmail.com",
-        "ubudku@yahoo.com"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -200,7 +193,7 @@
       "default": [
         {
           "name": "Address",
-          "address": "Jalan Hanoman, Anila Lane, Padang Tegal, Ubud 80571, Bali"
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -223,12 +216,12 @@
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Ubud Ku Guest House | Family-run homestay in Ubud, Bali"
+      "default": "Mossgate Guest House | Guest house near the village"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "Four rooms in our family compound, on a quiet lane off Jalan Hanoman, a short walk from Ubud's restaurants, shops and sights."
+      "default": "A small, friendly place to stay with comfortable rooms, quiet surroundings and helpful hosts."
     }
   },
   "allow_scripts": [],

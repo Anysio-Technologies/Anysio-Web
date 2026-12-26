@@ -1,15 +1,13 @@
 {
   "slug": "ansells-thatchwalk-cottages",
   "template_version": 1,
-  "name": "Ansell's Thatchwalk Cottages",
+  "name": "Palmwhistle Cottages",
   "business_type": "Cottages",
   "category": "stay",
   "schema_type": "LodgingBusiness",
   "country": "JM",
   "currency": "JMD",
   "locale": "en-JM",
-  "city": "Negril, Jamaica",
-  "initials": "AT",
   "theme": {
     "palette": "ocean",
     "font": "rounded",
@@ -18,25 +16,27 @@
     "color": "#035a75"
   },
   "sources": {
-    "content_from": "https://www.ansellsthatchnegril.com/",
+    "business": "Ansell's Thatchwalk Cottages",
+    "initials": "AT",
+    "look_from": "https://www.ansellsthatchnegril.com/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Beachfront cottages on Negril's Seven Mile Beach"
+      "default": "Cottages a short walk from the beach"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Family-run cottages, steps from the sea"
+      "default": "Quiet cottages, steps from the sea"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "A quiet, relaxed guest house on Negril's Seven Mile Beach, with a lawn of tropical fruit trees and flowers, and shops, restaurants and water sports within walking distance."
+      "default": "A relaxed place to stay near the sea, with comfortable rooms and a personal welcome."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "bed",
-          "text": "Eleven rooms"
+          "text": "Comfortable rooms"
         },
         {
           "icon": "wave",
-          "text": "On Seven Mile Beach"
+          "text": "Near the water"
         }
       ]
     },
@@ -61,40 +61,40 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Steps from the sea",
-        "Family run",
-        "Walk to shops and restaurants"
+        "Close to the sea",
+        "Relaxed atmosphere",
+        "Personal welcome"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Welcome to Ansell's Thatchwalk"
+      "default": "About Palmwhistle Cottages"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Ansell's Thatchwalk Cottages is a family-run guest house on Negril's Seven Mile Beach. Our cottages are a few steps from the clear sea, set on a lawn with tropical fruit trees and flowers.</p><p>It's a short walk to Negril's shopping centre and the Norman Manley Sea Park, with snorkelling and scuba diving nearby.</p>"
+      "default": "<p>Welcome to Palmwhistle Cottages. We welcome guests who want to slow down and enjoy the sea.</p><p>Use this space to tell guests about your rooms, the beach and what they can do nearby.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Rooms"
+      "default": "Good to know"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "Eleven rooms, each with private bathroom and shower",
-        "Some with kitchenettes",
-        "Ceiling fans; some rooms with air conditioning and cable TV"
+        "Tell us your arrival time",
+        "Ask us about longer stays",
+        "Local tips from our team"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Your stay"
+      "default": "Rooms and services"
     },
     "services_intro": {
       "type": "textarea",
@@ -111,18 +111,18 @@
       },
       "default": [
         {
-          "name": "Beach cottages",
-          "text": "Rooms with private bathrooms, some with kitchenettes.",
+          "name": "Private cottages",
+          "text": "Your own space, with a place to sit outside.",
           "icon": "home"
         },
         {
           "name": "Garden",
-          "text": "A lawn with tropical fruit trees and flowers.",
+          "text": "A green, quiet place to sit and read.",
           "icon": "leaf"
         },
         {
-          "name": "Snorkelling and diving",
-          "text": "Clear water and dive spots nearby.",
+          "name": "By the water",
+          "text": "Swim, walk or simply enjoy the view.",
           "icon": "wave"
         }
       ]
@@ -135,17 +135,17 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Book directly with us for the best rate and a personal reply."
+      "default": "Contact us directly to check your dates."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Book your cottage"
+      "default": "Book your stay"
     },
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": ""
+      "default": "Tell us your dates and we will reply personally."
     },
     "contact_note": {
       "type": "textarea",
@@ -163,15 +163,9 @@
       },
       "default": [
         {
-          "label": "Jamaica",
-          "display": "+1 876 957 3419",
-          "e164": "+18769573419",
-          "whatsapp": false
-        },
-        {
-          "label": "USA",
-          "display": "+1 718 515 3399",
-          "e164": "+17185153399",
+          "label": "Reception",
+          "display": "+1 202-555-0102",
+          "e164": "+12025550102",
           "whatsapp": false
         }
       ]
@@ -181,7 +175,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "ansellsthatchwalk@cs.com"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -194,7 +188,7 @@
       "default": [
         {
           "name": "Address",
-          "address": "Norman Manley Boulevard, Negril, Jamaica"
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -217,12 +211,12 @@
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Ansell's Thatchwalk Cottages | Negril, Jamaica"
+      "default": "Palmwhistle Cottages | Cottages a short walk from the beach"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "A quiet, relaxed guest house on Negril's Seven Mile Beach, with a lawn of tropical fruit trees and flowers, and shops, restaurants and water sports within..."
+      "default": "A relaxed place to stay near the sea, with comfortable rooms and a personal welcome."
     }
   },
   "allow_scripts": [],

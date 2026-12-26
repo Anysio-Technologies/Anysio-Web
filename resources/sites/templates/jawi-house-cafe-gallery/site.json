@@ -1,15 +1,13 @@
 {
   "slug": "jawi-house-cafe-gallery",
   "template_version": 1,
-  "name": "Jawi House Cafe Gallery",
+  "name": "Saffronleaf Café",
   "business_type": "Restaurant",
   "category": "food",
   "schema_type": "Restaurant",
   "country": "MY",
   "currency": "MYR",
   "locale": "en-MY",
-  "city": "George Town, Penang",
-  "initials": "JH",
   "theme": {
     "palette": "burgundy",
     "font": "serif",
@@ -18,25 +16,27 @@
     "color": "#6d1a36"
   },
   "sources": {
-    "content_from": "https://www.jawihouse.com/",
+    "business": "Jawi House Cafe Gallery",
+    "initials": "JH",
+    "look_from": "https://www.jawihouse.com/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Jawi Peranakan cuisine in George Town, Penang"
+      "default": "Café and restaurant"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Simply unforgettable. Food for feasting."
+      "default": "Good food in a beautiful old house"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "Heritage Jawi Peranakan cooking from the Karim family, six generations in George Town, made modern with local, sustainable ingredients."
+      "default": "Fresh dishes, relaxed service and a table for everyone."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "pin",
-          "text": "85 Lebuh Armenian"
+          "text": "Easy to find"
         },
         {
           "icon": "clock",
-          "text": "Closed Tuesdays"
+          "text": "Open Tuesday to Sunday"
         }
       ]
     },
@@ -61,41 +61,41 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Heritage Jawi Peranakan cuisine",
-        "Chef Nurilkarim",
-        "Local, sustainable ingredients"
+        "Freshly cooked",
+        "Family friendly",
+        "Dine in or take away"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Six generations of Jawi Peranakan cooking"
+      "default": "About Saffronleaf Café"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Jawi House was established by the Karim family, of Punjabi-Jawi Peranakan ancestry going back six generations in George Town. Four generations of women created the cuisine we serve.</p><p>The Malays call Jawi Peranakan cooking 'food for feasting'. Chef Nurilkarim develops it into modern fine dining, using local and sustainable ingredients from Malaysia's equatorial gardens and rainforests.</p>"
+      "default": "<p>Welcome to Saffronleaf Café. We cook the food we love and serve it in a relaxed place.</p><p>Use this space to tell guests about your kitchen, your story and your favourite dishes.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Our kitchen"
+      "default": "Good to know"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "Jawi Peranakan heritage recipes",
-        "Fresh local ingredients",
-        "Balanced flavours",
-        "Local and sustainable sourcing"
+        "Groups are welcome",
+        "Ask about vegetarian dishes",
+        "Takeaway available",
+        "Children are welcome"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Dining at Jawi House"
+      "default": "Our menu"
     },
     "services_intro": {
       "type": "textarea",
@@ -112,18 +112,18 @@
       },
       "default": [
         {
-          "name": "Food for feasting",
-          "text": "Dishes from the family's Jawi Peranakan heritage.",
+          "name": "Lunch and dinner",
+          "text": "Favourites from our kitchen.",
           "icon": "utensils"
         },
         {
-          "name": "Café and gallery",
-          "text": "In a heritage shophouse on Armenian Street.",
+          "name": "House specials",
+          "text": "The dishes our guests come back for.",
           "icon": "heart"
         },
         {
-          "name": "Reservations",
-          "text": "Book a table by email or phone.",
+          "name": "Private events",
+          "text": "Celebrate with us.",
           "icon": "calendar"
         }
       ]
@@ -131,7 +131,7 @@
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Reserve a table"
+      "default": "Visit us"
     },
     "contact_intro": {
       "type": "textarea",
@@ -154,9 +154,9 @@
       },
       "default": [
         {
-          "label": "Reservations",
-          "display": "+60 4-261 3680",
-          "e164": "+6042613680",
+          "label": "Restaurant",
+          "display": "+1 202-555-0121",
+          "e164": "+12025550121",
           "whatsapp": false
         }
       ]
@@ -166,7 +166,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "reservation@jawihouse.com"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -178,8 +178,8 @@
       },
       "default": [
         {
-          "name": "Restaurant",
-          "address": "85 Lebuh Armenian, George Town, Penang"
+          "name": "Address",
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -192,11 +192,11 @@
       },
       "default": [
         {
-          "days": "Wednesday to Monday",
-          "time": "11:00 am to 9:30 pm"
+          "days": "Tuesday to Sunday",
+          "time": "11:00 am to 9:00 pm"
         },
         {
-          "days": "Tuesday",
+          "days": "Monday",
           "time": "Closed"
         }
       ]
@@ -206,17 +206,17 @@
       "hosts": [
         "www.facebook.com"
       ],
-      "default": "https://www.facebook.com/jawihouse"
+      "default": ""
     },
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Jawi House Cafe Gallery | George Town, Penang"
+      "default": "Saffronleaf Café | Café and restaurant"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "Heritage Jawi Peranakan cooking from the Karim family, six generations in George Town, made modern with local, sustainable ingredients."
+      "default": "Fresh dishes, relaxed service and a table for everyone."
     }
   },
   "allow_scripts": [],

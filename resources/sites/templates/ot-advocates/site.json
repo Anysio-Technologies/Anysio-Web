@@ -1,15 +1,13 @@
 {
   "slug": "ot-advocates",
   "template_version": 1,
-  "name": "OT Advocates",
+  "name": "Larkspire Advocates",
   "business_type": "Law firm",
   "category": "pro",
   "schema_type": "LegalService",
   "country": "KE",
   "currency": "KES",
   "locale": "en-KE",
-  "city": "Nairobi",
-  "initials": "OT",
   "theme": {
     "palette": "emerald",
     "font": "serif",
@@ -18,25 +16,27 @@
     "color": "#0f4c3a"
   },
   "sources": {
-    "content_from": "https://otadvocates.co.ke/",
+    "business": "OT Advocates",
+    "initials": "OT",
+    "look_from": "https://otadvocates.co.ke/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Law firm in Nairobi, Kenya"
+      "default": "Lawyers for growing businesses"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Effective and dependable legal advice"
+      "default": "Legal work without the confusing words"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "We solve complex legal challenges for startups, established businesses, not-for-profits, government bodies and international clients, through teamwork, agility and innovation."
+      "default": "We help companies and individuals understand their options and take the next step with confidence."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "pin",
-          "text": "KMA Centre, Upper Hill"
+          "text": "Easy to find"
         },
         {
           "icon": "briefcase",
-          "text": "Local and international clients"
+          "text": "For business and personal matters"
         }
       ]
     },
@@ -61,42 +61,42 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Teamwork",
-        "Agility",
-        "Innovation"
+        "Clear advice",
+        "Personal attention",
+        "Straightforward fees"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "About OT Advocates"
+      "default": "About Larkspire Advocates"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>OT Advocates is a Nairobi law firm. Our clients include startups, established businesses, not-for-profits, government bodies, and Kenyan and international organisations.</p><p>We take on complex legal challenges and solve them through teamwork, agility and innovation.</p>"
+      "default": "<p>Welcome to Larkspire Advocates. We are a law firm that explains things clearly and keeps you informed.</p><p>Use this space to introduce your team, your experience and the clients you work with.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Who we advise"
+      "default": "Who we help"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "Startups",
-        "Established businesses",
-        "Not-for-profits",
-        "Government bodies",
-        "International clients"
+        "Companies",
+        "Property owners",
+        "Families",
+        "Individuals",
+        "Community groups"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Practice areas"
+      "default": "How we can help"
     },
     "services_intro": {
       "type": "textarea",
@@ -113,33 +113,33 @@
       },
       "default": [
         {
-          "name": "Conveyancing and real estate",
-          "text": "",
+          "name": "Property",
+          "text": "Help with buying, selling and leasing.",
           "icon": "home"
         },
         {
-          "name": "Islamic finance",
-          "text": "",
+          "name": "Banking and finance",
+          "text": "Loans, security and finance agreements.",
           "icon": "chart"
         },
         {
-          "name": "Intellectual property",
-          "text": "",
+          "name": "Compliance",
+          "text": "Understand the rules for your business.",
           "icon": "shield"
         },
         {
-          "name": "Commercial and corporate",
-          "text": "",
+          "name": "Business law",
+          "text": "Contracts, companies and everyday advice.",
           "icon": "briefcase"
         },
         {
-          "name": "Media, arts and entertainment",
-          "text": "",
+          "name": "Creative work",
+          "text": "Protect your ideas, brand and work.",
           "icon": "music"
         },
         {
-          "name": "Banking and securities",
-          "text": "",
+          "name": "Disputes",
+          "text": "Advice and representation when things go wrong.",
           "icon": "scale"
         }
       ]
@@ -147,12 +147,12 @@
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Speak to an advocate"
+      "default": "Speak to us"
     },
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": ""
+      "default": "Tell us briefly what you need help with."
     },
     "contact_note": {
       "type": "textarea",
@@ -171,8 +171,8 @@
       "default": [
         {
           "label": "Office",
-          "display": "020 202 0210",
-          "e164": "+254202020210",
+          "display": "+1 202-555-0130",
+          "e164": "+12025550130",
           "whatsapp": false
         }
       ]
@@ -182,7 +182,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "info@otadvocates.co.ke"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -194,8 +194,8 @@
       },
       "default": [
         {
-          "name": "Office",
-          "address": "Suite 4.1, 4th Floor, Block E, KMA Centre, junction of Mara and Chyulu Roads, Upper Hill, Nairobi"
+          "name": "Address",
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -213,17 +213,17 @@
       "hosts": [
         "www.facebook.com"
       ],
-      "default": "https://www.facebook.com/OT-Law-173162079926027"
+      "default": ""
     },
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "OT Advocates | Law firm in Nairobi, Kenya"
+      "default": "Larkspire Advocates | Lawyers for growing businesses"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "We solve complex legal challenges for startups, established businesses, not-for-profits, government bodies and international clients, through teamwork,..."
+      "default": "We help companies and individuals understand their options and take the next step with confidence."
     }
   },
   "allow_scripts": [],

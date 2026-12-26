@@ -26,6 +26,15 @@ return [
         'tls_ask_ips' => array_filter(explode(',', (string) env('WEB_TLS_ASK_IPS', '127.0.0.1,::1'))),
     ],
 
+    /*
+     * cPanel hosting without a wildcard certificate: `sites:add-addresses` adds each live website's address to
+     * cPanel, which gives it a free certificate. The folder is this app's public/ from the account's home,
+     * e.g. Anysio_Web/public. Empty = off.
+     */
+    'cpanel' => [
+        'document_root' => (string) env('WEB_CPANEL_DOCUMENT_ROOT', ''),
+    ],
+
     // "Website by Anysio Web" in every website's footer, and Anysio's ad above it, go here.
     'product_url' => env('WEB_PRODUCT_URL', 'https://anysio.com/products/web'),
     'show_ad' => (bool) env('WEB_SHOW_AD', true),
@@ -38,6 +47,7 @@ return [
         'pay', 'payment', 'payments', 'invoice', 'invoices', 'login', 'logout', 'signin', 'signup', 'register', 'account', 'accounts',
         'dashboard', 'secure', 'security', 'auth', 'oauth', 'sso', 'id', 'my', 'shop', 'store', 'webmail', 'cpanel', 'whm', 'autodiscover',
         'autoconfig', 'localhost', 'internal', 'official', 'verify', 'verification', 'bank', 'gov',
+        'creative', 'test-pms',
     ],
 
     // Shared section partials, base stylesheet and the website designs (one folder each, with site.json).

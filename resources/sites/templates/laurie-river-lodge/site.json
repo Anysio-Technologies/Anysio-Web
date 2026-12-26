@@ -1,15 +1,13 @@
 {
   "slug": "laurie-river-lodge",
   "template_version": 1,
-  "name": "Laurie River Lodge",
+  "name": "Loonwater Lodge",
   "business_type": "Fishing lodge",
   "category": "stay",
   "schema_type": "LodgingBusiness",
   "country": "CA",
   "currency": "CAD",
   "locale": "en-CA",
-  "city": "Lynn Lake, Manitoba",
-  "initials": "LR",
   "theme": {
     "palette": "forest",
     "font": "slab",
@@ -18,25 +16,27 @@
     "color": "#22402f"
   },
   "sources": {
-    "content_from": "https://laurieriverlodge.com/index.html",
+    "business": "Laurie River Lodge",
+    "initials": "LR",
+    "look_from": "https://laurieriverlodge.com/index.html",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Fly-in fishing lodge in northern Manitoba"
+      "default": "Fishing lodge on the lake"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Northern Manitoba's finest fly-in fishing lodge"
+      "default": "Quiet water, good fishing"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "Family run, in the narrows of McGavock Lake, with the first 40 miles of the Laurie River System and trophy pike, walleye and lake trout."
+      "default": "Comfortable cabins, open water and guides who know the lake."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "fish",
-          "text": "Trophy pike, walleye and lake trout"
+          "text": "Guided fishing"
         },
         {
           "icon": "users",
-          "text": "16 professional guides"
+          "text": "Small groups"
         }
       ]
     },
@@ -61,40 +61,40 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "16 professional guides",
-        "40 miles of the Laurie River System",
-        "Shore lunches"
+        "Cabins by the lake",
+        "Guided fishing trips",
+        "Small groups"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Welcome from Brent and Erin Fleck"
+      "default": "About Loonwater Lodge"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Laurie River Lodge is a family-run fly-in fishing lodge in the narrows of McGavock Lake in northern Manitoba.</p><p>Our guests fish the first 40 miles of the Laurie River System with guides who know where the trophy Northern Pike, Walleye and Lake Trout are.</p>"
+      "default": "<p>Welcome to Loonwater Lodge. Our lodge is a quiet base for fishing trips and days outdoors.</p><p>Use this space to tell guests about the season, the fish and what to bring.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Plans"
+      "default": "Good to know"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "American Plan (fully guided)",
-        "Outpost Plan",
-        "Fly-out trips to other lakes"
+        "Tell us your arrival time",
+        "Ask us about longer stays",
+        "Local tips from our team"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Fishing and more"
+      "default": "Rooms and services"
     },
     "services_intro": {
       "type": "textarea",
@@ -111,33 +111,33 @@
       },
       "default": [
         {
-          "name": "Guided fishing",
-          "text": "Northern Pike, Walleye and Lake Trout with our 16 guides.",
+          "name": "Fishing trips",
+          "text": "Go out on the water with a local guide.",
           "icon": "fish"
         },
         {
-          "name": "Fly-out trips",
-          "text": "Day trips to other lakes in the area.",
+          "name": "Tours",
+          "text": "We help you plan day trips and activities.",
           "icon": "map"
         },
         {
-          "name": "American Plan",
-          "text": "Fully guided stays at the lodge.",
+          "name": "Private cottages",
+          "text": "Your own space, with a place to sit outside.",
           "icon": "home"
         },
         {
-          "name": "Outpost Plan",
-          "text": "Fish from an outpost camp.",
+          "name": "Garden",
+          "text": "A green, quiet place to sit and read.",
           "icon": "leaf"
         },
         {
-          "name": "Shore lunches",
-          "text": "Fresh fish cooked on the shore.",
+          "name": "Meals",
+          "text": "Fresh local dishes, cooked to order.",
           "icon": "utensils"
         },
         {
-          "name": "Spring bear hunting",
-          "text": "Guided spring bear hunts.",
+          "name": "Peace of mind",
+          "text": "Someone is here to help, day and night.",
           "icon": "shield"
         }
       ]
@@ -150,17 +150,17 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Book directly with us for the best rate and a personal reply."
+      "default": "Contact us directly to check your dates."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Book your fishing trip"
+      "default": "Book your stay"
     },
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": ""
+      "default": "Tell us your dates and we will reply personally."
     },
     "contact_note": {
       "type": "textarea",
@@ -178,9 +178,9 @@
       },
       "default": [
         {
-          "label": "Toll free",
-          "display": "1-800-426-2533",
-          "e164": "+18004262533",
+          "label": "Reception",
+          "display": "+1 202-555-0123",
+          "e164": "+12025550123",
           "whatsapp": false
         }
       ]
@@ -190,7 +190,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "laurieriverlodge@telus.net"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -202,12 +202,8 @@
       },
       "default": [
         {
-          "name": "Summer address",
-          "address": "P.O. Box 550, Lynn Lake, MB R0B 0W0, Canada"
-        },
-        {
-          "name": "Winter address",
-          "address": "RR#2, Ponoka, AB T4J 1R2, Canada"
+          "name": "Address",
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -225,17 +221,17 @@
       "hosts": [
         "www.facebook.com"
       ],
-      "default": "https://www.facebook.com/laurieriverlodge"
+      "default": ""
     },
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Laurie River Lodge | Fly-in fishing lodge in northern Manitoba"
+      "default": "Loonwater Lodge | Fishing lodge on the lake"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "Family run, in the narrows of McGavock Lake, with the first 40 miles of the Laurie River System and trophy pike, walleye and lake trout."
+      "default": "Comfortable cabins, open water and guides who know the lake."
     }
   },
   "allow_scripts": [],

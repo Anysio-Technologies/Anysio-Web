@@ -1,15 +1,13 @@
 {
   "slug": "boutique-meats-kitchen",
   "template_version": 1,
-  "name": "Boutique Meats Kitchen",
+  "name": "Copperhook Butchers",
   "business_type": "Butcher",
   "category": "food",
   "schema_type": "ButcherShop",
   "country": "AU",
   "currency": "AUD",
   "locale": "en-AU",
-  "city": "Kenmore, Brisbane",
-  "initials": "BM",
   "theme": {
     "palette": "tomato",
     "font": "slab",
@@ -18,25 +16,27 @@
     "color": "#a1361b"
   },
   "sources": {
-    "content_from": "https://boutiquemeatskitchen.com.au/",
+    "business": "Boutique Meats Kitchen",
+    "initials": "BM",
+    "look_from": "https://boutiquemeatskitchen.com.au/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Premium butcher in Kenmore, Brisbane"
+      "default": "Your neighbourhood butcher"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Premium butcher, family owned since 1994"
+      "default": "Good meat and friendly advice"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "Quality meat for Brisbane's western suburbs, with friendly advice on cuts and cooking from people who know their product."
+      "default": "Fresh cuts, prepared the way you like, with tips on how to cook them."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "clock",
-          "text": "Open 7 am to 5 pm"
+          "text": "Open Monday to Saturday"
         },
         {
           "icon": "pin",
-          "text": "841 Moggill Road, Kenmore"
+          "text": "Easy to find"
         }
       ]
     },
@@ -61,35 +61,35 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Family owned since 1994",
-        "Exclusive Queensland supplier of Yagaburne beef",
-        "Handmade gourmet pies and pastries"
+        "Fresh cuts",
+        "Friendly advice",
+        "Orders welcome"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Your local family butcher"
+      "default": "About Copperhook Butchers"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Boutique Meats Kitchen is a family-owned and operated butcher in Kenmore, established in 1994 and serving Brisbane's western suburbs.</p><p>Ask our staff about any cut. We're happy to share what we know about choosing and cooking it.</p>"
+      "default": "<p>Welcome to Copperhook Butchers. We are a neighbourhood butcher that cares about good food.</p><p>Use this space to tell customers where your products come from and what you are known for.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Our suppliers"
+      "default": "Ask us about"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "Yagaburne beef (exclusive Queensland supplier)",
-        "Cape Grim beef",
-        "Free-range, grass-fed lamb",
-        "Chemical and hormone-free chicken"
+        "Cooking times",
+        "Special orders",
+        "Cuts for the grill",
+        "Party platters"
       ]
     },
     "services_title": {
@@ -112,33 +112,33 @@
       },
       "default": [
         {
-          "name": "Yagaburne beef",
-          "text": "We're the exclusive Queensland supplier.",
+          "name": "Premium cuts",
+          "text": "Selected cuts for a special meal.",
           "icon": "star"
         },
         {
-          "name": "Cape Grim beef",
-          "text": "Grass-fed beef from Tasmania.",
+          "name": "Beef",
+          "text": "Cut the way you like it.",
           "icon": "leaf"
         },
         {
-          "name": "Free-range lamb",
-          "text": "Free-range, grass-fed lamb.",
+          "name": "Lamb",
+          "text": "Chops, legs and slow-cooking cuts.",
           "icon": "leaf"
         },
         {
           "name": "Chicken",
-          "text": "Chemical and hormone free.",
+          "text": "Whole or in portions.",
           "icon": "check"
         },
         {
-          "name": "Gourmet pies, quiches and curries",
-          "text": "Ready to heat and eat.",
+          "name": "Ready to cook",
+          "text": "Marinated and prepared for you.",
           "icon": "utensils"
         },
         {
-          "name": "Handmade pastries",
-          "text": "Gourmet pastries that change regularly.",
+          "name": "Pies and pastries",
+          "text": "Heat and enjoy.",
           "icon": "utensils"
         }
       ]
@@ -170,8 +170,8 @@
       "default": [
         {
           "label": "Shop",
-          "display": "07 3378 3065",
-          "e164": "+61733783065",
+          "display": "+1 202-555-0103",
+          "e164": "+12025550103",
           "whatsapp": false
         }
       ]
@@ -181,7 +181,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "manager@boutiquemeatskitchen.com.au"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -194,7 +194,7 @@
       "default": [
         {
           "name": "Address",
-          "address": "841 Moggill Road, Kenmore QLD 4069"
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -207,8 +207,8 @@
       },
       "default": [
         {
-          "days": "Opening hours",
-          "time": "7:00 am to 5:00 pm"
+          "days": "Monday to Saturday",
+          "time": "8:00 am to 5:00 pm"
         }
       ]
     },
@@ -217,17 +217,17 @@
       "hosts": [
         "www.facebook.com"
       ],
-      "default": "https://www.facebook.com/314980995327777"
+      "default": ""
     },
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Boutique Meats Kitchen | Premium butcher in Kenmore, Brisbane"
+      "default": "Copperhook Butchers | Your neighbourhood butcher"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "Quality meat for Brisbane's western suburbs, with friendly advice on cuts and cooking from people who know their product."
+      "default": "Fresh cuts, prepared the way you like, with tips on how to cook them."
     }
   },
   "allow_scripts": [],

@@ -1,15 +1,13 @@
 {
   "slug": "corona-schools",
   "template_version": 1,
-  "name": "Corona Schools",
+  "name": "Brightlarch Schools",
   "business_type": "School",
   "category": "school",
   "schema_type": "EducationalOrganization",
   "country": "NG",
   "currency": "NGN",
   "locale": "en-NG",
-  "city": "Lagos and Ogun",
-  "initials": "CS",
   "theme": {
     "palette": "royal",
     "font": "humanist",
@@ -18,25 +16,27 @@
     "color": "#273b8a"
   },
   "sources": {
-    "content_from": "https://coronaschools.org/",
+    "business": "Corona Schools",
+    "initials": "CS",
+    "look_from": "https://coronaschools.org/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Corona Schools Trust Council · Lagos and Ogun"
+      "default": "Nursery, primary and secondary school"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Recognised among the best schools in Nigeria"
+      "default": "Where curious children grow"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "World-class education, strong moral and ethical values, and preparation for lifelong learning, service and fulfilment, for over 70 years."
+      "default": "A caring school where children learn to think, create and work together."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "award",
-          "text": "70+ years"
+          "text": "Care in every detail"
         },
         {
           "icon": "users",
-          "text": "35,000+ students"
+          "text": "Small classes"
         }
       ]
     },
@@ -61,40 +61,40 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Over 70 years",
-        "8 schools",
-        "35,000+ students"
+        "Caring teachers",
+        "Learning by doing",
+        "Safe surroundings"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "About Corona Schools"
+      "default": "About Brightlarch Schools"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Corona Schools Trust Council builds world-class schools across Lagos and Ogun State. Our mission is to provide world-class education, instil high moral and ethical values, and prepare students for lifelong learning, service and fulfilment.</p><p>Our vision is to be Nigeria's leading educational institution. Over more than 70 years, our 8 schools have taught over 35,000 students.</p>"
+      "default": "<p>Welcome to Brightlarch Schools. We want every child to feel safe, curious and proud of what they learn.</p><p>Use this space to tell parents about your teachers, your curriculum and your values.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Our schools"
+      "default": "For parents"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "8 schools in Lagos and Ogun",
-        "Nursery, primary and secondary",
-        "Corona Secondary School Agbara is NEASC accredited"
+        "Visit us during a school day",
+        "Meet the teachers",
+        "Ask about fees and transport"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Curriculum"
+      "default": "Learning with us"
     },
     "services_intro": {
       "type": "textarea",
@@ -112,27 +112,27 @@
       "default": [
         {
           "name": "Nursery",
-          "text": "A Montessori-based curriculum.",
+          "text": "Learning through play, in small steps.",
           "icon": "heart"
         },
         {
           "name": "Primary",
-          "text": "Nigerian and international curricula, aligned with the IPC.",
+          "text": "Strong reading, writing and maths.",
           "icon": "book"
         },
         {
           "name": "Secondary",
-          "text": "Nigerian and British curricula. Agbara is NEASC accredited.",
+          "text": "Preparing students for exams and beyond.",
           "icon": "award"
         },
         {
-          "name": "Co-curricular",
-          "text": "Music, sports and STEAM.",
+          "name": "Music and arts",
+          "text": "Room to create and perform.",
           "icon": "music"
         },
         {
-          "name": "Online shop",
-          "text": "Uniforms, books and stationery.",
+          "name": "Uniforms and books",
+          "text": "Ask the office what your child needs.",
           "icon": "box"
         }
       ]
@@ -145,7 +145,7 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "See our classrooms and meet our teachers. Call or email to arrange a visit."
+      "default": "See our classrooms and meet our teachers."
     },
     "contact_title": {
       "type": "text",
@@ -155,7 +155,7 @@
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": ""
+      "default": "Tell us the age of your child and when you would like to start."
     },
     "contact_note": {
       "type": "textarea",
@@ -173,9 +173,9 @@
       },
       "default": [
         {
-          "label": "Central office",
-          "display": "+234 903 111 0555",
-          "e164": "+2349031110555",
+          "label": "School office",
+          "display": "+1 202-555-0110",
+          "e164": "+12025550110",
           "whatsapp": false
         }
       ]
@@ -185,7 +185,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "info@coronaschools.org"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -197,8 +197,8 @@
       },
       "default": [
         {
-          "name": "Central office",
-          "address": "72 Raymond Njoku Street, Ikoyi, Lagos"
+          "name": "Address",
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -221,12 +221,12 @@
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Corona Schools | Corona Schools Trust Council · Lagos and Ogun"
+      "default": "Brightlarch Schools | Nursery, primary and secondary school"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "World-class education, strong moral and ethical values, and preparation for lifelong learning, service and fulfilment, for over 70 years."
+      "default": "A caring school where children learn to think, create and work together."
     }
   },
   "allow_scripts": [],

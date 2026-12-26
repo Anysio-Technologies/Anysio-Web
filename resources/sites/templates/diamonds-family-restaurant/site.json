@@ -1,15 +1,13 @@
 {
   "slug": "diamonds-family-restaurant",
   "template_version": 1,
-  "name": "Diamonds Family Restaurant",
+  "name": "Butterbell Diner",
   "business_type": "Restaurant",
   "category": "food",
   "schema_type": "Restaurant",
   "country": "US",
   "currency": "USD",
   "locale": "en-US",
-  "city": "Decatur, Illinois",
-  "initials": "D",
   "theme": {
     "palette": "tomato",
     "font": "rounded",
@@ -18,25 +16,27 @@
     "color": "#a1361b"
   },
   "sources": {
-    "content_from": "https://diamondsfamilyrestaurant.net/",
+    "business": "Diamonds Family Restaurant",
+    "initials": "D",
+    "look_from": "https://diamondsfamilyrestaurant.net/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Family restaurant in Decatur, Illinois"
+      "default": "Family restaurant"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Home-cooked meals. We work to make you happy!"
+      "default": "Home-style cooking for the whole family"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "A family-owned, owner-operated restaurant serving breakfast, lunch and dinner, with daily lunch and dinner specials."
+      "default": "Fresh dishes, relaxed service and a table for everyone."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "clock",
-          "text": "Open from 6 am every day"
+          "text": "Open Tuesday to Sunday"
         },
         {
           "icon": "truck",
-          "text": "Order on DoorDash"
+          "text": "Takeaway available"
         }
       ]
     },
@@ -61,20 +61,20 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Breakfast, lunch and dinner",
-        "Daily specials",
-        "Delivery through DoorDash"
+        "Freshly cooked",
+        "Family friendly",
+        "Dine in or take away"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Family owned, community minded"
+      "default": "About Butterbell Diner"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Diamonds Family Restaurant is family owned and owner operated. We took over in May 2012 and specialise in home-cooked meals.</p><p>Our staff work hard to take care of every customer, and we're proud to support our community.</p>"
+      "default": "<p>Welcome to Butterbell Diner. We cook the food we love and serve it in a relaxed place.</p><p>Use this space to tell guests about your kitchen, your story and your favourite dishes.</p>"
     },
     "aside_title": {
       "type": "text",
@@ -90,7 +90,7 @@
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "On the menu"
+      "default": "Our menu"
     },
     "services_intro": {
       "type": "textarea",
@@ -108,22 +108,22 @@
       "default": [
         {
           "name": "Breakfast",
-          "text": "Served from 6 am.",
+          "text": "Eggs, toast and fresh coffee.",
           "icon": "coffee"
         },
         {
-          "name": "Lunch",
-          "text": "With daily lunch specials.",
+          "name": "Lunch and dinner",
+          "text": "Favourites from our kitchen.",
           "icon": "utensils"
         },
         {
-          "name": "Dinner",
-          "text": "With dinner specials.",
+          "name": "Desserts",
+          "text": "Leave room for something sweet.",
           "icon": "utensils"
         },
         {
-          "name": "Delivery",
-          "text": "Order through DoorDash.",
+          "name": "Takeaway",
+          "text": "Call ahead and collect your meal.",
           "icon": "truck"
         }
       ]
@@ -131,7 +131,7 @@
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Come and eat with us"
+      "default": "Visit us"
     },
     "contact_intro": {
       "type": "textarea",
@@ -154,9 +154,9 @@
       },
       "default": [
         {
-          "label": "Phone",
-          "display": "(217) 875-6051",
-          "e164": "+12178756051",
+          "label": "Restaurant",
+          "display": "+1 202-555-0112",
+          "e164": "+12025550112",
           "whatsapp": false
         }
       ]
@@ -165,7 +165,9 @@
       "type": "list",
       "max_items": 3,
       "item": "email",
-      "default": []
+      "default": [
+        "hello@example.com"
+      ]
     },
     "locations": {
       "type": "list",
@@ -177,7 +179,7 @@
       "default": [
         {
           "name": "Address",
-          "address": "2959 N Oakland Ave, Decatur, IL 62526"
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -190,12 +192,12 @@
       },
       "default": [
         {
-          "days": "Sunday to Thursday",
-          "time": "6:00 am to 9:00 pm"
+          "days": "Tuesday to Sunday",
+          "time": "11:00 am to 9:00 pm"
         },
         {
-          "days": "Friday and Saturday",
-          "time": "6:00 am to 10:00 pm"
+          "days": "Monday",
+          "time": "Closed"
         }
       ]
     },
@@ -204,17 +206,17 @@
       "hosts": [
         "www.facebook.com"
       ],
-      "default": "https://www.facebook.com/DiamondsFamilyRestaurant"
+      "default": ""
     },
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Diamonds Family Restaurant | Family restaurant in Decatur, Illinois"
+      "default": "Butterbell Diner | Family restaurant"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "A family-owned, owner-operated restaurant serving breakfast, lunch and dinner, with daily lunch and dinner specials."
+      "default": "Fresh dishes, relaxed service and a table for everyone."
     }
   },
   "allow_scripts": [],

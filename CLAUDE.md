@@ -16,7 +16,7 @@ Stack: Laravel 12, Blade + Alpine + Tailwind, Vite. Shared UI package `anysio/ui
   `Builder\PageSchema` + `ContentSchema`. New section types go in `Builder\SectionLibrary` with a file in
   `resources/sites/sections/`; only listed types are ever rendered. Every value is printed with `e()`.
 - Designs (`resources/sites/templates/<slug>/site.json`) are data too: sample content (`fields`) plus look and starting
-  sections (`design`). Layout files get only `$site`, `$page`, `$settings`, `$links`, `$asset`, `$picture`, `$partial`,
+  sections (`design`). The sample business is always made up (example.com, 555-01xx), never a real one. Layout files get only `$site`, `$page`, `$settings`, `$links`, `$asset`, `$picture`, `$partial`,
   `$section`, `$nonce`, `$isDemo`, `$isEditing`.
 - Customer pictures go through `MediaUploader` (redrawn as WebP, private disk, served at `/site-media/<id>`).
   No inline styles or scripts (CSP). After CSS changes run `php artisan sites:build-css`.

@@ -78,6 +78,10 @@ Database: `anysio_web`, from your computer at `127.0.0.1:3308` (inside Docker `m
 - DNS: `A`/`CNAME` for `web.anysio.com` and a wildcard `*.anysio.com` to this server. Keep explicit records for
   `hub`, `pms`, `www` and the rest, which win over the wildcard.
 - TLS: one wildcard certificate for `*.anysio.com` (Let's Encrypt DNS-01, or Cloudflare).
+  Without one, on cPanel: set `WEB_CPANEL_DOCUMENT_ROOT=Anysio_Web/public` and add the cron job
+  `* * * * * /usr/local/bin/ea-php84 /home/<account>/Anysio_Web/artisan schedule:run >/dev/null 2>&1`. Every minute
+  `sites:add-addresses` adds new live websites' addresses to cPanel and asks AutoSSL for their certificates
+  (`--check` only lists them). A new website can show a certificate warning for its first few minutes.
 - Web server: send `web.anysio.com` and `*.anysio.com` to `public/`. Set `TRUSTED_PROXIES` behind a proxy.
 - On Hub: `hub:product-client web --url=https://web.anysio.com` and set the product's address in Admin → Products.
 - Own domains: point `sites.anysio.com` (`WEB_CUSTOM_DOMAIN_CNAME`) at this server, set `WEB_CUSTOM_DOMAIN_IP`, and use

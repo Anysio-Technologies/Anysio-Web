@@ -1,15 +1,13 @@
 {
   "slug": "teofel-pension-house",
   "template_version": 1,
-  "name": "Teofel Pension House",
+  "name": "Greenlatch Pension House",
   "business_type": "Pension house",
   "category": "stay",
   "schema_type": "Hotel",
   "country": "PH",
   "currency": "PHP",
   "locale": "en-PH",
-  "city": "Cebu City, Philippines",
-  "initials": "TP",
   "theme": {
     "palette": "jungle",
     "font": "humanist",
@@ -18,25 +16,27 @@
     "color": "#2c6236"
   },
   "sources": {
-    "content_from": "https://teofelhouse.com/",
+    "business": "Teofel Pension House",
+    "initials": "TP",
+    "look_from": "https://teofelhouse.com/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Pension house and café in downtown Cebu City"
+      "default": "Affordable rooms, good breakfasts"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Affordable, home-like accommodation in downtown Cebu"
+      "default": "Your comfortable base in the city"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "A family-run pension house with modest, laid-back rooms. A quiet, safe place to rest after a busy day in the city."
+      "default": "Comfortable rooms for work trips and holidays, with shops, food and transport close by."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "bed",
-          "text": "28 rooms"
+          "text": "Comfortable rooms"
         },
         {
           "icon": "coffee",
-          "text": "Café with Filipino meals"
+          "text": "Breakfast available"
         }
       ]
     },
@@ -61,40 +61,40 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "28 rooms with private baths",
-        "Filipino meals in our café",
-        "Coffee lounge on every floor"
+        "Clean, comfortable rooms",
+        "Close to shops and food",
+        "Friendly service"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Family-run, with a home-like feel"
+      "default": "About Greenlatch Pension House"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Teofel Pension House is a family-run pension house in downtown Cebu City. Our rooms are modest and laid-back, and furnished with locally made rattan.</p><p>Start the day with coffee in the lounge on your floor, and enjoy traditional Filipino meals in our café.</p>"
+      "default": "<p>Welcome to Greenlatch Pension House. We offer simple, comfortable rooms in the city, for business and holidays.</p><p>Use this space to tell guests what makes your place special, how to get there and what is nearby.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "In every room"
+      "default": "Good to know"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "Cable TV, Wi-Fi and telephone",
-        "Private bathroom",
-        "Locally made rattan furniture"
+        "Tell us your arrival time",
+        "Ask us about longer stays",
+        "Local tips from our team"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Stay and eat"
+      "default": "Rooms and services"
     },
     "services_intro": {
       "type": "textarea",
@@ -111,18 +111,18 @@
       },
       "default": [
         {
-          "name": "Rooms",
-          "text": "28 rooms furnished with local rattan, each with a private bath.",
+          "name": "Comfortable rooms",
+          "text": "Clean rooms with fresh linen and a private bathroom.",
           "icon": "bed"
         },
         {
-          "name": "Café",
-          "text": "Traditional Filipino meals served in our café.",
+          "name": "Meals",
+          "text": "Fresh local dishes, cooked to order.",
           "icon": "utensils"
         },
         {
-          "name": "Morning coffee",
-          "text": "Lounges on each floor for your morning coffee.",
+          "name": "Breakfast",
+          "text": "Start the day with a fresh breakfast.",
           "icon": "coffee"
         }
       ]
@@ -135,17 +135,17 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Book directly with us for the best rate and a personal reply."
+      "default": "Contact us directly to check your dates."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Book your room"
+      "default": "Book your stay"
     },
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": ""
+      "default": "Tell us your dates and we will reply personally."
     },
     "contact_note": {
       "type": "textarea",
@@ -163,21 +163,9 @@
       },
       "default": [
         {
-          "label": "Phone",
-          "display": "(032) 253 2488",
-          "e164": "+63322532488",
-          "whatsapp": false
-        },
-        {
-          "label": "Phone",
-          "display": "(032) 253 2482",
-          "e164": "+63322532482",
-          "whatsapp": false
-        },
-        {
-          "label": "Mobile",
-          "display": "+63 942 452 9752",
-          "e164": "+639424529752",
+          "label": "Reception",
+          "display": "+1 202-555-0140",
+          "e164": "+12025550140",
           "whatsapp": false
         }
       ]
@@ -187,7 +175,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "teofelpension@gmail.com"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -200,7 +188,7 @@
       "default": [
         {
           "name": "Address",
-          "address": "4 Junquera Extension Street, Cebu City 6000"
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -218,17 +206,17 @@
       "hosts": [
         "www.facebook.com"
       ],
-      "default": "https://www.facebook.com/Teofel-Pension-HOUSE-and-CAFE-258429227666867"
+      "default": ""
     },
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Teofel Pension House | Pension house and café in downtown Cebu City"
+      "default": "Greenlatch Pension House | Affordable rooms, good breakfasts"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "A family-run pension house with modest, laid-back rooms. A quiet, safe place to rest after a busy day in the city."
+      "default": "Comfortable rooms for work trips and holidays, with shops, food and transport close by."
     }
   },
   "allow_scripts": [],

@@ -1,15 +1,13 @@
 {
   "slug": "nirvana-on-the-beach",
   "template_version": 1,
-  "name": "Nirvana on the Beach",
+  "name": "Driftsong Beach Cottages",
   "business_type": "Beach cottages",
   "category": "stay",
   "schema_type": "Resort",
   "country": "JM",
   "currency": "JMD",
   "locale": "en-JM",
-  "city": "Negril, Jamaica",
-  "initials": "N",
   "theme": {
     "palette": "lagoon",
     "font": "humanist",
@@ -18,25 +16,27 @@
     "color": "#0b6170"
   },
   "sources": {
-    "content_from": "https://www.nirvananegril.com/",
+    "business": "Nirvana on the Beach",
+    "initials": "N",
+    "look_from": "https://www.nirvananegril.com/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Beachfront cottages on Negril Beach, Jamaica"
+      "default": "Cottages on the beach"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "An intimate, unique 'un-hotel' on Negril Beach"
+      "default": "Slow mornings by the sea"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "Eight secluded rental units in a two-acre tropical garden on the beach. Rent one, several, or the whole property."
+      "default": "A relaxed place to stay near the sea, with comfortable rooms and a personal welcome."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "wave",
-          "text": "Private beach area"
+          "text": "Near the water"
         },
         {
           "icon": "shield",
-          "text": "24-hour security"
+          "text": "A safe, quiet place"
         }
       ]
     },
@@ -61,40 +61,40 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "On Negril Beach",
-        "Two-acre tropical garden",
-        "24-hour security"
+        "Close to the sea",
+        "Relaxed atmosphere",
+        "Personal welcome"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Privacy, security and personal service"
+      "default": "About Driftsong Beach Cottages"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Nirvana is a small beachfront property on Negril Beach, with eight secluded units set in a two-acre tropical garden.</p><p>It suits couples, singles, families and groups. Rent a single unit, a few, or the whole property for a wedding, reunion or retreat.</p>"
+      "default": "<p>Welcome to Driftsong Beach Cottages. We welcome guests who want to slow down and enjoy the sea.</p><p>Use this space to tell guests about your rooms, the beach and what they can do nearby.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Who stays here"
+      "default": "Good to know"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "Couples and singles",
-        "Families, with nanny and babysitting on request",
-        "Groups renting the whole property"
+        "Tell us your arrival time",
+        "Ask us about longer stays",
+        "Local tips from our team"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Places to stay"
+      "default": "Rooms and services"
     },
     "services_intro": {
       "type": "textarea",
@@ -111,18 +111,18 @@
       },
       "default": [
         {
-          "name": "Verandah Suites",
-          "text": "Air-conditioned suites with a kitchenette and a verandah facing the beach.",
+          "name": "Terrace",
+          "text": "Enjoy the sunshine and the fresh air.",
           "icon": "sun"
         },
         {
-          "name": "Cottages",
-          "text": "Cottages with full kitchens, and maid or cook service.",
+          "name": "Private cottages",
+          "text": "Your own space, with a place to sit outside.",
           "icon": "home"
         },
         {
-          "name": "Accessible cottage",
-          "text": "A wheelchair-accessible two-bedroom cottage.",
+          "name": "Relaxing moments",
+          "text": "Take time to rest and enjoy your stay.",
           "icon": "heart"
         }
       ]
@@ -130,7 +130,7 @@
     "extra_title": {
       "type": "text",
       "max": 60,
-      "default": "Extras on request"
+      "default": "More to enjoy"
     },
     "extra": {
       "type": "list",
@@ -142,18 +142,18 @@
       },
       "default": [
         {
-          "name": "Private beach area",
-          "text": "Lounge chairs on our own stretch of sand.",
+          "name": "Beach time",
+          "text": "Bring a book and find some shade.",
           "icon": "wave"
         },
         {
-          "name": "Nanny and babysitting",
-          "text": "Ask us when you book.",
+          "name": "Local food",
+          "text": "Ask us where to eat nearby.",
           "icon": "users"
         },
         {
-          "name": "Laundry service",
-          "text": "Available on request.",
+          "name": "Day trips",
+          "text": "We help you plan your days.",
           "icon": "droplet"
         }
       ]
@@ -166,17 +166,17 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Book directly with us for the best rate and a personal reply."
+      "default": "Contact us directly to check your dates."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Plan your stay"
+      "default": "Book your stay"
     },
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": "Call or email us about dates, units and group bookings."
+      "default": "Tell us your dates and we will reply personally."
     },
     "contact_note": {
       "type": "textarea",
@@ -194,9 +194,9 @@
       },
       "default": [
         {
-          "label": "US booking line (ask for Lonnie Gottlieb)",
-          "display": "+1 941 708 0203",
-          "e164": "+19417080203",
+          "label": "Reception",
+          "display": "+1 202-555-0129",
+          "e164": "+12025550129",
           "whatsapp": false
         }
       ]
@@ -206,7 +206,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "info@nirvananegril.com"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -218,8 +218,8 @@
       },
       "default": [
         {
-          "name": "Location",
-          "address": "Negril Beach, Negril, Jamaica"
+          "name": "Address",
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -237,17 +237,17 @@
       "hosts": [
         "www.facebook.com"
       ],
-      "default": "https://www.facebook.com/nirvananegril"
+      "default": ""
     },
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Nirvana on the Beach | Beachfront cottages on Negril Beach, Jamaica"
+      "default": "Driftsong Beach Cottages | Cottages on the beach"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "Eight secluded rental units in a two-acre tropical garden on the beach. Rent one, several, or the whole property."
+      "default": "A relaxed place to stay near the sea, with comfortable rooms and a personal welcome."
     }
   },
   "allow_scripts": [],

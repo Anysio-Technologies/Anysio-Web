@@ -1,15 +1,13 @@
 {
   "slug": "k-charles-and-son",
   "template_version": 1,
-  "name": "K Charles & Son",
+  "name": "Emberlow Heating",
   "business_type": "Heating engineer",
   "category": "trade",
   "schema_type": "HVACBusiness",
   "country": "GB",
   "currency": "GBP",
   "locale": "en-GB",
-  "city": "Ossett, West Yorkshire",
-  "initials": "KC",
   "theme": {
     "palette": "slate",
     "font": "slab",
@@ -18,25 +16,27 @@
     "color": "#2b3a4a"
   },
   "sources": {
-    "content_from": "https://www.kcharles-andson.co.uk/",
+    "business": "K Charles & Son",
+    "initials": "KC",
+    "look_from": "https://www.kcharles-andson.co.uk/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Heating engineers in West Yorkshire since 1963"
+      "default": "Heating engineers"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Plumbing and heating you can rely on, since 1963"
+      "default": "A warm home, all year round"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "Family-run heating engineers in Ossett, serving commercial, industrial and domestic customers across Yorkshire."
+      "default": "Repairs, servicing and new installations for homes and small businesses."
     },
     "hero_facts": {
       "type": "list",
@@ -48,11 +48,11 @@
       "default": [
         {
           "icon": "shield",
-          "text": "Gas Safe No. 11602"
+          "text": "Work you can trust"
         },
         {
           "icon": "award",
-          "text": "APHC member"
+          "text": "Care in every detail"
         }
       ]
     },
@@ -61,39 +61,39 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Established 1963",
-        "Commercial, industrial and domestic",
-        "Renewable heating"
+        "Clear quotes",
+        "Tidy work",
+        "Friendly service"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "A family business built on repeat customers"
+      "default": "About Emberlow Heating"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>K Charles &amp; Son is a family-run plumbing and heating business, established in 1963 and based in Yorkshire. We work for commercial, industrial and domestic customers.</p><p>Most of our work comes from customers who come back to us, thanks to good service, reliable workmanship and services that keep up with new technology.</p>"
+      "default": "<p>Welcome to Emberlow Heating. We look after plumbing and heating for homes and small businesses.</p><p>Use this space to tell customers about your experience, your qualifications and the areas you cover.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Accreditations"
+      "default": "What to expect"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "Gas Safe registered (No. 11602)",
-        "Member of the Association of Plumbing and Heating Contractors (APHC)"
+        "A clear price before we start",
+        "We arrive when we say"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Services"
+      "default": "Our services"
     },
     "services_intro": {
       "type": "textarea",
@@ -110,28 +110,28 @@
       },
       "default": [
         {
-          "name": "Plumbing and heating",
-          "text": "For commercial, industrial and domestic customers.",
+          "name": "Heating repairs",
+          "text": "We find the fault and explain the options.",
           "icon": "flame"
         },
         {
-          "name": "Underfloor heating",
-          "text": "Design and installation.",
+          "name": "New installations",
+          "text": "Heating planned for your home.",
           "icon": "home"
         },
         {
-          "name": "Bathroom installation",
-          "text": "Complete bathrooms, fitted.",
+          "name": "Plumbing",
+          "text": "Leaks, taps, toilets and pipes.",
           "icon": "droplet"
         },
         {
-          "name": "Renewable heating",
-          "text": "Lower-carbon heating technologies.",
+          "name": "Saving energy",
+          "text": "Ideas to use less energy at home.",
           "icon": "leaf"
         },
         {
-          "name": "Solar heating",
-          "text": "Solar thermal systems.",
+          "name": "Hot water",
+          "text": "Cylinders, tanks and water heaters.",
           "icon": "sun"
         }
       ]
@@ -144,17 +144,17 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Call us today for friendly advice and a quote."
+      "default": "Call us for friendly advice and a quote."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Talk to us about your project"
+      "default": "Get in touch"
     },
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": ""
+      "default": "Tell us what is wrong and where you are."
     },
     "contact_note": {
       "type": "textarea",
@@ -172,9 +172,9 @@
       },
       "default": [
         {
-          "label": "Office",
-          "display": "01924 272 425",
-          "e164": "+441924272425",
+          "label": "Phone",
+          "display": "+1 202-555-0122",
+          "e164": "+12025550122",
           "whatsapp": false
         }
       ]
@@ -184,7 +184,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "office@kcharlesandson.co.uk"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -196,8 +196,8 @@
       },
       "default": [
         {
-          "name": "Based in",
-          "address": "Ossett, West Yorkshire"
+          "name": "Address",
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -220,12 +220,12 @@
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "K Charles & Son | Heating engineers in West Yorkshire since 1963"
+      "default": "Emberlow Heating | Heating engineers"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "Family-run heating engineers in Ossett, serving commercial, industrial and domestic customers across Yorkshire."
+      "default": "Repairs, servicing and new installations for homes and small businesses."
     }
   },
   "allow_scripts": [],

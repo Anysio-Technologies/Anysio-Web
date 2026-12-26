@@ -1,15 +1,13 @@
 {
   "slug": "cebu-pensione-plaza",
   "template_version": 1,
-  "name": "Cebu Pensione Plaza",
+  "name": "Marlowick Hotel",
   "business_type": "Budget hotel",
   "category": "stay",
   "schema_type": "Hotel",
   "country": "PH",
   "currency": "PHP",
   "locale": "en-PH",
-  "city": "Cebu City",
-  "initials": "CP",
   "theme": {
     "palette": "coral",
     "font": "sans",
@@ -18,25 +16,27 @@
     "color": "#a3303f"
   },
   "sources": {
-    "content_from": "https://cebupensioneplazaofficial.com/",
+    "business": "Cebu Pensione Plaza",
+    "initials": "CP",
+    "look_from": "https://cebupensioneplazaofficial.com/",
     "read_on": "2026-12-20",
-    "photos": "placeholder illustration until the owner supplies photos"
+    "photos": "illustration"
   },
   "fields": {
     "tagline": {
       "type": "text",
       "max": 90,
-      "default": "Budget hotel on Escario, Cebu City"
+      "default": "Comfortable rooms in the city centre"
     },
     "hero_title": {
       "type": "text",
       "max": 90,
-      "default": "Comfortable, affordable rooms in the heart of Cebu"
+      "default": "Stay close to everything"
     },
     "hero_text": {
       "type": "textarea",
       "max": 300,
-      "default": "A budget hotel on Escario for business and leisure travellers, near Fuente Osmeña, Cebu Doctors' Hospital, restaurants and shopping."
+      "default": "Comfortable rooms for work trips and holidays, with shops, food and transport close by."
     },
     "hero_facts": {
       "type": "list",
@@ -52,7 +52,7 @@
         },
         {
           "icon": "clock",
-          "text": "Open 24/7"
+          "text": "Open all week"
         }
       ]
     },
@@ -61,40 +61,40 @@
       "max_items": 4,
       "item": "text",
       "default": [
-        "Free Wi-Fi",
-        "Parking",
-        "24/7 service"
+        "Clean, comfortable rooms",
+        "Close to shops and food",
+        "Friendly service"
       ]
     },
     "about_title": {
       "type": "text",
       "max": 90,
-      "default": "Welcome to Cebu Pensione Plaza"
+      "default": "About Marlowick Hotel"
     },
     "about_html": {
       "type": "richtext",
       "max": 4000,
-      "default": "<p>Cebu Pensione Plaza is a budget hotel on Escario in Cebu City. We offer affordable comfort and a convenient location for business and leisure travellers.</p><p>Tourist attractions, business districts, hospitals, restaurants and shopping centres are all nearby.</p>"
+      "default": "<p>Welcome to Marlowick Hotel. We offer simple, comfortable rooms in the city, for business and holidays.</p><p>Use this space to tell guests what makes your place special, how to get there and what is nearby.</p>"
     },
     "aside_title": {
       "type": "text",
       "max": 60,
-      "default": "Nearby"
+      "default": "Good to know"
     },
     "aside_items": {
       "type": "list",
       "max_items": 6,
       "item": "text",
       "default": [
-        "Fuente Osmeña Circle",
-        "Cebu Doctors' University Hospital",
-        "Restaurants and shopping"
+        "Tell us your arrival time",
+        "Ask us about longer stays",
+        "Local tips from our team"
       ]
     },
     "services_title": {
       "type": "text",
       "max": 60,
-      "default": "Rooms and facilities"
+      "default": "Rooms and services"
     },
     "services_intro": {
       "type": "textarea",
@@ -111,23 +111,23 @@
       },
       "default": [
         {
-          "name": "Rooms",
-          "text": "Standard, Superior, Deluxe and Premier doubles, plus single rooms.",
+          "name": "Comfortable rooms",
+          "text": "Clean rooms with fresh linen and a private bathroom.",
           "icon": "bed"
         },
         {
-          "name": "Restaurant",
-          "text": "Eat without leaving the hotel.",
+          "name": "Meals",
+          "text": "Fresh local dishes, cooked to order.",
           "icon": "utensils"
         },
         {
-          "name": "Events place",
-          "text": "A venue for your gatherings.",
+          "name": "Events",
+          "text": "Space for small gatherings.",
           "icon": "users"
         },
         {
-          "name": "Parking",
-          "text": "On-site parking.",
+          "name": "Transport",
+          "text": "Ask us to arrange a pick-up or a car.",
           "icon": "car"
         }
       ]
@@ -140,17 +140,17 @@
     "cta_text": {
       "type": "textarea",
       "max": 240,
-      "default": "Book directly with us for the best rate and a personal reply."
+      "default": "Contact us directly to check your dates."
     },
     "contact_title": {
       "type": "text",
       "max": 60,
-      "default": "Book your room"
+      "default": "Book your stay"
     },
     "contact_intro": {
       "type": "textarea",
       "max": 240,
-      "default": ""
+      "default": "Tell us your dates and we will reply personally."
     },
     "contact_note": {
       "type": "textarea",
@@ -168,15 +168,9 @@
       },
       "default": [
         {
-          "label": "Front desk",
-          "display": "(032) 253 7378",
-          "e164": "+63322537378",
-          "whatsapp": false
-        },
-        {
-          "label": "Mobile",
-          "display": "+63 928 338 7826",
-          "e164": "+639283387826",
+          "label": "Reception",
+          "display": "+1 202-555-0105",
+          "e164": "+12025550105",
           "whatsapp": false
         }
       ]
@@ -186,7 +180,7 @@
       "max_items": 3,
       "item": "email",
       "default": [
-        "cebupensioneplazaofficial@gmail.com"
+        "hello@example.com"
       ]
     },
     "locations": {
@@ -199,7 +193,7 @@
       "default": [
         {
           "name": "Address",
-          "address": "N. Escario Extension, Barangay Camputhaw, Cebu City"
+          "address": "1 Example Street, Your Town"
         }
       ]
     },
@@ -217,17 +211,17 @@
       "hosts": [
         "www.facebook.com"
       ],
-      "default": "https://www.facebook.com/CebuPensionePlazaofficial"
+      "default": ""
     },
     "seo_title": {
       "type": "text",
       "max": 70,
-      "default": "Cebu Pensione Plaza | Budget hotel on Escario, Cebu City"
+      "default": "Marlowick Hotel | Comfortable rooms in the city centre"
     },
     "seo_description": {
       "type": "textarea",
       "max": 160,
-      "default": "A budget hotel on Escario for business and leisure travellers, near Fuente Osmeña, Cebu Doctors' Hospital, restaurants and shopping."
+      "default": "Comfortable rooms for work trips and holidays, with shops, food and transport close by."
     }
   },
   "allow_scripts": [],

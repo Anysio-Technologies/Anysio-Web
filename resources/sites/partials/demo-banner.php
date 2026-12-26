@@ -27,7 +27,7 @@ $claimUrl = $site->claimUrl ?? '#start-free-month';
   <div class="container demo-bar__inner">
     <span class="demo-bar__label">Demo</span>
     <p class="demo-bar__text">
-      Demo prepared by Anysio for <strong><?= e($site->name) ?></strong>. This is a preview of a new website, not the business's official site.
+      Demo prepared by Anysio. <strong><?= e($site->name) ?></strong> is a made-up business: your website starts from this design with your own details.
     </p>
     <div class="demo-bar__actions">
       <a class="btn btn--primary btn--small" href="<?= e($claimUrl) ?>" id="start-free-month">Start my free month</a>
