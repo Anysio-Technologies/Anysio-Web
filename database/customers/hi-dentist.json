@@ -218,7 +218,7 @@
       {
         "id": "braces",
         "type": "cards",
-        "variant": "photos",
+        "variant": "grid-3",
         "bg": "plain",
         "align": "left",
         "hidden": false,
@@ -229,29 +229,29 @@
           "intro": "",
           "items": [
             {
-              "icon": "",
-              "image": "picture:072.jpg",
+              "icon": "check",
+              "image": "",
               "name": "Metal",
               "text": "The conventional kind, in many colours.",
               "price": ""
             },
             {
-              "icon": "",
-              "image": "picture:073.jpg",
+              "icon": "check",
+              "image": "",
               "name": "Ceramic",
               "text": "The colour of your teeth.",
               "price": ""
             },
             {
-              "icon": "",
-              "image": "picture:074.jpg",
+              "icon": "check",
+              "image": "",
               "name": "Self-ligating",
               "text": "With a built-in clip, for less discomfort.",
               "price": ""
             },
             {
-              "icon": "",
-              "image": "picture:075.jpg",
+              "icon": "check",
+              "image": "",
               "name": "Invisible",
               "text": "Custom trays that you can take out.",
               "price": ""

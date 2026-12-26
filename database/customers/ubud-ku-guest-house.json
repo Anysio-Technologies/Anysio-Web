@@ -93,7 +93,7 @@
       {
         "id": "about",
         "type": "about",
-        "variant": "image-left",
+        "variant": "text",
         "bg": "plain",
         "align": "left",
         "hidden": false,
@@ -102,7 +102,7 @@
           "kicker": "Welcome",
           "title": "Meet the family, or keep to yourself",
           "body": "Ubud Ku is a homestay inside our family compound. We like to share Balinese traditions and culture with guests from all over the world. You have your own private room, so you choose how much time you spend with us.\n\nQuestions about Ubud? Someone in the family is happy to help.",
-          "image": "picture:001.jpg",
+          "image": "",
           "image_alt": "The garden and lawn",
           "list_title": "",
           "list": []
@@ -111,7 +111,7 @@
       {
         "id": "rooms",
         "type": "about",
-        "variant": "image-right",
+        "variant": "aside",
         "bg": "soft",
         "align": "left",
         "hidden": false,
@@ -120,7 +120,7 @@
           "kicker": "Stay with us",
           "title": "Four new rooms",
           "body": "Two rooms are upstairs and two are on the main level. They are modern and simple, with many windows.\n\nNormal season: Rp 400,000 per room. High season: Rp 450,000 per room. These are the last prices on our website, so please ask us for your dates.\n\nRooms are non-smoking. You can smoke on the terrace or in the outdoor serving area.",
-          "image": "picture:003.jpg",
+          "image": "",
           "image_alt": "A room with a desk",
           "list_title": "In every room",
           "list": [
@@ -138,7 +138,7 @@
       {
         "id": "breakfast",
         "type": "about",
-        "variant": "image-left",
+        "variant": "text",
         "bg": "plain",
         "align": "left",
         "hidden": false,
@@ -147,7 +147,7 @@
           "kicker": "Free every morning",
           "title": "Homemade breakfast on your terrace",
           "body": "Fresh fruit with an omelette, a jaffle, or eggs and toast. We make it at home and serve it at your table.",
-          "image": "picture:005.jpg",
+          "image": "",
           "image_alt": "A breakfast tray",
           "list_title": "",
           "list": []
@@ -173,18 +173,6 @@
             {
               "image": "picture:007.jpg",
               "caption": "A terrace"
-            },
-            {
-              "image": "picture:004.jpg",
-              "caption": "Glass doors to the terrace"
-            },
-            {
-              "image": "picture:006.jpg",
-              "caption": "Room entrance"
-            },
-            {
-              "image": "picture:008.jpg",
-              "caption": "Bathroom"
             },
             {
               "image": "picture:010.jpg",

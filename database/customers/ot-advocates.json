@@ -11,7 +11,9 @@
       "header": "center",
       "corners": "round",
       "primary": null,
-      "accent": null
+      "accent": null,
+      "brand_text": "none",
+      "logo_size": "l"
     },
     "settings": {
       "tagline": "Law firm in Nairobi, Kenya",
@@ -70,7 +72,7 @@
           "eyebrow": "Law firm in Upper Hill, Nairobi",
           "title": "Local work, global thinking",
           "text": "Onyango & Tarus advise start-ups, companies, banks, non-profits and government bodies, in Kenya and abroad.",
-          "image": "picture:002.jpg|asset:img/hero.svg",
+          "image": "asset:img/hero.svg",
           "image_alt": "Nairobi at night",
           "primary": {
             "label": "Call us",

@@ -11,7 +11,9 @@
       "header": "dark",
       "corners": "square",
       "primary": null,
-      "accent": null
+      "accent": null,
+      "brand_text": "none",
+      "logo_size": "l"
     },
     "settings": {
       "tagline": "Advocates in Parklands, Nairobi",

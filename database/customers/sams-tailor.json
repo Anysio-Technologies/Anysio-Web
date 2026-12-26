@@ -62,7 +62,7 @@
           "eyebrow": "Bespoke tailor in Tsim Sha Tsui since 1957",
           "title": "A suit made for you alone",
           "text": "Three generations of the Melwani family at the same address in Hong Kong.",
-          "image": "picture:024.jpg|asset:img/hero.svg",
+          "image": "picture:077.jpg|asset:img/hero.svg",
           "image_alt": "The family in the shop",
           "primary": {
             "label": "WhatsApp us",
@@ -327,18 +327,6 @@
           "intro": "",
           "images": [
             {
-              "image": "picture:077.jpg",
-              "caption": "Two generations"
-            },
-            {
-              "image": "picture:015.jpg",
-              "caption": ""
-            },
-            {
-              "image": "picture:044.jpg",
-              "caption": ""
-            },
-            {
               "image": "picture:054.jpg",
               "caption": "Our measurement books"
             },
@@ -353,10 +341,6 @@
             {
               "image": "picture:075.jpg",
               "caption": "Our label"
-            },
-            {
-              "image": "picture:021.jpg",
-              "caption": "A brown suit"
             }
           ]
         }

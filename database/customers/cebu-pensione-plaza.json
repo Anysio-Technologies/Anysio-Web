@@ -11,7 +11,8 @@
       "header": "bar",
       "corners": "soft",
       "primary": null,
-      "accent": null
+      "accent": null,
+      "logo_size": "l"
     },
     "settings": {
       "tagline": "Budget hotel on Escario, Cebu City",

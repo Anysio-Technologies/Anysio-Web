@@ -8,10 +8,12 @@
     "theme": {
       "style": "elegant",
       "font": "",
-      "header": "center",
+      "header": "dark",
       "corners": "square",
       "primary": null,
-      "accent": null
+      "accent": null,
+      "logo_at": "center",
+      "menu_at": "below"
     },
     "settings": {
       "tagline": "Spray painters and panel beaters in Pretoria",

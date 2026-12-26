@@ -62,7 +62,7 @@
           "eyebrow": "Family butcher in Kenmore since 1994",
           "title": "Better meat, and butchers who know it",
           "text": "A family owned and run butcher for the western suburbs of Brisbane. Fresh, good value, and with advice you can trust.",
-          "image": "picture:002.jpg|asset:img/hero.svg",
+          "image": "asset:img/hero.svg",
           "image_alt": "The glass cold room with hanging meat",
           "primary": {
             "label": "Visit the shop",

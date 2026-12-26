@@ -208,7 +208,7 @@
       {
         "id": "boilers",
         "type": "about",
-        "variant": "image-right",
+        "variant": "aside",
         "bg": "plain",
         "align": "left",
         "hidden": false,
@@ -217,7 +217,7 @@
           "kicker": "From £1,395 fitted",
           "title": "A new boiler within 24 hours",
           "body": "We supply and fit combination, system and conventional boilers from Baxi, Vaillant, Worcester Bosch and Ideal, 7 days a week. Prices start at £1,395, or £12 a month with finance. Parts and labour are covered for 5, 7 or 10 years.\n\nHave your boiler serviced every year. It keeps your warranty valid, and it is a legal duty for landlords.",
-          "image": "picture:016.jpg",
+          "image": "",
           "image_alt": "A hand on a boiler control",
           "list_title": "",
           "list": [
@@ -361,10 +361,6 @@
             {
               "image": "picture:007.jpg",
               "caption": "Dark bathroom"
-            },
-            {
-              "image": "picture:060.jpg",
-              "caption": "Commercial washroom"
             }
           ]
         }

@@ -59,7 +59,7 @@
           "eyebrow": "Guesthouse in Galle Fort, Sri Lanka",
           "title": "Good vibes and an ocean breeze",
           "text": "Five rooms, a Sri Lankan restaurant and a rooftop for the sunset, on Rampart Street.",
-          "image": "picture:004.jpg|asset:img/hero.svg",
+          "image": "picture:042.jpg|asset:img/hero.svg",
           "image_alt": "The rooftop terrace at sunset",
           "primary": {
             "label": "Ask for a room",
@@ -251,7 +251,7 @@
       {
         "id": "rooftop",
         "type": "about",
-        "variant": "image-left",
+        "variant": "text",
         "bg": "dark",
         "align": "left",
         "hidden": false,
@@ -260,7 +260,7 @@
           "kicker": "Open since 2024",
           "title": "Elke & Sheela's Rooftop Terrace",
           "body": "Watch the sun go down over the Indian Ocean, with a cold drink, a snack and relaxed music.",
-          "image": "picture:030.jpg",
+          "image": "",
           "image_alt": "The rooftop terrace",
           "list_title": "",
           "list": []
@@ -284,10 +284,6 @@
               "caption": ""
             },
             {
-              "image": "picture:031.jpg",
-              "caption": ""
-            },
-            {
               "image": "picture:032.jpg",
               "caption": ""
             },
@@ -302,14 +298,6 @@
             {
               "image": "picture:034.jpg",
               "caption": ""
-            },
-            {
-              "image": "picture:035.jpg",
-              "caption": ""
-            },
-            {
-              "image": "picture:042.jpg",
-              "caption": "View over the Fort"
             }
           ]
         }

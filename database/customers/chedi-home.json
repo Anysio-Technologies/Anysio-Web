@@ -8,7 +8,7 @@
     "theme": {
       "style": "modern",
       "font": "",
-      "header": "dark",
+      "header": "bar",
       "corners": "soft",
       "primary": null,
       "accent": null
@@ -174,19 +174,11 @@
           "intro": "",
           "images": [
             {
-              "image": "picture:043.jpg",
-              "caption": ""
-            },
-            {
               "image": "picture:077.jpg",
               "caption": ""
             },
             {
               "image": "picture:162.jpg",
-              "caption": ""
-            },
-            {
-              "image": "picture:045.jpg",
               "caption": ""
             },
             {
@@ -199,10 +191,6 @@
             },
             {
               "image": "picture:025.jpg",
-              "caption": ""
-            },
-            {
-              "image": "picture:056.jpg",
               "caption": ""
             },
             {

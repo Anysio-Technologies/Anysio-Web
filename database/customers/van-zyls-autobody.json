@@ -11,7 +11,8 @@
       "header": "bar",
       "corners": "soft",
       "primary": null,
-      "accent": null
+      "accent": null,
+      "logo_size": "l"
     },
     "settings": {
       "tagline": "Panel beaters in Pretoria since 1980",
@@ -126,8 +127,8 @@
               "price": ""
             },
             {
-              "icon": "",
-              "image": "picture:002.jpg",
+              "icon": "check",
+              "image": "",
               "name": "Valet and polishing",
               "text": "We bring dull surfaces back to a showroom shine.",
               "price": ""

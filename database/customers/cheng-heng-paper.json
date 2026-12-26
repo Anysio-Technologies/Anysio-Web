@@ -349,46 +349,6 @@
         }
       },
       {
-        "id": "quality",
-        "type": "gallery",
-        "variant": "grid-3",
-        "bg": "dark",
-        "align": "left",
-        "hidden": false,
-        "menu": "Quality",
-        "props": {
-          "kicker": "Made and tested by us",
-          "title": "From board to box",
-          "intro": "",
-          "images": [
-            {
-              "image": "picture:002.jpg",
-              "caption": "Conveyor in the factory"
-            },
-            {
-              "image": "picture:042.jpg",
-              "caption": "Compression tester"
-            },
-            {
-              "image": "picture:051.jpg",
-              "caption": "Edge crush tester"
-            },
-            {
-              "image": "picture:052.jpg",
-              "caption": "Flexo press"
-            },
-            {
-              "image": "picture:054.jpg",
-              "caption": "Offset press"
-            },
-            {
-              "image": "picture:053.jpg",
-              "caption": "Inks"
-            }
-          ]
-        }
-      },
-      {
         "id": "advice",
         "type": "faq",
         "variant": "two-column",

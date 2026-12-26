@@ -8,7 +8,7 @@
     "theme": {
       "style": "modern",
       "font": "",
-      "header": "bar",
+      "header": "dark",
       "corners": "soft",
       "primary": null,
       "accent": null

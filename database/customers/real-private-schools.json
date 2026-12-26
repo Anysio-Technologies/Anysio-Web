@@ -200,46 +200,6 @@
         }
       },
       {
-        "id": "photos",
-        "type": "gallery",
-        "variant": "grid-3",
-        "bg": "soft",
-        "align": "left",
-        "hidden": false,
-        "menu": "Photos",
-        "props": {
-          "kicker": "",
-          "title": "Our school",
-          "intro": "",
-          "images": [
-            {
-              "image": "picture:008.jpg",
-              "caption": "Our school buses"
-            },
-            {
-              "image": "picture:004.jpg",
-              "caption": "Science laboratory"
-            },
-            {
-              "image": "picture:012.jpg",
-              "caption": "Computer room"
-            },
-            {
-              "image": "picture:033.jpg",
-              "caption": "The school building"
-            },
-            {
-              "image": "picture:037.jpg",
-              "caption": "School transport"
-            },
-            {
-              "image": "picture:005.jpg",
-              "caption": "Technical drawing"
-            }
-          ]
-        }
-      },
-      {
         "id": "infrastructure",
         "type": "text",
         "variant": "narrow",

@@ -8,7 +8,7 @@
     "theme": {
       "style": "modern",
       "font": "",
-      "header": "bar",
+      "header": "dark",
       "corners": "soft",
       "primary": null,
       "accent": null
@@ -97,7 +97,7 @@
       {
         "id": "about",
         "type": "about",
-        "variant": "image-left",
+        "variant": "text",
         "bg": "plain",
         "align": "left",
         "hidden": false,
@@ -106,7 +106,7 @@
           "kicker": "Bula",
           "title": "A small bay in 100 acres of rainforest",
           "body": "You stay in a protected bay with a small beach and our own house reef. You can still see an old tidal fish trap in the water. About half of our guests do not dive, and find enough to do.\n\nThe place began as an eco-resort in 2006 and was a pearl farm later. Nigel and Carol Douglas bought it in 2012. After COVID the new owners Leo, an oceanographer and divemaster, and Jeanne, a teacher for 26 years, opened it again in June 2022.",
-          "image": "picture:031.jpg",
+          "image": "",
           "image_alt": "The bay",
           "list_title": "",
           "list": []
@@ -394,10 +394,6 @@
             },
             {
               "image": "picture:009.jpg",
-              "caption": "Our boat"
-            },
-            {
-              "image": "picture:036.jpg",
               "caption": "Our boat"
             }
           ]
@@ -705,14 +701,6 @@
           "intro": "",
           "images": [
             {
-              "image": "picture:048.jpg",
-              "caption": "The Castaway"
-            },
-            {
-              "image": "picture:020.jpg",
-              "caption": "Spa"
-            },
-            {
               "image": "picture:029.jpg",
               "caption": "Sunset"
             },
@@ -730,10 +718,6 @@
             },
             {
               "image": "picture:052.jpg",
-              "caption": "From the air"
-            },
-            {
-              "image": "picture:054.jpg",
               "caption": "From the air"
             }
           ]

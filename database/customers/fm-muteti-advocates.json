@@ -11,7 +11,9 @@
       "header": "center",
       "corners": "square",
       "primary": null,
-      "accent": null
+      "accent": null,
+      "brand_text": "none",
+      "logo_size": "l"
     },
     "settings": {
       "tagline": "Advocates in Nairobi and Mombasa",
@@ -76,7 +78,7 @@
           "eyebrow": "Advocates in Nairobi and Mombasa",
           "title": "Firmly representing your interests",
           "text": "Corporate, property, immigration, employment and family law. Walk in, no appointment needed.",
-          "image": "picture:007.jpg|asset:img/hero.svg",
+          "image": "asset:img/hero.svg",
           "image_alt": "The team of FM Law",
           "primary": {
             "label": "WhatsApp us",

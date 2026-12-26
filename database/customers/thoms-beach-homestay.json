@@ -11,7 +11,8 @@
       "header": "bar",
       "corners": "round",
       "primary": null,
-      "accent": null
+      "accent": null,
+      "logo_size": "l"
     },
     "settings": {
       "tagline": "Family homestay by Alleppey beach, Kerala",
@@ -95,7 +96,7 @@
       {
         "id": "about",
         "type": "about",
-        "variant": "image-right",
+        "variant": "text",
         "bg": "plain",
         "align": "left",
         "hidden": false,
@@ -104,7 +105,7 @@
           "kicker": "Welcome",
           "title": "Life with a local family, and room to yourself",
           "body": "Our family has lived in this house in Alleppey town for generations. As our guest you see how a Kerala family lives, and still have your privacy and comfort.\n\nIt suits people who love the beach and nature, and who want a quiet place to rest.",
-          "image": "picture:068.jpg",
+          "image": "",
           "image_alt": "A balcony with cane chairs",
           "list_title": "",
           "list": []
@@ -222,7 +223,7 @@
       {
         "id": "houseboat",
         "type": "about",
-        "variant": "image-left",
+        "variant": "aside",
         "bg": "dark",
         "align": "left",
         "hidden": false,
@@ -231,7 +232,7 @@
           "kicker": "On the backwaters",
           "title": "Kettuvallam houseboats",
           "body": "Kettuvallams once carried rice and cargo between the backwater villages and Alleppey, Kollam, Cochin and Kottayam. Today they are floating houses for visitors.\n\nThey are built from local materials: bamboo poles and mats, coconut fibre rope, coir carpets and Anjili wood. A one-bedroom boat is about 95 by 13 feet, and larger ones are about 107 by 19 feet. Ask us for prices.",
-          "image": "picture:005.jpg",
+          "image": "",
           "image_alt": "A houseboat beside a lawn",
           "list_title": "Choose your boat",
           "list": [
@@ -244,7 +245,7 @@
       {
         "id": "boats",
         "type": "cards",
-        "variant": "photos",
+        "variant": "grid-3",
         "bg": "plain",
         "align": "left",
         "hidden": false,
@@ -255,15 +256,15 @@
           "intro": "",
           "items": [
             {
-              "icon": "",
-              "image": "picture:006.jpg",
+              "icon": "check",
+              "image": "",
               "name": "Canoe",
               "text": "A country boat takes you through the narrow canals.",
               "price": ""
             },
             {
-              "icon": "",
-              "image": "picture:007.jpg",
+              "icon": "check",
+              "image": "",
               "name": "Shikkara",
               "text": "Smaller than a houseboat, made in the Kerala handicraft style, for sightseeing.",
               "price": ""
@@ -350,14 +351,6 @@
           "intro": "",
           "images": [
             {
-              "image": "picture:123.jpg",
-              "caption": "Alleppey beach and the old pier"
-            },
-            {
-              "image": "picture:004.jpg",
-              "caption": "The backwaters"
-            },
-            {
               "image": "picture:058.jpg",
               "caption": "Our house"
             },
@@ -378,15 +371,7 @@
               "caption": "Kitchen and dining"
             },
             {
-              "image": "picture:059.jpg",
-              "caption": "Deluxe room"
-            },
-            {
               "image": "picture:065.jpg",
-              "caption": "Super Deluxe room"
-            },
-            {
-              "image": "picture:063.jpg",
               "caption": "Super Deluxe room"
             },
             {
@@ -396,18 +381,6 @@
             {
               "image": "picture:062.jpg",
               "caption": "Bathroom"
-            },
-            {
-              "image": "picture:012.jpg",
-              "caption": "Houseboat"
-            },
-            {
-              "image": "picture:013.jpg",
-              "caption": "Houseboat lounge"
-            },
-            {
-              "image": "picture:014.jpg",
-              "caption": "Houseboat bedroom"
             },
             {
               "image": "picture:073.jpg",
