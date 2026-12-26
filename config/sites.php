@@ -28,7 +28,8 @@ return [
 
     /*
      * cPanel hosting without a wildcard certificate: `sites:add-addresses` adds each live website's address to
-     * cPanel, which gives it a free certificate. The folder is this app's public/ from the account's home,
+     * cPanel, which gives it a free certificate, and `sites:connect-domains` does the same for customers' own
+     * domains (needs WEB_CUSTOM_DOMAIN_IP). The folder is this app's public/ from the account's home,
      * e.g. Anysio_Web/public. Empty = off.
      */
     'cpanel' => [

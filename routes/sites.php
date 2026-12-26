@@ -25,6 +25,9 @@ Route::get('site-media/{media}', [SiteMediaController::class, 'show'])->where('m
 // The web server asks here before issuing an HTTPS certificate for a customer's own domain.
 Route::get('_tls/ask', [PublicSiteController::class, 'tlsAsk'])->middleware('throttle:120,1')->name('tls-ask');
 
+// Asked by this app itself: does a customer's own domain reach it?
+Route::get('_domain/check', [PublicSiteController::class, 'domainCheck'])->middleware('throttle:120,1')->name('domain-check');
+
 Route::domain('{subdomain}.'.config('sites.public_domain'))->where(['subdomain' => '[a-z0-9-]{1,63}'])->group(function () {
     Route::get('/', [PublicSiteController::class, 'show'])->name('public-site');
     Route::get('robots.txt', [PublicSiteController::class, 'robots']);

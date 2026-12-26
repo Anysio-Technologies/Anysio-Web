@@ -15,4 +15,11 @@ class DnsLookup
             is_array($records) ? $records : []
         ));
     }
+
+    /** @return list<string> the IPv4 addresses this name leads to, also through a CNAME */
+    public function a(string $name): array
+    {
+        // The dot: never try this server's own domain behind it.
+        return @gethostbynamel(rtrim($name, '.').'.') ?: [];
+    }
 }

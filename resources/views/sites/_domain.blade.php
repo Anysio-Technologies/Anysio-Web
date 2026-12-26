@@ -13,15 +13,21 @@
     @else
         <div class="flex items-center justify-between gap-3">
             <span class="font-mono text-sm font-semibold">{{ $domain->host }}</span>
-            @if ($domain->isVerified())
+            @if ($domain->isReady())
                 <span class="inline-flex items-center rounded-full border border-emerald-200 bg-emerald-100 px-2.5 py-0.5 text-xs font-semibold uppercase text-emerald-800">Connected</span>
+            @elseif ($domain->isVerified())
+                <span class="inline-flex items-center rounded-full border border-indigo-200 bg-indigo-50 px-2.5 py-0.5 text-xs font-semibold uppercase text-indigo-800">Setting up</span>
             @else
                 <span class="inline-flex items-center rounded-full border border-amber-200 bg-amber-100 px-2.5 py-0.5 text-xs font-semibold uppercase text-amber-800">Waiting for DNS</span>
             @endif
         </div>
 
-        @unless ($domain->isVerified())
-            <p class="mt-4 text-sm text-gray-600">Add these records where you bought the domain (its DNS settings), then press <strong>Check DNS</strong>.</p>
+        @unless ($domain->isReady())
+            @if ($domain->isVerified())
+                <p class="mt-4 text-sm text-gray-600">The domain is yours. We connect it by itself once it points to us, which can take a few hours. Until then your website stays at {{ preg_replace('#^https?://#', '', (string) $site->subdomainUrl()) }}. Keep these records:</p>
+            @else
+                <p class="mt-4 text-sm text-gray-600">Add these records where you bought the domain (its DNS settings), then press <strong>Check DNS</strong>.</p>
+            @endif
             @php
                 $records = array_filter([
                     ['TXT', $domain->txtName(), $domain->txtValue()],

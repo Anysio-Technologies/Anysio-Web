@@ -82,6 +82,8 @@ Database: `anysio_web`, from your computer at `127.0.0.1:3308` (inside Docker `m
   `* * * * * /usr/local/bin/ea-php84 /home/<account>/Anysio_Web/artisan schedule:run >/dev/null 2>&1`. Every minute
   `sites:add-addresses` adds new live websites' addresses to cPanel and asks AutoSSL for their certificates
   (`--check` only lists them). A new website can show a certificate warning for its first few minutes.
+  With `WEB_CUSTOM_DOMAIN_IP` set too, `sites:connect-domains` does the same for customers' own domains: once one points
+  here it becomes a cPanel addon domain (the hosting plan limits how many; remove old ones by hand in cPanel → Domains).
 - Web server: send `web.anysio.com` and `*.anysio.com` to `public/`. Set `TRUSTED_PROXIES` behind a proxy.
 - On Hub: `hub:product-client web --url=https://web.anysio.com` and set the product's address in Admin → Products.
 - Own domains: point `sites.anysio.com` (`WEB_CUSTOM_DOMAIN_CNAME`) at this server, set `WEB_CUSTOM_DOMAIN_IP`, and use
@@ -97,7 +99,8 @@ Database: `anysio_web`, from your computer at `127.0.0.1:3308` (inside Docker `m
   to `WEB_CUSTOM_DOMAIN_CNAME` and, for the bare domain, an A record to `WEB_CUSTOM_DOMAIN_IP`, then press **Check DNS**.
   Only verified domains are served and get a certificate. The other spelling (with or without `www.`) and
   `<name>.anysio.com` redirect (301) to it, so Google lists one address.
-- **HTTPS for own domains:** Caddy on-demand TLS, which asks `/_tls/ask?domain=` (answers only to `WEB_TLS_ASK_IPS`,
+- **Until the own domain opens over HTTPS** (`site_domains.ready_at`), `<name>.anysio.com` stays the website's address.
+- **HTTPS for own domains:** on cPanel see "Going live". Elsewhere Caddy on-demand TLS, which asks `/_tls/ask?domain=` (answers only to `WEB_TLS_ASK_IPS`,
   default this machine). Example: `deploy/Caddyfile`.
 - **Google:** every published page has its title and description, `rel=canonical` and `og:url` (own domain, else
   `<name>.anysio.com`), schema.org data, `/robots.txt` with the sitemap and `/sitemap.xml`. Previews, demos, unpublished and
