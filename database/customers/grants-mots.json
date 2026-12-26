@@ -14,12 +14,12 @@
       "accent": null
     },
     "settings": {
-      "tagline": "MOT testing and repairs in Inverness",
-      "logo": "",
+      "tagline": "MOTs and repairs in Inverness",
+      "logo": "picture:002.png",
       "phones": [
         {
           "label": "Garage",
-          "display": "01463 214218",
+          "display": "+44 1463 214218",
           "e164": "+441463214218",
           "whatsapp": false
         }
@@ -29,8 +29,8 @@
       ],
       "locations": [
         {
-          "name": "Address",
-          "address": "40C Seafield Road, Inverness IV1 1SG"
+          "name": "Garage",
+          "address": "40C Seafield Road, Inverness IV1 1SG, United Kingdom"
         }
       ],
       "hours": [
@@ -40,7 +40,7 @@
         },
         {
           "days": "Saturday",
-          "time": "By appointment"
+          "time": "By appointment only"
         },
         {
           "days": "Sunday",
@@ -48,10 +48,10 @@
         }
       ],
       "facebook": "https://www.facebook.com/Grants-MOTS-102821881989092",
-      "instagram": "https://www.instagram.com/grantsmots",
+      "instagram": "https://www.instagram.com/grantsmots/",
       "float_button": "call",
-      "seo_title": "Grant's MOT's | MOT testing and repairs in Inverness",
-      "seo_description": "Fair, honest MOTs and repairs from a family-run Highland garage. No upselling, no unnecessary work."
+      "seo_title": "Grant's MOT's | MOT tests and repairs in Inverness",
+      "seo_description": "Family-run garage in Inverness. Class 4 MOT for £54 in 1 hour on an automated test lane, and honest repairs without upselling. Book online."
     },
     "sections": [
       {
@@ -63,90 +63,81 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "MOT testing and repairs in Inverness",
+          "eyebrow": "MOTs and repairs in Inverness",
           "title": "Big enough to cope, small enough to care",
-          "text": "Fair, honest MOTs and repairs from a family-run Highland garage. No upselling, no unnecessary work.",
+          "text": "A family-run garage for fair and honest MOTs, and repairs that you really need.",
           "image": "asset:img/hero.svg",
           "image_alt": "",
-          "facts": [
-            {
-              "icon": "calendar",
-              "text": "Book your MOT online"
-            },
-            {
-              "icon": "pin",
-              "text": "Seafield Road, Inverness"
-            }
-          ],
           "primary": {
+            "label": "Book an MOT online",
+            "to": "https://www.grantsmots.co.uk/booking-calendar/class-4-mot-test"
+          },
+          "secondary": {
             "label": "Call us",
             "to": "call"
           },
-          "secondary": {
-            "label": "Our services",
-            "to": "#services"
-          }
+          "facts": [
+            {
+              "icon": "award",
+              "text": "Over 30 years"
+            },
+            {
+              "icon": "clock",
+              "text": "1 hour MOT"
+            },
+            {
+              "icon": "users",
+              "text": "Family-run"
+            }
+          ]
         }
       },
       {
         "id": "services",
         "type": "cards",
         "variant": "grid-2",
-        "bg": "plain",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "Services",
         "props": {
-          "title": "Services",
+          "kicker": "For trade and private customers",
+          "title": "What we do",
           "intro": "",
           "items": [
             {
-              "icon": "car",
+              "icon": "check",
               "image": "",
               "name": "Class 4 MOT test",
-              "text": "For cars and small vans up to 3,000 kg. Allow one hour.",
+              "text": "For cars and small vans up to 3,000 kg. It takes 1 hour. Our modern automated test lane (ATL) is quick and accurate, and we follow the MOT inspection guidelines.",
               "price": "£54"
             },
             {
               "icon": "wrench",
               "image": "",
               "name": "MOT repairs",
-              "text": "In our own equipped workshop. We keep you updated while we work.",
-              "price": ""
-            },
-            {
-              "icon": "gear",
-              "image": "",
-              "name": "ATL inspection lane",
-              "text": "A modern automated test lane.",
-              "price": ""
-            },
-            {
-              "icon": "users",
-              "image": "",
-              "name": "Trade and retail",
-              "text": "We work for garages and for private drivers.",
+              "text": "A fully equipped workshop with qualified technicians, for many makes and models.",
               "price": ""
             }
-          ],
-          "kicker": "What we do"
+          ]
         }
       },
       {
-        "id": "highlights",
+        "id": "promises",
         "type": "highlights",
         "variant": "inline",
-        "bg": "soft",
-        "align": "center",
+        "bg": "plain",
+        "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
           "title": "",
           "icon": "check",
           "items": [
-            "Fair, honest MOTs",
-            "ATL inspection lane",
-            "Trade and retail customers"
+            "Fair and honest tests",
+            "No upselling",
+            "No unnecessary repairs",
+            "We keep you informed while we work"
           ]
         }
       },
@@ -154,74 +145,77 @@
         "id": "about",
         "type": "about",
         "variant": "text",
-        "bg": "soft",
+        "bg": "plain",
         "align": "left",
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "Honest MOTs from a family garage",
-          "body": "Grant's MOT's is a family-run business in the Highlands offering MOTs and repairs. We test to current inspection guidelines and we never upsell or do work you don't need.\n\nOur technicians are fully qualified and experienced with many makes and models. We work for trade and retail customers.",
-          "list_title": "Why Grant's",
-          "list": [
-            "No upselling",
-            "No unnecessary work",
-            "Fully qualified technicians",
-            "Trade and retail welcome"
-          ],
+          "kicker": "Our story",
+          "title": "A family of mechanics in the heart of Inverness",
+          "body": "Our business has been running for more than 30 years, and today works from a modern garage on Seafield Road. We want to be the first place people in the Highlands think of for MOTs and repairs.\n\nScott Grant is our Managing Director. Scott comes from a family of mechanics and trained as an apprentice with a well-known car maker. After more than 10 years in oil and gas came the return to the family business, with a close eye for detail.\n\nScott holds the Level 3 IMI MOT Manager and Level 2 IMI Nominated Tester certificates, competes in local car rallies, and has restored a classic Mini.",
           "image": "",
-          "image_alt": ""
+          "image_alt": "",
+          "list_title": "",
+          "list": []
         }
       },
       {
         "id": "questions",
         "type": "faq",
-        "variant": "list",
-        "bg": "plain",
+        "variant": "two-column",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
-        "menu": "Questions",
+        "menu": "FAQ",
         "props": {
           "kicker": "Good to know",
-          "title": "Questions and answers",
+          "title": "Questions",
           "items": [
             {
-              "question": "How much is an MOT?",
-              "answer": "£54 for a Class 4 vehicle, such as a car or small van."
+              "question": "What is an MOT?",
+              "answer": "A yearly check that your vehicle meets the basic road safety and environmental standards. It is required by law."
+            },
+            {
+              "question": "How do I book?",
+              "answer": "Choose a day and time online, or call us."
             },
             {
               "question": "How long does it take?",
-              "answer": "About one hour."
+              "answer": "One hour."
             },
             {
-              "question": "Can I come on a Saturday?",
-              "answer": "Yes, by appointment. We are closed on Sunday."
+              "question": "How can I pay?",
+              "answer": "By debit card or contactless, with Apple Pay, Google Pay or Samsung Pay. You can also pay online."
             },
             {
-              "question": "Will you try to sell me extra work?",
-              "answer": "No. We never upsell or do work you don't need."
+              "question": "Are you open on Saturday?",
+              "answer": "Only by appointment. Please call first."
+            },
+            {
+              "question": "Will you repair my car without asking me?",
+              "answer": "No. We keep you informed, and only do the work your vehicle needs."
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
+        "id": "book",
         "type": "cta",
         "variant": "split",
-        "bg": "plain",
+        "bg": "primary",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Need a hand?",
-          "text": "Call us today for friendly advice and a quote.",
+          "title": "Is your MOT due?",
+          "text": "Class 4 MOT for £54. Pick your time online.",
           "primary": {
-            "label": "Call us",
-            "to": "call"
+            "label": "Book online",
+            "to": "https://www.grantsmots.co.uk/booking-calendar/class-4-mot-test"
           },
           "secondary": {
-            "label": "Email us",
-            "to": "email"
+            "label": "Call us",
+            "to": "call"
           }
         }
       },
@@ -235,7 +229,7 @@
         "menu": "Contact",
         "props": {
           "kicker": "Contact",
-          "title": "Book your MOT",
+          "title": "Visit the garage",
           "intro": "",
           "note": "",
           "show_hours": true

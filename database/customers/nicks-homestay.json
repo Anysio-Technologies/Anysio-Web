@@ -14,8 +14,8 @@
       "accent": null
     },
     "settings": {
-      "tagline": "Homestay in central Ubud, Bali",
-      "logo": "",
+      "tagline": "Homestay in a Balinese family compound, Ubud",
+      "logo": "picture:001.png",
       "phones": [
         {
           "label": "Phone",
@@ -30,15 +30,15 @@
       "locations": [
         {
           "name": "Address",
-          "address": "Jalan Hanoman No. 57, Padang Tegal Kelod, Ubud 80571, Bali"
+          "address": "Jl. Hanoman No. 57, Padang Tegal Kelod, Ubud 80571, Bali, Indonesia"
         }
       ],
       "hours": [],
       "facebook": "",
-      "instagram": "https://www.instagram.com/nickshomestayubud",
+      "instagram": "https://www.instagram.com/nickshomestayubud/",
       "float_button": "call",
-      "seo_title": "Nick's Homestay | Homestay in central Ubud, Bali",
-      "seo_description": "In central Ubud, a short walk from the Monkey Forest and the Yoga Barn."
+      "seo_title": "Nick's Homestay | Balinese family homestay in Ubud",
+      "seo_description": "Quiet homestay in a Balinese family compound, 5 minutes from Ubud's Monkey Forest. 11 rooms, free breakfast, day trips, trekking and rafting."
     },
     "sections": [
       {
@@ -50,29 +50,37 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "eyebrow": "Homestay in central Ubud, Bali",
-          "title": "A quiet homestay in a Balinese family compound",
-          "text": "In central Ubud, a short walk from the Monkey Forest and the Yoga Barn.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
-          "facts": [
-            {
-              "icon": "pin",
-              "text": "Jalan Hanoman, Ubud"
-            },
-            {
-              "icon": "droplet",
-              "text": "Pool access included"
-            }
-          ],
+          "eyebrow": "Homestay in Ubud, Bali",
+          "title": "A quiet Balinese home in busy Ubud",
+          "text": "Stay in a family compound built like the house of a holy priest, five minutes on foot from the Monkey Forest.",
+          "image": "picture:038.jpg|asset:img/hero.svg",
+          "image_alt": "The family compound with its garden",
           "primary": {
-            "label": "Call us",
-            "to": "call"
+            "label": "Book online",
+            "to": "https://www.booknpay.net/banner.php?hid=U1JTMDA1OTY,"
           },
           "secondary": {
-            "label": "Rooms and services",
-            "to": "#stay"
-          }
+            "label": "Email us",
+            "to": "email"
+          },
+          "facts": [
+            {
+              "icon": "bed",
+              "text": "11 rooms"
+            },
+            {
+              "icon": "coffee",
+              "text": "Free breakfast"
+            },
+            {
+              "icon": "leaf",
+              "text": "Garden with songbirds"
+            },
+            {
+              "icon": "pin",
+              "text": "5 minutes to Monkey Forest"
+            }
+          ]
         }
       },
       {
@@ -84,117 +92,61 @@
         "hidden": false,
         "menu": "About",
         "props": {
-          "kicker": "About us",
-          "title": "Welcome to Nick's Homestay",
-          "body": "Nick's Homestay is a quiet place to stay in central Ubud, inside a Balinese family compound.\n\nThe Monkey Forest and the Yoga Barn are a short walk away. Guests can also use the pool at Nick's Pension or Nick's Hidden Cottages at no extra cost.",
-          "list_title": "Rooms",
-          "list": [
-            "Deluxe Double",
-            "Deluxe Triple",
-            "Deluxe Twin",
-            "Smoking and non-smoking rooms"
-          ],
-          "image": "",
-          "image_alt": ""
+          "kicker": "Welcome",
+          "title": "You are part of the family",
+          "body": "Nick's Homestay is on Jalan Hanoman in Padang Tegal. It is five minutes on foot from the Monkey Forest and the Yoga Barn, and 15 minutes from the centre of Ubud, the market and the restaurants.\n\nYou live with us in a traditional Balinese compound. When you want to swim, use the pool at our sister places, Nick's Pension or Nick's Hidden Cottages, for free.",
+          "image": "picture:007.jpg",
+          "image_alt": "The front of the homestay with its garden",
+          "list_title": "",
+          "list": []
         }
       },
       {
-        "id": "stay",
+        "id": "rooms",
         "type": "cards",
-        "variant": "grid-3",
+        "variant": "photos",
         "bg": "soft",
-        "align": "center",
+        "align": "left",
         "hidden": false,
-        "menu": "Your stay",
+        "menu": "Rooms",
         "props": {
-          "title": "Rooms",
-          "intro": "Private bathroom, fan and garden view, on the ground floor.",
+          "kicker": "Stay with us",
+          "title": "Eleven rooms around the garden",
+          "intro": "Single and double rooms, smoking and non-smoking. Ask us for the price on your dates.",
           "items": [
             {
-              "icon": "bed",
-              "image": "",
+              "icon": "",
+              "image": "picture:002.jpg",
               "name": "Deluxe Double",
-              "text": "One double bed.",
+              "text": "On the ground floor by the garden, with a double bed.",
               "price": ""
             },
             {
-              "icon": "bed",
-              "image": "",
+              "icon": "",
+              "image": "picture:004.jpg",
               "name": "Deluxe Twin",
-              "text": "Two single beds.",
+              "text": "On the ground floor by the garden, with two beds.",
               "price": ""
             },
             {
-              "icon": "bed",
-              "image": "",
+              "icon": "",
+              "image": "picture:003.jpg",
               "name": "Deluxe Triple",
-              "text": "For three guests.",
-              "price": ""
-            }
-          ],
-          "kicker": "Stay with us"
-        }
-      },
-      {
-        "id": "packages",
-        "type": "cards",
-        "variant": "grid-2",
-        "bg": "plain",
-        "align": "center",
-        "hidden": false,
-        "menu": "Packages",
-        "props": {
-          "kicker": "Stay longer",
-          "title": "Special packages",
-          "intro": "Ask us for the price for your dates.",
-          "items": [
-            {
-              "icon": "calendar",
-              "image": "",
-              "name": "Jineng Package",
-              "text": "4 days, 3 nights",
+              "text": "On the ground floor by the garden, for three.",
               "price": ""
             },
             {
-              "icon": "calendar",
-              "image": "",
-              "name": "Bale Delod Package",
-              "text": "5 days, 4 nights",
-              "price": ""
-            },
-            {
-              "icon": "calendar",
-              "image": "",
-              "name": "Bale Dauh Package",
-              "text": "4 days, 3 nights",
-              "price": ""
-            },
-            {
-              "icon": "calendar",
-              "image": "",
-              "name": "Bale Dangin Package",
-              "text": "5 days, 4 nights",
+              "icon": "",
+              "image": "picture:008.jpg",
+              "name": "Superior",
+              "text": "With a bathtub and air-con.",
               "price": ""
             }
           ]
         }
       },
       {
-        "id": "facilities",
-        "type": "text",
-        "variant": "narrow",
-        "bg": "soft",
-        "align": "left",
-        "hidden": false,
-        "menu": "Facilities",
-        "props": {
-          "kicker": "During your stay",
-          "title": "Facilities and services",
-          "body": "• Free swimming at Nick's Pension or Nick's Hidden Cottages\n• Daily morning tea\n• Tour desk, airport transfer and shuttle bus\n• Bicycle and motorbike rental\n• Laundry and massage\n• Doctor on call 24 hours\n\nMonkey Forest and the Yoga Barn are about 5 minutes away on foot. The centre of Ubud and the market are about 15 minutes."
-        }
-      },
-      {
-        "id": "highlights",
+        "id": "in-rooms",
         "type": "highlights",
         "variant": "boxes",
         "bg": "soft",
@@ -202,17 +154,613 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "",
+          "title": "In your room",
           "icon": "check",
           "items": [
-            "Private bathroom and fan in every room",
-            "Free pool access",
-            "Walk to Monkey Forest"
+            "Private bathroom with hot and cold shower",
+            "Ceiling fan and shady terrace",
+            "Free breakfast and morning tea",
+            "Dressing table and wardrobe",
+            "Telephone in the room",
+            "Wi-Fi around the reception"
           ]
         }
       },
       {
-        "id": "call-to-action",
+        "id": "facilities",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Facilities",
+        "props": {
+          "kicker": "At your service",
+          "title": "What we can do for you",
+          "intro": "",
+          "items": [
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Room service",
+              "text": "Until 10 pm. Our speciality is Balinese smoked duck.",
+              "price": ""
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Tour desk",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "heart",
+              "image": "",
+              "name": "Massage",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "Laundry",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "car",
+              "image": "",
+              "name": "Car, motorbike and bicycle rental",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "truck",
+              "image": "",
+              "name": "Airport transfer and shuttle bus",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "shield",
+              "image": "",
+              "name": "Doctor on call",
+              "text": "24 hours a day.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "packages",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Packages",
+        "props": {
+          "kicker": "Room and tours together",
+          "title": "Special packages",
+          "intro": "Per stay, for up to 2 people, in a Deluxe room with breakfast. As last published: please confirm the price. Each one is named after a building in a Balinese home.",
+          "items": [
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Jineng, 4 days and 3 nights",
+              "text": "An Ubud tour with a purification ceremony, a Balinese dinner, and one transfer (airport, Kuta, Canggu or Sanur).",
+              "price": "Rp 2,400,000"
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Bale Delod, 5 days and 4 nights",
+              "text": "The Mount Batur sunrise trek, a Balinese dinner and a full-day tour.",
+              "price": "Rp 3,200,000"
+            },
+            {
+              "icon": "wave",
+              "image": "",
+              "name": "Bale Dauh, 4 days and 3 nights",
+              "text": "Rafting and a full-day tour.",
+              "price": "Rp 2,550,000"
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Bale Dangin, 5 days and 4 nights",
+              "text": "Rafting or cycling, a full-day tour and one transfer.",
+              "price": "Rp 3,300,000"
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Bale Daja, 4 days and 3 nights",
+              "text": "Downhill cycling or the sunrise trek, and one transfer.",
+              "price": "Rp 2,300,000"
+            }
+          ]
+        }
+      },
+      {
+        "id": "excursions",
+        "type": "cards",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Day trips",
+        "props": {
+          "kicker": "See Bali",
+          "title": "Day trips to the north, east and mountains",
+          "intro": "We leave at 9 am unless we say otherwise. Prices as last published.",
+          "items": [
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Kintamani Volcano",
+              "text": "Goa Gajah, Gunung Kawi, Tampaksiring, Temen coffee, Kintamani and Tegallalang.",
+              "price": "Rp 525,000"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Kintamani and Besakih",
+              "text": "Goa Gajah, Tampaksiring, coffee, Kintamani, Besakih, Bukit Jambul and Klungkung.",
+              "price": "Rp 625,000"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Besakih and the east",
+              "text": "Gianyar weaving, Klungkung, Besakih, Bukit Jambul and Taman Nusa.",
+              "price": "Rp 625,000"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Besakih Mother Temple",
+              "text": "Goa Gajah, Gianyar, the Kehen temple in Bangli, Besakih, Bukit Jambul and Klungkung.",
+              "price": "Rp 625,000"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Tirtagangga",
+              "text": "Goa Gajah, Gianyar, Klungkung, Candidasa, Tenganan and Tirtagangga.",
+              "price": "Rp 675,000"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Bedugul",
+              "text": "Mengwi, coffee, Alas Kedaton and Lake Beratan.",
+              "price": "Rp 575,000"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Lovina",
+              "text": "Mengwi, Bedugul, Gitgit waterfall, Lovina beach and the Banjar hot spring.",
+              "price": "Rp 675,000"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Jatiluwih",
+              "text": "Mengwi, Perean coffee, Ulun Danu and Jatiluwih. The butterfly park is optional.",
+              "price": "Rp 575,000"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Bali culture",
+              "text": "Goa Gajah, Pejeng, Gunung Kawi, Tirta Empul and Penglipuran.",
+              "price": "Rp 625,000"
+            }
+          ]
+        }
+      },
+      {
+        "id": "excursions-2",
+        "type": "cards",
+        "variant": "list",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "",
+          "title": "Day trips around Ubud, the south and west",
+          "intro": "",
+          "items": [
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Around Ubud",
+              "text": "Goa Gajah, Tegenungan waterfall, Kemenuh butterfly park, Celuk, a house in Singapadu, and Mas.",
+              "price": "Rp 525,000"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Ubud rice terraces",
+              "text": "Goa Gajah, Tampaksiring, Sebatu and Tegallalang.",
+              "price": "Rp 475,000"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Ubud waterfall",
+              "text": "Leaves at 8:30 am. The Barong dance, Tegenungan, Kemenuh and a gallery in Lodtunduh.",
+              "price": "Rp 475,000"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Tanah Lot sunset",
+              "text": "Leaves at 2 pm. Mengwi, coffee, Alas Kedaton and Tanah Lot.",
+              "price": "Rp 525,000"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Bedugul and Tanah Lot",
+              "text": "Mengwi, Ulun Danu, Alas Kedaton and Tanah Lot.",
+              "price": "Rp 575,000"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "World Heritage",
+              "text": "Taman Ayun, Mengwi coffee, Jatiluwih, Batukaru and Tanah Lot.",
+              "price": "Rp 575,000"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Uluwatu sunset",
+              "text": "Leaves at 10 am. Peliatan painting, Mas carving, Celuk silver, the Denpasar museum and Uluwatu.",
+              "price": "Rp 575,000"
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Denpasar and Uluwatu",
+              "text": "Leaves at 8:30 am. The Barong and Kris dance, Celuk, Tohpati batik, the Denpasar monument, Uluwatu with the Kecak dance, and dinner at Jimbaran.",
+              "price": "Rp 600,000"
+            },
+            {
+              "icon": "clock",
+              "image": "",
+              "name": "Your own tour",
+              "text": "You choose where we go. After the first 2 hours it is Rp 75,000 an hour.",
+              "price": "Rp 300,000 for 2 hours"
+            }
+          ]
+        }
+      },
+      {
+        "id": "activities",
+        "type": "cards",
+        "variant": "grid-4",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Be active",
+          "title": "Activities",
+          "intro": "Ask at our tour desk.",
+          "items": [
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Sunrise trek",
+              "text": "On Mount Batur.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Downhill cycling",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "wave",
+              "image": "",
+              "name": "Rafting",
+              "text": "On the Ayung or Telagawaja river.",
+              "price": ""
+            },
+            {
+              "icon": "utensils",
+              "image": "",
+              "name": "Cooking class",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "music",
+              "image": "",
+              "name": "Dance shows",
+              "text": "",
+              "price": ""
+            },
+            {
+              "icon": "map",
+              "image": "",
+              "name": "Excursions",
+              "text": "Private or shared.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "ubud",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Ubud",
+        "props": {
+          "kicker": "Close to us",
+          "title": "What to see in Ubud",
+          "intro": "",
+          "items": [
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Monkey Forest",
+              "text": "Over 1,000 long-tailed macaques live in 12.5 hectares of forest, with 186 kinds of plants and three temples.",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Ubud Palace",
+              "text": "Puri Saren Agung, the home of the royal family.",
+              "price": ""
+            },
+            {
+              "icon": "box",
+              "image": "",
+              "name": "Ubud Art Market",
+              "text": "Opposite the palace, every day. Bargaining is normal.",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "Taman Saraswati",
+              "text": "A water temple with lotus ponds, and dance in the evening from 7:30 pm.",
+              "price": ""
+            },
+            {
+              "icon": "arrow",
+              "image": "",
+              "name": "Campuhan Ridge Walk",
+              "text": "An easy walk of 1.7 km.",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Subak Juwuk Manis",
+              "text": "A walk through rice fields, without cars.",
+              "price": ""
+            },
+            {
+              "icon": "star",
+              "image": "",
+              "name": "Museums",
+              "text": "Puri Lukisan (Ratna Warta), Blanco, Neka and ARMA.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "temples",
+        "type": "cards",
+        "variant": "grid-2",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Temples",
+        "props": {
+          "kicker": "Holy places",
+          "title": "Temples to visit",
+          "intro": "",
+          "items": [
+            {
+              "icon": "wave",
+              "image": "",
+              "name": "Tanah Lot",
+              "text": "A temple in the sea, 45 minutes north of Kuta.",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "Goa Gajah",
+              "text": "The Elephant Cave from the 11th century. Its bathing pool was found in 1954.",
+              "price": ""
+            },
+            {
+              "icon": "award",
+              "image": "",
+              "name": "Gunung Kawi",
+              "text": "Shrines cut into a cliff, about 300 steps down.",
+              "price": ""
+            },
+            {
+              "icon": "droplet",
+              "image": "",
+              "name": "Tirta Empul",
+              "text": "A holy spring temple from AD 960.",
+              "price": ""
+            },
+            {
+              "icon": "leaf",
+              "image": "",
+              "name": "Batukaru",
+              "text": "At the foot of the second-highest mountain of Bali.",
+              "price": ""
+            },
+            {
+              "icon": "home",
+              "image": "",
+              "name": "Batuan",
+              "text": "From the 11th century, 10 km south of Ubud.",
+              "price": ""
+            },
+            {
+              "icon": "sun",
+              "image": "",
+              "name": "Penataran Sasih, Pejeng",
+              "text": "Home of the bronze drum called the Moon of Pejeng, 6.5 km east.",
+              "price": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "culture",
+        "type": "faq",
+        "variant": "two-column",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "Culture",
+        "props": {
+          "kicker": "Live like a local",
+          "title": "Balinese life, in short",
+          "items": [
+            {
+              "question": "What is in a Balinese house?",
+              "answer": "A family shrine in the northeast, the Bale Dangin (east) for ceremonies, the Bale Delod (south) for guests and rites, the Bale Daja (north) for the head of the family, the Bale Dauh (west) for guests and young people, a rice barn (Jineng) and a kitchen (Paon). A small wall, the Aling-aling, stands behind the gate. The aim is harmony, called Tri Hita Karana."
+            },
+            {
+              "question": "What is Nyepi?",
+              "answer": "The day of silence. Before it come the Melasti processions and the ogoh-ogoh parade. On the day itself nobody travels, the airport is closed and lights are low. Afterwards people ask each other for forgiveness."
+            },
+            {
+              "question": "What is Odalan?",
+              "answer": "The birthday of a temple. It usually lasts 3 days. Bali has over 4,500 temples, and a family temple celebrates every 210 days."
+            },
+            {
+              "question": "What are Galungan and Kuningan?",
+              "answer": "Festive days that celebrate the victory of good."
+            },
+            {
+              "question": "What happens at full moon and new moon?",
+              "answer": "At full moon (Purnama) people bring offerings and bathe at holy springs. New moon (Tilem) is a night of prayer."
+            },
+            {
+              "question": "What should I wear at a ceremony?",
+              "answer": "A sarong and a sash. Never sit higher than the priest."
+            },
+            {
+              "question": "What is Tumpek?",
+              "answer": "Tumpek Landep blesses things made of metal, from a keris to a car. Tumpek Kandang is a day of thanks for animals, also held at the Monkey Forest."
+            },
+            {
+              "question": "Which dances can I see?",
+              "answer": "In Ubud the best known are Legong, Barong and the Kecak fire dance. Others are Baris, Cendrawasih, Condong, Janger, Pendet and Topeng. Some are sacred, others are for entertainment."
+            },
+            {
+              "question": "Which ceremonies follow a life?",
+              "answer": "They begin before birth. More follow after 12 days, 42 days, 3 months (when a baby first touches the ground) and 6 Balinese months (the first haircut). Later come the tooth filing, marriage and cremation."
+            }
+          ]
+        }
+      },
+      {
+        "id": "history-ubud",
+        "type": "text",
+        "variant": "columns",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "History",
+        "props": {
+          "kicker": "Long ago",
+          "title": "Ubud and Bali",
+          "body": "The name Ubud comes from \"ubad\", which means medicine. The story starts in the 8th century with the holy man Rsi Markandya, where the two Wos rivers meet. Goa Gajah and Gunung Kawi were built in the centuries after. Majapahit took Bali in 1343, and Ubud came under Dutch protection in 1900. Foreign artists arrived in the 1930s, and tourists from the 1960s.\n\nBali is a province with the islands Nusa Penida, Lembongan, Ceningan, Menjangan and Serangan. Its capital is Denpasar and most people are Hindu. People have lived here since about 2000 BC. The Blanjong inscription is from AD 914, and the Subak system still shares water between the rice fields."
+        }
+      },
+      {
+        "id": "history",
+        "type": "about",
+        "variant": "image-right",
+        "bg": "plain",
+        "align": "left",
+        "hidden": false,
+        "menu": "",
+        "props": {
+          "kicker": "Our family",
+          "title": "From two rooms in 1979",
+          "body": "Painters such as Rudolf Bonnet, Walter Spies and Antonio Blanco made Ubud known, with the help of Tjokorda Sukawati. In 1979 Mr Mangku I Wayan Nik Suyasa founded our sister hotel, Nick's Pension, with two rooms.\n\nIt opened on 24 April 1980 with no electricity, water from the river and only a footpath. One room was added every year, up to 24 in 1989. The restaurant and pool came in 1995. It is on Jalan Bisma by the river, about 200 metres from the town, with its own bridge as a short cut.",
+          "image": "picture:031.jpg",
+          "image_alt": "The sign of Nick's Pension",
+          "list_title": "",
+          "list": []
+        }
+      },
+      {
+        "id": "photos",
+        "type": "gallery",
+        "variant": "grid-4",
+        "bg": "soft",
+        "align": "left",
+        "hidden": false,
+        "menu": "Photos",
+        "props": {
+          "kicker": "",
+          "title": "Our home",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:039.jpg",
+              "caption": "The compound"
+            },
+            {
+              "image": "picture:040.jpg",
+              "caption": "The pool at our sister place"
+            },
+            {
+              "image": "picture:005.jpg",
+              "caption": "A terrace"
+            },
+            {
+              "image": "picture:010.jpg",
+              "caption": "A room with a four-poster bed"
+            },
+            {
+              "image": "picture:006.jpg",
+              "caption": "A room"
+            },
+            {
+              "image": "picture:009.jpg",
+              "caption": "A bathroom"
+            },
+            {
+              "image": "picture:013.jpg",
+              "caption": "Entrance"
+            },
+            {
+              "image": "picture:017.jpg",
+              "caption": "Swimming pool"
+            }
+          ]
+        }
+      },
+      {
+        "id": "book",
         "type": "cta",
         "variant": "boxed",
         "bg": "primary",
@@ -220,11 +768,11 @@
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Ready to book?",
-          "text": "Contact us with your dates to check availability and book.",
+          "title": "Come and stay with us",
+          "text": "Book online, or email us your dates.",
           "primary": {
-            "label": "Call us",
-            "to": "call"
+            "label": "Book online",
+            "to": "https://www.booknpay.net/banner.php?hid=U1JTMDA1OTY,"
           },
           "secondary": {
             "label": "Email us",
@@ -241,11 +789,11 @@
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Bookings",
-          "title": "Book your room",
+          "kicker": "Contact",
+          "title": "Find us on Jalan Hanoman",
           "intro": "",
-          "note": "",
-          "show_hours": true
+          "note": "Fax: +62 361 972596.",
+          "show_hours": false
         }
       }
     ]
