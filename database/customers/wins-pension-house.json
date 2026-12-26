@@ -15,16 +15,16 @@
     },
     "settings": {
       "tagline": "Pension house in Zapatera, Cebu City",
-      "logo": "",
+      "logo": "picture:001.jpg",
       "phones": [
         {
-          "label": "Aiza",
+          "label": "Phone, ask for Aiza",
           "display": "+63 32 256 1977",
           "e164": "+63322561977",
           "whatsapp": false
         },
         {
-          "label": "Wing-wing",
+          "label": "Mobile, ask for Wing-wing",
           "display": "+63 925 725 1202",
           "e164": "+639257251202",
           "whatsapp": false
@@ -37,11 +37,11 @@
       "locations": [
         {
           "name": "Address",
-          "address": "90 Rahman Street, Barangay Zapatera, Cebu City"
+          "address": "90 Rahman Street, Barangay Zapatera, Cebu City, Philippines"
         }
       ],
       "hours": [],
-      "facebook": "https://www.facebook.com/Wins-Pension-House-445668492437344",
+      "facebook": "https://www.facebook.com/Wins-Pension-House-445668492437344/",
       "instagram": "",
       "float_button": "call",
       "seo_title": "Wins Pension House | Pension house in Zapatera, Cebu City",
@@ -52,16 +52,24 @@
         "id": "top-banner",
         "type": "hero",
         "variant": "stacked",
-        "bg": "dark",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "",
         "props": {
           "eyebrow": "Pension house in Zapatera, Cebu City",
-          "title": "Relaxing pleasure in Cebu City",
-          "text": "17 air-conditioned rooms with a 24-hour front desk, parking and a 24/7 mini mart, with easy access to local attractions.",
-          "image": "asset:img/hero.svg",
-          "image_alt": "",
+          "title": "A simple, clean room at a good price",
+          "text": "17 rooms on three floors in a quiet part of the city, with a mini grocery that never closes.",
+          "image": "picture:050.jpg|asset:img/hero.svg",
+          "image_alt": "The building from outside",
+          "primary": {
+            "label": "Call us",
+            "to": "call"
+          },
+          "secondary": {
+            "label": "See the rooms",
+            "to": "#rooms"
+          },
           "facts": [
             {
               "icon": "clock",
@@ -70,135 +78,154 @@
             {
               "icon": "car",
               "text": "Car park"
+            },
+            {
+              "icon": "box",
+              "text": "24/7 mini grocery"
             }
-          ],
-          "primary": {
-            "label": "Call us",
-            "to": "call"
-          },
-          "secondary": {
-            "label": "Rooms and services",
-            "to": "#stay"
-          }
-        }
-      },
-      {
-        "id": "highlights",
-        "type": "highlights",
-        "variant": "inline",
-        "bg": "soft",
-        "align": "center",
-        "hidden": false,
-        "menu": "",
-        "props": {
-          "title": "",
-          "icon": "check",
-          "items": [
-            "24-hour front desk",
-            "24/7 mini mart",
-            "Free Wi-Fi in public areas"
           ]
         }
       },
       {
-        "id": "about",
-        "type": "about",
-        "variant": "image-right",
+        "id": "rooms",
+        "type": "cards",
+        "variant": "photos",
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "About",
+        "menu": "Rooms",
         "props": {
-          "kicker": "About us",
-          "title": "Welcome to Win's Pension House",
-          "body": "Win's Pension House is in the Zapatera area of Cebu City, with easy access to local attractions. We have 17 rooms over three floors.",
-          "list_title": "Rooms",
-          "list": [
-            "Single",
-            "Twin",
-            "Deluxe",
-            "All air-conditioned"
-          ],
-          "image": "",
-          "image_alt": ""
-        }
-      },
-      {
-        "id": "stay",
-        "type": "cards",
-        "variant": "grid-3",
-        "bg": "soft",
-        "align": "left",
-        "hidden": false,
-        "menu": "Your stay",
-        "props": {
-          "title": "Rooms",
-          "intro": "17 air-conditioned rooms over three floors.",
+          "kicker": "All with air-con",
+          "title": "Our rooms",
+          "intro": "Prices per day from 2016, so please ask us for the price today.",
           "items": [
             {
-              "icon": "bed",
-              "image": "",
-              "name": "Single room",
-              "text": "One single bed.",
-              "price": ""
+              "icon": "",
+              "image": "picture:018.jpg",
+              "name": "Single",
+              "text": "15 sqm, with a single bed.",
+              "price": "PHP 650"
             },
             {
-              "icon": "bed",
-              "image": "",
-              "name": "Twin room",
-              "text": "Two single beds.",
-              "price": ""
+              "icon": "",
+              "image": "picture:059.jpg",
+              "name": "Twin",
+              "text": "With 2 single beds.",
+              "price": "PHP 850"
             },
             {
-              "icon": "bed",
-              "image": "",
-              "name": "Deluxe room",
-              "text": "One queen bed.",
-              "price": ""
+              "icon": "",
+              "image": "picture:015.jpg",
+              "name": "Deluxe",
+              "text": "20 sqm, with a queen bed, cabinet, cable TV, bathroom with shower and free Wi-Fi.",
+              "price": "PHP 850"
             }
-          ],
-          "kicker": "Stay with us"
+          ]
         }
       },
       {
-        "id": "facilities",
-        "type": "cards",
-        "variant": "grid-3",
+        "id": "room-photos",
+        "type": "gallery",
+        "variant": "grid-4",
         "bg": "plain",
         "align": "left",
         "hidden": false,
-        "menu": "Facilities",
+        "menu": "Photos",
         "props": {
-          "kicker": "For every guest",
-          "title": "Facilities",
+          "kicker": "",
+          "title": "More of our rooms",
+          "intro": "",
+          "images": [
+            {
+              "image": "picture:008.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:028.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:029.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:030.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:022.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:023.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:009.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:017.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:010.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:026.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:027.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:037.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "services",
+        "type": "cards",
+        "variant": "grid-3",
+        "bg": "primary",
+        "align": "left",
+        "hidden": false,
+        "menu": "Services",
+        "props": {
+          "kicker": "At the house",
+          "title": "Everything you need",
           "intro": "",
           "items": [
             {
               "icon": "clock",
               "image": "",
-              "name": "24-hour front desk",
-              "text": "Someone is always here.",
+              "name": "Front desk",
+              "text": "Open 24 hours.",
               "price": ""
             },
             {
               "icon": "box",
               "image": "",
-              "name": "24/7 mini mart",
-              "text": "Snacks and essentials at any time.",
+              "name": "Mini grocery",
+              "text": "Snacks, drinks and daily needs, 24 hours a day, 7 days a week.",
               "price": ""
             },
             {
               "icon": "car",
               "image": "",
               "name": "Car park",
-              "text": "Parking for guests.",
+              "text": "",
               "price": ""
             },
             {
               "icon": "briefcase",
               "image": "",
               "name": "Luggage storage",
-              "text": "Leave your bags with us.",
+              "text": "",
               "price": ""
             },
             {
@@ -209,53 +236,91 @@
               "price": ""
             },
             {
-              "icon": "sun",
+              "icon": "leaf",
               "image": "",
-              "name": "TV in selected rooms",
-              "text": "With cable or satellite channels.",
+              "name": "Smoking area",
+              "text": "",
               "price": ""
             }
           ]
         }
       },
       {
-        "id": "questions",
-        "type": "faq",
-        "variant": "list",
+        "id": "house-photos",
+        "type": "gallery",
+        "variant": "feature",
         "bg": "soft",
         "align": "left",
         "hidden": false,
-        "menu": "Questions",
+        "menu": "",
         "props": {
-          "kicker": "Good to know",
-          "title": "Questions and answers",
-          "items": [
+          "kicker": "",
+          "title": "Around the house",
+          "intro": "",
+          "images": [
             {
-              "question": "Are all rooms air-conditioned?",
-              "answer": "Yes, every room."
+              "image": "picture:049.jpg",
+              "caption": "Entrance"
             },
             {
-              "question": "Do you have non-smoking rooms?",
-              "answer": "Yes, selected rooms are non-smoking, and there is a separate smoking area."
+              "image": "picture:041.jpg",
+              "caption": "Mini grocery"
             },
             {
-              "question": "How do I book?",
-              "answer": "Call us or email booking@winspensionhouse.com.ph with your dates."
+              "image": "picture:011.jpg",
+              "caption": "Mini grocery"
+            },
+            {
+              "image": "picture:051.jpg",
+              "caption": "Upper floors"
+            },
+            {
+              "image": "picture:043.jpg",
+              "caption": ""
+            },
+            {
+              "image": "picture:044.jpg",
+              "caption": ""
             }
           ]
         }
       },
       {
-        "id": "call-to-action",
-        "type": "cta",
-        "variant": "split",
-        "bg": "accent",
+        "id": "reviews",
+        "type": "testimonials",
+        "variant": "quote",
+        "bg": "plain",
         "align": "left",
+        "hidden": false,
+        "menu": "Guests",
+        "props": {
+          "kicker": "In short",
+          "title": "What guests say, in short",
+          "items": [
+            {
+              "quote": "A good price, friendly staff, clean, and a quiet area. You can walk to Mango Square and the bars.",
+              "name": "Garrit",
+              "detail": "United States"
+            },
+            {
+              "quote": "A clean budget hotel.",
+              "name": "Sergey",
+              "detail": "Thailand"
+            }
+          ]
+        }
+      },
+      {
+        "id": "book",
+        "type": "cta",
+        "variant": "boxed",
+        "bg": "dark",
+        "align": "center",
         "hidden": false,
         "menu": "",
         "props": {
-          "title": "Ready to book?",
-          "text": "Contact us with your dates to check availability and book.",
+          "title": "Need a room?",
+          "text": "Call us and ask for Aiza or Wing-wing, or send us an email.",
           "primary": {
             "label": "Call us",
             "to": "call"
@@ -270,13 +335,13 @@
         "id": "contact",
         "type": "contact",
         "variant": "cards",
-        "bg": "plain",
+        "bg": "soft",
         "align": "left",
         "hidden": false,
         "menu": "Contact",
         "props": {
-          "kicker": "Bookings",
-          "title": "Book your room",
+          "kicker": "Contact",
+          "title": "Find us in Zapatera",
           "intro": "",
           "note": "",
           "show_hours": true
